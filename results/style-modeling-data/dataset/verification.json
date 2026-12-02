@@ -1,0 +1,50 @@
+{
+  "omni_pairs": 2605,
+  "omni_png_paths_verified": 5210,
+  "omni_png_bytes": 7937663205,
+  "score_values_verified": 57310,
+  "split_counts": {
+    "train": 1529,
+    "dev": 429,
+    "selection": 314,
+    "test": 333
+  },
+  "largest_omni_png_bytes": 2976937,
+  "local_mirror_smoke": {
+    "pairs": 1,
+    "restored": 2,
+    "verified": 2
+  },
+  "online_smoke": {
+    "status": "passed",
+    "pairs": 1,
+    "restored_from_pinned_upstream": 2,
+    "sha256_verified": 2,
+    "failures": 0
+  },
+  "receiver": {
+    "coco_train_rows": 360,
+    "all_referenced_local_hashes_verified": true,
+    "coco_reference_images_sha256_verified": 12,
+    "coco_license_audit": {
+      "official_annotation_archive_sha256": "c583de0e01ec8d8aa8f9da954a5b5005c39f8d20e22e42f6b13a7fb947a56a0a",
+      "official_annotation_file": "annotations/captions_val2017.json",
+      "official_annotation_file_sha256": "afe3b30e403dd7f228e2373023abbd60042a6e10ec6874d3652df034d289ebb9",
+      "reference_counts_by_coco_license": {
+        "4": 4,
+        "3": 3,
+        "1": 4,
+        "2": 1
+      },
+      "receiver_output_paths_by_coco_license": {
+        "4": 87,
+        "3": 64,
+        "1": 88,
+        "2": 21
+      },
+      "flickr_source_pages_with_attribution": 10,
+      "unique_receiver_image_paths_verified": 260,
+      "receiver_image_bytes": 103540114
+    }
+  }
+}

@@ -23,6 +23,12 @@ A2 以内容向量和预装风格向量驱动 Qwen-Image。A3 在单图单风格
 
 [结果报告](results/A2-codec-demo/baselines-resampled/report.md) · [75 点指标](results/A2-codec-demo/baselines-resampled/measurements_resampled.csv) · [与 A3 的比较曲线](results/A2-codec-demo/baselines-resampled/rate_quality_resampled_vs_a3.png) · [VTM 图像对照](results/A2-codec-demo/baselines-resampled/vtm_native_vs_half.jpg)
 
+## 风格建模正式数据与视觉模型评分
+
+[数据集、训练划分与逐图还原](results/style-modeling-data/dataset/README.md) · [57,310 个逐图偏好评分](results/style-modeling-data/dataset/omni/ratings.csv) · [成图训练标签及跨模型评审](results/style-modeling-data/ratings/README.md)
+
+OmniConsistency 固定版本含 2,605 对图像。每张风格图对应 22 个模拟画像分数。正式 FR/NR 划分含 1,529 个训练样本、429 个开发样本，另标出 314 个历史选类样本及 333 个封存测试样本。还原脚本可按划分下载原始图像并校验 SHA-256。
+
 ## 下载与还原
 
 [完整实验分卷](https://github.com/mingxidea/a2-a3-experiments/releases/tag/a2-a3-20261202)保存实验输入、适配向量、实际码包、解码图、原始评分、模型运行记录及报告。主分支提供便于浏览的代码和关键结果。完整相对路径和 SHA-256 见 [FILES.csv](FILES.csv)，分卷大小和 SHA-256 见 [assets.json](assets.json)。

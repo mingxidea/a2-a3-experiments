@@ -1,0 +1,13 @@
+source,path,sha256,url,bytes
+coco-val2017-000000028993,work/omni22/phase2-packets/coco-bank/images/000000028993.jpg,9d582d15dc1a53b419f8c32253d4eb1bbe0fa20ada973e4d24e72af55b880a83,https://images.cocodataset.org/val2017/000000028993.jpg,266552
+coco-val2017-000000116068,work/omni22/phase2-packets/coco-bank/images/000000116068.jpg,6e52b06562d6280810c56a55074f662763f790d6c748bcabedc1c1ecdac23ee3,https://images.cocodataset.org/val2017/000000116068.jpg,95355
+coco-val2017-000000176778,work/omni22/phase2-packets/coco-bank/images/000000176778.jpg,c699cc33ed505813a0caf29c5c37540a17eb2021b2b5c434324fa9e18efe3e59,https://images.cocodataset.org/val2017/000000176778.jpg,181074
+coco-val2017-000000225184,work/omni22/phase2-packets/coco-bank/images/000000225184.jpg,aa03f1ca7f63f541daf98a9f14e4674f909aa2d43c242b8b54d63a479275fd2e,https://images.cocodataset.org/val2017/000000225184.jpg,239009
+coco-val2017-000000230362,work/omni22/phase2-packets/coco-bank-expanded/images/000000230362.jpg,906ec1c6b8076043900ac88333c6ceed1c6900fe06d4e50e32fc83c2c50c8c49,https://images.cocodataset.org/val2017/000000230362.jpg,161265
+coco-val2017-000000295316,work/omni22/phase2-packets/coco-bank/images/000000295316.jpg,be8853b08594969ae1e914c0ce664265b557236f5efcba4ca89ebd5d807f4271,https://images.cocodataset.org/val2017/000000295316.jpg,180892
+coco-val2017-000000300039,work/omni22/phase2-packets/coco-bank/images/000000300039.jpg,c36003fc88ffeba4ccb7b1ce5ed6995389f019855ca106d5e63c7c608071128d,https://images.cocodataset.org/val2017/000000300039.jpg,108201
+coco-val2017-000000341973,work/omni22/phase2-packets/coco-bank/images/000000341973.jpg,62b23c8d01827e3c4ac3e9b23a2b3fc27aa3dccecda1aadd8b8d260eb83565ca,https://images.cocodataset.org/val2017/000000341973.jpg,157251
+coco-val2017-000000366225,work/omni22/phase2-packets/coco-bank/images/000000366225.jpg,420881b295149bf3912fc79e84ea494120801acfb517f0082eb2ed81fda3053a,https://images.cocodataset.org/val2017/000000366225.jpg,119520
+coco-val2017-000000415741,work/omni22/phase2-packets/coco-bank/images/000000415741.jpg,f3dc76875460b05e6d348a4867e3e44bad554f819f2e4cf25b9b66615d72302c,https://images.cocodataset.org/val2017/000000415741.jpg,110241
+coco-val2017-000000499266,work/omni22/phase2-packets/coco-bank/images/000000499266.jpg,4e1ded48ee4d2fdad1fc8b09ecc691fe59ea89476978c7553da3522e81546533,https://images.cocodataset.org/val2017/000000499266.jpg,130467
+coco-val2017-000000561335,work/omni22/phase2-packets/coco-bank-expanded/images/000000561335.jpg,545a3c99c733adb9cffa428674dd012efc7067980bdb5148b1a042d2bf5bf708,https://images.cocodataset.org/val2017/000000561335.jpg,189803

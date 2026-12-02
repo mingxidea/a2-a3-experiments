@@ -1,0 +1,27 @@
+{
+  "seed": "technical-quality-latest-ten-20261121",
+  "styles": [
+    "Fabric",
+    "Jojo",
+    "Line",
+    "Oil_Painting",
+    "Picasso",
+    "Poly",
+    "Pop_Art",
+    "Rick_Morty",
+    "Snoopy",
+    "Van_Gogh"
+  ],
+  "kodak_test": [
+    "kodim01",
+    "kodim02",
+    "kodim04",
+    "kodim14",
+    "kodim17",
+    "kodim19"
+  ],
+  "labels": "1 unusable/severe artifacts, 2 prominent impairments, 3 visible moderate impairments, 4 minor impairments, 5 clean. Intentional style and degree of preference do not count as distortions.",
+  "presentation": "Anonymous source-free overview and two native 144px crops. Image-level quality grade only; no original, target class, previous votes, or model scores shown.",
+  "split": "54 human and 120 recent simulated training labels; 19 human and 60 recent simulated test labels evaluated separately. 180 other Kodak images prediction only.",
+  "infer": "Report pixel quality scores without a reference or source metadata. Preserve raw baselines; fit adapters on training labels only."
+}

@@ -1,0 +1,97 @@
+{
+  "styles": [
+    "Fabric",
+    "Oil_Painting",
+    "Van_Gogh",
+    "Picasso",
+    "Jojo",
+    "Poly",
+    "Pop_Art",
+    "Line",
+    "Rick_Morty",
+    "Snoopy"
+  ],
+  "seed": 20261120,
+  "counts_per_style": {
+    "train": 1529,
+    "dev": 429,
+    "selection": 314
+  },
+  "label_source": "Original 1-10 simulated visual preference ratings",
+  "split_policy": "Legacy group split; reserve 20% of historical training source groups for internal dev",
+  "test_images_sealed": 333,
+  "inputs": [
+    {
+      "path": "work/omni22/phase2-v2/manifest.csv",
+      "sha256": "2ec8bd6df079c20ed3478fc88dc7dcf4f0aceffea815dd0393b91820fecd0196"
+    },
+    {
+      "path": "work/omni22/phase2-v2/order.csv",
+      "sha256": "c1f503b85e17fbfd2ad32b7f2b2659fe7820f28dde4c2736bfb41eb7f645fc23"
+    },
+    {
+      "path": "results/omni22/spatial-sender/content-guard/实用十类及独立成绩.csv",
+      "sha256": "c0c02abb644c932a6b31398e6d45db84827595758f1fd4512e16e096b68f2b1b"
+    },
+    {
+      "path": "work/topiq/weights/cfanet_nr_koniq_res50-9a73138b.pth",
+      "sha256": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"
+    },
+    {
+      "path": "results/omni22/ratings/Fabric.txt",
+      "sha256": "615db0de7faaedb691b54453b75c380392e42ff4ff0e0eb722a1862db69eb121"
+    },
+    {
+      "path": "results/omni22/ratings/Oil_Painting.txt",
+      "sha256": "48d49af58de76e198a59042182eee787f3639dce6a5f945b16ecde23635a0dfd"
+    },
+    {
+      "path": "results/omni22/ratings/Van_Gogh.txt",
+      "sha256": "ce5840659a8e045c6b04cbefb1eea558dabdac3f4acc9a8e5727d0985d05ec05"
+    },
+    {
+      "path": "results/omni22/ratings/Picasso.txt",
+      "sha256": "2322b206b666c70cf01f80fa0c5fb5b21a713e38278d702bc6344452b580b7d3"
+    },
+    {
+      "path": "results/omni22/ratings/Jojo.txt",
+      "sha256": "6b2dda37e5d9f5b19d2bfff4a17c76992b31cc869538ca6832061d3e38cc3509"
+    },
+    {
+      "path": "results/omni22/ratings/Poly.txt",
+      "sha256": "0274c43c1a57b96f36fc9652c4d247b71442c12864ac3e170e05b4ebe5c1609d"
+    },
+    {
+      "path": "results/omni22/ratings/Pop_Art.txt",
+      "sha256": "ed98c11e19af16c4bd7f960daa288bf4c374ead20e4db1e66ddd8ff98ed37624"
+    },
+    {
+      "path": "results/omni22/ratings/Line.txt",
+      "sha256": "d2aaefe8943e74a636b51de3c03a8a142d222d6911d109cc90f57763c05ba0ef"
+    },
+    {
+      "path": "results/omni22/ratings/Rick_Morty.txt",
+      "sha256": "44bd94b607891809eaf4bb0a0135a8130331f574bb79d1831fc65bb62fe18998"
+    },
+    {
+      "path": "results/omni22/ratings/Snoopy.txt",
+      "sha256": "cfcd33829c0aaed2eee602f5375f8433415d0f151050914658466071911ce728"
+    }
+  ],
+  "manifests_sha256": {
+    "Fabric": "2f6bcf7903de54e3c1c9daaeeaf4ac8c437c6a4124dbf62b05e7c02eb5eff288",
+    "Oil_Painting": "de24ae77981af9b911953edcdfa43f0f13810b6f1d9aa20dbfbb35aba40ef47b",
+    "Van_Gogh": "fc966c40fc0a795979890146b2cb791e92fdd9c92573c01c653d3dd5b6f76376",
+    "Picasso": "fa3aa46208a56368cfc52cf8df302de7db9df9c5ddfc783b578aa56e50f7c2ca",
+    "Jojo": "8da399486f42655e1a90d46dfad510bea47dc9833226afc9a79a5ab6ed2ae414",
+    "Poly": "7278f6cbf7bb20cc00178a8be0d23a733381e3983e0bcaa8acf7e9957ca40f75",
+    "Pop_Art": "3ec223e88983af412a9a05c9999921778f04d24532452212f6493efaaff78102",
+    "Line": "e9d03f0b9f976512b8f568ed37b34e90e5c2955892c5378f94b5e575ddb72130",
+    "Rick_Morty": "5cedd863cb1ff617103400f299e230bb3787e8a03b2659b62f453b3300efd05c",
+    "Snoopy": "8f8b3d87c2c84e112aafe168087f85d484136bd4eedcef560acce1ded1a428f7"
+  },
+  "preprocessing": "EXIF transpose, RGB, bicubic resize 256x256, no augmentation",
+  "objective": "MSE on (label - 1) / 9, AdamW 1e-4, batch size 1, one epoch",
+  "backbone": "Official KonIQ ResNet50 with frozen parameters and BatchNorm buffers",
+  "attention_and_regression_trainable": true
+}

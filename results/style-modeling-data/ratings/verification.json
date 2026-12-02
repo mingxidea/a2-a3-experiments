@@ -1,0 +1,140 @@
+{
+  "omni": {
+    "images": 2605,
+    "personas": 22,
+    "integer_scores": 57310,
+    "missing": 0,
+    "phase1": {
+      "train": 1828,
+      "test": 389,
+      "val": 388
+    },
+    "phase2": {
+      "train": 1958,
+      "test": 333,
+      "val": 314
+    },
+    "effective_training_split": {
+      "train": 1529,
+      "dev": 429,
+      "test": 333,
+      "selection": 314
+    }
+  },
+  "selection": {
+    "source_style_questions": 540,
+    "candidate_scores": 1620
+  },
+  "receiver_fit": {
+    "coco_sources": 12,
+    "candidate_scores": 360,
+    "checked_image_paths": 260
+  },
+  "receiver_holdout": {
+    "kodak_sources": 24,
+    "candidate_scores": 720,
+    "checked_image_paths": 516
+  },
+  "quality_simulated": {
+    "training_scores": 120,
+    "kodak_holdout_scores": 60
+  },
+  "t1": {
+    "questions": 694,
+    "candidates": 2096,
+    "complete_candidate_scores": {
+      "gpt": 2096,
+      "qwen": 2096,
+      "gemini": 2096
+    },
+    "cohort_candidates": {
+      "four_batches": 1620,
+      "locked12": 324,
+      "snoopy12": 36,
+      "native_precision": 56,
+      "ten_panel": 60
+    },
+    "additional_gpt_context_native_candidates": 56,
+    "question_assets": 3524,
+    "unique_asset_paths_with_rechecked_bytes": 1722,
+    "source_manifest_sha256": "2b72ac013858a357aed1cab2750008c77dcb933fd6036077d0cd49327746a0e8"
+  },
+  "release_files_sha256": {
+    "receiver-fit-coco.csv": "8b9ad41c3396bf5f961efd82d24af7f81c4d08f0c5d9a508cae017710a789171",
+    "receiver-holdout-kodak.csv": "6f2361cbd6c519f70f38d6507a05f7fa745649427a5bf7a7afcccaf426cbd111",
+    "receiver-rubric.md": "65c2a2c3c19ea490f0db18da7a7f76955dac7641ee90554073df049bfa01cf23",
+    "style-selection-four-batches.csv": "6d6f0c3e0ac155ce83b3b3bfc301398785a3bfc144fab99db3b0121d1d2aca71",
+    "t1-agreement.csv": "d128384811a69aa04b36728eef7b1fed729e567556538fa2d8710e4da8723904",
+    "t1-cross-model.csv": "f3c4d1ad1ceca2b136ea7c5a4bde75066725f87faa0dc254568ebfb5e65272bb",
+    "t1-thresholds.csv": "2fd03794aba12123a88cf9ba6f50ace212b3833bab7d38b24e40279011911b3c",
+    "technical-quality-protocol.json": "7492dcbe48912b737c2e32b7ae3b2574b7c6b2dc5e03788713526b29b6805ea3",
+    "technical-quality-simulated.csv": "1bcf2ce9fc6e308dbea94416f8bbae005e4dbc84b4511d448cb229f46f181041",
+    "t1-image-index.csv": "644ff36afbb5903b049f73098e135ef8a428605083ec13d12968ed183e39582a",
+    "README.md": "b520783987a0b45c1b9d187e1c17ab1a18c56ee92538acda88cc967eafae8a6f"
+  },
+  "linked_dataset_files_sha256": {
+    "results/style-modeling-data/dataset/omni/ratings.csv": "0fd8940500e4d3b07cc3e21b15767187f62abc548b39a033bf93b48bb9a25a6a",
+    "results/style-modeling-data/dataset/omni/image-index.csv": "4c475a0d09d64f9cb3a01d0f9c7752d9ef406f35f703e25c31be39f1f307a514",
+    "results/style-modeling-data/dataset/omni/anonymous-order.csv": "c1f503b85e17fbfd2ad32b7f2b2659fe7820f28dde4c2736bfb41eb7f645fc23",
+    "results/style-modeling-data/dataset/omni/phase1-split.csv": "1d6224c671eb8a47cc6df74a508beec5bd160ad514d0bbaa31321c8088978e46",
+    "results/style-modeling-data/dataset/omni/phase2-order.csv": "c1f503b85e17fbfd2ad32b7f2b2659fe7820f28dde4c2736bfb41eb7f645fc23",
+    "results/style-modeling-data/dataset/omni/phase2-split.csv": "2ec8bd6df079c20ed3478fc88dc7dcf4f0aceffea815dd0393b91820fecd0196",
+    "results/style-modeling-data/dataset/omni/rating-method.md": "9efe6fd052933d923b163295f29e299fe5daa46ec4b3ec918a49805c91a29a56",
+    "results/style-modeling-data/dataset/omni/ratings/3D_Chibi.txt": "d226bdf6352000d0d372e53bc267fd1a3530c10fa34fe22c0f64f8820e2ba74c",
+    "results/style-modeling-data/dataset/omni/ratings/American_Cartoon.txt": "1e6c728ce70ccfef7c088afe6071df4a23c0b664eda314f04fc05ed3ae66235d",
+    "results/style-modeling-data/dataset/omni/ratings/Chinese_Ink.txt": "e9e7bb046513f5a5ca42242bc7f6cca69ea030e257b688cf1df67e551e7c1f96",
+    "results/style-modeling-data/dataset/omni/ratings/Clay_Toy.txt": "7aa45adbd8589fb887822044c86017c2f5e0b4e9fddcad8a7cfff28ba355e143",
+    "results/style-modeling-data/dataset/omni/ratings/Fabric.txt": "615db0de7faaedb691b54453b75c380392e42ff4ff0e0eb722a1862db69eb121",
+    "results/style-modeling-data/dataset/omni/ratings/Ghibli.txt": "0e17f5ed441012ebbf95d3705f3e0a4c89fba1daf6059485a4e715321ff590fc",
+    "results/style-modeling-data/dataset/omni/ratings/Irasutoya.txt": "593471e0abb6dc8cd58dd64810a6bb90a313672025e7a6de8218835e35b4ff90",
+    "results/style-modeling-data/dataset/omni/ratings/Jojo.txt": "6b2dda37e5d9f5b19d2bfff4a17c76992b31cc869538ca6832061d3e38cc3509",
+    "results/style-modeling-data/dataset/omni/ratings/LEGO.txt": "3deebc2b0ed160889e08241983ad1d5d2c583d5952e93811235a047110d977fe",
+    "results/style-modeling-data/dataset/omni/ratings/Line.txt": "d2aaefe8943e74a636b51de3c03a8a142d222d6911d109cc90f57763c05ba0ef",
+    "results/style-modeling-data/dataset/omni/ratings/Macaron.txt": "48a5dca105b98c8965872f77bf103234c26be2685da7f36648aff23dd5a0b692",
+    "results/style-modeling-data/dataset/omni/ratings/Oil_Painting.txt": "48d49af58de76e198a59042182eee787f3639dce6a5f945b16ecde23635a0dfd",
+    "results/style-modeling-data/dataset/omni/ratings/Origami.txt": "ab39df9e73cac39bf0f0a318555943445b06aade7783075d52d42bbaeb6aed84",
+    "results/style-modeling-data/dataset/omni/ratings/Paper_Cutting.txt": "542dc140547e1943d2a858af89f0c91e2cea693697d13aa980b1efe17e5e6012",
+    "results/style-modeling-data/dataset/omni/ratings/Picasso.txt": "2322b206b666c70cf01f80fa0c5fb5b21a713e38278d702bc6344452b580b7d3",
+    "results/style-modeling-data/dataset/omni/ratings/Pixel.txt": "fdf7200cf2ca7e0a2f3aaaea36cf2b5f96c3ff14e4ded68f0b82bfad19f67e2c",
+    "results/style-modeling-data/dataset/omni/ratings/Poly.txt": "0274c43c1a57b96f36fc9652c4d247b71442c12864ac3e170e05b4ebe5c1609d",
+    "results/style-modeling-data/dataset/omni/ratings/Pop_Art.txt": "ed98c11e19af16c4bd7f960daa288bf4c374ead20e4db1e66ddd8ff98ed37624",
+    "results/style-modeling-data/dataset/omni/ratings/Rick_Morty.txt": "44bd94b607891809eaf4bb0a0135a8130331f574bb79d1831fc65bb62fe18998",
+    "results/style-modeling-data/dataset/omni/ratings/Snoopy.txt": "cfcd33829c0aaed2eee602f5375f8433415d0f151050914658466071911ce728",
+    "results/style-modeling-data/dataset/omni/ratings/Van_Gogh.txt": "ce5840659a8e045c6b04cbefb1eea558dabdac3f4acc9a8e5727d0985d05ec05",
+    "results/style-modeling-data/dataset/omni/ratings/Vector.txt": "b7cfb5be612e5e02c8f22c07de5299ceb5fc8b86141f96a0ebd5e0f9e1608d50",
+    "results/style-modeling-data/dataset/omni/raters/3D_Chibi.md": "27baf2fdeb41e9891deb2843b3f64f0683abeb618d242af0af959cfbacd8d659",
+    "results/style-modeling-data/dataset/omni/raters/American_Cartoon.md": "27f5faf8466c1aadbe02c8374350725401d98fa2a908f921761ac4d983d7b2f8",
+    "results/style-modeling-data/dataset/omni/raters/Chinese_Ink.md": "09df1343cfba1a3e6c0f128344769cae3963c3ffe8735742e42902f3141356b5",
+    "results/style-modeling-data/dataset/omni/raters/Clay_Toy.md": "54d220e1c33b5e35c8566673452fe527121c26b713e86540a874c9895fdb810a",
+    "results/style-modeling-data/dataset/omni/raters/Fabric.md": "7c6d9810ef7cb87a5e3dd377c376ce64463f602ecef56908c36467d86a65a5b9",
+    "results/style-modeling-data/dataset/omni/raters/Ghibli.md": "add6fb5c692afd484ca7768cf4dc29c10d4d541b1b93c9c035d532e3d26b293a",
+    "results/style-modeling-data/dataset/omni/raters/Irasutoya.md": "6d89b3f1434128cbcb249fb495c45007c7fb460a8e8d6008bc42ff1f7c9ceb5a",
+    "results/style-modeling-data/dataset/omni/raters/Jojo.md": "48fb1fa50f7116e035aae9447ea5f1df911361d1de2702c6107536cf62878567",
+    "results/style-modeling-data/dataset/omni/raters/LEGO.md": "5e649a507e757aeeb81382ad3102b7dc7ffcbea7cd6bb32b3ed62da921dc90c3",
+    "results/style-modeling-data/dataset/omni/raters/Line.md": "f245c99c48507dd68d58eb8d523b603c878a1c596205a10dab59499bc3e9a3a1",
+    "results/style-modeling-data/dataset/omni/raters/Macaron.md": "6e7970c6afdf57c7531de78cef53f5bfaade9d15a3d83d4ba2425eebf8827280",
+    "results/style-modeling-data/dataset/omni/raters/Oil_Painting.md": "8cd7670f05a177f0e27b4ec7ae99f813fc1aaee6444172636b008750d62f4771",
+    "results/style-modeling-data/dataset/omni/raters/Origami.md": "ef9105037b1ffdbc97564cd40e68d7fe1bf39c08f48633bb4f95deb007d2cabe",
+    "results/style-modeling-data/dataset/omni/raters/Paper_Cutting.md": "4a67b28bbd8dda58ca96d83332032349e0abddb557a800a96403af71e67fd8f5",
+    "results/style-modeling-data/dataset/omni/raters/Picasso.md": "37093253a2f4408a92a98d889509ad40ef0bab084bc2ad8ec44e8060cbf0cf3a",
+    "results/style-modeling-data/dataset/omni/raters/Pixel.md": "803e6c3e75828e50b00e219852c7b240fb66070faf0e481cf6594303dda44f13",
+    "results/style-modeling-data/dataset/omni/raters/Poly.md": "a843175a9fe1b3047300c378afff9cb0918ec4e9c0f0e09041f79832d0c6f896",
+    "results/style-modeling-data/dataset/omni/raters/Pop_Art.md": "c503a074649199c98f657934ac02aac4f48d67174d22f397dcc02b26fde1b335",
+    "results/style-modeling-data/dataset/omni/raters/Rick_Morty.md": "2f82f0ddcfa1d85946289dc48a3750bf8afe939408f66760ab17d1a825217ab3",
+    "results/style-modeling-data/dataset/omni/raters/Snoopy.md": "e9644aba7909ced479c87a8b7458610b18922b3a380755dc5708b97a4d5eff8b",
+    "results/style-modeling-data/dataset/omni/raters/Van_Gogh.md": "2e668dae819518cc74659dd569c72654c6c2db56c0395df5e60efda6c01abf35",
+    "results/style-modeling-data/dataset/omni/raters/Vector.md": "969a01b0de1ac59617f6e7ccb3322d9bdcfc45dc8dcf0a9c96a93332d2745865",
+    "results/style-modeling-data/dataset/training/style-roster.csv": "c0c02abb644c932a6b31398e6d45db84827595758f1fd4512e16e096b68f2b1b",
+    "results/style-modeling-data/dataset/training/fr/pair-manifest.csv": "4ceb70137c92040ec4304ad8192d719c7f7e0f73040f35cf4dbb0e9150857a26",
+    "results/style-modeling-data/dataset/training/nr/Fabric.csv": "2f6bcf7903de54e3c1c9daaeeaf4ac8c437c6a4124dbf62b05e7c02eb5eff288",
+    "results/style-modeling-data/dataset/training/nr/Jojo.csv": "8da399486f42655e1a90d46dfad510bea47dc9833226afc9a79a5ab6ed2ae414",
+    "results/style-modeling-data/dataset/training/nr/Line.csv": "e9d03f0b9f976512b8f568ed37b34e90e5c2955892c5378f94b5e575ddb72130",
+    "results/style-modeling-data/dataset/training/nr/Oil_Painting.csv": "de24ae77981af9b911953edcdfa43f0f13810b6f1d9aa20dbfbb35aba40ef47b",
+    "results/style-modeling-data/dataset/training/nr/Picasso.csv": "fa3aa46208a56368cfc52cf8df302de7db9df9c5ddfc783b578aa56e50f7c2ca",
+    "results/style-modeling-data/dataset/training/nr/Poly.csv": "7278f6cbf7bb20cc00178a8be0d23a733381e3983e0bcaa8acf7e9957ca40f75",
+    "results/style-modeling-data/dataset/training/nr/Pop_Art.csv": "3ec223e88983af412a9a05c9999921778f04d24532452212f6493efaaff78102",
+    "results/style-modeling-data/dataset/training/nr/Rick_Morty.csv": "5cedd863cb1ff617103400f299e230bb3787e8a03b2659b62f453b3300efd05c",
+    "results/style-modeling-data/dataset/training/nr/Snoopy.csv": "8f8b3d87c2c84e112aafe168087f85d484136bd4eedcef560acce1ded1a428f7",
+    "results/style-modeling-data/dataset/training/nr/Van_Gogh.csv": "fc966c40fc0a795979890146b2cb791e92fdd9c92573c01c653d3dd5b6f76376"
+  }
+}

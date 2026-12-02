@@ -29,6 +29,10 @@ A2 以内容向量和预装风格向量驱动 Qwen-Image。A3 在单图单风格
 
 OmniConsistency 固定版本含 2,605 对图像。每张风格图对应 22 个模拟画像分数。正式 FR/NR 划分含 1,529 个训练样本、429 个开发样本，另标出 314 个历史选类样本及 333 个封存测试样本。还原脚本可按划分下载原始图像并校验 SHA-256。
 
+## A3 新十类风格与 Style-TOPIQ
+
+[本轮实验报告、图像和评分](results/A3/new10-pipeline/README.md) · [十类偏好模型训练与封存测试](results/A3/new10-pipeline/topiq_training_report.md) · [R020 包头实验](results/A3/new10-pipeline/header_ablation_r020.csv)
+
 ## 下载与还原
 
 [完整实验分卷](https://github.com/mingxidea/a2-a3-experiments/releases/tag/a2-a3-20261202)保存实验输入、适配向量、实际码包、解码图、原始评分、模型运行记录及报告。主分支提供便于浏览的代码和关键结果。完整相对路径和 SHA-256 见 [FILES.csv](FILES.csv)，分卷大小和 SHA-256 见 [assets.json](assets.json)。

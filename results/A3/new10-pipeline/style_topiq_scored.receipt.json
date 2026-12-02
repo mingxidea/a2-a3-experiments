@@ -1,0 +1,13 @@
+{
+  "protocol": {
+    "freeze_sha256": "7898ac91944f322045c5911c659ba8f7ec4315d1af4a9bc84cac8cd2205a74ca",
+    "implementation_sha256": "99904d8f36467e22802ec505a81daadea47356e03c5517f9505995215448db6f",
+    "inference_backend": "cuda",
+    "torch_version": "2.7.1+cu118"
+  },
+  "rows": 210,
+  "inferences": 73,
+  "cache_hits": 137,
+  "scores_sha256": "037f3c809f60322c98b9a3ca47de2846dce3d62c39067ba9a0a4cb82bb154330",
+  "inventory_sha256": "649a3663657521cdf232180a7c162790b0f67a5c6062577f54454c62fe362139"
+}

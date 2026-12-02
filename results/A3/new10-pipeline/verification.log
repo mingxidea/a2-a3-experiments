@@ -1,0 +1,32 @@
+main_images=210/210
+main_reused=42/42
+receiver_exact=210/210
+r020_refit_images=30/30
+r020_control_images=30/30
+All included image, bitstream and receiver receipt hashes checked; bpp from actual installed bytes.
+psnr_db: present=210/210
+ssim: present=210/210
+dinov2: present=210/210
+lpips: present=210/210
+dists: present=210/210
+clip_i: present=210/210
+liqe: present=210/210
+qrealign: present=210/210
+topiq_nr: present=210/210
+csd: present=210/210
+target_rank: present=210/210
+style_topiq_nr: present=210/210
+style_topiq_fr: present=210/210
+frozen_content_groups=1837 cross_split_hashes=0 kodak_originals=24 exact_hash_overlap=0
+liqe: pid=51560 frozen=True snapshot=649a3663657521cdf232180a7c162790b0f67a5c6062577f54454c62fe362139 scored=210/210 missing=0
+qrealign: pid=48632 frozen=True snapshot=649a3663657521cdf232180a7c162790b0f67a5c6062577f54454c62fe362139 scored=210/210 missing=0
+topiq_nr: pid=41272 frozen=True snapshot=649a3663657521cdf232180a7c162790b0f67a5c6062577f54454c62fe362139 scored=210/210 missing=0
+official_nr_distinct_pids=True
+official_nr_final_inventory_complete=True
+header_same_content=21/21
+scored_r020_pairs=30/30
+r020_dinov2: pid=27152 frozen=True scored=60/60 missing=0
+r020_lpips: pid=38096 frozen=True scored=60/60 missing=0
+r020_liqe: pid=54948 frozen=True scored=60/60 missing=0
+style_topiq_before_test_training_test_rows=0
+style_topiq_sealed_test_count=333 the freeze and prediction SHA-256 agree

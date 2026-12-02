@@ -1,0 +1,20 @@
+{
+  "label_sha256": "1bcf2ce9fc6e308dbea94416f8bbae005e4dbc84b4511d448cb229f46f181041",
+  "weight_sha256": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c",
+  "device": "cpu",
+  "threads": 3,
+  "torch": "2.7.1+cu118",
+  "preprocessing": "EXIF transpose, RGB, bicubic 256x256",
+  "features": "frozen/eval CFANet score_linear input, official KonIQ ResNet50",
+  "train": 120,
+  "train_sources": 12,
+  "holdout": 60,
+  "holdout_sources": 6,
+  "alpha": 10.0,
+  "alpha_selection": "fixed before evaluation",
+  "official_score": "1 + 4*raw",
+  "score_range": "report both models clipped to 1\u20135",
+  "fitted_head": "ridge with train-only feature centering, unscaled features, unpenalized intercept",
+  "shared_images": 0,
+  "shared_sources": 0
+}

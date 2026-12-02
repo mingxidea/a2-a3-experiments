@@ -1,0 +1,30 @@
+{
+  "styles": [
+    "Vector",
+    "Pop_Art",
+    "LEGO",
+    "Line",
+    "Poly",
+    "Origami",
+    "Oil_Painting",
+    "3D_Chibi",
+    "Rick_Morty",
+    "Ghibli"
+  ],
+  "appendix_only": [
+    "Pixel"
+  ],
+  "all_a2_gates_pass": true,
+  "groups": 1837,
+  "frozen_rows": {
+    "train": 1529,
+    "dev": 429,
+    "selection": 314,
+    "test": 333
+  },
+  "rating_targets": 26050,
+  "unique_image_hashes": 4611,
+  "cross_split_hashes": 0,
+  "kodak_originals_checked": 24,
+  "exact_kodak_original_hash_overlap": 0
+}

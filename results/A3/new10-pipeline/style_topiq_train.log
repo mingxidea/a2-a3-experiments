@@ -1,0 +1,71 @@
+nr official train features 64/255 (22.3s)
+nr official train features 128/255 (43.4s)
+nr official train features 192/255 (63.6s)
+nr official train features 255/255 (84.5s)
+nr official dev features 64/72 (21.8s)
+nr official dev features 72/72 (24.3s)
+nr-official-attention-mse-b1 epoch 1/1 SRCC 0.48169
+nr-official-attention-mse-b8 epoch 1/3 SRCC 0.65572
+nr-official-attention-mse-b8 epoch 2/3 SRCC 0.72890
+nr-official-attention-mse-b8 epoch 3/3 SRCC 0.74557
+nr-official-attention-smooth-plcc-b8 epoch 1/3 SRCC 0.70484
+nr-official-attention-smooth-plcc-b8 epoch 2/3 SRCC 0.76298
+nr-official-attention-smooth-plcc-b8 epoch 3/3 SRCC 0.78501
+fr official train features 64/383 (27.2s)
+fr official train features 128/383 (54.5s)
+fr official train features 192/383 (81.8s)
+fr official train features 256/383 (108.7s)
+fr official train features 320/383 (136.2s)
+fr official train features 383/383 (162.0s)
+fr official dev features 64/108 (26.3s)
+fr official dev features 108/108 (43.8s)
+fr-official-mlp-mse-b16 epoch 1/12 SRCC 0.31014
+fr-official-mlp-mse-b16 epoch 2/12 SRCC 0.40599
+fr-official-mlp-mse-b16 epoch 3/12 SRCC 0.42114
+fr-official-mlp-mse-b16 epoch 4/12 SRCC 0.42592
+fr-official-mlp-mse-b16 epoch 5/12 SRCC 0.43549
+fr-official-mlp-mse-b16 epoch 6/12 SRCC 0.44464
+fr-official-mlp-mse-b16 epoch 7/12 SRCC 0.45387
+fr-official-mlp-mse-b16 epoch 8/12 SRCC 0.44950
+fr-official-mlp-mse-b16 epoch 9/12 SRCC 0.45793
+fr-official-mlp-mse-b16 epoch 10/12 SRCC 0.45928
+fr-official-mlp-mse-b16 epoch 11/12 SRCC 0.45918
+fr-official-mlp-mse-b16 epoch 12/12 SRCC 0.45936
+fr-official-mlp-smooth-plcc-b16 epoch 1/12 SRCC 0.37458
+fr-official-mlp-smooth-plcc-b16 epoch 2/12 SRCC 0.43675
+fr-official-mlp-smooth-plcc-b16 epoch 3/12 SRCC 0.47273
+fr-official-mlp-smooth-plcc-b16 epoch 4/12 SRCC 0.48778
+fr-official-mlp-smooth-plcc-b16 epoch 5/12 SRCC 0.50715
+fr-official-mlp-smooth-plcc-b16 epoch 6/12 SRCC 0.52109
+fr-official-mlp-smooth-plcc-b16 epoch 7/12 SRCC 0.53051
+fr-official-mlp-smooth-plcc-b16 epoch 8/12 SRCC 0.53489
+fr-official-mlp-smooth-plcc-b16 epoch 9/12 SRCC 0.54595
+fr-official-mlp-smooth-plcc-b16 epoch 10/12 SRCC 0.54680
+fr-official-mlp-smooth-plcc-b16 epoch 11/12 SRCC 0.54946
+fr-official-mlp-smooth-plcc-b16 epoch 12/12 SRCC 0.54988
+fr-official-attention-mse-b8 epoch 1/3 SRCC 0.48040
+fr-official-attention-mse-b8 epoch 2/3 SRCC 0.52231
+fr-official-attention-mse-b8 epoch 3/3 SRCC 0.53101
+fr-official-attention-smooth-plcc-b8 epoch 1/3 SRCC 0.48406
+fr-official-attention-smooth-plcc-b8 epoch 2/3 SRCC 0.54282
+fr-official-attention-smooth-plcc-b8 epoch 3/3 SRCC 0.57116
+fr transfer-nr train features 64/383 (26.8s)
+fr transfer-nr train features 128/383 (54.1s)
+fr transfer-nr train features 192/383 (81.3s)
+fr transfer-nr train features 256/383 (108.1s)
+fr transfer-nr train features 320/383 (135.6s)
+fr transfer-nr train features 383/383 (161.2s)
+fr transfer-nr dev features 64/108 (27.0s)
+fr transfer-nr dev features 108/108 (45.8s)
+fr-transfer-nr-mlp-smooth-plcc-b16 epoch 1/12 SRCC 0.44639
+fr-transfer-nr-mlp-smooth-plcc-b16 epoch 2/12 SRCC 0.56317
+fr-transfer-nr-mlp-smooth-plcc-b16 epoch 3/12 SRCC 0.62646
+fr-transfer-nr-mlp-smooth-plcc-b16 epoch 4/12 SRCC 0.66783
+fr-transfer-nr-mlp-smooth-plcc-b16 epoch 5/12 SRCC 0.69085
+fr-transfer-nr-mlp-smooth-plcc-b16 epoch 6/12 SRCC 0.70466
+fr-transfer-nr-mlp-smooth-plcc-b16 epoch 7/12 SRCC 0.71477
+fr-transfer-nr-mlp-smooth-plcc-b16 epoch 8/12 SRCC 0.71977
+fr-transfer-nr-mlp-smooth-plcc-b16 epoch 9/12 SRCC 0.72228
+fr-transfer-nr-mlp-smooth-plcc-b16 epoch 10/12 SRCC 0.72367
+fr-transfer-nr-mlp-smooth-plcc-b16 epoch 11/12 SRCC 0.72423
+fr-transfer-nr-mlp-smooth-plcc-b16 epoch 12/12 SRCC 0.72434

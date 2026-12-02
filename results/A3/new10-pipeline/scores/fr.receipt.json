@@ -1,0 +1,12 @@
+{
+  "metric": "fr",
+  "pid": 29244,
+  "protocol": "bc05376ec3c04dceeb781b904a87726eebb7887dbaeb481aa1837031f2741043",
+  "inventory_sha256": "649a3663657521cdf232180a7c162790b0f67a5c6062577f54454c62fe362139",
+  "weights_sha256": {},
+  "applicable": 210,
+  "scored": 210,
+  "cache_hits": 169,
+  "inferences": 41,
+  "missing": 0
+}

@@ -1,0 +1,62 @@
+{
+  "main": {
+    "verified": 210,
+    "expected": 210,
+    "reused": 42
+  },
+  "header-ablation/a3r2/r020": {
+    "verified": 30,
+    "expected": 30,
+    "reused": 0
+  },
+  "header-ablation/r020": {
+    "verified": 30,
+    "expected": 30,
+    "reused": 0
+  },
+  "same_content_reframes": 21,
+  "refits": {
+    "a3r2/kodim23": {
+      "installed_bytes": 983,
+      "header_bytes": 433,
+      "rans_payload_bytes": 472,
+      "initial_theta": "260709d04a8cf594a82c214bbac77d7731cc1dfc77de5cdce4e30d96ee2c3279",
+      "lambda_rate": 1.0
+    },
+    "a3r2/kodim13": {
+      "installed_bytes": 982,
+      "header_bytes": 384,
+      "rans_payload_bytes": 520,
+      "initial_theta": "58a2c48398cd6d9a6f4ae539ce39f00957a30f5145cd88ed16af7a44445046cb",
+      "lambda_rate": 1.0
+    },
+    "a3r2/kodim03": {
+      "installed_bytes": 981,
+      "header_bytes": 375,
+      "rans_payload_bytes": 528,
+      "initial_theta": "01d35bd53cb2bf8496e619e80787b60c85cd8b4f37c47c861fc894ca77338ea8",
+      "lambda_rate": 1.0
+    },
+    "a3r3/kodim23": {
+      "installed_bytes": 983,
+      "header_bytes": 293,
+      "rans_payload_bytes": 612,
+      "initial_theta": "260709d04a8cf594a82c214bbac77d7731cc1dfc77de5cdce4e30d96ee2c3279",
+      "lambda_rate": 1.0
+    },
+    "a3r3/kodim13": {
+      "installed_bytes": 983,
+      "header_bytes": 269,
+      "rans_payload_bytes": 636,
+      "initial_theta": "58a2c48398cd6d9a6f4ae539ce39f00957a30f5145cd88ed16af7a44445046cb",
+      "lambda_rate": 1.0
+    },
+    "a3r3/kodim03": {
+      "installed_bytes": 983,
+      "header_bytes": 265,
+      "rans_payload_bytes": 640,
+      "initial_theta": "01d35bd53cb2bf8496e619e80787b60c85cd8b4f37c47c861fc894ca77338ea8",
+      "lambda_rate": 1.0
+    }
+  }
+}

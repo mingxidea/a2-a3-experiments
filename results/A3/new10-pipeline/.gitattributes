@@ -1,0 +1,2 @@
+# Receipts and score caches bind the exact on-disk bytes, including line endings.
+* -text

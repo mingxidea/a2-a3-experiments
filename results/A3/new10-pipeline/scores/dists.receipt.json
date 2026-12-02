@@ -1,0 +1,15 @@
+{
+  "metric": "dists",
+  "pid": 42252,
+  "protocol": "aa7320027d969b4d0f0e633c2518e8233b68b1015839c246663ab2dd71b0ba7c",
+  "inventory_sha256": "649a3663657521cdf232180a7c162790b0f67a5c6062577f54454c62fe362139",
+  "weights_sha256": {
+    "M:\\风格建模备份-20261119-1639\\work\\a2-codec-deps\\torch\\hub\\checkpoints\\vgg16-397923af.pth": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0",
+    "M:\\风格建模备份-20261119-1639\\work\\a2-codec-deps\\torch\\hub\\checkpoints\\DISTS_weights-f5e65c96.pth": "f5e65c96230b7f6ca995691647d482237e4cab8a50c5c4a5784f219ef0748218"
+  },
+  "applicable": 210,
+  "scored": 210,
+  "cache_hits": 169,
+  "inferences": 41,
+  "missing": 0
+}

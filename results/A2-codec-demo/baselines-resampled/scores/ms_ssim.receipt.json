@@ -1,0 +1,12 @@
+{
+  "metric": "ms_ssim",
+  "pid": 2392,
+  "protocol": "8d0802019a5ee689b6eb54d0fd2bb708ae9c87a5b69197f4e8b4fa9a5d13cd74",
+  "inventory_sha256": "2792d5e9084ebbff67db83bcd62d46019f7bc3d114208dc36cbf631a58fbce6c",
+  "weights_sha256": {},
+  "applicable": 75,
+  "scored": 75,
+  "cache_hits": 33,
+  "inferences": 42,
+  "missing": 0
+}

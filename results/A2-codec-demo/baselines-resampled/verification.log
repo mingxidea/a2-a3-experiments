@@ -1,0 +1,27 @@
+native inventory sha256=49279bb15f3fffe5aeff31013e8439604ffd9551d70a24fbcf2e6851515a7197
+liqe: PID=52160 scored=30/30 inferences=11 cache_hits=19 missing=0
+qualiclip: PID=25752 scored=30/30 inferences=11 cache_hits=19 missing=0
+qrealign: PID=39744 scored=30/30 inferences=11 cache_hits=19 missing=0
+topiq_nr: PID=39768 scored=30/30 inferences=11 cache_hits=19 missing=0
+fr: PID=44220 scored=30/30 inferences=11 cache_hits=19 missing=0
+lpips: PID=32772 scored=30/30 inferences=11 cache_hits=19 missing=0
+clip_i: PID=32252 scored=30/30 inferences=11 cache_hits=19 missing=0
+ms_ssim: PID=49136 scored=30/30 inferences=11 cache_hits=19 missing=0
+dists: PID=32844 scored=30/30 inferences=11 cache_hits=19 missing=0
+topiq_fr: PID=50956 scored=30/30 inferences=11 cache_hits=19 missing=0
+dinov2: PID=38664 scored=30/30 inferences=11 cache_hits=19 missing=0
+resampled inventory sha256=2792d5e9084ebbff67db83bcd62d46019f7bc3d114208dc36cbf631a58fbce6c
+liqe: PID=54608 scored=75/75 inferences=42 cache_hits=33 missing=0
+qualiclip: PID=44804 scored=75/75 inferences=42 cache_hits=33 missing=0
+qrealign: PID=47972 scored=75/75 inferences=42 cache_hits=33 missing=0
+topiq_nr: PID=28176 scored=75/75 inferences=42 cache_hits=33 missing=0
+fr: PID=9448 scored=75/75 inferences=42 cache_hits=33 missing=0
+lpips: PID=54488 scored=75/75 inferences=42 cache_hits=33 missing=0
+clip_i: PID=7880 scored=75/75 inferences=42 cache_hits=33 missing=0
+ms_ssim: PID=2392 scored=75/75 inferences=42 cache_hits=33 missing=0
+dists: PID=43516 scored=75/75 inferences=42 cache_hits=33 missing=0
+topiq_fr: PID=49796 scored=75/75 inferences=42 cache_hits=33 missing=0
+dinov2: PID=31916 scored=75/75 inferences=42 cache_hits=33 missing=0
+105/105 complete packets; actual byte-based bpp verified; PNG dimensions and SHA-256 verified.
+max_abs_bpp_error=0
+Resampled VTM and CompressAI original dimensions and packet framing verified.

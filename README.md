@@ -17,6 +17,12 @@ A2 以内容向量和预装风格向量驱动 Qwen-Image。A3 在单图单风格
 
 本轮新增产物随当前分支直接下载。下方分卷用于恢复此前发布的 A2/A3 实验。
 
+## 空间重采样基线
+
+固定三张 Kodak 原照，每张运行 25 个真实编码点。VTM 4:4:4、MBT2018 和 Cheng2020 Anchor 均采用双三次降采样和升采样，75 个重采样点中有 64 个低于 0.10 bpp。
+
+[结果报告](results/A2-codec-demo/baselines-resampled/report.md) · [75 点指标](results/A2-codec-demo/baselines-resampled/measurements_resampled.csv) · [与 A3 的比较曲线](results/A2-codec-demo/baselines-resampled/rate_quality_resampled_vs_a3.png) · [VTM 图像对照](results/A2-codec-demo/baselines-resampled/vtm_native_vs_half.jpg)
+
 ## 下载与还原
 
 [完整实验分卷](https://github.com/mingxidea/a2-a3-experiments/releases/tag/a2-a3-20261202)保存实验输入、适配向量、实际码包、解码图、原始评分、模型运行记录及报告。主分支提供便于浏览的代码和关键结果。完整相对路径和 SHA-256 见 [FILES.csv](FILES.csv)，分卷大小和 SHA-256 见 [assets.json](assets.json)。

@@ -1,0 +1,16 @@
+{
+  "metric": "dinov2",
+  "pid": 38664,
+  "protocol": "c82d5be82a5f32a3d376affb4c8b1b10a472acebce0fb1483e609f3ca7480514",
+  "inventory_sha256": "49279bb15f3fffe5aeff31013e8439604ffd9551d70a24fbcf2e6851515a7197",
+  "weights_sha256": {
+    "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\models\\sc\\dinov2-base\\model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+    "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\models\\sc\\dinov2-base\\config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\models\\sc\\dinov2-base\\preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+  },
+  "applicable": 30,
+  "scored": 30,
+  "cache_hits": 19,
+  "inferences": 11,
+  "missing": 0
+}

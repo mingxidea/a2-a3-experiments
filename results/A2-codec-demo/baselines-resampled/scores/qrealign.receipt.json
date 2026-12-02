@@ -1,0 +1,20 @@
+{
+  "metric": "qrealign",
+  "pid": 47972,
+  "protocol": "2590ad80820410b3e04db4729f966a07ec87b197379606a20849b3d203c0e72a",
+  "inventory_sha256": "2792d5e9084ebbff67db83bcd62d46019f7bc3d114208dc36cbf631a58fbce6c",
+  "weights_sha256": {
+    "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\qrealign\\model\\model.safetensors": "bde34df0375fff90d2dee716a127039c57d310c0c868b9f52f4fc2d1ead34aac",
+    "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\qrealign\\model\\config.json": "9f42bdada5ef7d81dc665b7ea431f79aee008d0a29381d5558d46a81bb847f16",
+    "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\qrealign\\model\\generation_config.json": "bffe96ad14b0ef7e35234d384f4474d66317ddc84c87394de26e8f6fef69cbc1",
+    "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\qrealign\\model\\preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+    "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\qrealign\\model\\processor_config.json": "14932921ca485d458a04dafd8069fbb0a4505622a48208d19ed247115801385b",
+    "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\qrealign\\model\\tokenizer.json": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4",
+    "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\qrealign\\model\\tokenizer_config.json": "e98f1901ac6f0adff67b1d540bfa0c36ac1a0cf59eb72ed78146ef89aafa1182"
+  },
+  "applicable": 75,
+  "scored": 75,
+  "cache_hits": 33,
+  "inferences": 42,
+  "missing": 0
+}

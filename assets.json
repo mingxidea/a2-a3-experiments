@@ -1,0 +1,42 @@
+[
+  {
+    "name": "a2a3-001.zip",
+    "size": 190622993,
+    "sha256": "04fbc4560868afbabf2b84db3ba107fa3ea9064e4eaa5c5d61e3110014731408"
+  },
+  {
+    "name": "a2a3-002.zip",
+    "size": 200864525,
+    "sha256": "8af401428c22a8861accd6322f0c60bcfdd2a179b38d4bd0760330ea03b6a253"
+  },
+  {
+    "name": "a2a3-003.zip",
+    "size": 200468122,
+    "sha256": "02450e3d8f3ae6e09607aaedde13868fc9e56fffa36ef11fcb8b54167fbe592a"
+  },
+  {
+    "name": "a2a3-004.zip",
+    "size": 185732636,
+    "sha256": "807806da429af3dccdf4957f95d5b7f3453fc71d0e745f940bdbfe1bfcc26117"
+  },
+  {
+    "name": "a2a3-005.zip",
+    "size": 190839237,
+    "sha256": "0ba7906c9d14d094ad48bde936c6e311496eed13c403cc6034fc9cc3a8912f9f"
+  },
+  {
+    "name": "a2a3-006.zip",
+    "size": 195292018,
+    "sha256": "33820abba7d733e0c6a47b92acc0dc7b193cc7fb32da42cc206f6fb95093bb42"
+  },
+  {
+    "name": "a2a3-007.zip",
+    "size": 189668029,
+    "sha256": "be4d173e45d93383d86dbce8756c5be5f656d72342c27349ae98a2a01d6e197b"
+  },
+  {
+    "name": "a2a3-008.zip",
+    "size": 183165802,
+    "sha256": "e965c61e09cd059bf13a27f6e6e8a88958809d9ba0d99f5f21ed7dd7f315b913"
+  }
+]

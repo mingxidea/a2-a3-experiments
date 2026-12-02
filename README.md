@@ -1,0 +1,23 @@
+# A2 与 A3 生成式图像传输实验
+
+A2 以内容向量和预装风格向量驱动 Qwen-Image。A3 在单图单风格口径下比较直接量化、内容降维和率失真训练。固定 12 对样本的 RD 真实码率覆盖约 0.027–0.165 bpp。
+
+- [A2 实现说明](A2实现原理总结.md) · [A2 报告](results/A2/report.md)
+- [A3 完整报告](results/A3/report.md) · [码率与画质图](results/A3/rate-quality-003-030.png) · [低码率图像对比](results/A3/kodim23-kodim13-near005.jpg)
+- [Phase 0 逐点结果](results/A3/a3-points.csv) · [降维实验](results/A3/phase1_dim_scan_summary.csv) · [RD 曲线](results/A3/phase2_rd_curve.csv)
+- [实验溯源](results/A3/provenance.md) · [校验记录](results/A3/verification.log)
+
+## 下载与还原
+
+[完整实验分卷](https://github.com/mingxidea/a2-a3-experiments/releases/tag/a2-a3-20261202)保存实验输入、适配向量、实际码包、解码图、原始评分、模型运行记录及报告。主分支提供便于浏览的代码和关键结果。完整相对路径和 SHA-256 见 [FILES.csv](FILES.csv)，分卷大小和 SHA-256 见 [assets.json](assets.json)。
+
+
+下载全部发布附件到同一个目录，再从主分支运行以下命令。使用 Python 3.11 或更新版本，在新目录恢复实验文件。
+
+```sh
+python restore.py ./downloaded-assets ./restored
+```
+
+## 复现环境
+
+历史命令记录了原 Windows 工作区和 Linux 云机路径。迁移时按本机位置调整。生成使用冻结的 Qwen-Image 权重、归档的 UniLoRA 投影和 48 GiB GPU。通用基础权重、第三方评分权重和 Python 环境按原模型版本另外配置。A3 降维拟合的 runtime.json 保存共享模型身份、权重文件哈希、库版本及训练参数。评分入口见 results/A3/strong-nine/score.py，原 A2 参考实现见 results/A2/receiver.py。复现用的 24 个 A2 内容包与 22 个风格包在完整分卷中按接收端路径提供。

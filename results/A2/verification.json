@@ -1,0 +1,12 @@
+{
+  "verified_images": 528,
+  "matched_single_request_streams": 1056,
+  "matched_22_style_streams": 48,
+  "matched_batch_streams": 2,
+  "matched_generation_receipts": 528,
+  "anchor_free_receipts": 528,
+  "replay": "kodim23 / Pixel",
+  "installed_stream_png_sha256": "da0c60c0bafa2c5226729b9e10e515a12a2a8a310ff2a16e99e7f3fb69a438c4",
+  "first_use_stream_png_sha256": "da0c60c0bafa2c5226729b9e10e515a12a2a8a310ff2a16e99e7f3fb69a438c4",
+  "png_bytes_identical": true
+}

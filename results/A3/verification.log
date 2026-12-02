@@ -1,0 +1,57 @@
+kodim18 Pop_Art Q4 json=371 deflate_with_wrapper=12519 installed_bytes=12939 max_abs_error=0.0
+kodim18 Pop_Art Q3 json=370 deflate_with_wrapper=7295 installed_bytes=7714 max_abs_error=0.0
+kodim18 Pixel Q4 json=371 deflate_with_wrapper=12519 installed_bytes=12939 max_abs_error=0.0
+kodim18 Pixel Q3 json=370 deflate_with_wrapper=7295 installed_bytes=7714 max_abs_error=0.0
+kodim18 3D_Chibi Q4 json=371 deflate_with_wrapper=12519 installed_bytes=12939 max_abs_error=0.0
+kodim18 3D_Chibi Q3 json=370 deflate_with_wrapper=7295 installed_bytes=7714 max_abs_error=0.0
+kodim03 Pop_Art Q4 json=363 deflate_with_wrapper=13122 installed_bytes=13534 max_abs_error=0.0
+kodim03 Pop_Art Q3 json=362 deflate_with_wrapper=7790 installed_bytes=8201 max_abs_error=0.0
+kodim03 3D_Chibi Q4 json=363 deflate_with_wrapper=13122 installed_bytes=13534 max_abs_error=0.0
+kodim03 3D_Chibi Q3 json=362 deflate_with_wrapper=7790 installed_bytes=8201 max_abs_error=0.0
+kodim03 Ghibli Q4 json=363 deflate_with_wrapper=13122 installed_bytes=13534 max_abs_error=0.0
+kodim03 Ghibli Q3 json=362 deflate_with_wrapper=7790 installed_bytes=8201 max_abs_error=0.0
+kodim24 3D_Chibi Q4 json=367 deflate_with_wrapper=12900 installed_bytes=13316 max_abs_error=0.0
+kodim24 3D_Chibi Q3 json=366 deflate_with_wrapper=7637 installed_bytes=8052 max_abs_error=0.0
+kodim24 Vector Q4 json=367 deflate_with_wrapper=12900 installed_bytes=13316 max_abs_error=0.0
+kodim24 Vector Q3 json=366 deflate_with_wrapper=7637 installed_bytes=8052 max_abs_error=0.0
+kodim24 Pop_Art Q4 json=367 deflate_with_wrapper=12900 installed_bytes=13316 max_abs_error=0.0
+kodim24 Pop_Art Q3 json=366 deflate_with_wrapper=7637 installed_bytes=8052 max_abs_error=0.0
+kodim23 Pixel Q4 json=421 deflate_with_wrapper=13997 installed_bytes=14467 max_abs_error=0.0
+kodim23 Pixel Q3 json=420 deflate_with_wrapper=8636 installed_bytes=9105 max_abs_error=0.0
+{"metric": "liqe", "pid": 51792, "process_start_replay": true, "finite_scores": 30, "max_abs_delta_vs_archived": 0.0}
+{"metric": "qualiclip", "pid": 50432, "process_start_replay": true, "finite_scores": 30, "max_abs_delta_vs_archived": 0.0}
+{"metric": "qrealign", "pid": 10032, "process_start_replay": true, "finite_scores": 30, "max_abs_delta_vs_archived": 0.0}
+# Additional phases
+phase0 new_cloud_images=56 exact_binary_decodes=56 max_abs_error=0.0 distinct_source_style=19 csv_sha256=e842a4333e4e21a8fb2d031977e02b0fc912bc2eacbbfbe64b1b33eda57b6f44
+{"metric": "liqe", "pid": 8380, "new_images": 65, "total": 65}
+{"metric": "qualiclip", "pid": 47508, "new_images": 65, "total": 65}
+{"metric": "qrealign", "pid": 50040, "new_images": 65, "total": 65}
+phase1 new_cloud_images=48 exact_binary_decodes=48 max_abs_error=0.0 distinct_source_style=12 csv_sha256=298bca5bb1f7e40114f1ae0541c2ce61824ff119bfb7dd86ca6524cbe1bc15df
+{"metric": "liqe", "pid": 53672, "new_images": 48, "total": 48}
+{"metric": "qualiclip", "pid": 50180, "new_images": 48, "total": 48}
+{"metric": "qrealign", "pid": 50492, "new_images": 48, "total": 48}
+phase2 new_cloud_images=48 exact_binary_decodes=48 max_abs_error=0.0 distinct_source_style=12 csv_sha256=45f4fefbe70244f0db702459618a271bf9b4ac1a040818a1d89c7e75c5c5498d
+{"metric": "liqe", "pid": 37200, "new_images": 48, "total": 48}
+{"metric": "qualiclip", "pid": 2128, "new_images": 48, "total": 48}
+{"metric": "qrealign", "pid": 54240, "new_images": 48, "total": 48}
+upper new_cloud_images=12 exact_binary_decodes=12 max_abs_error=0.0 distinct_source_style=12 csv_sha256=45f4fefbe70244f0db702459618a271bf9b4ac1a040818a1d89c7e75c5c5498d
+{"metric": "liqe", "pid": 14896, "new_images": 12, "total": 12}
+{"metric": "qualiclip", "pid": 47312, "new_images": 12, "total": 12}
+{"metric": "qrealign", "pid": 52968, "new_images": 12, "total": 12}
+stage1 k=8192 fits=3 real_updates_each=200 identity=62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531
+stage1 k=4096 fits=3 real_updates_each=200 identity=62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531
+RD rd-fit/kodim03-R030 lambda=0.45 steps=40 selected=20 actual_bpp=0.027119954427083332
+RD rd-fit/kodim03-R050 lambda=0.12 steps=40 selected=20 actual_bpp=0.04705810546875
+RD rd-fit/kodim03-R100 lambda=0.028 steps=40 selected=20 actual_bpp=0.09672037760416667
+RD rd-fit/kodim03-R160 lambda=0.006 steps=40 selected=20 actual_bpp=0.15598551432291666
+RD rd-fit/kodim13-R030 lambda=0.45 steps=40 selected=20 actual_bpp=0.027058919270833332
+RD rd-fit/kodim13-R050 lambda=0.12 steps=40 selected=20 actual_bpp=0.047078450520833336
+RD rd-fit/kodim13-R100 lambda=0.028 steps=40 selected=20 actual_bpp=0.09649658203125
+RD rd-fit/kodim13-R160 lambda=0.006 steps=40 selected=20 actual_bpp=0.15618896484375
+RD rd-fit/kodim23-R030 lambda=0.45 steps=40 selected=20 actual_bpp=0.027323404947916668
+RD rd-fit/kodim23-R050 lambda=0.12 steps=40 selected=20 actual_bpp=0.047098795572916664
+RD rd-fit/kodim23-R100 lambda=0.028 steps=40 selected=20 actual_bpp=0.09676106770833333
+RD rd-fit/kodim23-R160 lambda=0.006 steps=40 selected=20 actual_bpp=0.15598551432291666
+RD rd-upper/kodim03-R160 lambda=0.006 steps=40 selected=40 actual_bpp=0.16587320963541666
+RD rd-upper/kodim13-R160 lambda=0.006 steps=40 selected=40 actual_bpp=0.1644287109375
+RD rd-upper/kodim23-R160 lambda=0.006 steps=40 selected=40 actual_bpp=0.16550699869791666

@@ -1,0 +1,46 @@
+{
+  "width": 768,
+  "height": 512,
+  "seed": 42,
+  "denoise_steps": 30,
+  "sigma": 1,
+  "cfg": 4.0,
+  "native_cfg": true,
+  "source_id": "kodim03-R055",
+  "style_id": "Pixel",
+  "arm": "both",
+  "caption": "Five colorful baseball caps hang along a sunlit wooden wall under a blue sky with white clouds.",
+  "positive_prompt": "Rendered as hand-placed retro pixel art, an obvious square pixel grid, limited palette, hard stepped edges and selective dithering. Five colorful baseball caps hang along a sunlit wooden wall under a blue sky with white clouds.",
+  "negative_prompt": "",
+  "runtime": {
+    "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+    "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8"
+  },
+  "content_gain": 1.0,
+  "style_gain": 1.0,
+  "content_profile": [
+    1,
+    32768,
+    0
+  ],
+  "style_profile": [
+    4,
+    4096,
+    0
+  ],
+  "layers": 240,
+  "content_sha256": "29e11ba5fd84648b4c3d2e3b066057077bbc7d8630fe373440b470534d02db30",
+  "style_sha256": "7dc19cf88264494c8cbb4e9d35e445007499454b2c9d815bc64ed621c1b65b77",
+  "anchor_sha256": null,
+  "sampler": "Kodak24 Qwen shared-base CFG scheduler",
+  "merge": "per layer: base + g_content B_content A_content + g_style B_style A_style",
+  "code_sha256": "fe9940561561c887b5f48fc8a10bd010b6be10afe17437cfb42a59e0193f730b",
+  "output_sha256": "522a207fea9f386f74d6936141c7e435a836df68e57503c74cd4e38e9a7ba2ff",
+  "output_size": [
+    768,
+    512
+  ]
+}

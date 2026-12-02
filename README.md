@@ -1,11 +1,21 @@
 # A2 与 A3 生成式图像传输实验
 
-A2 以内容向量和预装风格向量驱动 Qwen-Image。A3 在单图单风格口径下比较直接量化、内容降维和率失真训练。固定 12 对样本的 RD 真实码率覆盖约 0.027–0.165 bpp。
+A2 以内容向量和预装风格向量驱动 Qwen-Image。A3 在单图单风格口径下比较直接量化、内容降维和率失真训练。在固定的 3 张源图与 4 种风格上，K=32768 的七档 RD 平均实测码率覆盖 0.0200–0.2139 bpp。
 
 - [A2 实现说明](A2实现原理总结.md) · [A2 报告](results/A2/report.md)
 - [A3 完整报告](results/A3/report.md) · [码率与画质图](results/A3/rate-quality-003-030.png) · [低码率图像对比](results/A3/kodim23-kodim13-near005.jpg)
 - [Phase 0 逐点结果](results/A3/a3-points.csv) · [降维实验](results/A3/phase1_dim_scan_summary.csv) · [RD 曲线](results/A3/phase2_rd_curve.csv)
 - [实验溯源](results/A3/provenance.md) · [校验记录](results/A3/verification.log)
+
+## A3 七档极低码率实验（K=32768）
+
+完成 21 个内容包拟合和 84 张风格渲染。84 条预装风格码流均低于 0.24 bpp，接收端逐元素核验通过。连同历史与传统编码基线，共评测 187 张图像。
+
+- [中文实验报告](results/A3/rd-k32768/实验结果.md) · [七档实测汇总](results/A3/rd-k32768/summary_by_point.csv) · [码率与画质曲线](results/A3/rd-k32768/rate_quality_under_024.png)
+- [四风格实图对照](results/A3/rd-k32768/kodim03_style_comparison.jpg) · [全部渲染图](results/A3/rd-k32768/render/out) · [实际码流](results/A3/rd-k32768/render/streams)
+- [187 张逐图评分](results/A3/rd-k32768/points_all_metrics.csv) · [PTQ 配对](results/A3/rd-k32768/ptq_rate_matched_pairs.csv) · [核验记录](results/A3/rd-k32768/verification.log)
+
+本轮新增产物随当前分支直接下载。下方分卷用于恢复此前发布的 A2/A3 实验。
 
 ## 下载与还原
 

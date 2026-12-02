@@ -1,0 +1,18 @@
+{
+  "python": "3.12.12 | packaged by conda-forge | (main, Jan 26 2026, 23:51:32) [GCC 14.3.0]",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "device": "NVIDIA GeForce RTX 4090",
+  "zlib": "1.3.1",
+  "diffusers": "0.36.0",
+  "transformers": "5.2.0",
+  "source_sha256": {
+    "/root/cloud-storage/A3-rd-k32768-20261202/fit.py": "e92da59a5f5e38419c8cdb66aea9610616f8444439bd8ceb788bc2c0c2c8276a",
+    "/root/cloud-storage/A3-rd-k32768-20261202/codec.py": "591ac89115c796280a9f10f7f0c3d93587ce7189867868f745502592e4595ec6",
+    "/root/cloud-storage/A3-rd-k32768-20261202/render.py": "2f6b7e979b11af681c966b6dc35de13d552e3aaddda69760581a6739df008220",
+    "/root/cloud-storage/A3-review-20261202/upstream/entropy_models.py": "5936f6134e73ee92e38197afce356c232113e951775418926e1c9e9c439bfc60",
+    "/root/cloud-storage/A3-review-20261202/experiment.py": "f49c0adf9c4069b934e6744615e8c7cf106b58719c4293e9c036810e8655c0b5",
+    "/root/cloud-storage/A2-kodak24/receiver.py": "fe9940561561c887b5f48fc8a10bd010b6be10afe17437cfb42a59e0193f730b",
+    "/root/cloud-storage/A2-kodak24/wire.py": "e1e99442d5644d1c871b0916f71a29f8344fb849b74eb26a3585d076fd341c90"
+  }
+}

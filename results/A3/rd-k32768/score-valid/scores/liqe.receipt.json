@@ -1,0 +1,15 @@
+{
+  "metric": "liqe",
+  "pid": 52712,
+  "protocol": "0a8f58a56d87ce95a7ead8776e4755772b17c995a200c3247dffdb6503e72203",
+  "inventory_sha256": "7618221ed4daa848b9093e55a2d36a55153ccf956f60eb5ff38680e6a8b6f5bd",
+  "weights_sha256": {
+    "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\liqe\\weights\\liqe_koniq.pt": "404c1a20ccfa75658b01f6a36ae0cc004b0a0ca8f950f5335b9e9f6d9bf186a3",
+    "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\liqe\\torch\\hub\\clip\\ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+  },
+  "applicable": 103,
+  "scored": 103,
+  "cache_hits": 0,
+  "inferences": 103,
+  "missing": 0
+}

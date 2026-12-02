@@ -1,0 +1,125 @@
+fit_receipts=21/21
+prepared_render_rows=84/84
+ptq_rate_matched_pairs_generated=True
+kodim03/R020: target=0.020 measured=0.02001953 selected_step=80 initial_packet_sha256=3bb2ecb5216f4bdc4299cafc020ce06ffb45bb4a4d3cf561c5ab69b905fcc8ea
+kodim03/R035: target=0.035 measured=0.03501383 selected_step=40 initial_packet_sha256=3bb2ecb5216f4bdc4299cafc020ce06ffb45bb4a4d3cf561c5ab69b905fcc8ea
+kodim03/R055: target=0.055 measured=0.05503337 selected_step=40 initial_packet_sha256=3bb2ecb5216f4bdc4299cafc020ce06ffb45bb4a4d3cf561c5ab69b905fcc8ea
+kodim03/R080: target=0.080 measured=0.07997640 selected_step=60 initial_packet_sha256=3bb2ecb5216f4bdc4299cafc020ce06ffb45bb4a4d3cf561c5ab69b905fcc8ea
+kodim03/R120: target=0.120 measured=0.12001546 selected_step=60 initial_packet_sha256=3bb2ecb5216f4bdc4299cafc020ce06ffb45bb4a4d3cf561c5ab69b905fcc8ea
+kodim03/R160: target=0.160 measured=0.15999349 selected_step=80 initial_packet_sha256=3bb2ecb5216f4bdc4299cafc020ce06ffb45bb4a4d3cf561c5ab69b905fcc8ea
+kodim03/R220: target=0.220 measured=0.20168050 selected_step=80 initial_packet_sha256=3bb2ecb5216f4bdc4299cafc020ce06ffb45bb4a4d3cf561c5ab69b905fcc8ea
+kodim13/R020: target=0.020 measured=0.01997884 selected_step=60 initial_packet_sha256=950be2b919e22cfb8011849abc10240130d289ccb6683ecc5095ba274c001a03
+kodim13/R035: target=0.035 measured=0.03501383 selected_step=40 initial_packet_sha256=950be2b919e22cfb8011849abc10240130d289ccb6683ecc5095ba274c001a03
+kodim13/R055: target=0.055 measured=0.05497233 selected_step=40 initial_packet_sha256=950be2b919e22cfb8011849abc10240130d289ccb6683ecc5095ba274c001a03
+kodim13/R080: target=0.080 measured=0.07999674 selected_step=40 initial_packet_sha256=950be2b919e22cfb8011849abc10240130d289ccb6683ecc5095ba274c001a03
+kodim13/R120: target=0.120 measured=0.12001546 selected_step=80 initial_packet_sha256=950be2b919e22cfb8011849abc10240130d289ccb6683ecc5095ba274c001a03
+kodim13/R160: target=0.160 measured=0.15997314 selected_step=80 initial_packet_sha256=950be2b919e22cfb8011849abc10240130d289ccb6683ecc5095ba274c001a03
+kodim13/R220: target=0.220 measured=0.22001139 selected_step=80 initial_packet_sha256=950be2b919e22cfb8011849abc10240130d289ccb6683ecc5095ba274c001a03
+kodim23/R020: target=0.020 measured=0.01999919 selected_step=40 initial_packet_sha256=c572307fa49e09906044041df10e01b6d2757473fc71712215790128d03595ee
+kodim23/R035: target=0.035 measured=0.03497314 selected_step=40 initial_packet_sha256=c572307fa49e09906044041df10e01b6d2757473fc71712215790128d03595ee
+kodim23/R055: target=0.055 measured=0.05499268 selected_step=40 initial_packet_sha256=c572307fa49e09906044041df10e01b6d2757473fc71712215790128d03595ee
+kodim23/R080: target=0.080 measured=0.08001709 selected_step=80 initial_packet_sha256=c572307fa49e09906044041df10e01b6d2757473fc71712215790128d03595ee
+kodim23/R120: target=0.120 measured=0.11997477 selected_step=80 initial_packet_sha256=c572307fa49e09906044041df10e01b6d2757473fc71712215790128d03595ee
+kodim23/R160: target=0.160 measured=0.16003418 selected_step=80 initial_packet_sha256=c572307fa49e09906044041df10e01b6d2757473fc71712215790128d03595ee
+kodim23/R220: target=0.220 measured=0.22001139 selected_step=80 initial_packet_sha256=c572307fa49e09906044041df10e01b6d2757473fc71712215790128d03595ee
+new_rd_rendered=84/84
+new_rd_under_024=84/84
+new_rd_under_024_streams=84
+new_rd_under_024_zero_error=84/84
+new_rd_missing_under_024=0
+RD K=32768: n=84 scored_rows=84
+  psnr_db: missing=0/84 not_applicable=0
+  ssim: missing=0/84 not_applicable=0
+  lpips: missing=0/84 not_applicable=0
+  clip_i: missing=0/84 not_applicable=0
+  ms_ssim: missing=0/84 not_applicable=0
+  dists: missing=0/84 not_applicable=0
+  topiq_fr: missing=0/84 not_applicable=0
+  dinov2: missing=0/84 not_applicable=0
+  liqe: missing=0/84 not_applicable=0
+  qualiclip: missing=0/84 not_applicable=0
+  qrealign: missing=0/84 not_applicable=0
+  topiq_nr: missing=0/84 not_applicable=0
+  csd: missing=0/84 not_applicable=0
+  target_rank: missing=0/84 not_applicable=0
+PTQ K=32768: n=36 scored_rows=36
+  psnr_db: missing=0/36 not_applicable=0
+  ssim: missing=0/36 not_applicable=0
+  lpips: missing=0/36 not_applicable=0
+  clip_i: missing=0/36 not_applicable=0
+  ms_ssim: missing=0/36 not_applicable=0
+  dists: missing=0/36 not_applicable=0
+  topiq_fr: missing=0/36 not_applicable=0
+  dinov2: missing=0/36 not_applicable=0
+  liqe: missing=0/36 not_applicable=0
+  qualiclip: missing=0/36 not_applicable=0
+  qrealign: missing=0/36 not_applicable=0
+  topiq_nr: missing=0/36 not_applicable=0
+  csd: missing=0/36 not_applicable=0
+  target_rank: missing=0/36 not_applicable=0
+RD K=8192: n=48 scored_rows=48
+  psnr_db: missing=0/48 not_applicable=0
+  ssim: missing=0/48 not_applicable=0
+  lpips: missing=0/48 not_applicable=0
+  clip_i: missing=0/48 not_applicable=0
+  ms_ssim: missing=0/48 not_applicable=0
+  dists: missing=0/48 not_applicable=0
+  topiq_fr: missing=0/48 not_applicable=0
+  dinov2: missing=0/48 not_applicable=0
+  liqe: missing=0/48 not_applicable=0
+  qualiclip: missing=0/48 not_applicable=0
+  qrealign: missing=0/48 not_applicable=0
+  topiq_nr: missing=0/48 not_applicable=0
+  csd: missing=0/48 not_applicable=0
+  target_rank: missing=0/48 not_applicable=0
+vtm_yuv444: n=10 scored_rows=10
+  psnr_db: missing=0/10 not_applicable=0
+  ssim: missing=0/10 not_applicable=0
+  lpips: missing=0/10 not_applicable=0
+  clip_i: missing=0/10 not_applicable=0
+  ms_ssim: missing=0/10 not_applicable=0
+  dists: missing=0/10 not_applicable=0
+  topiq_fr: missing=0/10 not_applicable=0
+  dinov2: missing=0/10 not_applicable=0
+  liqe: missing=0/10 not_applicable=0
+  qualiclip: missing=0/10 not_applicable=0
+  qrealign: missing=0/10 not_applicable=0
+  topiq_nr: missing=0/10 not_applicable=0
+  csd: missing=0/0 not_applicable=10
+  target_rank: missing=0/0 not_applicable=10
+mbt2018: n=5 scored_rows=5
+  psnr_db: missing=0/5 not_applicable=0
+  ssim: missing=0/5 not_applicable=0
+  lpips: missing=0/5 not_applicable=0
+  clip_i: missing=0/5 not_applicable=0
+  ms_ssim: missing=0/5 not_applicable=0
+  dists: missing=0/5 not_applicable=0
+  topiq_fr: missing=0/5 not_applicable=0
+  dinov2: missing=0/5 not_applicable=0
+  liqe: missing=0/5 not_applicable=0
+  qualiclip: missing=0/5 not_applicable=0
+  qrealign: missing=0/5 not_applicable=0
+  topiq_nr: missing=0/5 not_applicable=0
+  csd: missing=0/0 not_applicable=5
+  target_rank: missing=0/0 not_applicable=5
+cheng2020-anchor: n=4 scored_rows=4
+  psnr_db: missing=0/4 not_applicable=0
+  ssim: missing=0/4 not_applicable=0
+  lpips: missing=0/4 not_applicable=0
+  clip_i: missing=0/4 not_applicable=0
+  ms_ssim: missing=0/4 not_applicable=0
+  dists: missing=0/4 not_applicable=0
+  topiq_fr: missing=0/4 not_applicable=0
+  dinov2: missing=0/4 not_applicable=0
+  liqe: missing=0/4 not_applicable=0
+  qualiclip: missing=0/4 not_applicable=0
+  qrealign: missing=0/4 not_applicable=0
+  topiq_nr: missing=0/4 not_applicable=0
+  csd: missing=0/0 not_applicable=4
+  target_rank: missing=0/0 not_applicable=4
+liqe receipt: {"metric": "liqe", "pid": 51508, "protocol": "0a8f58a56d87ce95a7ead8776e4755772b17c995a200c3247dffdb6503e72203", "inventory_sha256": "819e4672b55dc7180491793b7872d5087f4915da36d3f6a32372ac0045436b5d", "weights_sha256": {"E:\\SJTU\\2026.9-2027.1\\\u98ce\u683c\u5efa\u6a21\\work\\kodak-nr\\liqe\\weights\\liqe_koniq.pt": "404c1a20ccfa75658b01f6a36ae0cc004b0a0ca8f950f5335b9e9f6d9bf186a3", "E:\\SJTU\\2026.9-2027.1\\\u98ce\u683c\u5efa\u6a21\\work\\kodak-nr\\liqe\\torch\\hub\\clip\\ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"}, "applicable": 187, "scored": 187, "cache_hits": 158, "inferences": 29, "missing": 0}
+qualiclip receipt: {"metric": "qualiclip", "pid": 6492, "protocol": "7db125367533d5529f2f733c8c9eda5545443c0ce6c2200fd8aefac3a51dce06", "inventory_sha256": "819e4672b55dc7180491793b7872d5087f4915da36d3f6a32372ac0045436b5d", "weights_sha256": {"E:\\SJTU\\2026.9-2027.1\\\u98ce\u683c\u5efa\u6a21\\work\\kodak-nr\\qualiclip\\checkpoints\\qualiclip.pth": "5818e085ac4b3d297cdd183fd2b1d8a4ddb2242e5bb7fd24b2cd66d7d132bc7e", "E:\\SJTU\\2026.9-2027.1\\\u98ce\u683c\u5efa\u6a21\\work\\kodak-nr\\qualiclip\\checkpoints\\RN50.pt": "afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762"}, "applicable": 187, "scored": 187, "cache_hits": 158, "inferences": 29, "missing": 0}
+qrealign receipt: {"metric": "qrealign", "pid": 43780, "protocol": "2590ad80820410b3e04db4729f966a07ec87b197379606a20849b3d203c0e72a", "inventory_sha256": "819e4672b55dc7180491793b7872d5087f4915da36d3f6a32372ac0045436b5d", "weights_sha256": {"E:\\SJTU\\2026.9-2027.1\\\u98ce\u683c\u5efa\u6a21\\work\\kodak-nr\\qrealign\\model\\model.safetensors": "bde34df0375fff90d2dee716a127039c57d310c0c868b9f52f4fc2d1ead34aac", "E:\\SJTU\\2026.9-2027.1\\\u98ce\u683c\u5efa\u6a21\\work\\kodak-nr\\qrealign\\model\\config.json": "9f42bdada5ef7d81dc665b7ea431f79aee008d0a29381d5558d46a81bb847f16", "E:\\SJTU\\2026.9-2027.1\\\u98ce\u683c\u5efa\u6a21\\work\\kodak-nr\\qrealign\\model\\generation_config.json": "bffe96ad14b0ef7e35234d384f4474d66317ddc84c87394de26e8f6fef69cbc1", "E:\\SJTU\\2026.9-2027.1\\\u98ce\u683c\u5efa\u6a21\\work\\kodak-nr\\qrealign\\model\\preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516", "E:\\SJTU\\2026.9-2027.1\\\u98ce\u683c\u5efa\u6a21\\work\\kodak-nr\\qrealign\\model\\processor_config.json": "14932921ca485d458a04dafd8069fbb0a4505622a48208d19ed247115801385b", "E:\\SJTU\\2026.9-2027.1\\\u98ce\u683c\u5efa\u6a21\\work\\kodak-nr\\qrealign\\model\\tokenizer.json": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4", "E:\\SJTU\\2026.9-2027.1\\\u98ce\u683c\u5efa\u6a21\\work\\kodak-nr\\qrealign\\model\\tokenizer_config.json": "e98f1901ac6f0adff67b1d540bfa0c36ac1a0cf59eb72ed78146ef89aafa1182"}, "applicable": 187, "scored": 187, "cache_hits": 158, "inferences": 29, "missing": 0}
+topiq_nr receipt: {"metric": "topiq_nr", "pid": 35356, "protocol": "e43cc01764c344973fd73b16eea74400125b86323812a8c752c43bf8f8754f9b", "inventory_sha256": "819e4672b55dc7180491793b7872d5087f4915da36d3f6a32372ac0045436b5d", "weights_sha256": {"E:\\SJTU\\2026.9-2027.1\\\u98ce\u683c\u5efa\u6a21\\work\\topiq\\weights\\cfanet_nr_koniq_res50-9a73138b.pth": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"}, "applicable": 187, "scored": 187, "cache_hits": 158, "inferences": 29, "missing": 0}
+nr_four_distinct_pids=True
+Independent NR worker PIDs, cache hits and inference counts are recorded in the receipts above.

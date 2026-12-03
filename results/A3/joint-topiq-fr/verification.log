@@ -1,0 +1,17 @@
+calibration_split=train_only
+cross_split_hashes=0
+kodak_hash_overlap=0
+test_opened_after_freeze=True
+test_unique_targets=333
+test_unique_pairs=999
+gate_1_matched_srcc=FAIL
+gate_2_mixed_srcc=PASS
+gate_3_reference_drop_win=PASS
+gate_4_pure_style_srcc=FAIL
+gate_5_tier_order=PASS
+release_allowed=False
+kodak_inference_allowed=False
+audit_checkpoint_sha256=baa56cbfdcb66cdbe45fc6c3048432886c20e029cddc295d5cbfc26253dcc736
+checkpoint_storage=local audit copy outside the repository
+post_test_tuning=False
+tier_c_test_in_band=265

@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "test_opened_after_freeze": true,
+  "targets": 333,
+  "pairs": 999,
+  "freeze_sha256": "b4441e2abc84b449f657a3e12f9a3582f84def8e530d88d72779fa31d853b8b6",
+  "test_gates": {
+    "matched_srcc": 0.7157709756029946,
+    "mixed_srcc": 0.8505072027196473,
+    "drop": 0.4123924970626831,
+    "win": 0.9993993993993994,
+    "style_srcc": 0.5755139046695931,
+    "mean_matched": 0.5371501445770264,
+    "mean_degraded": 0.43279778957366943,
+    "mean_mismatched": 0.12475766241550446,
+    "tier_order": true,
+    "all_pass": false
+  },
+  "predictions_sha256": "e79eb971675cda40f9d6d8be960e63c358cf596462011effc25d0652af4ae1d3",
+  "pairs_sha256": "eff4dcfa1010b566f46329e65bb8054d970dbfd52e4a1054eca73f4a3de08fa1"
+}

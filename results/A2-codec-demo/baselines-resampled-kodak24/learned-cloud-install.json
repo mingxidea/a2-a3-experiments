@@ -1,0 +1,77 @@
+{
+  "archive_sha256": "7bda6ad1d625f160efdc3a8f6587b4df0dc41e61681ae96bed9fcf4238d9e114",
+  "cloud_measurements": 294,
+  "verified_point_files": 882,
+  "windows_probe_binaries_saved": [
+    {
+      "path": "learned/mbt2018_resampled/s0.75_q1/kodim01.bin",
+      "sha256": "3ff44e4ca835cc8d79bfef2a4f6b457a02e3f0850b1af6a4cfc019506d365371",
+      "byte_identical_to_cloud": true
+    },
+    {
+      "path": "learned/mbt2018_resampled/s0.75_q1/kodim02.bin",
+      "sha256": "a173c4d25a37def725016890da390d330a552d70578a81205ac110e5d7eba276",
+      "byte_identical_to_cloud": true
+    },
+    {
+      "path": "learned/mbt2018_resampled/s0.75_q1/kodim04.bin",
+      "sha256": "aa322b6fe8363820838a3e3f6d48f55efca581d16f0d5fe78e138cd09a0fd55e",
+      "byte_identical_to_cloud": false
+    },
+    {
+      "path": "learned/mbt2018_resampled/s0.75_q1/kodim05.bin",
+      "sha256": "3a517fde66d656a10cc76bd6b923c8159dc7e6c2f09c5d277f430cf29f6b9368",
+      "byte_identical_to_cloud": true
+    },
+    {
+      "path": "learned/mbt2018_resampled/s0.75_q1/kodim06.bin",
+      "sha256": "6d2b7ce14d131b5db1f95d5e8ecfbabaad489db70f00001967badd884db86718",
+      "byte_identical_to_cloud": true
+    },
+    {
+      "path": "learned/mbt2018_resampled/s0.75_q1/kodim07.bin",
+      "sha256": "0202b4d38d72d7e8d8f5a6a72289a09f21b0f0ac600b2e575f07ccead3edce1d",
+      "byte_identical_to_cloud": true
+    },
+    {
+      "path": "learned/mbt2018_resampled/s0.75_q1/kodim08.bin",
+      "sha256": "027831de72e4cf2661209944f6e28334fe092bb3c6f53ef774c47ac059a33487",
+      "byte_identical_to_cloud": false
+    },
+    {
+      "path": "learned/mbt2018_resampled/s0.75_q1/kodim09.bin",
+      "sha256": "e7aa0382a77661036ad5743f15e92e2a85963c4f1c50752d36680812c401d1a1",
+      "byte_identical_to_cloud": true
+    },
+    {
+      "path": "learned/mbt2018_resampled/s0.75_q1/kodim10.bin",
+      "sha256": "0da59da3d498ea33f499f50cbe650a8a8c3217ac7ee037ad5c2a1d570417ca26",
+      "byte_identical_to_cloud": true
+    },
+    {
+      "path": "learned/mbt2018_resampled/s0.75_q1/kodim11.bin",
+      "sha256": "27f9c3182b224d8b0048aa4b1dfee7adb1badd372a8e5ebbbcf91d4c9064dd77",
+      "byte_identical_to_cloud": true
+    },
+    {
+      "path": "learned/mbt2018_resampled/s0.75_q1/kodim12.bin",
+      "sha256": "b7db7b43b78ad8ab500d948c69e4cd524927afff8681042ecd60c91c38ccd166",
+      "byte_identical_to_cloud": true
+    },
+    {
+      "path": "learned/mbt2018_resampled/s0.75_q1/kodim14.bin",
+      "sha256": "e5641aefbe00424a4d2521e4f5b6af7ccf1dc2f855d7b4366f3b813e77ecb2ce",
+      "byte_identical_to_cloud": true
+    },
+    {
+      "path": "learned/mbt2018_resampled/s0.75_q1/kodim15.bin",
+      "sha256": "3ce379cc8aa09ab142494a776949fe601ae74c89ffbe0f35e7322e32a5ab0e77",
+      "byte_identical_to_cloud": true
+    },
+    {
+      "path": "learned/mbt2018_resampled/s0.75_q1/kodim16.bin",
+      "sha256": "ed19ed3eb85baebf3c6d7ee6e4e9996e82b8960695e22e4168d8d808b37734e4",
+      "byte_identical_to_cloud": true
+    }
+  ]
+}

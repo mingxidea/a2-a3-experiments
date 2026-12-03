@@ -1,0 +1,41 @@
+preloaded paired triplets 429
+matched joint label vs pure label 0.6443977533280653
+{"skip_weight": 0.05, "matched_srcc": 0.7321112175975726, "mixed_srcc": 0.8477776523697965, "drop": 0.44438350200653076, "win": 0.9939393939393939, "style_srcc": 0.6388780355375135, "mean_matched": 0.546349823474884, "mean_degraded": 0.4328461289405823, "mean_mismatched": 0.10196632891893387, "tier_order": true, "all_pass": false}
+{"skip_weight": 0.1, "matched_srcc": 0.7312406457712832, "mixed_srcc": 0.8581731981352887, "drop": 0.42099490761756897, "win": 0.9939393939393939, "style_srcc": 0.6575906047555566, "mean_matched": 0.5446577072143555, "mean_degraded": 0.4371277987957001, "mean_mismatched": 0.12366276234388351, "tier_order": true, "all_pass": true}
+{"skip_weight": 0.15, "matched_srcc": 0.7290064952812815, "mixed_srcc": 0.8644230134188529, "drop": 0.3976063132286072, "win": 0.9939393939393939, "style_srcc": 0.6762428419404796, "mean_matched": 0.5429655909538269, "mean_degraded": 0.4414095878601074, "mean_mismatched": 0.14535920321941376, "tier_order": true, "all_pass": true}
+{"skip_weight": 0.2, "matched_srcc": 0.7253627735117707, "mixed_srcc": 0.8683292345424455, "drop": 0.374217689037323, "win": 0.9939393939393939, "style_srcc": 0.6941885556557368, "mean_matched": 0.5412733554840088, "mean_degraded": 0.44569122791290283, "mean_mismatched": 0.1670556366443634, "tier_order": true, "all_pass": true}
+{"skip_weight": 0.25, "matched_srcc": 0.7204365451658584, "mixed_srcc": 0.8703541565965441, "drop": 0.3508291244506836, "win": 0.9939393939393939, "style_srcc": 0.7114315095863895, "mean_matched": 0.5395811796188354, "mean_degraded": 0.4499729573726654, "mean_mismatched": 0.18875207006931305, "tier_order": true, "all_pass": true}
+{"skip_weight": 0.3, "matched_srcc": 0.7135717706836944, "mixed_srcc": 0.8701393388398092, "drop": 0.3274405002593994, "win": 0.9939393939393939, "style_srcc": 0.727756836974063, "mean_matched": 0.5378890037536621, "mean_degraded": 0.454254686832428, "mean_mismatched": 0.2104485183954239, "tier_order": true, "all_pass": false}
+{"skip_weight": 0.35, "matched_srcc": 0.7056152290927555, "mixed_srcc": 0.8675321670600846, "drop": 0.30405184626579285, "win": 0.9939393939393939, "style_srcc": 0.7434562914525047, "mean_matched": 0.536196768283844, "mean_degraded": 0.45853638648986816, "mean_mismatched": 0.23214495182037354, "tier_order": true, "all_pass": false}
+{"skip_weight": 0.4, "matched_srcc": 0.6959061022414765, "mixed_srcc": 0.8612486448361031, "drop": 0.28066325187683105, "win": 0.9939393939393939, "style_srcc": 0.7575733081692871, "mean_matched": 0.5345047116279602, "mean_degraded": 0.46281811594963074, "mean_mismatched": 0.253841370344162, "tier_order": true, "all_pass": false}
+E:\Softwares\Anaconda\Lib\site-packages\transformers\utils\generic.py:260: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+verified source bytes test 333
+test DINO target 333 333
+test DINO reference 273 273
+test DINO degraded variant 0 333 333
+test degraded in band 157 / 333
+test DINO degraded variant 1 176 176
+test degraded in band 207 / 333
+test DINO degraded variant 2 126 126
+test degraded in band 224 / 333
+test DINO degraded variant 3 109 109
+test degraded in band 232 / 333
+test DINO degraded variant 4 101 101
+test degraded in band 236 / 333
+test DINO degraded variant 5 97 97
+test degraded in band 243 / 333
+tier-C residual targets 90 90
+tier-C extra 6 90 90
+tier-C extra 7 88 88
+tier-C extra 8 84 84
+tier-C extra 9 83 83
+tier-C extra 10 80 80
+tier-C extra 11 78 78
+tier-C extra 12 75 75
+tier-C extra 13 73 73
+tier-C extra 14 71 71
+tier-C extra 15 69 69
+tier-C extra 16 69 69
+tier-C extra 17 68 68
+preloaded paired triplets 333

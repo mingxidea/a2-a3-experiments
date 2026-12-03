@@ -1,0 +1,9 @@
+{
+  "train_sha256": "5f2f330f3f17b008acef3b6180db3582f991cf8c4542502d89cbf20f1eb41ac3",
+  "dev_sha256": "cab3686bf13830ea58a5356ff5d1a8471b1b1e0febd2d7d37faf44723ccc213e",
+  "calibration_sha256": "6c2213e774f15460fcc18c0a413a71b7d369832dcbc1aba315869bb747cc15bc",
+  "test_opened": false,
+  "cross_split_hashes": 0,
+  "kodak_hash_overlap": 0,
+  "tier_c_search": 18
+}

@@ -1,0 +1,14 @@
+{
+  "metric": "topiq_fr",
+  "pid": 43352,
+  "protocol": "a38bc20775d67550a390146d361efb565ebcdae9892fbcea70cfaabe7748080b",
+  "inventory_sha256": "f76a575fdc5c836b26a8582ad24dd364e7d25036806080d95be7c8656185e1be",
+  "weights_sha256": {
+    "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\topiq\\weights\\cfanet_fr_kadid_res50-2c4cc61d.pth": "2c4cc61d1377b16d3ae85e19b7c0bb46ab70f285aada61a42692ef7908765c5e"
+  },
+  "applicable": 809,
+  "scored": 809,
+  "cache_hits": 105,
+  "inferences": 704,
+  "missing": 0
+}

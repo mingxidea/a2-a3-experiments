@@ -1,0 +1,18 @@
+resampled_rows=600/600; reused=75; newly encoded=525
+native_under_024=209; all Kodak sources=24
+PNG shape, image/source/stream SHA-256, packet framing, and bpp replay verified.
+max_abs_bpp_error=0
+frozen_scoring_inventory_sha256=f76a575fdc5c836b26a8582ad24dd364e7d25036806080d95be7c8656185e1be
+compressai_cloud_archive_sha256=7bda6ad1d625f160efdc3a8f6587b4df0dc41e61681ae96bed9fcf4238d9e114; verified_point_files=882; archived_windows_probe=14
+fr: PID=40936 frozen=true n=809 missing=0 new=294 cache=515
+ms_ssim: PID=56624 frozen=true n=809 missing=0 new=121 cache=688
+lpips: PID=39024 frozen=true n=809 missing=0 new=80 cache=729
+dists: PID=42032 frozen=true n=809 missing=0 new=704 cache=105
+clip_i: PID=47980 frozen=true n=809 missing=0 new=110 cache=699
+dinov2: PID=50648 frozen=true n=809 missing=0 new=430 cache=379
+topiq_fr: PID=43352 frozen=true n=809 missing=0 new=704 cache=105
+liqe: PID=15564 frozen=true n=809 missing=0 new=704 cache=105
+qualiclip: PID=55736 frozen=true n=809 missing=0 new=644 cache=165
+qrealign: PID=9340 frozen=true n=809 missing=0 new=704 cache=105
+topiq_nr: PID=43516 frozen=true n=809 missing=0 new=518 cache=291
+official_nr_distinct_pids=true

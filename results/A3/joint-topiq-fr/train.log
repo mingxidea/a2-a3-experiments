@@ -1,0 +1,182 @@
+preloaded paired triplets 1529
+preloaded paired triplets 429
+fr-transfer-nr-attention-joint 1 step 40 elapsed 11
+fr-transfer-nr-attention-joint 1 step 80 elapsed 19
+fr-transfer-nr-attention-joint 1 step 120 elapsed 28
+fr-transfer-nr-attention-joint 1 step 160 elapsed 36
+{"branch": "fr-transfer-nr-attention-joint", "epoch": 1, "train_loss": 0.4419995990744442, "matched_srcc": 0.6580039382788113, "mixed_srcc": 0.8318571417736319, "drop": 0.35371899604797363, "win": 0.9918414918414918, "style_srcc": 0.4401712512113286, "mean_matched": 0.5647403001785278, "mean_degraded": 0.4805997610092163, "mean_mismatched": 0.2110213041305542, "tier_order": true, "all_pass": false}
+fr-transfer-nr-attention-joint 2 step 40 elapsed 10
+fr-transfer-nr-attention-joint 2 step 80 elapsed 18
+fr-transfer-nr-attention-joint 2 step 120 elapsed 27
+fr-transfer-nr-attention-joint 2 step 160 elapsed 35
+{"branch": "fr-transfer-nr-attention-joint", "epoch": 2, "train_loss": 0.2152537995105167, "matched_srcc": 0.7081208055952456, "mixed_srcc": 0.8126603766730964, "drop": 0.2903324365615845, "win": 0.9916083916083916, "style_srcc": 0.5704913041192775, "mean_matched": 0.5990206599235535, "mean_degraded": 0.5209639072418213, "mean_mismatched": 0.308688223361969, "tier_order": true, "all_pass": false}
+fr-transfer-nr-attention-joint 3 step 40 elapsed 10
+fr-transfer-nr-attention-joint 3 step 80 elapsed 18
+fr-transfer-nr-attention-joint 3 step 120 elapsed 27
+fr-transfer-nr-attention-joint 3 step 160 elapsed 36
+{"branch": "fr-transfer-nr-attention-joint", "epoch": 3, "train_loss": 0.16908041909678143, "matched_srcc": 0.6688747028287236, "mixed_srcc": 0.8262465275417045, "drop": 0.4213833510875702, "win": 0.9939393939393939, "style_srcc": 0.4040764558831552, "mean_matched": 0.4809005856513977, "mean_degraded": 0.32283079624176025, "mean_mismatched": 0.05951724201440811, "tier_order": true, "all_pass": false}
+fr-transfer-nr-attention-joint 4 step 40 elapsed 10
+fr-transfer-nr-attention-joint 4 step 80 elapsed 19
+fr-transfer-nr-attention-joint 4 step 120 elapsed 27
+fr-transfer-nr-attention-joint 4 step 160 elapsed 36
+{"branch": "fr-transfer-nr-attention-joint", "epoch": 4, "train_loss": 0.13805973499604032, "matched_srcc": 0.7172755683822583, "mixed_srcc": 0.831832704990965, "drop": 0.43036484718322754, "win": 0.9934731934731935, "style_srcc": 0.5381850847706502, "mean_matched": 0.5138329863548279, "mean_degraded": 0.4001910090446472, "mean_mismatched": 0.08346813917160034, "tier_order": true, "all_pass": false}
+fr-transfer-nr-attention-joint 5 step 40 elapsed 10
+fr-transfer-nr-attention-joint 5 step 80 elapsed 19
+fr-transfer-nr-attention-joint 5 step 120 elapsed 27
+fr-transfer-nr-attention-joint 5 step 160 elapsed 36
+{"branch": "fr-transfer-nr-attention-joint", "epoch": 5, "train_loss": 0.10221438839826964, "matched_srcc": 0.7182373921309788, "mixed_srcc": 0.8338029849698543, "drop": 0.4576282799243927, "win": 0.9953379953379954, "style_srcc": 0.5213787548281801, "mean_matched": 0.5067704916000366, "mean_degraded": 0.3783370554447174, "mean_mismatched": 0.04914213344454765, "tier_order": true, "all_pass": false}
+fr-transfer-nr-attention-joint 6 step 40 elapsed 10
+fr-transfer-nr-attention-joint 6 step 80 elapsed 18
+fr-transfer-nr-attention-joint 6 step 120 elapsed 27
+fr-transfer-nr-attention-joint 6 step 160 elapsed 36
+{"branch": "fr-transfer-nr-attention-joint", "epoch": 6, "train_loss": 0.08902497228023037, "matched_srcc": 0.7320478274156721, "mixed_srcc": 0.8293951195992383, "drop": 0.46777206659317017, "win": 0.9939393939393939, "style_srcc": 0.6202567889516033, "mean_matched": 0.5480620265007019, "mean_degraded": 0.4285966157913208, "mean_mismatched": 0.08028993010520935, "tier_order": true, "all_pass": false}
+fr-transfer-nr-attention-joint 7 step 40 elapsed 10
+fr-transfer-nr-attention-joint 7 step 80 elapsed 18
+fr-transfer-nr-attention-joint 7 step 120 elapsed 27
+fr-transfer-nr-attention-joint 7 step 160 elapsed 36
+{"branch": "fr-transfer-nr-attention-joint", "epoch": 7, "train_loss": 0.07533405670509999, "matched_srcc": 0.7194584165275406, "mixed_srcc": 0.8359740446674466, "drop": 0.4707655608654022, "win": 0.9944055944055944, "style_srcc": 0.5766353501675962, "mean_matched": 0.5187078714370728, "mean_degraded": 0.38877806067466736, "mean_mismatched": 0.04794228821992874, "tier_order": true, "all_pass": false}
+fr-transfer-nr-attention-joint 8 step 40 elapsed 10
+fr-transfer-nr-attention-joint 8 step 80 elapsed 18
+fr-transfer-nr-attention-joint 8 step 120 elapsed 27
+fr-transfer-nr-attention-joint 8 step 160 elapsed 36
+{"branch": "fr-transfer-nr-attention-joint", "epoch": 8, "train_loss": 0.06737960659654565, "matched_srcc": 0.728306786335428, "mixed_srcc": 0.8363427814873419, "drop": 0.48219674825668335, "win": 0.9953379953379954, "style_srcc": 0.590235438195373, "mean_matched": 0.5244865417480469, "mean_degraded": 0.39703014492988586, "mean_mismatched": 0.042289771139621735, "tier_order": true, "all_pass": false}
+fr-transfer-nr-attention-joint 9 step 40 elapsed 10
+fr-transfer-nr-attention-joint 9 step 80 elapsed 19
+fr-transfer-nr-attention-joint 9 step 120 elapsed 28
+fr-transfer-nr-attention-joint 9 step 160 elapsed 37
+{"branch": "fr-transfer-nr-attention-joint", "epoch": 9, "train_loss": 0.060593078433102916, "matched_srcc": 0.71677218817498, "mixed_srcc": 0.8406229183135752, "drop": 0.4782918691635132, "win": 0.9939393939393939, "style_srcc": 0.5242993050407271, "mean_matched": 0.5077833533287048, "mean_degraded": 0.3502814769744873, "mean_mismatched": 0.029491474851965904, "tier_order": true, "all_pass": false}
+fr-transfer-nr-attention-joint 10 step 40 elapsed 10
+fr-transfer-nr-attention-joint 10 step 80 elapsed 19
+fr-transfer-nr-attention-joint 10 step 120 elapsed 29
+fr-transfer-nr-attention-joint 10 step 160 elapsed 38
+{"branch": "fr-transfer-nr-attention-joint", "epoch": 10, "train_loss": 0.05710060137249115, "matched_srcc": 0.7252994711484895, "mixed_srcc": 0.8395453730509954, "drop": 0.48025083541870117, "win": 0.9946386946386946, "style_srcc": 0.5504878617892478, "mean_matched": 0.5140666365623474, "mean_degraded": 0.3636716902256012, "mean_mismatched": 0.033815789967775345, "tier_order": true, "all_pass": false}
+fr-transfer-nr-attention-joint 11 step 40 elapsed 10
+fr-transfer-nr-attention-joint 11 step 80 elapsed 19
+fr-transfer-nr-attention-joint 11 step 120 elapsed 29
+fr-transfer-nr-attention-joint 11 step 160 elapsed 38
+{"branch": "fr-transfer-nr-attention-joint", "epoch": 11, "train_loss": 0.05435883261122058, "matched_srcc": 0.726433082484887, "mixed_srcc": 0.8384415765194344, "drop": 0.4781300127506256, "win": 0.9946386946386946, "style_srcc": 0.56625810502639, "mean_matched": 0.5160375833511353, "mean_degraded": 0.3740741014480591, "mean_mismatched": 0.03790755197405815, "tier_order": true, "all_pass": false}
+fr-transfer-nr-attention-joint 12 step 40 elapsed 10
+fr-transfer-nr-attention-joint 12 step 80 elapsed 19
+fr-transfer-nr-attention-joint 12 step 120 elapsed 28
+fr-transfer-nr-attention-joint 12 step 160 elapsed 37
+{"branch": "fr-transfer-nr-attention-joint", "epoch": 12, "train_loss": 0.05358824307346281, "matched_srcc": 0.7257722931512316, "mixed_srcc": 0.8400175255432204, "drop": 0.4775644540786743, "win": 0.9944055944055944, "style_srcc": 0.5580054885956359, "mean_matched": 0.5130732655525208, "mean_degraded": 0.3660097122192383, "mean_mismatched": 0.03550879657268524, "tier_order": true, "all_pass": false}
+fr-official-attention-joint 1 step 40 elapsed 10
+fr-official-attention-joint 1 step 80 elapsed 20
+fr-official-attention-joint 1 step 120 elapsed 29
+fr-official-attention-joint 1 step 160 elapsed 38
+{"branch": "fr-official-attention-joint", "epoch": 1, "train_loss": 0.4562682471609022, "matched_srcc": 0.6111314015507447, "mixed_srcc": 0.8130749144573413, "drop": 0.3323608636856079, "win": 0.9855477855477855, "style_srcc": 0.320439977505428, "mean_matched": 0.5335961580276489, "mean_degraded": 0.4342665374279022, "mean_mismatched": 0.20123526453971863, "tier_order": true, "all_pass": false}
+fr-official-attention-joint 2 step 40 elapsed 10
+fr-official-attention-joint 2 step 80 elapsed 20
+fr-official-attention-joint 2 step 120 elapsed 29
+fr-official-attention-joint 2 step 160 elapsed 38
+{"branch": "fr-official-attention-joint", "epoch": 2, "train_loss": 0.22941194654992392, "matched_srcc": 0.6977954603929617, "mixed_srcc": 0.8244919874926946, "drop": 0.4108189344406128, "win": 0.9871794871794872, "style_srcc": 0.49629671196755076, "mean_matched": 0.5157942771911621, "mean_degraded": 0.4106079041957855, "mean_mismatched": 0.10497528314590454, "tier_order": true, "all_pass": false}
+fr-official-attention-joint 3 step 40 elapsed 10
+fr-official-attention-joint 3 step 80 elapsed 20
+fr-official-attention-joint 3 step 120 elapsed 29
+fr-official-attention-joint 3 step 160 elapsed 38
+{"branch": "fr-official-attention-joint", "epoch": 3, "train_loss": 0.17034638912323802, "matched_srcc": 0.6730090305232034, "mixed_srcc": 0.8224042491773769, "drop": 0.4201587736606598, "win": 0.9857808857808857, "style_srcc": 0.43085272469397606, "mean_matched": 0.4836204946041107, "mean_degraded": 0.3223738670349121, "mean_mismatched": 0.06346168369054794, "tier_order": true, "all_pass": false}
+fr-official-attention-joint 4 step 40 elapsed 10
+fr-official-attention-joint 4 step 80 elapsed 20
+fr-official-attention-joint 4 step 120 elapsed 29
+fr-official-attention-joint 4 step 160 elapsed 38
+{"branch": "fr-official-attention-joint", "epoch": 4, "train_loss": 0.1300030749576243, "matched_srcc": 0.6944237168175469, "mixed_srcc": 0.8217193067759213, "drop": 0.459762305021286, "win": 0.993006993006993, "style_srcc": 0.5607328276076883, "mean_matched": 0.5237485766410828, "mean_degraded": 0.39752137660980225, "mean_mismatched": 0.06398623436689377, "tier_order": true, "all_pass": false}
+fr-official-attention-joint 5 step 40 elapsed 10
+fr-official-attention-joint 5 step 80 elapsed 19
+fr-official-attention-joint 5 step 120 elapsed 29
+fr-official-attention-joint 5 step 160 elapsed 38
+{"branch": "fr-official-attention-joint", "epoch": 5, "train_loss": 0.10110531674248475, "matched_srcc": 0.6971193176422801, "mixed_srcc": 0.8227512384750867, "drop": 0.452656090259552, "win": 0.9902097902097902, "style_srcc": 0.5213899544279524, "mean_matched": 0.4924960136413574, "mean_degraded": 0.3577946722507477, "mean_mismatched": 0.03983992338180542, "tier_order": true, "all_pass": false}
+fr-official-attention-joint 6 step 40 elapsed 10
+fr-official-attention-joint 6 step 80 elapsed 20
+fr-official-attention-joint 6 step 120 elapsed 29
+fr-official-attention-joint 6 step 160 elapsed 38
+{"branch": "fr-official-attention-joint", "epoch": 6, "train_loss": 0.09016029159565858, "matched_srcc": 0.7130444830621934, "mixed_srcc": 0.8144038799397381, "drop": 0.45471906661987305, "win": 0.9927738927738927, "style_srcc": 0.5828000154958201, "mean_matched": 0.5199058651924133, "mean_degraded": 0.4021182656288147, "mean_mismatched": 0.06518682837486267, "tier_order": true, "all_pass": false}
+fr-official-attention-joint 7 step 40 elapsed 10
+fr-official-attention-joint 7 step 80 elapsed 20
+fr-official-attention-joint 7 step 120 elapsed 29
+fr-official-attention-joint 7 step 160 elapsed 38
+{"branch": "fr-official-attention-joint", "epoch": 7, "train_loss": 0.0780033020605988, "matched_srcc": 0.7100547251909498, "mixed_srcc": 0.8166719142544704, "drop": 0.46662086248397827, "win": 0.993006993006993, "style_srcc": 0.5496483737389282, "mean_matched": 0.5147790908813477, "mean_degraded": 0.38771045207977295, "mean_mismatched": 0.0481581836938858, "tier_order": true, "all_pass": false}
+fr-official-attention-joint 8 step 40 elapsed 10
+fr-official-attention-joint 8 step 80 elapsed 19
+fr-official-attention-joint 8 step 120 elapsed 28
+fr-official-attention-joint 8 step 160 elapsed 37
+{"branch": "fr-official-attention-joint", "epoch": 8, "train_loss": 0.06802483053087331, "matched_srcc": 0.7075463763503682, "mixed_srcc": 0.8239673573460113, "drop": 0.46686094999313354, "win": 0.9951048951048951, "style_srcc": 0.5428837093571297, "mean_matched": 0.5032088756561279, "mean_degraded": 0.3558568060398102, "mean_mismatched": 0.03634790703654289, "tier_order": true, "all_pass": false}
+fr-official-attention-joint 9 step 40 elapsed 10
+fr-official-attention-joint 9 step 80 elapsed 18
+fr-official-attention-joint 9 step 120 elapsed 27
+fr-official-attention-joint 9 step 160 elapsed 36
+{"branch": "fr-official-attention-joint", "epoch": 9, "train_loss": 0.06238901038197928, "matched_srcc": 0.702262053832129, "mixed_srcc": 0.828410574250702, "drop": 0.4756059944629669, "win": 0.9951048951048951, "style_srcc": 0.5209380678818739, "mean_matched": 0.5081782937049866, "mean_degraded": 0.35703060030937195, "mean_mismatched": 0.032572343945503235, "tier_order": true, "all_pass": false}
+fr-official-attention-joint 10 step 40 elapsed 10
+fr-official-attention-joint 10 step 80 elapsed 19
+fr-official-attention-joint 10 step 120 elapsed 27
+fr-official-attention-joint 10 step 160 elapsed 36
+{"branch": "fr-official-attention-joint", "epoch": 10, "train_loss": 0.06021797916248314, "matched_srcc": 0.7082821071387084, "mixed_srcc": 0.8261473164040399, "drop": 0.4737969934940338, "win": 0.9951048951048951, "style_srcc": 0.5354893502965322, "mean_matched": 0.5075454711914062, "mean_degraded": 0.3611126244068146, "mean_mismatched": 0.03374841436743736, "tier_order": true, "all_pass": false}
+fr-official-attention-joint 11 step 40 elapsed 10
+fr-official-attention-joint 11 step 80 elapsed 19
+fr-official-attention-joint 11 step 120 elapsed 28
+fr-official-attention-joint 11 step 160 elapsed 37
+{"branch": "fr-official-attention-joint", "epoch": 11, "train_loss": 0.0570738480771734, "matched_srcc": 0.7114957850918013, "mixed_srcc": 0.8244484800849177, "drop": 0.4721921980381012, "win": 0.9951048951048951, "style_srcc": 0.552399303365301, "mean_matched": 0.5113548636436462, "mean_degraded": 0.3762306869029999, "mean_mismatched": 0.03916265815496445, "tier_order": true, "all_pass": false}
+fr-official-attention-joint 12 step 40 elapsed 10
+fr-official-attention-joint 12 step 80 elapsed 19
+fr-official-attention-joint 12 step 120 elapsed 27
+fr-official-attention-joint 12 step 160 elapsed 36
+{"branch": "fr-official-attention-joint", "epoch": 12, "train_loss": 0.057678631926534066, "matched_srcc": 0.7092504022255186, "mixed_srcc": 0.8249821812454676, "drop": 0.47292953729629517, "win": 0.9951048951048951, "style_srcc": 0.5442247188203917, "mean_matched": 0.509016215801239, "mean_degraded": 0.36594441533088684, "mean_mismatched": 0.03608670085668564, "tier_order": true, "all_pass": false}
+fr-transfer-nr-layer4-attention-joint 1 step 40 elapsed 11
+fr-transfer-nr-layer4-attention-joint 1 step 80 elapsed 20
+fr-transfer-nr-layer4-attention-joint 1 step 120 elapsed 29
+fr-transfer-nr-layer4-attention-joint 1 step 160 elapsed 39
+{"branch": "fr-transfer-nr-layer4-attention-joint", "epoch": 1, "train_loss": 0.4419794049896081, "matched_srcc": 0.6469415142443784, "mixed_srcc": 0.8359580410728039, "drop": 0.35338810086250305, "win": 0.9904428904428905, "style_srcc": 0.3989043545690562, "mean_matched": 0.5416224598884583, "mean_degraded": 0.4443005323410034, "mean_mismatched": 0.1882343590259552, "tier_order": true, "all_pass": false}
+fr-transfer-nr-layer4-attention-joint 2 step 40 elapsed 10
+fr-transfer-nr-layer4-attention-joint 2 step 80 elapsed 20
+fr-transfer-nr-layer4-attention-joint 2 step 120 elapsed 29
+fr-transfer-nr-layer4-attention-joint 2 step 160 elapsed 39
+{"branch": "fr-transfer-nr-layer4-attention-joint", "epoch": 2, "train_loss": 0.21540418557671645, "matched_srcc": 0.7081563377274863, "mixed_srcc": 0.8022035631440492, "drop": 0.2562972903251648, "win": 0.9916083916083916, "style_srcc": 0.6079885865061099, "mean_matched": 0.5814728736877441, "mean_degraded": 0.5147705078125, "mean_mismatched": 0.32517555356025696, "tier_order": true, "all_pass": false}
+fr-transfer-nr-layer4-attention-joint 3 step 40 elapsed 10
+fr-transfer-nr-layer4-attention-joint 3 step 80 elapsed 20
+fr-transfer-nr-layer4-attention-joint 3 step 120 elapsed 29
+fr-transfer-nr-layer4-attention-joint 3 step 160 elapsed 39
+{"branch": "fr-transfer-nr-layer4-attention-joint", "epoch": 3, "train_loss": 0.17163498356616755, "matched_srcc": 0.6826274860139837, "mixed_srcc": 0.8292474233884513, "drop": 0.43723493814468384, "win": 0.9941724941724942, "style_srcc": 0.4447442609252376, "mean_matched": 0.5025328397750854, "mean_degraded": 0.3517623841762543, "mean_mismatched": 0.06529790908098221, "tier_order": true, "all_pass": false}
+fr-transfer-nr-layer4-attention-joint 4 step 40 elapsed 10
+fr-transfer-nr-layer4-attention-joint 4 step 80 elapsed 20
+fr-transfer-nr-layer4-attention-joint 4 step 120 elapsed 29
+fr-transfer-nr-layer4-attention-joint 4 step 160 elapsed 39
+{"branch": "fr-transfer-nr-layer4-attention-joint", "epoch": 4, "train_loss": 0.13537904827753808, "matched_srcc": 0.7151309002811589, "mixed_srcc": 0.8352693655046044, "drop": 0.4327818751335144, "win": 0.9934731934731935, "style_srcc": 0.5393141704886393, "mean_matched": 0.5026873350143433, "mean_degraded": 0.3796740770339966, "mean_mismatched": 0.06990540027618408, "tier_order": true, "all_pass": false}
+fr-transfer-nr-layer4-attention-joint 5 step 40 elapsed 10
+fr-transfer-nr-layer4-attention-joint 5 step 80 elapsed 20
+fr-transfer-nr-layer4-attention-joint 5 step 120 elapsed 29
+fr-transfer-nr-layer4-attention-joint 5 step 160 elapsed 39
+{"branch": "fr-transfer-nr-layer4-attention-joint", "epoch": 5, "train_loss": 0.10137122732077337, "matched_srcc": 0.7153983635038379, "mixed_srcc": 0.8392547628043104, "drop": 0.4582313597202301, "win": 0.9951048951048951, "style_srcc": 0.5236836826130589, "mean_matched": 0.5101621747016907, "mean_degraded": 0.38410383462905884, "mean_mismatched": 0.05193082243204117, "tier_order": true, "all_pass": false}
+fr-transfer-nr-layer4-attention-joint 6 step 40 elapsed 10
+fr-transfer-nr-layer4-attention-joint 6 step 80 elapsed 20
+fr-transfer-nr-layer4-attention-joint 6 step 120 elapsed 29
+fr-transfer-nr-layer4-attention-joint 6 step 160 elapsed 39
+{"branch": "fr-transfer-nr-layer4-attention-joint", "epoch": 6, "train_loss": 0.08521703322234693, "matched_srcc": 0.7291740997913412, "mixed_srcc": 0.827710599862149, "drop": 0.4640960395336151, "win": 0.9934731934731935, "style_srcc": 0.6272201353498256, "mean_matched": 0.5529114603996277, "mean_degraded": 0.43762707710266113, "mean_mismatched": 0.08881544321775436, "tier_order": true, "all_pass": false}
+fr-transfer-nr-layer4-attention-joint 7 step 40 elapsed 10
+fr-transfer-nr-layer4-attention-joint 7 step 80 elapsed 20
+fr-transfer-nr-layer4-attention-joint 7 step 120 elapsed 29
+fr-transfer-nr-layer4-attention-joint 7 step 160 elapsed 39
+{"branch": "fr-transfer-nr-layer4-attention-joint", "epoch": 7, "train_loss": 0.07427776818808736, "matched_srcc": 0.7192204307467904, "mixed_srcc": 0.8361083791945901, "drop": 0.4685550034046173, "win": 0.9948717948717949, "style_srcc": 0.5744447222973977, "mean_matched": 0.5146609544754028, "mean_degraded": 0.3846670687198639, "mean_mismatched": 0.04610589146614075, "tier_order": true, "all_pass": false}
+fr-transfer-nr-layer4-attention-joint 8 step 40 elapsed 10
+fr-transfer-nr-layer4-attention-joint 8 step 80 elapsed 20
+fr-transfer-nr-layer4-attention-joint 8 step 120 elapsed 30
+fr-transfer-nr-layer4-attention-joint 8 step 160 elapsed 39
+{"branch": "fr-transfer-nr-layer4-attention-joint", "epoch": 8, "train_loss": 0.0662254101022386, "matched_srcc": 0.7251785200733054, "mixed_srcc": 0.8377798750004619, "drop": 0.4771583378314972, "win": 0.9946386946386946, "style_srcc": 0.5733330061381748, "mean_matched": 0.5162323117256165, "mean_degraded": 0.38325485587120056, "mean_mismatched": 0.039074018597602844, "tier_order": true, "all_pass": false}
+fr-transfer-nr-layer4-attention-joint 9 step 40 elapsed 11
+fr-transfer-nr-layer4-attention-joint 9 step 80 elapsed 20
+fr-transfer-nr-layer4-attention-joint 9 step 120 elapsed 30
+fr-transfer-nr-layer4-attention-joint 9 step 160 elapsed 39
+{"branch": "fr-transfer-nr-layer4-attention-joint", "epoch": 9, "train_loss": 0.05936014912462141, "matched_srcc": 0.7183721654997769, "mixed_srcc": 0.8408985990950587, "drop": 0.48406440019607544, "win": 0.9944055944055944, "style_srcc": 0.5441136281733099, "mean_matched": 0.515152096748352, "mean_degraded": 0.362652450799942, "mean_mismatched": 0.031087666749954224, "tier_order": true, "all_pass": false}
+fr-transfer-nr-layer4-attention-joint 10 step 40 elapsed 10
+fr-transfer-nr-layer4-attention-joint 10 step 80 elapsed 20
+fr-transfer-nr-layer4-attention-joint 10 step 120 elapsed 29
+fr-transfer-nr-layer4-attention-joint 10 step 160 elapsed 39
+{"branch": "fr-transfer-nr-layer4-attention-joint", "epoch": 10, "train_loss": 0.05623252249333186, "matched_srcc": 0.722080227799519, "mixed_srcc": 0.8395388266611571, "drop": 0.48105207085609436, "win": 0.9948717948717949, "style_srcc": 0.5506160535555125, "mean_matched": 0.5141899585723877, "mean_degraded": 0.3616412878036499, "mean_mismatched": 0.03313792124390602, "tier_order": true, "all_pass": false}
+fr-transfer-nr-layer4-attention-joint 11 step 40 elapsed 10
+fr-transfer-nr-layer4-attention-joint 11 step 80 elapsed 20
+fr-transfer-nr-layer4-attention-joint 11 step 120 elapsed 29
+fr-transfer-nr-layer4-attention-joint 11 step 160 elapsed 39
+{"branch": "fr-transfer-nr-layer4-attention-joint", "epoch": 11, "train_loss": 0.05333449627699768, "matched_srcc": 0.7245392218803566, "mixed_srcc": 0.8384422981140867, "drop": 0.4781094193458557, "win": 0.9951048951048951, "style_srcc": 0.566450806115535, "mean_matched": 0.5155604481697083, "mean_degraded": 0.37168222665786743, "mean_mismatched": 0.03745105490088463, "tier_order": true, "all_pass": false}
+fr-transfer-nr-layer4-attention-joint 12 step 40 elapsed 10
+fr-transfer-nr-layer4-attention-joint 12 step 80 elapsed 20
+fr-transfer-nr-layer4-attention-joint 12 step 120 elapsed 29
+fr-transfer-nr-layer4-attention-joint 12 step 160 elapsed 39
+{"branch": "fr-transfer-nr-layer4-attention-joint", "epoch": 12, "train_loss": 0.0527185130306441, "matched_srcc": 0.723765632648487, "mixed_srcc": 0.8400629188233897, "drop": 0.47876766324043274, "win": 0.9948717948717949, "style_srcc": 0.5613015138578878, "mean_matched": 0.5144867300987244, "mean_degraded": 0.3671513795852661, "mean_mismatched": 0.03571905940771103, "tier_order": true, "all_pass": false}

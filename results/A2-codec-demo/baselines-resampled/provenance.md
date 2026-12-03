@@ -1,14 +1,20 @@
-# 空间重采样基线的输入与复算
+# 空间重采样基线：输入溯源与复算说明
 
-本次实测使用 Kodak 的 kodim03、kodim13 和 kodim23。每张原照对应 11 个 VTM 点、7 个 MBT2018 点、7 个 Cheng2020 Anchor 点。降采样与解码后的升采样均使用 Pillow BICUBIC，编码尺寸的宽和高均为 64 的整数倍。每个点的码率分母均为原照的 393,216 像素。
+本实验基于 Kodak 的 `kodim03`、`kodim13`、`kodim23` 三张原照，每源包含 **11 个 VTM 点**、**7 个 MBT2018 点**与 **7 个 Cheng2020 Anchor 点**。编解码前后的空间缩放统一采用 Pillow `BICUBIC` 插值，编码尺寸宽高均对齐至 `64` 的整数倍；所有码率分母固定为原图 `393,216` 像素。
 
-## 码流
+---
 
-- `vtm_resampled.py` 使用原 Track A 的 VTM 24.0、ffmpeg、配置及颜色转换参数。脚本核对四个工具或配置的 SHA-256。每个文件开头以小端序的两个 uint16 保存原宽高，随后是实际 VTM Annex B 码流。CSV 中的 `bitstream_bytes` 包含这 4 字节。原生 VTM 对照沿用历史 Track A 的实际 Annex B 文件大小。
-- `learned_resample.py` 使用 CompressAI 1.2.8、官方 MSE 权重和 CPU rANS。编码与解码在独立 Python 进程中执行。26 字节的大端 CAS1 头含版本标记、模型和质量档、原图和编码宽高、latent 高宽，以及两个熵编码串的长度。接收端从真实文件解析这两个串并调用模型的 `decompress`。每张 PNG 均从解码结果升采样得到。运行记录见 `learned-codec.log`，六个权重的散列记录在 `learned.json`。
+## 1. 真实码流封装规范
 
-## 评分与报告
+- **VTM 4:4:4（`vtm_resampled.py`）**：沿用 Track A 的 `VTM 24.0`、`ffmpeg`、配置文件及色彩空间转换参数，脚本自动校验四项工具/配置的 `SHA-256`。每个码流文件以 `4 B`（两个小端 `uint16` 记录原图宽高）为前缀，后接真实 VTM Annex B 码流；CSV 中的 `bitstream_bytes` 包含这 `4 B`。原生 VTM 对照直接采用 Track A 历史 Annex B 文件大小。
+- **CompressAI 神经编解码（`learned_resample.py`）**：使用 `CompressAI 1.2.8`、官方 MSE 权重与 CPU rANS，编码与解码在独立 Python 进程中完成。码流带 `26 B` 大端 `CAS1` 帧头（版本标记、模型与质量档、原图/编码/潜变量宽高，以及两路熵码长度）；接收端从真实码流解包并调用 `decompress` 重建，再升采样输出 PNG。运行日志见 `learned-codec.log`，6 个模型权重哈希记录在 `learned.json`。
 
-重采样逐点清单为 `score_inventory.json`，原生清单为 `native_inventory.json`。沿用 A3 的 `results/A3/rd-k32768/score.py` 对最终 RGB 图评分。四个无参考模型各用独立工作进程，权重散列、清单散列、命中缓存数和实际推理数见 `scores/*.receipt.json` 及 `native-scoring/scores/*.receipt.json`。普通图像重建没有目标风格。A3 曲线采用上次已发布的 K=32768、三源四风格七档结果。
+---
 
-在原项目目录结构下运行 `python results/A2-codec-demo/baselines-resampled/report.py` 可复核输入文件并重新生成比较表和曲线，再运行同目录的 `compare_vtm_images.py` 可生成逐源图像对照。若从 GitHub 下载项目，原始 Kodak 图、原生 Track A 码流和还原图、VTM 运行协议都已收录于仓库原有的 A2/A3 分卷，其位置和散列见仓库根目录的 FILES.csv。按仓库 README 的还原说明备齐这些历史资产后，即可在同一目录结构下复算。复跑编码另需对应的二进制程序、官方模型权重及 Python 环境。
+## 2. 评分与复算入口
+
+- **评分协议**：重采样与原生清单分别为 `score_inventory.json` 与 `native_inventory.json`，统一复用 `results/A3/rd-k32768/score.py` 对最终 RGB PNG 打分。四个无参考模型在各自独立进程中运行，权重哈希、清单哈希、缓存命中数与新推理数均记录于 `scores/*.receipt.json` 及 `native-scoring/scores/*.receipt.json`。普通重建基线不含目标风格；A3 对照曲线取自已发布的 `K=32768` 三源四风格七档结果。
+- **本地复算**：
+  1. 在原项目目录结构下运行 `python results/A2-codec-demo/baselines-resampled/report.py` 校验输入并重生成汇总表与曲线；
+  2. 运行同目录 `compare_vtm_images.py` 生成逐源视觉对照图。
+- **历史资产准备**：若从 GitHub 克隆仓库，原始 Kodak 图像、原生 Track A 码流/解码图及 VTM 协议均归档在 Release 分卷中（路径与哈希见根目录 `FILES.csv`）。按根 `README.md` 还原历史资产即可复算汇总；如需从头重跑编码，须另行配置对应二进制程序、官方权重与 Python 环境。

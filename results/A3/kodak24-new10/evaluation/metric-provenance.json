@@ -1,0 +1,179 @@
+{
+  "count": 960,
+  "distinct_official_nr_pids": [
+    51808,
+    44888,
+    38124
+  ],
+  "frozen": true,
+  "official_nr_distinct_pids": true,
+  "frozen_nr_against": "new10-pipeline/scores",
+  "official_script_sha256": "0fefbaaeae26e6d99419f084402c7481ab3212d7c3e877c0b50c910786bc7fa9",
+  "inventory_sha256": "26b99165b857304656bd23acadfa972c92dce2f4bac59248355172703bfca702",
+  "frozen_receipts": {
+    "fr": {
+      "metric": "fr",
+      "pid": 41420,
+      "protocol": "bc05376ec3c04dceeb781b904a87726eebb7887dbaeb481aa1837031f2741043",
+      "inventory_sha256": "26b99165b857304656bd23acadfa972c92dce2f4bac59248355172703bfca702",
+      "weights_sha256": {},
+      "applicable": 960,
+      "scored": 960,
+      "cache_hits": 930,
+      "inferences": 30,
+      "missing": 0
+    },
+    "ms_ssim": {
+      "metric": "ms_ssim",
+      "pid": 28928,
+      "protocol": "8d0802019a5ee689b6eb54d0fd2bb708ae9c87a5b69197f4e8b4fa9a5d13cd74",
+      "inventory_sha256": "26b99165b857304656bd23acadfa972c92dce2f4bac59248355172703bfca702",
+      "weights_sha256": {},
+      "applicable": 960,
+      "scored": 960,
+      "cache_hits": 930,
+      "inferences": 30,
+      "missing": 0
+    },
+    "lpips": {
+      "metric": "lpips",
+      "pid": 49428,
+      "protocol": "5c2f1c97cc9b070b22eea89a090d88b8da8fd688c40dbd91e2a13c1f4d3a3d3e",
+      "inventory_sha256": "26b99165b857304656bd23acadfa972c92dce2f4bac59248355172703bfca702",
+      "weights_sha256": {
+        "M:\\风格建模备份-20261119-1639\\work\\a2-codec-deps\\torch\\hub\\checkpoints\\alexnet-owt-7be5be79.pth": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+        "C:\\Users\\ROG\\AppData\\Local\\Temp\\a3-score-packages\\lpips\\weights\\v0.1\\alex.pth": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0"
+      },
+      "applicable": 960,
+      "scored": 960,
+      "cache_hits": 930,
+      "inferences": 30,
+      "missing": 0
+    },
+    "dists": {
+      "metric": "dists",
+      "pid": 47216,
+      "protocol": "aa7320027d969b4d0f0e633c2518e8233b68b1015839c246663ab2dd71b0ba7c",
+      "inventory_sha256": "26b99165b857304656bd23acadfa972c92dce2f4bac59248355172703bfca702",
+      "weights_sha256": {
+        "M:\\风格建模备份-20261119-1639\\work\\a2-codec-deps\\torch\\hub\\checkpoints\\vgg16-397923af.pth": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0",
+        "M:\\风格建模备份-20261119-1639\\work\\a2-codec-deps\\torch\\hub\\checkpoints\\DISTS_weights-f5e65c96.pth": "f5e65c96230b7f6ca995691647d482237e4cab8a50c5c4a5784f219ef0748218"
+      },
+      "applicable": 960,
+      "scored": 960,
+      "cache_hits": 930,
+      "inferences": 30,
+      "missing": 0
+    },
+    "dinov2": {
+      "metric": "dinov2",
+      "pid": 44468,
+      "protocol": "c82d5be82a5f32a3d376affb4c8b1b10a472acebce0fb1483e609f3ca7480514",
+      "inventory_sha256": "26b99165b857304656bd23acadfa972c92dce2f4bac59248355172703bfca702",
+      "weights_sha256": {
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\models\\sc\\dinov2-base\\model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\models\\sc\\dinov2-base\\config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\models\\sc\\dinov2-base\\preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+      },
+      "applicable": 960,
+      "scored": 960,
+      "cache_hits": 930,
+      "inferences": 30,
+      "missing": 0
+    },
+    "clip_i": {
+      "metric": "clip_i",
+      "pid": 4908,
+      "protocol": "53343edf662fd6ec3e6e73a1f7eca1a4ab51815480e18fbad9e20fe779dd4817",
+      "inventory_sha256": "26b99165b857304656bd23acadfa972c92dce2f4bac59248355172703bfca702",
+      "weights_sha256": {
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\models\\preferences\\clip-vit-base-patch32\\pytorch_model.bin": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f"
+      },
+      "applicable": 960,
+      "scored": 960,
+      "cache_hits": 930,
+      "inferences": 30,
+      "missing": 0
+    },
+    "csd": {
+      "metric": "csd",
+      "pid": 35276,
+      "protocol": "1b37a69420ad53f14659caa32eeafe9f9bed391987c9f05d63fad276b2907f86",
+      "inventory_sha256": "26b99165b857304656bd23acadfa972c92dce2f4bac59248355172703bfca702",
+      "weights_sha256": {
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\models\\preferences\\csd-vit-l\\pytorch_model.bin": "40e92fad63a361b8136100cd234c42d401ef9b34ff1748234318929ebcc7e7a1",
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\results\\codec-demo\\centers.npz": "fd6dac4136f4348b75b0d95b7e230519a5820b172ff369a266c5418576dc8082"
+      },
+      "applicable": 960,
+      "scored": 960,
+      "cache_hits": 930,
+      "inferences": 30,
+      "missing": 0
+    },
+    "liqe": {
+      "metric": "liqe",
+      "pid": 51808,
+      "protocol": "0a8f58a56d87ce95a7ead8776e4755772b17c995a200c3247dffdb6503e72203",
+      "inventory_sha256": "26b99165b857304656bd23acadfa972c92dce2f4bac59248355172703bfca702",
+      "weights_sha256": {
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\liqe\\weights\\liqe_koniq.pt": "404c1a20ccfa75658b01f6a36ae0cc004b0a0ca8f950f5335b9e9f6d9bf186a3",
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\liqe\\torch\\hub\\clip\\ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+      },
+      "applicable": 960,
+      "scored": 960,
+      "cache_hits": 930,
+      "inferences": 30,
+      "missing": 0
+    },
+    "qualiclip": {
+      "metric": "qualiclip",
+      "pid": 29244,
+      "protocol": "7db125367533d5529f2f733c8c9eda5545443c0ce6c2200fd8aefac3a51dce06",
+      "inventory_sha256": "26b99165b857304656bd23acadfa972c92dce2f4bac59248355172703bfca702",
+      "weights_sha256": {
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\qualiclip\\checkpoints\\qualiclip.pth": "5818e085ac4b3d297cdd183fd2b1d8a4ddb2242e5bb7fd24b2cd66d7d132bc7e",
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\qualiclip\\checkpoints\\RN50.pt": "afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762"
+      },
+      "applicable": 960,
+      "scored": 960,
+      "cache_hits": 930,
+      "inferences": 30,
+      "missing": 0
+    },
+    "qrealign": {
+      "metric": "qrealign",
+      "pid": 44888,
+      "protocol": "2590ad80820410b3e04db4729f966a07ec87b197379606a20849b3d203c0e72a",
+      "inventory_sha256": "26b99165b857304656bd23acadfa972c92dce2f4bac59248355172703bfca702",
+      "weights_sha256": {
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\qrealign\\model\\model.safetensors": "bde34df0375fff90d2dee716a127039c57d310c0c868b9f52f4fc2d1ead34aac",
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\qrealign\\model\\config.json": "9f42bdada5ef7d81dc665b7ea431f79aee008d0a29381d5558d46a81bb847f16",
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\qrealign\\model\\generation_config.json": "bffe96ad14b0ef7e35234d384f4474d66317ddc84c87394de26e8f6fef69cbc1",
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\qrealign\\model\\preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\qrealign\\model\\processor_config.json": "14932921ca485d458a04dafd8069fbb0a4505622a48208d19ed247115801385b",
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\qrealign\\model\\tokenizer.json": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4",
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\qrealign\\model\\tokenizer_config.json": "e98f1901ac6f0adff67b1d540bfa0c36ac1a0cf59eb72ed78146ef89aafa1182"
+      },
+      "applicable": 960,
+      "scored": 960,
+      "cache_hits": 930,
+      "inferences": 30,
+      "missing": 0
+    },
+    "topiq_nr": {
+      "metric": "topiq_nr",
+      "pid": 38124,
+      "protocol": "e43cc01764c344973fd73b16eea74400125b86323812a8c752c43bf8f8754f9b",
+      "inventory_sha256": "26b99165b857304656bd23acadfa972c92dce2f4bac59248355172703bfca702",
+      "weights_sha256": {
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\topiq\\weights\\cfanet_nr_koniq_res50-9a73138b.pth": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"
+      },
+      "applicable": 960,
+      "scored": 960,
+      "cache_hits": 930,
+      "inferences": 30,
+      "missing": 0
+    }
+  },
+  "v2_included": false
+}

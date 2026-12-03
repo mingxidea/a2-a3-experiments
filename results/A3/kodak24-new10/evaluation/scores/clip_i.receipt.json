@@ -1,0 +1,14 @@
+{
+  "metric": "clip_i",
+  "pid": 4908,
+  "protocol": "53343edf662fd6ec3e6e73a1f7eca1a4ab51815480e18fbad9e20fe779dd4817",
+  "inventory_sha256": "26b99165b857304656bd23acadfa972c92dce2f4bac59248355172703bfca702",
+  "weights_sha256": {
+    "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\models\\preferences\\clip-vit-base-patch32\\pytorch_model.bin": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f"
+  },
+  "applicable": 960,
+  "scored": 960,
+  "cache_hits": 930,
+  "inferences": 30,
+  "missing": 0
+}

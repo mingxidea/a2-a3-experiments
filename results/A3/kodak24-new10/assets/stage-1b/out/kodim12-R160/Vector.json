@@ -1,0 +1,46 @@
+{
+  "width": 768,
+  "height": 512,
+  "seed": 42,
+  "denoise_steps": 30,
+  "sigma": 1,
+  "cfg": 4.0,
+  "native_cfg": true,
+  "source_id": "kodim12-R160",
+  "style_id": "Vector",
+  "arm": "both",
+  "caption": "Two people carrying colorful swimming fins walk in shallow turquoise water on a tropical beach.",
+  "positive_prompt": "Rendered as a modern flat vector illustration, mathematically smooth contours, large clean fills and restrained graphic shadows. Two people carrying colorful swimming fins walk in shallow turquoise water on a tropical beach.",
+  "negative_prompt": "",
+  "runtime": {
+    "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+    "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8"
+  },
+  "content_gain": 1.0,
+  "style_gain": 1.0,
+  "content_profile": [
+    1,
+    32768,
+    0
+  ],
+  "style_profile": [
+    4,
+    4096,
+    0
+  ],
+  "layers": 240,
+  "content_sha256": "2ab2d52b0b8d3d5f9660ae7304daa13492a7cb14495075ea1677d10a9da388ec",
+  "style_sha256": "f5f559b5cffe043164ac7b8799c5821a5d7b16ca632a64e9fddf48b6ac66df61",
+  "anchor_sha256": null,
+  "sampler": "Kodak24 Qwen shared-base CFG scheduler",
+  "merge": "per layer: base + g_content B_content A_content + g_style B_style A_style",
+  "code_sha256": "fe9940561561c887b5f48fc8a10bd010b6be10afe17437cfb42a59e0193f730b",
+  "output_sha256": "d25c34c7ae578a00a071542ef194745c466ed860e64696e251660571971dc1b1",
+  "output_size": [
+    768,
+    512
+  ]
+}

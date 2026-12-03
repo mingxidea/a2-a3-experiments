@@ -1,0 +1,46 @@
+{
+  "width": 512,
+  "height": 768,
+  "seed": 42,
+  "denoise_steps": 30,
+  "sigma": 1,
+  "cfg": 4.0,
+  "native_cfg": true,
+  "source_id": "kodim10-R160",
+  "style_id": "Line",
+  "arm": "both",
+  "caption": "A close view of a racing sailboat with a large white numbered sail and people sailing on blue water.",
+  "positive_prompt": "Rendered as a sparse pen line drawing, confident near-monochrome outlines, minimal fill and clean white paper. A close view of a racing sailboat with a large white numbered sail and people sailing on blue water.",
+  "negative_prompt": "",
+  "runtime": {
+    "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+    "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8"
+  },
+  "content_gain": 1.0,
+  "style_gain": 1.0,
+  "content_profile": [
+    1,
+    32768,
+    0
+  ],
+  "style_profile": [
+    4,
+    4096,
+    0
+  ],
+  "layers": 240,
+  "content_sha256": "10ad8f8cb32c69ce966a2ba58721b27b9c51692c657eb4e20fc3aed482ab5f67",
+  "style_sha256": "67182634bdb9c2df1484aade600c7f253e7ebdace945ff61709dc54593558108",
+  "anchor_sha256": null,
+  "sampler": "Kodak24 Qwen shared-base CFG scheduler",
+  "merge": "per layer: base + g_content B_content A_content + g_style B_style A_style",
+  "code_sha256": "fe9940561561c887b5f48fc8a10bd010b6be10afe17437cfb42a59e0193f730b",
+  "output_sha256": "32532b10e87239fdf1186f680eae641900f92055b8961a2c1eab05c5f5e6237e",
+  "output_size": [
+    512,
+    768
+  ]
+}

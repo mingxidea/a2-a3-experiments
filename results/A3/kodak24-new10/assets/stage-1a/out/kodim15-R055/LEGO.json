@@ -1,0 +1,46 @@
+{
+  "width": 768,
+  "height": 512,
+  "seed": 42,
+  "denoise_steps": 30,
+  "sigma": 1,
+  "cfg": 4.0,
+  "native_cfg": true,
+  "source_id": "kodim15-R055",
+  "style_id": "LEGO",
+  "arm": "both",
+  "caption": "A close portrait of a young girl with colorful face paint, a red and green sweater, and beaded necklaces.",
+  "positive_prompt": "Rendered as a scene built from interlocking plastic bricks and toy minifigures, visible raised studs, chunky geometry and shiny molded edges. A close portrait of a young girl with colorful face paint, a red and green sweater, and beaded necklaces.",
+  "negative_prompt": "",
+  "runtime": {
+    "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+    "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8"
+  },
+  "content_gain": 1.0,
+  "style_gain": 1.0,
+  "content_profile": [
+    1,
+    32768,
+    0
+  ],
+  "style_profile": [
+    4,
+    4096,
+    0
+  ],
+  "layers": 240,
+  "content_sha256": "f9a592437c85e8a8aaf1d885a51cb659616dc0795a84d9c452a88a3671120595",
+  "style_sha256": "a395bd488c56a4a1782e9c27bb6ed0be942f37f7133df9c6397ea8f963594de5",
+  "anchor_sha256": null,
+  "sampler": "Kodak24 Qwen shared-base CFG scheduler",
+  "merge": "per layer: base + g_content B_content A_content + g_style B_style A_style",
+  "code_sha256": "fe9940561561c887b5f48fc8a10bd010b6be10afe17437cfb42a59e0193f730b",
+  "output_sha256": "c03f5641d218bba7c2fed6e2692dec25d6a62cc2c21dd443720ba4fb1918adfb",
+  "output_size": [
+    768,
+    512
+  ]
+}

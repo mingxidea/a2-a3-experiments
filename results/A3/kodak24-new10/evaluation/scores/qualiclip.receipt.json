@@ -1,0 +1,15 @@
+{
+  "metric": "qualiclip",
+  "pid": 29244,
+  "protocol": "7db125367533d5529f2f733c8c9eda5545443c0ce6c2200fd8aefac3a51dce06",
+  "inventory_sha256": "26b99165b857304656bd23acadfa972c92dce2f4bac59248355172703bfca702",
+  "weights_sha256": {
+    "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\qualiclip\\checkpoints\\qualiclip.pth": "5818e085ac4b3d297cdd183fd2b1d8a4ddb2242e5bb7fd24b2cd66d7d132bc7e",
+    "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\qualiclip\\checkpoints\\RN50.pt": "afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762"
+  },
+  "applicable": 960,
+  "scored": 960,
+  "cache_hits": 930,
+  "inferences": 30,
+  "missing": 0
+}

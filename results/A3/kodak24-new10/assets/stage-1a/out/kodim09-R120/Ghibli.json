@@ -1,0 +1,46 @@
+{
+  "width": 512,
+  "height": 768,
+  "seed": 42,
+  "denoise_steps": 30,
+  "sigma": 1,
+  "cfg": 4.0,
+  "native_cfg": true,
+  "source_id": "kodim09-R120",
+  "style_id": "Ghibli",
+  "arm": "both",
+  "caption": "Several sailboats with bright striped sails travel across blue water beneath a cloudy sky.",
+  "positive_prompt": "Rendered as a hand-painted animation cel with soft watercolor scenery, richly detailed vegetation, warm natural lighting and clean expressive faces. Several sailboats with bright striped sails travel across blue water beneath a cloudy sky.",
+  "negative_prompt": "",
+  "runtime": {
+    "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+    "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8"
+  },
+  "content_gain": 1.0,
+  "style_gain": 1.0,
+  "content_profile": [
+    1,
+    32768,
+    0
+  ],
+  "style_profile": [
+    4,
+    4096,
+    0
+  ],
+  "layers": 240,
+  "content_sha256": "382b5e7697581757ffd6c39d77dcef0944c59748cf51154a51617991b98adfb6",
+  "style_sha256": "6106246e281d1c423b745fe5b2adf9a793a2698104b3a288e4ff9784a59e68d3",
+  "anchor_sha256": null,
+  "sampler": "Kodak24 Qwen shared-base CFG scheduler",
+  "merge": "per layer: base + g_content B_content A_content + g_style B_style A_style",
+  "code_sha256": "fe9940561561c887b5f48fc8a10bd010b6be10afe17437cfb42a59e0193f730b",
+  "output_sha256": "2971bee70ecd67e87ed1e93c01c5b637756b1e2103207a15e6287a8e2f229bc1",
+  "output_size": [
+    512,
+    768
+  ]
+}

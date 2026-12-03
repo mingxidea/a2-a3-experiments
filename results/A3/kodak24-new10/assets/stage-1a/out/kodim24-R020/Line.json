@@ -1,0 +1,46 @@
+{
+  "width": 768,
+  "height": 512,
+  "seed": 42,
+  "denoise_steps": 30,
+  "sigma": 1,
+  "cfg": 4.0,
+  "native_cfg": true,
+  "source_id": "kodim24-R020",
+  "style_id": "Line",
+  "arm": "both",
+  "caption": "An ornate painted Alpine house with wooden balconies stands near green trees and distant mountains.",
+  "positive_prompt": "Rendered as a sparse pen line drawing, confident near-monochrome outlines, minimal fill and clean white paper. An ornate painted Alpine house with wooden balconies stands near green trees and distant mountains.",
+  "negative_prompt": "",
+  "runtime": {
+    "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+    "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8"
+  },
+  "content_gain": 1.0,
+  "style_gain": 1.0,
+  "content_profile": [
+    1,
+    32768,
+    0
+  ],
+  "style_profile": [
+    4,
+    4096,
+    0
+  ],
+  "layers": 240,
+  "content_sha256": "c6775afbb9401945eb62af00515dee857fa8ae95d56745f54e606146affd5edf",
+  "style_sha256": "67182634bdb9c2df1484aade600c7f253e7ebdace945ff61709dc54593558108",
+  "anchor_sha256": null,
+  "sampler": "Kodak24 Qwen shared-base CFG scheduler",
+  "merge": "per layer: base + g_content B_content A_content + g_style B_style A_style",
+  "code_sha256": "fe9940561561c887b5f48fc8a10bd010b6be10afe17437cfb42a59e0193f730b",
+  "output_sha256": "c9417dd01c62d19904fd3938cabcc835161bef5128aed3014f7bb0826360ce23",
+  "output_size": [
+    768,
+    512
+  ]
+}

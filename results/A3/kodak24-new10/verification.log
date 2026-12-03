@@ -1,0 +1,29 @@
+A3R3 images 960/960; 24 sources x 4 rate points x 10 styles; 930 newly rendered; 30 reused by SHA-256
+fit packets 96 (93 new); independently decoded rANS packets 96/96; receiver_exact 960/960; max_abs_error=0
+installed bytes and first-use bytes verified from both wire files; source_pixels=393216
+rows per tag {"R020": 240, "R055": 240, "R120": 240, "R160": 240}
+input shapes and seeds: 24 canonical images and 24 matching Q8 seeds
+required A3 measurements (excluding gated v2): missing=0; metrics=psnr_db,ssim,ms_ssim,lpips,dists,dinov2,clip_i,liqe,qualiclip,qrealign,topiq_nr,csd,target_rank,top1_hit,style_topiq_nr,style_topiq_fr_v1
+official_nr_distinct_pids=True; frozen=True; liqe/qrealign/topiq_nr=[51808, 44888, 38124]
+frozen weight digests and scoring protocol matched historical New10 receipts
+inventory_sha256=26b99165b857304656bd23acadfa972c92dce2f4bac59248355172703bfca702
+frozen_nr_fr_v1_predictions_sha256=735a3dedc1c37dd4e6de684a953a5ea5bf7cd9346ea67591223f478e4b9d38c5
+source-weighted means and between-source sample SD checked separately; 1000 source bootstrap replicates
+NR selectivity: 8640 same-source same-rate comparisons, 864 per style
+baseline: 600 resampled and 209 native points; 12 metrics complete; strict <0.24: 596 + 209
+joint FR: calibration_split=train_only; cross_split_hashes=0; kodak_hash_overlap=0; sealed targets=333; test_opened_after_freeze=True
+sealed FR v2 gates: 1 FAIL, 2 PASS, 3 PASS, 4 FAIL, 5 PASS; model release blocked
+style_topiq_fr_v2: 960 missing as required by release gate; no FR v2 selectivity or rate trend
+overall handoff acceptance=INCOMPLETE (FR v2 sealed gates 1 and 4)
+194db7a3a3417344729019aa6ad5151642c3a45f432c9fbdcbedf83a10653b1b  a3_kodak24_points.csv
+844efc65c163f66e3905a3fa6ec42c953c7d9cdb929400e9e7db83f2cad79010  a3_kodak24_summary_by_point.csv
+729bd2f99aa9ba41d0ad3fca4114a09d4f3962ff0af889186fd133a2426e9cf2  a3_kodak24_by_style.csv
+7e4a2bc9eba50873958f12de542b5de5d95ef1afceb3355ea85956a0ab2a6e9b  style_selectivity_kodak24.csv
+b0fe875be91e8bf1effac8a0f1b434ae77e763da68ef7ac70d010fd9ee5512b3  style_monotonicity_kodak24.csv
+158a89b0a977cf2236b7b61fdda49d2bad59eb96a3db130e48b547ba979b1ee6  benchmark_kodak24_frontiers.csv
+b9155d628df739ba060e8a5aa447b8f5ee5cd3c9de8fb4a1b1a8b9439a66647e  rate_quality_kodak24_under_024.png
+fdd2b914deb44fb97852b4f3f21c051eb168b15c1ddcdd13d0212aa1615237fa  style_topiq_v1_vs_v2_kodak24.png
+1f0f73d3b0a2b00e47802909395b15bd186b46beff2791ed20f8a313b3122db1  per_style_kodak24_summary.png
+b11d92fbc8449c7c4d67b3fcb7237f109ac5014e40c098aafdd2408ee383b310  representative_kodak24_rate_ladder.png
+5c62e9dcc2ef1b675ce716593d339d18729dc46cb7de63e1dba8e412a24d83d7  asset-audit.json
+15076f47db48e601172c903e1f6289ff67a08f98f9ecdf1f9f5dcc708f4632c7  cloud-decode-audit.json

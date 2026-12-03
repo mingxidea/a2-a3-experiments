@@ -1,0 +1,16 @@
+{
+  "verified_images": 960,
+  "expected_images": 960,
+  "fit_packets": 96,
+  "per_tag": {
+    "R020": 240,
+    "R055": 240,
+    "R120": 240,
+    "R160": 240
+  },
+  "reused_rows": 30,
+  "independent_rans_decodes": 0,
+  "frozen_receipt_exact_rows": 960,
+  "metric_rows": 960,
+  "legacy_smoke": false
+}

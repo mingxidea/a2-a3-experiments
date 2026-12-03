@@ -33,6 +33,12 @@ OmniConsistency 固定版本含 2,605 对图像。每张风格图对应 22 个�
 
 [本轮实验报告、图像和评分](results/A3/new10-pipeline/README.md) · [十类偏好模型训练与封存测试](results/A3/new10-pipeline/topiq_training_report.md) · [R020 包头实验](results/A3/new10-pipeline/header_ablation_r020.csv)
 
+## Kodak24 全量四档与联合偏好评分
+
+A3R3 主表按 24 张原照、10 种风格和 4 个码率档组织。逐图表同时给出风格已预装和首次使用的实测 bpp。常规编码基线覆盖 600 个空间重采样点与 209 个原生点。Style-TOPIQ-FR v2 在封存测试中通过参考错配识别，匹配联合排序与纯风格排序低于发布门槛，Kodak24 表保留这列空值。
+
+[24 源实测报告及图像](results/A3/kodak24-new10/README.md) · [四档按源汇总](results/A3/kodak24-new10/a3_kodak24_summary_by_point.csv) · [常规编码基线](results/A2-codec-demo/baselines-resampled-kodak24/report.md) · [联合偏好模型封存报告](results/A3/joint-topiq-fr/joint_fr_training_report.md)
+
 ## 下载与还原
 
 [完整实验分卷](https://github.com/mingxidea/a2-a3-experiments/releases/tag/a2-a3-20261202)保存实验输入、适配向量、实际码包、解码图、原始评分、模型运行记录及报告。主分支提供便于浏览的代码和关键结果。完整相对路径和 SHA-256 见 [FILES.csv](FILES.csv)，分卷大小和 SHA-256 见 [assets.json](assets.json)。

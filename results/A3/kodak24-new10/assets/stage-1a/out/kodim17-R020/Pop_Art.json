@@ -1,0 +1,46 @@
+{
+  "width": 512,
+  "height": 768,
+  "seed": 42,
+  "denoise_steps": 30,
+  "sigma": 1,
+  "cfg": 4.0,
+  "native_cfg": true,
+  "source_id": "kodim17-R020",
+  "style_id": "Pop_Art",
+  "arm": "both",
+  "caption": "A pale stone statue with flowing robes holds a golden globe, with dark foliage in the background.",
+  "positive_prompt": "Rendered as a saturated pop-art screenprint, heavy black outlines, vivid flat primary-color fields and Ben-Day dots. A pale stone statue with flowing robes holds a golden globe, with dark foliage in the background.",
+  "negative_prompt": "",
+  "runtime": {
+    "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+    "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8"
+  },
+  "content_gain": 1.0,
+  "style_gain": 1.0,
+  "content_profile": [
+    1,
+    32768,
+    0
+  ],
+  "style_profile": [
+    4,
+    4096,
+    0
+  ],
+  "layers": 240,
+  "content_sha256": "383c354e8368f547eef48f05ed16a02f1c9fd2cad093ba66c382d237799ec6b8",
+  "style_sha256": "fb93b1ac674ef407f15e0686ec779fc9c2b843f89a0ff68eaf1371c055c064c5",
+  "anchor_sha256": null,
+  "sampler": "Kodak24 Qwen shared-base CFG scheduler",
+  "merge": "per layer: base + g_content B_content A_content + g_style B_style A_style",
+  "code_sha256": "fe9940561561c887b5f48fc8a10bd010b6be10afe17437cfb42a59e0193f730b",
+  "output_sha256": "13b6765ab8a371a41ab89441bfbbe64fbb844bdab44603d9975cc714df172856",
+  "output_size": [
+    512,
+    768
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "width": 768,
+  "height": 512,
+  "seed": 42,
+  "denoise_steps": 30,
+  "sigma": 1,
+  "cfg": 4.0,
+  "native_cfg": true,
+  "source_id": "kodim06-R120",
+  "style_id": "Poly",
+  "arm": "both",
+  "caption": "A traditional wooden sailboat with people aboard floats on a sunlit blue sea near a distant shoreline.",
+  "positive_prompt": "Rendered as a low-poly 3D render, broad visible triangular facets, smooth flat fills and geometric silhouettes. A traditional wooden sailboat with people aboard floats on a sunlit blue sea near a distant shoreline.",
+  "negative_prompt": "",
+  "runtime": {
+    "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+    "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8"
+  },
+  "content_gain": 1.0,
+  "style_gain": 1.0,
+  "content_profile": [
+    1,
+    32768,
+    0
+  ],
+  "style_profile": [
+    4,
+    4096,
+    0
+  ],
+  "layers": 240,
+  "content_sha256": "69785b16487a05e406f8720286dc85b3e8230ef32e3a9f167ef6eb969f48550f",
+  "style_sha256": "89dfa26b7dcf3e9bb499d8f60e96aa0b39f12907d75da7d6ec592b8298cc53e0",
+  "anchor_sha256": null,
+  "sampler": "Kodak24 Qwen shared-base CFG scheduler",
+  "merge": "per layer: base + g_content B_content A_content + g_style B_style A_style",
+  "code_sha256": "fe9940561561c887b5f48fc8a10bd010b6be10afe17437cfb42a59e0193f730b",
+  "output_sha256": "86eb58ef66401eea8f9bac659bb5ae0347ef3d9b266e125f07246d2c82827a72",
+  "output_size": [
+    768,
+    512
+  ]
+}

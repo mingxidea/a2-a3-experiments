@@ -1,0 +1,46 @@
+{
+  "width": 768,
+  "height": 512,
+  "seed": 42,
+  "denoise_steps": 30,
+  "sigma": 1,
+  "cfg": 4.0,
+  "native_cfg": true,
+  "source_id": "kodim16-R160",
+  "style_id": "Rick_Morty",
+  "arm": "both",
+  "caption": "Calm blue water stretches toward a distant line of palm trees beneath large white clouds.",
+  "positive_prompt": "Rendered as a contemporary offbeat television cartoon, heavy outlines, simple bold digital fills, exaggerated facial features and wobbly shapes. Calm blue water stretches toward a distant line of palm trees beneath large white clouds.",
+  "negative_prompt": "",
+  "runtime": {
+    "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+    "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8"
+  },
+  "content_gain": 1.0,
+  "style_gain": 1.0,
+  "content_profile": [
+    1,
+    32768,
+    0
+  ],
+  "style_profile": [
+    4,
+    4096,
+    0
+  ],
+  "layers": 240,
+  "content_sha256": "60bf0fa0b3583dcaf1b6257bc427cd682b96d15025d446f8459a5d508796de98",
+  "style_sha256": "e06f4aa8751d4f10f1d3bf59c18b548f13fe4e490a0521b93d75506cf34f8b59",
+  "anchor_sha256": null,
+  "sampler": "Kodak24 Qwen shared-base CFG scheduler",
+  "merge": "per layer: base + g_content B_content A_content + g_style B_style A_style",
+  "code_sha256": "fe9940561561c887b5f48fc8a10bd010b6be10afe17437cfb42a59e0193f730b",
+  "output_sha256": "1e7159e1f4f99160ac3bd9422a553a2a4dc5ed9687cde2848693ba5dd511a436",
+  "output_size": [
+    768,
+    512
+  ]
+}

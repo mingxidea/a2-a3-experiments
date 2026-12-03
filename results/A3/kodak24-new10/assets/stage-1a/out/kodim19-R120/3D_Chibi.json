@@ -1,0 +1,46 @@
+{
+  "width": 512,
+  "height": 768,
+  "seed": 42,
+  "denoise_steps": 30,
+  "sigma": 1,
+  "cfg": 4.0,
+  "native_cfg": true,
+  "source_id": "kodim19-R120",
+  "style_id": "3D_Chibi",
+  "arm": "both",
+  "caption": "A white lighthouse and adjacent buildings stand beside a white fence beneath a cloudy sky.",
+  "positive_prompt": "Rendered as a three-dimensional chibi figurine, oversized rounded heads, petite bodies, glossy smooth surfaces and bright gentle color. A white lighthouse and adjacent buildings stand beside a white fence beneath a cloudy sky.",
+  "negative_prompt": "",
+  "runtime": {
+    "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+    "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8"
+  },
+  "content_gain": 1.0,
+  "style_gain": 1.0,
+  "content_profile": [
+    1,
+    32768,
+    0
+  ],
+  "style_profile": [
+    4,
+    4096,
+    0
+  ],
+  "layers": 240,
+  "content_sha256": "a35b0cb24d222bf4b902a3cf29c6cb0ac12a0ee19a5ac6bdef54770f07b12579",
+  "style_sha256": "e8861a6286e3c53736e030834de07c72bcd7fcce4669a6b48716c35720e58b5b",
+  "anchor_sha256": null,
+  "sampler": "Kodak24 Qwen shared-base CFG scheduler",
+  "merge": "per layer: base + g_content B_content A_content + g_style B_style A_style",
+  "code_sha256": "fe9940561561c887b5f48fc8a10bd010b6be10afe17437cfb42a59e0193f730b",
+  "output_sha256": "ec57f55d94564a214bcb8c27c2eff733fc5a74cd4a1ff1002a17eddcd7b8492c",
+  "output_size": [
+    512,
+    768
+  ]
+}

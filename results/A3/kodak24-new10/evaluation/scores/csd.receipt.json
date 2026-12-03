@@ -1,0 +1,15 @@
+{
+  "metric": "csd",
+  "pid": 35276,
+  "protocol": "1b37a69420ad53f14659caa32eeafe9f9bed391987c9f05d63fad276b2907f86",
+  "inventory_sha256": "26b99165b857304656bd23acadfa972c92dce2f4bac59248355172703bfca702",
+  "weights_sha256": {
+    "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\models\\preferences\\csd-vit-l\\pytorch_model.bin": "40e92fad63a361b8136100cd234c42d401ef9b34ff1748234318929ebcc7e7a1",
+    "E:\\SJTU\\2026.9-2027.1\\风格建模\\results\\codec-demo\\centers.npz": "fd6dac4136f4348b75b0d95b7e230519a5820b172ff369a266c5418576dc8082"
+  },
+  "applicable": 960,
+  "scored": 960,
+  "cache_hits": 930,
+  "inferences": 30,
+  "missing": 0
+}

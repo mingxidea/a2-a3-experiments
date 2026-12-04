@@ -1,0 +1,109 @@
+{
+  "variant": "frozen-v1",
+  "mode": "nr",
+  "init": "official",
+  "dev": {
+    "macro": {
+      "srcc": 0.7840144486224704,
+      "plcc": 0.7931283825804704,
+      "rmse": 0.1561588391661644
+    },
+    "styles": {
+      "Vector": {
+        "srcc": 0.8704731628203022,
+        "plcc": 0.879033517529351,
+        "rmse": 0.18149524927139282,
+        "prediction_mean": 0.5886905789375305,
+        "prediction_std": 0.14698286354541779,
+        "prediction_min": 0.32494404911994934,
+        "prediction_max": 0.8689388632774353
+      },
+      "Pop_Art": {
+        "srcc": 0.7940074680312212,
+        "plcc": 0.8063387030679441,
+        "rmse": 0.12858755886554718,
+        "prediction_mean": 0.5258739590644836,
+        "prediction_std": 0.16306056082248688,
+        "prediction_min": 0.2060326188802719,
+        "prediction_max": 0.8654181361198425
+      },
+      "LEGO": {
+        "srcc": 0.8517694246328651,
+        "plcc": 0.8430264686806345,
+        "rmse": 0.11139951646327972,
+        "prediction_mean": 0.3959307074546814,
+        "prediction_std": 0.1672493815422058,
+        "prediction_min": 0.09000082314014435,
+        "prediction_max": 0.7723182439804077
+      },
+      "Line": {
+        "srcc": 0.7818253796098024,
+        "plcc": 0.7578578698328712,
+        "rmse": 0.21997928619384766,
+        "prediction_mean": 0.5979002714157104,
+        "prediction_std": 0.18109211325645447,
+        "prediction_min": 0.1744733303785324,
+        "prediction_max": 0.9153951406478882
+      },
+      "Poly": {
+        "srcc": 0.795815027258295,
+        "plcc": 0.7915471423129746,
+        "rmse": 0.16296273469924927,
+        "prediction_mean": 0.601672351360321,
+        "prediction_std": 0.1413140594959259,
+        "prediction_min": 0.295339971780777,
+        "prediction_max": 0.8682363629341125
+      },
+      "Origami": {
+        "srcc": 0.7112056914500737,
+        "plcc": 0.7353987470597377,
+        "rmse": 0.13165096938610077,
+        "prediction_mean": 0.48964354395866394,
+        "prediction_std": 0.16568683087825775,
+        "prediction_min": 0.14477908611297607,
+        "prediction_max": 0.8942124843597412
+      },
+      "Oil_Painting": {
+        "srcc": 0.8699675878723825,
+        "plcc": 0.8811261160697609,
+        "rmse": 0.14132216572761536,
+        "prediction_mean": 0.5487329363822937,
+        "prediction_std": 0.18721379339694977,
+        "prediction_min": 0.23606187105178833,
+        "prediction_max": 0.8969286680221558
+      },
+      "3D_Chibi": {
+        "srcc": 0.7231553140206238,
+        "plcc": 0.7985384092305651,
+        "rmse": 0.1634816974401474,
+        "prediction_mean": 0.4168982207775116,
+        "prediction_std": 0.15450122952461243,
+        "prediction_min": 0.17787395417690277,
+        "prediction_max": 0.8994290828704834
+      },
+      "Rick_Morty": {
+        "srcc": 0.8361261711347183,
+        "plcc": 0.8358546338506241,
+        "rmse": 0.1470624953508377,
+        "prediction_mean": 0.5186880230903625,
+        "prediction_std": 0.15435047447681427,
+        "prediction_min": 0.2199142575263977,
+        "prediction_max": 0.7993444204330444
+      },
+      "Ghibli": {
+        "srcc": 0.6057992593944204,
+        "plcc": 0.6025622181702397,
+        "rmse": 0.1736467182636261,
+        "prediction_mean": 0.45777207612991333,
+        "prediction_std": 0.1302666962146759,
+        "prediction_min": 0.18880164623260498,
+        "prediction_max": 0.7772143483161926
+      }
+    }
+  },
+  "ref_mismatch": null,
+  "selection": null,
+  "gradient_smoke": null,
+  "dev_predictions_sha256": "b7d182b46274c0076a0aa8ab5653c9556ef5d1d3302e6ffa7d503b5a07acc6bc",
+  "checkpoint_sha256": null
+}

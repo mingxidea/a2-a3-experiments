@@ -1,0 +1,2313 @@
+{
+  "predictions_sha256": "f67d0d7d6850734d7a97e431b20811253727964c5bae50bef8abba4013860324",
+  "targets": 960,
+  "source_groups": 24,
+  "settings": {
+    "seed": 20261204,
+    "draws": 10000,
+    "interval": "paired source-percentile 95%"
+  },
+  "matched_style_selectivity": {
+    "original": {
+      "strict_win_rate": 0.9387731481481482,
+      "tie_rate": 0.0,
+      "mean_margin": 0.27859325169119986,
+      "observations": 8640
+    },
+    "selected": {
+      "strict_win_rate": 0.9375,
+      "tie_rate": 0.0,
+      "mean_margin": 0.28274118055555003,
+      "observations": 8640
+    },
+    "selected_minus_original": {
+      "strict_win_rate": {
+        "point": -0.0012731481481481485,
+        "interval_95": [
+          -0.004050925925925926,
+          0.0011574074074074073
+        ]
+      },
+      "mean_margin": {
+        "point": 0.004147928864350198,
+        "interval_95": [
+          0.002740557452284352,
+          0.005674838090835017
+        ]
+      }
+    }
+  },
+  "matched_style_selectivity_breakdown": [
+    {
+      "model": "original",
+      "style": "all",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 8640,
+      "wins": 8111,
+      "ties": 0,
+      "losses": 529,
+      "win_rate": 0.9387731481481482,
+      "win_rate_half_ties": 0.9387731481481482,
+      "mean_margin": 0.27859325169119986
+    },
+    {
+      "model": "original",
+      "style": "all",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 2160,
+      "wins": 2029,
+      "ties": 0,
+      "losses": 131,
+      "win_rate": 0.9393518518518519,
+      "win_rate_half_ties": 0.9393518518518519,
+      "mean_margin": 0.2881892302314992
+    },
+    {
+      "model": "original",
+      "style": "all",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 2160,
+      "wins": 2034,
+      "ties": 0,
+      "losses": 126,
+      "win_rate": 0.9416666666666667,
+      "win_rate_half_ties": 0.9416666666666667,
+      "mean_margin": 0.28061576369218527
+    },
+    {
+      "model": "original",
+      "style": "all",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 2160,
+      "wins": 2019,
+      "ties": 0,
+      "losses": 141,
+      "win_rate": 0.9347222222222222,
+      "win_rate_half_ties": 0.9347222222222222,
+      "mean_margin": 0.27292937345423357
+    },
+    {
+      "model": "original",
+      "style": "all",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 2160,
+      "wins": 2029,
+      "ties": 0,
+      "losses": 131,
+      "win_rate": 0.9393518518518519,
+      "win_rate_half_ties": 0.9393518518518519,
+      "mean_margin": 0.27263863938688127
+    },
+    {
+      "model": "original",
+      "style": "Vector",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 813,
+      "ties": 0,
+      "losses": 51,
+      "win_rate": 0.9409722222222222,
+      "win_rate_half_ties": 0.9409722222222222,
+      "mean_margin": 0.2229698987815667
+    },
+    {
+      "model": "original",
+      "style": "Vector",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 201,
+      "ties": 0,
+      "losses": 15,
+      "win_rate": 0.9305555555555556,
+      "win_rate_half_ties": 0.9305555555555556,
+      "mean_margin": 0.22983368368888343
+    },
+    {
+      "model": "original",
+      "style": "Vector",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 203,
+      "ties": 0,
+      "losses": 13,
+      "win_rate": 0.9398148148148148,
+      "win_rate_half_ties": 0.9398148148148148,
+      "mean_margin": 0.22261114725498138
+    },
+    {
+      "model": "original",
+      "style": "Vector",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 205,
+      "ties": 0,
+      "losses": 11,
+      "win_rate": 0.9490740740740741,
+      "win_rate_half_ties": 0.9490740740740741,
+      "mean_margin": 0.22276341190768612
+    },
+    {
+      "model": "original",
+      "style": "Vector",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 204,
+      "ties": 0,
+      "losses": 12,
+      "win_rate": 0.9444444444444444,
+      "win_rate_half_ties": 0.9444444444444444,
+      "mean_margin": 0.2166713522747159
+    },
+    {
+      "model": "original",
+      "style": "Pop_Art",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 864,
+      "ties": 0,
+      "losses": 0,
+      "win_rate": 1.0,
+      "win_rate_half_ties": 1.0,
+      "mean_margin": 0.41959985522380855
+    },
+    {
+      "model": "original",
+      "style": "Pop_Art",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 216,
+      "ties": 0,
+      "losses": 0,
+      "win_rate": 1.0,
+      "win_rate_half_ties": 1.0,
+      "mean_margin": 0.41326114666406755
+    },
+    {
+      "model": "original",
+      "style": "Pop_Art",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 216,
+      "ties": 0,
+      "losses": 0,
+      "win_rate": 1.0,
+      "win_rate_half_ties": 1.0,
+      "mean_margin": 0.41903384316160724
+    },
+    {
+      "model": "original",
+      "style": "Pop_Art",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 216,
+      "ties": 0,
+      "losses": 0,
+      "win_rate": 1.0,
+      "win_rate_half_ties": 1.0,
+      "mean_margin": 0.4253440751452689
+    },
+    {
+      "model": "original",
+      "style": "Pop_Art",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 216,
+      "ties": 0,
+      "losses": 0,
+      "win_rate": 1.0,
+      "win_rate_half_ties": 1.0,
+      "mean_margin": 0.4207603559242906
+    },
+    {
+      "model": "original",
+      "style": "LEGO",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 841,
+      "ties": 0,
+      "losses": 23,
+      "win_rate": 0.9733796296296297,
+      "win_rate_half_ties": 0.9733796296296297,
+      "mean_margin": 0.29408733077192056
+    },
+    {
+      "model": "original",
+      "style": "LEGO",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 215,
+      "ties": 0,
+      "losses": 1,
+      "win_rate": 0.9953703703703703,
+      "win_rate_half_ties": 0.9953703703703703,
+      "mean_margin": 0.3161901063630702
+    },
+    {
+      "model": "original",
+      "style": "LEGO",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 212,
+      "ties": 0,
+      "losses": 4,
+      "win_rate": 0.9814814814814815,
+      "win_rate_half_ties": 0.9814814814814815,
+      "mean_margin": 0.29419461344541226
+    },
+    {
+      "model": "original",
+      "style": "LEGO",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 208,
+      "ties": 0,
+      "losses": 8,
+      "win_rate": 0.9629629629629629,
+      "win_rate_half_ties": 0.9629629629629629,
+      "mean_margin": 0.28625811848582494
+    },
+    {
+      "model": "original",
+      "style": "LEGO",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 206,
+      "ties": 0,
+      "losses": 10,
+      "win_rate": 0.9537037037037037,
+      "win_rate_half_ties": 0.9537037037037037,
+      "mean_margin": 0.27970648479337495
+    },
+    {
+      "model": "original",
+      "style": "Line",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 828,
+      "ties": 0,
+      "losses": 36,
+      "win_rate": 0.9583333333333334,
+      "win_rate_half_ties": 0.9583333333333334,
+      "mean_margin": 0.2738444184867182
+    },
+    {
+      "model": "original",
+      "style": "Line",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 206,
+      "ties": 0,
+      "losses": 10,
+      "win_rate": 0.9537037037037037,
+      "win_rate_half_ties": 0.9537037037037037,
+      "mean_margin": 0.2822218695655465
+    },
+    {
+      "model": "original",
+      "style": "Line",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 209,
+      "ties": 0,
+      "losses": 7,
+      "win_rate": 0.9675925925925926,
+      "win_rate_half_ties": 0.9675925925925926,
+      "mean_margin": 0.27552288922446744
+    },
+    {
+      "model": "original",
+      "style": "Line",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 207,
+      "ties": 0,
+      "losses": 9,
+      "win_rate": 0.9583333333333334,
+      "win_rate_half_ties": 0.9583333333333334,
+      "mean_margin": 0.2689028661008234
+    },
+    {
+      "model": "original",
+      "style": "Line",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 206,
+      "ties": 0,
+      "losses": 10,
+      "win_rate": 0.9537037037037037,
+      "win_rate_half_ties": 0.9537037037037037,
+      "mean_margin": 0.2687300490560355
+    },
+    {
+      "model": "original",
+      "style": "Poly",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 693,
+      "ties": 0,
+      "losses": 171,
+      "win_rate": 0.8020833333333334,
+      "win_rate_half_ties": 0.8020833333333334,
+      "mean_margin": 0.15912634163612016
+    },
+    {
+      "model": "original",
+      "style": "Poly",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 172,
+      "ties": 0,
+      "losses": 44,
+      "win_rate": 0.7962962962962963,
+      "win_rate_half_ties": 0.7962962962962963,
+      "mean_margin": 0.1630607584008464
+    },
+    {
+      "model": "original",
+      "style": "Poly",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 175,
+      "ties": 0,
+      "losses": 41,
+      "win_rate": 0.8101851851851852,
+      "win_rate_half_ties": 0.8101851851851852,
+      "mean_margin": 0.15871794590795482
+    },
+    {
+      "model": "original",
+      "style": "Poly",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 171,
+      "ties": 0,
+      "losses": 45,
+      "win_rate": 0.7916666666666666,
+      "win_rate_half_ties": 0.7916666666666666,
+      "mean_margin": 0.15601812234079396
+    },
+    {
+      "model": "original",
+      "style": "Poly",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 175,
+      "ties": 0,
+      "losses": 41,
+      "win_rate": 0.8101851851851852,
+      "win_rate_half_ties": 0.8101851851851852,
+      "mean_margin": 0.15870853989488548
+    },
+    {
+      "model": "original",
+      "style": "Origami",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 784,
+      "ties": 0,
+      "losses": 80,
+      "win_rate": 0.9074074074074074,
+      "win_rate_half_ties": 0.9074074074074074,
+      "mean_margin": 0.20940777438658256
+    },
+    {
+      "model": "original",
+      "style": "Origami",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 197,
+      "ties": 0,
+      "losses": 19,
+      "win_rate": 0.9120370370370371,
+      "win_rate_half_ties": 0.9120370370370371,
+      "mean_margin": 0.21450802545856545
+    },
+    {
+      "model": "original",
+      "style": "Origami",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 198,
+      "ties": 0,
+      "losses": 18,
+      "win_rate": 0.9166666666666666,
+      "win_rate_half_ties": 0.9166666666666666,
+      "mean_margin": 0.20913990221365733
+    },
+    {
+      "model": "original",
+      "style": "Origami",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 195,
+      "ties": 0,
+      "losses": 21,
+      "win_rate": 0.9027777777777778,
+      "win_rate_half_ties": 0.9027777777777778,
+      "mean_margin": 0.20719389355293027
+    },
+    {
+      "model": "original",
+      "style": "Origami",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 194,
+      "ties": 0,
+      "losses": 22,
+      "win_rate": 0.8981481481481481,
+      "win_rate_half_ties": 0.8981481481481481,
+      "mean_margin": 0.20678927632117713
+    },
+    {
+      "model": "original",
+      "style": "Oil_Painting",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 853,
+      "ties": 0,
+      "losses": 11,
+      "win_rate": 0.9872685185185185,
+      "win_rate_half_ties": 0.9872685185185185,
+      "mean_margin": 0.37809550341356685
+    },
+    {
+      "model": "original",
+      "style": "Oil_Painting",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 213,
+      "ties": 0,
+      "losses": 3,
+      "win_rate": 0.9861111111111112,
+      "win_rate_half_ties": 0.9861111111111112,
+      "mean_margin": 0.4042782824900415
+    },
+    {
+      "model": "original",
+      "style": "Oil_Painting",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 212,
+      "ties": 0,
+      "losses": 4,
+      "win_rate": 0.9814814814814815,
+      "win_rate_half_ties": 0.9814814814814815,
+      "mean_margin": 0.3890341644830726
+    },
+    {
+      "model": "original",
+      "style": "Oil_Painting",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 215,
+      "ties": 0,
+      "losses": 1,
+      "win_rate": 0.9953703703703703,
+      "win_rate_half_ties": 0.9953703703703703,
+      "mean_margin": 0.35844502646338056
+    },
+    {
+      "model": "original",
+      "style": "Oil_Painting",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 213,
+      "ties": 0,
+      "losses": 3,
+      "win_rate": 0.9861111111111112,
+      "win_rate_half_ties": 0.9861111111111112,
+      "mean_margin": 0.3606245402177727
+    },
+    {
+      "model": "original",
+      "style": "3D_Chibi",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 843,
+      "ties": 0,
+      "losses": 21,
+      "win_rate": 0.9756944444444444,
+      "win_rate_half_ties": 0.9756944444444444,
+      "mean_margin": 0.3592933858356749
+    },
+    {
+      "model": "original",
+      "style": "3D_Chibi",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 207,
+      "ties": 0,
+      "losses": 9,
+      "win_rate": 0.9583333333333334,
+      "win_rate_half_ties": 0.9583333333333334,
+      "mean_margin": 0.36541255147851726
+    },
+    {
+      "model": "original",
+      "style": "3D_Chibi",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 211,
+      "ties": 0,
+      "losses": 5,
+      "win_rate": 0.9768518518518519,
+      "win_rate_half_ties": 0.9768518518518519,
+      "mean_margin": 0.3615830245565761
+    },
+    {
+      "model": "original",
+      "style": "3D_Chibi",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 212,
+      "ties": 0,
+      "losses": 4,
+      "win_rate": 0.9814814814814815,
+      "win_rate_half_ties": 0.9814814814814815,
+      "mean_margin": 0.3489387532075246
+    },
+    {
+      "model": "original",
+      "style": "3D_Chibi",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 213,
+      "ties": 0,
+      "losses": 3,
+      "win_rate": 0.9861111111111112,
+      "win_rate_half_ties": 0.9861111111111112,
+      "mean_margin": 0.3612392141000816
+    },
+    {
+      "model": "original",
+      "style": "Rick_Morty",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 752,
+      "ties": 0,
+      "losses": 112,
+      "win_rate": 0.8703703703703703,
+      "win_rate_half_ties": 0.8703703703703703,
+      "mean_margin": 0.21265679669428478
+    },
+    {
+      "model": "original",
+      "style": "Rick_Morty",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 188,
+      "ties": 0,
+      "losses": 28,
+      "win_rate": 0.8703703703703703,
+      "win_rate_half_ties": 0.8703703703703703,
+      "mean_margin": 0.22022214207660268
+    },
+    {
+      "model": "original",
+      "style": "Rick_Morty",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 188,
+      "ties": 0,
+      "losses": 28,
+      "win_rate": 0.8703703703703703,
+      "win_rate_half_ties": 0.8703703703703703,
+      "mean_margin": 0.21498502897857516
+    },
+    {
+      "model": "original",
+      "style": "Rick_Morty",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 188,
+      "ties": 0,
+      "losses": 28,
+      "win_rate": 0.8703703703703703,
+      "win_rate_half_ties": 0.8703703703703703,
+      "mean_margin": 0.21143802855577734
+    },
+    {
+      "model": "original",
+      "style": "Rick_Morty",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 188,
+      "ties": 0,
+      "losses": 28,
+      "win_rate": 0.8703703703703703,
+      "win_rate_half_ties": 0.8703703703703703,
+      "mean_margin": 0.20398198716618396
+    },
+    {
+      "model": "original",
+      "style": "Ghibli",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 840,
+      "ties": 0,
+      "losses": 24,
+      "win_rate": 0.9722222222222222,
+      "win_rate_half_ties": 0.9722222222222222,
+      "mean_margin": 0.25685121168175507
+    },
+    {
+      "model": "original",
+      "style": "Ghibli",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 214,
+      "ties": 0,
+      "losses": 2,
+      "win_rate": 0.9907407407407407,
+      "win_rate_half_ties": 0.9907407407407407,
+      "mean_margin": 0.2729037361288512
+    },
+    {
+      "model": "original",
+      "style": "Ghibli",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 210,
+      "ties": 0,
+      "losses": 6,
+      "win_rate": 0.9722222222222222,
+      "win_rate_half_ties": 0.9722222222222222,
+      "mean_margin": 0.26133507769554853
+    },
+    {
+      "model": "original",
+      "style": "Ghibli",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 202,
+      "ties": 0,
+      "losses": 14,
+      "win_rate": 0.9351851851851852,
+      "win_rate_half_ties": 0.9351851851851852,
+      "mean_margin": 0.2439914387823255
+    },
+    {
+      "model": "original",
+      "style": "Ghibli",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 214,
+      "ties": 0,
+      "losses": 2,
+      "win_rate": 0.9907407407407407,
+      "win_rate_half_ties": 0.9907407407407407,
+      "mean_margin": 0.24917459412029497
+    },
+    {
+      "model": "selected",
+      "style": "all",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 8640,
+      "wins": 8100,
+      "ties": 0,
+      "losses": 540,
+      "win_rate": 0.9375,
+      "win_rate_half_ties": 0.9375,
+      "mean_margin": 0.28274118055555003
+    },
+    {
+      "model": "selected",
+      "style": "all",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 2160,
+      "wins": 2023,
+      "ties": 0,
+      "losses": 137,
+      "win_rate": 0.9365740740740741,
+      "win_rate_half_ties": 0.9365740740740741,
+      "mean_margin": 0.29373260306763566
+    },
+    {
+      "model": "selected",
+      "style": "all",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 2160,
+      "wins": 2031,
+      "ties": 0,
+      "losses": 129,
+      "win_rate": 0.9402777777777778,
+      "win_rate_half_ties": 0.9402777777777778,
+      "mean_margin": 0.28528516395276204
+    },
+    {
+      "model": "selected",
+      "style": "all",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 2160,
+      "wins": 2021,
+      "ties": 0,
+      "losses": 139,
+      "win_rate": 0.9356481481481481,
+      "win_rate_half_ties": 0.9356481481481481,
+      "mean_margin": 0.2761742091151299
+    },
+    {
+      "model": "selected",
+      "style": "all",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 2160,
+      "wins": 2025,
+      "ties": 0,
+      "losses": 135,
+      "win_rate": 0.9375,
+      "win_rate_half_ties": 0.9375,
+      "mean_margin": 0.2757727460866725
+    },
+    {
+      "model": "selected",
+      "style": "Vector",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 815,
+      "ties": 0,
+      "losses": 49,
+      "win_rate": 0.9432870370370371,
+      "win_rate_half_ties": 0.9432870370370371,
+      "mean_margin": 0.22953382206011425
+    },
+    {
+      "model": "selected",
+      "style": "Vector",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 201,
+      "ties": 0,
+      "losses": 15,
+      "win_rate": 0.9305555555555556,
+      "win_rate_half_ties": 0.9305555555555556,
+      "mean_margin": 0.23787632846721896
+    },
+    {
+      "model": "selected",
+      "style": "Vector",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 203,
+      "ties": 0,
+      "losses": 13,
+      "win_rate": 0.9398148148148148,
+      "win_rate_half_ties": 0.9398148148148148,
+      "mean_margin": 0.22759755297253528
+    },
+    {
+      "model": "selected",
+      "style": "Vector",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 206,
+      "ties": 0,
+      "losses": 10,
+      "win_rate": 0.9537037037037037,
+      "win_rate_half_ties": 0.9537037037037037,
+      "mean_margin": 0.229171603711115
+    },
+    {
+      "model": "selected",
+      "style": "Vector",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 205,
+      "ties": 0,
+      "losses": 11,
+      "win_rate": 0.9490740740740741,
+      "win_rate_half_ties": 0.9490740740740741,
+      "mean_margin": 0.22348980308958777
+    },
+    {
+      "model": "selected",
+      "style": "Pop_Art",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 864,
+      "ties": 0,
+      "losses": 0,
+      "win_rate": 1.0,
+      "win_rate_half_ties": 1.0,
+      "mean_margin": 0.435590802985071
+    },
+    {
+      "model": "selected",
+      "style": "Pop_Art",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 216,
+      "ties": 0,
+      "losses": 0,
+      "win_rate": 1.0,
+      "win_rate_half_ties": 1.0,
+      "mean_margin": 0.4332388820885508
+    },
+    {
+      "model": "selected",
+      "style": "Pop_Art",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 216,
+      "ties": 0,
+      "losses": 0,
+      "win_rate": 1.0,
+      "win_rate_half_ties": 1.0,
+      "mean_margin": 0.43699634351112226
+    },
+    {
+      "model": "selected",
+      "style": "Pop_Art",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 216,
+      "ties": 0,
+      "losses": 0,
+      "win_rate": 1.0,
+      "win_rate_half_ties": 1.0,
+      "mean_margin": 0.43863538859619033
+    },
+    {
+      "model": "selected",
+      "style": "Pop_Art",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 216,
+      "ties": 0,
+      "losses": 0,
+      "win_rate": 1.0,
+      "win_rate_half_ties": 1.0,
+      "mean_margin": 0.4334925977444207
+    },
+    {
+      "model": "selected",
+      "style": "LEGO",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 829,
+      "ties": 0,
+      "losses": 35,
+      "win_rate": 0.9594907407407407,
+      "win_rate_half_ties": 0.9594907407407407,
+      "mean_margin": 0.2838141445299024
+    },
+    {
+      "model": "selected",
+      "style": "LEGO",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 213,
+      "ties": 0,
+      "losses": 3,
+      "win_rate": 0.9861111111111112,
+      "win_rate_half_ties": 0.9861111111111112,
+      "mean_margin": 0.30964166374394186
+    },
+    {
+      "model": "selected",
+      "style": "LEGO",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 210,
+      "ties": 0,
+      "losses": 6,
+      "win_rate": 0.9722222222222222,
+      "win_rate_half_ties": 0.9722222222222222,
+      "mean_margin": 0.28508160081347106
+    },
+    {
+      "model": "selected",
+      "style": "LEGO",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 203,
+      "ties": 0,
+      "losses": 13,
+      "win_rate": 0.9398148148148148,
+      "win_rate_half_ties": 0.9398148148148148,
+      "mean_margin": 0.27363072685828366
+    },
+    {
+      "model": "selected",
+      "style": "LEGO",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 203,
+      "ties": 0,
+      "losses": 13,
+      "win_rate": 0.9398148148148148,
+      "win_rate_half_ties": 0.9398148148148148,
+      "mean_margin": 0.2669025867039131
+    },
+    {
+      "model": "selected",
+      "style": "Line",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 825,
+      "ties": 0,
+      "losses": 39,
+      "win_rate": 0.9548611111111112,
+      "win_rate_half_ties": 0.9548611111111112,
+      "mean_margin": 0.2593413043801707
+    },
+    {
+      "model": "selected",
+      "style": "Line",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 204,
+      "ties": 0,
+      "losses": 12,
+      "win_rate": 0.9444444444444444,
+      "win_rate_half_ties": 0.9444444444444444,
+      "mean_margin": 0.2676265320257732
+    },
+    {
+      "model": "selected",
+      "style": "Line",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 209,
+      "ties": 0,
+      "losses": 7,
+      "win_rate": 0.9675925925925926,
+      "win_rate_half_ties": 0.9675925925925926,
+      "mean_margin": 0.26144616267885323
+    },
+    {
+      "model": "selected",
+      "style": "Line",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 207,
+      "ties": 0,
+      "losses": 9,
+      "win_rate": 0.9583333333333334,
+      "win_rate_half_ties": 0.9583333333333334,
+      "mean_margin": 0.25410544592887163
+    },
+    {
+      "model": "selected",
+      "style": "Line",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 205,
+      "ties": 0,
+      "losses": 11,
+      "win_rate": 0.9490740740740741,
+      "win_rate_half_ties": 0.9490740740740741,
+      "mean_margin": 0.25418707688718484
+    },
+    {
+      "model": "selected",
+      "style": "Poly",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 699,
+      "ties": 0,
+      "losses": 165,
+      "win_rate": 0.8090277777777778,
+      "win_rate_half_ties": 0.8090277777777778,
+      "mean_margin": 0.16909389592776145
+    },
+    {
+      "model": "selected",
+      "style": "Poly",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 172,
+      "ties": 0,
+      "losses": 44,
+      "win_rate": 0.7962962962962963,
+      "win_rate_half_ties": 0.7962962962962963,
+      "mean_margin": 0.17482594214379787
+    },
+    {
+      "model": "selected",
+      "style": "Poly",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 173,
+      "ties": 0,
+      "losses": 43,
+      "win_rate": 0.8009259259259259,
+      "win_rate_half_ties": 0.8009259259259259,
+      "mean_margin": 0.16940111577234887
+    },
+    {
+      "model": "selected",
+      "style": "Poly",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 175,
+      "ties": 0,
+      "losses": 41,
+      "win_rate": 0.8101851851851852,
+      "win_rate_half_ties": 0.8101851851851852,
+      "mean_margin": 0.16513279446021276
+    },
+    {
+      "model": "selected",
+      "style": "Poly",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 179,
+      "ties": 0,
+      "losses": 37,
+      "win_rate": 0.8287037037037037,
+      "win_rate_half_ties": 0.8287037037037037,
+      "mean_margin": 0.16701573133468628
+    },
+    {
+      "model": "selected",
+      "style": "Origami",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 772,
+      "ties": 0,
+      "losses": 92,
+      "win_rate": 0.8935185185185185,
+      "win_rate_half_ties": 0.8935185185185185,
+      "mean_margin": 0.2102410608333432
+    },
+    {
+      "model": "selected",
+      "style": "Origami",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 194,
+      "ties": 0,
+      "losses": 22,
+      "win_rate": 0.8981481481481481,
+      "win_rate_half_ties": 0.8981481481481481,
+      "mean_margin": 0.21516127949925484
+    },
+    {
+      "model": "selected",
+      "style": "Origami",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 195,
+      "ties": 0,
+      "losses": 21,
+      "win_rate": 0.9027777777777778,
+      "win_rate_half_ties": 0.9027777777777778,
+      "mean_margin": 0.21030572877713927
+    },
+    {
+      "model": "selected",
+      "style": "Origami",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 192,
+      "ties": 0,
+      "losses": 24,
+      "win_rate": 0.8888888888888888,
+      "win_rate_half_ties": 0.8888888888888888,
+      "mean_margin": 0.20824287404064779
+    },
+    {
+      "model": "selected",
+      "style": "Origami",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 191,
+      "ties": 0,
+      "losses": 25,
+      "win_rate": 0.8842592592592593,
+      "win_rate_half_ties": 0.8842592592592593,
+      "mean_margin": 0.2072543610163309
+    },
+    {
+      "model": "selected",
+      "style": "Oil_Painting",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 858,
+      "ties": 0,
+      "losses": 6,
+      "win_rate": 0.9930555555555556,
+      "win_rate_half_ties": 0.9930555555555556,
+      "mean_margin": 0.4047458089534538
+    },
+    {
+      "model": "selected",
+      "style": "Oil_Painting",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 215,
+      "ties": 0,
+      "losses": 1,
+      "win_rate": 0.9953703703703703,
+      "win_rate_half_ties": 0.9953703703703703,
+      "mean_margin": 0.42899675346497035
+    },
+    {
+      "model": "selected",
+      "style": "Oil_Painting",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 213,
+      "ties": 0,
+      "losses": 3,
+      "win_rate": 0.9861111111111112,
+      "win_rate_half_ties": 0.9861111111111112,
+      "mean_margin": 0.41454403693960223
+    },
+    {
+      "model": "selected",
+      "style": "Oil_Painting",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 215,
+      "ties": 0,
+      "losses": 1,
+      "win_rate": 0.9953703703703703,
+      "win_rate_half_ties": 0.9953703703703703,
+      "mean_margin": 0.38644878152343964
+    },
+    {
+      "model": "selected",
+      "style": "Oil_Painting",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 215,
+      "ties": 0,
+      "losses": 1,
+      "win_rate": 0.9953703703703703,
+      "win_rate_half_ties": 0.9953703703703703,
+      "mean_margin": 0.38899366388580314
+    },
+    {
+      "model": "selected",
+      "style": "3D_Chibi",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 844,
+      "ties": 0,
+      "losses": 20,
+      "win_rate": 0.9768518518518519,
+      "win_rate_half_ties": 0.9768518518518519,
+      "mean_margin": 0.3557871311096716
+    },
+    {
+      "model": "selected",
+      "style": "3D_Chibi",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 207,
+      "ties": 0,
+      "losses": 9,
+      "win_rate": 0.9583333333333334,
+      "win_rate_half_ties": 0.9583333333333334,
+      "mean_margin": 0.3652614918968606
+    },
+    {
+      "model": "selected",
+      "style": "3D_Chibi",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 211,
+      "ties": 0,
+      "losses": 5,
+      "win_rate": 0.9768518518518519,
+      "win_rate_half_ties": 0.9768518518518519,
+      "mean_margin": 0.35834033673422205
+    },
+    {
+      "model": "selected",
+      "style": "3D_Chibi",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 213,
+      "ties": 0,
+      "losses": 3,
+      "win_rate": 0.9861111111111112,
+      "win_rate_half_ties": 0.9861111111111112,
+      "mean_margin": 0.3432055562907071
+    },
+    {
+      "model": "selected",
+      "style": "3D_Chibi",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 213,
+      "ties": 0,
+      "losses": 3,
+      "win_rate": 0.9861111111111112,
+      "win_rate_half_ties": 0.9861111111111112,
+      "mean_margin": 0.35634113951689667
+    },
+    {
+      "model": "selected",
+      "style": "Rick_Morty",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 751,
+      "ties": 0,
+      "losses": 113,
+      "win_rate": 0.8692129629629629,
+      "win_rate_half_ties": 0.8692129629629629,
+      "mean_margin": 0.2119932174941318
+    },
+    {
+      "model": "selected",
+      "style": "Rick_Morty",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 188,
+      "ties": 0,
+      "losses": 28,
+      "win_rate": 0.8703703703703703,
+      "win_rate_half_ties": 0.8703703703703703,
+      "mean_margin": 0.22070044520552512
+    },
+    {
+      "model": "selected",
+      "style": "Rick_Morty",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 189,
+      "ties": 0,
+      "losses": 27,
+      "win_rate": 0.875,
+      "win_rate_half_ties": 0.875,
+      "mean_margin": 0.2158200341725239
+    },
+    {
+      "model": "selected",
+      "style": "Rick_Morty",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 189,
+      "ties": 0,
+      "losses": 27,
+      "win_rate": 0.875,
+      "win_rate_half_ties": 0.875,
+      "mean_margin": 0.20934417643756778
+    },
+    {
+      "model": "selected",
+      "style": "Rick_Morty",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 185,
+      "ties": 0,
+      "losses": 31,
+      "win_rate": 0.8564814814814815,
+      "win_rate_half_ties": 0.8564814814814815,
+      "mean_margin": 0.20210821416091035
+    },
+    {
+      "model": "selected",
+      "style": "Ghibli",
+      "tag": "all",
+      "target_bpp": "",
+      "sources": 24,
+      "pairs": 864,
+      "wins": 843,
+      "ties": 0,
+      "losses": 21,
+      "win_rate": 0.9756944444444444,
+      "win_rate_half_ties": 0.9756944444444444,
+      "mean_margin": 0.2672706172818801
+    },
+    {
+      "model": "selected",
+      "style": "Ghibli",
+      "tag": "R020",
+      "target_bpp": 0.02,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 213,
+      "ties": 0,
+      "losses": 3,
+      "win_rate": 0.9861111111111112,
+      "win_rate_half_ties": 0.9861111111111112,
+      "mean_margin": 0.283996712140463
+    },
+    {
+      "model": "selected",
+      "style": "Ghibli",
+      "tag": "R055",
+      "target_bpp": 0.055,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 212,
+      "ties": 0,
+      "losses": 4,
+      "win_rate": 0.9814814814814815,
+      "win_rate_half_ties": 0.9814814814814815,
+      "mean_margin": 0.2733187271558024
+    },
+    {
+      "model": "selected",
+      "style": "Ghibli",
+      "tag": "R120",
+      "target_bpp": 0.12,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 205,
+      "ties": 0,
+      "losses": 11,
+      "win_rate": 0.9490740740740741,
+      "win_rate_half_ties": 0.9490740740740741,
+      "mean_margin": 0.2538247433042637
+    },
+    {
+      "model": "selected",
+      "style": "Ghibli",
+      "tag": "R160",
+      "target_bpp": 0.16,
+      "sources": 24,
+      "pairs": 216,
+      "wins": 213,
+      "ties": 0,
+      "losses": 3,
+      "win_rate": 0.9861111111111112,
+      "win_rate_half_ties": 0.9861111111111112,
+      "mean_margin": 0.25794228652699125
+    }
+  ],
+  "reference_sensitivity": {
+    "mismatched": {
+      "overall_all_heads": {
+        "original": {
+          "strict_win_rate": 0.483125,
+          "tie_rate": 0.0,
+          "mean_margin": -0.0015657412328679737,
+          "observations": 9600
+        },
+        "selected": {
+          "strict_win_rate": 0.6858333333333333,
+          "tie_rate": 0.0,
+          "mean_margin": 0.021468544146434093,
+          "observations": 9600
+        },
+        "selected_minus_original": {
+          "strict_win_rate": {
+            "point": 0.20270833333333335,
+            "interval_95": [
+              0.15770572916666664,
+              0.24989583333333332
+            ]
+          },
+          "mean_margin": {
+            "point": 0.023034285379302067,
+            "interval_95": [
+              0.01904060136944463,
+              0.027437578037206544
+            ]
+          }
+        }
+      },
+      "matching_style_head_only": {
+        "original": {
+          "strict_win_rate": 0.42604166666666665,
+          "tie_rate": 0.0,
+          "mean_margin": -0.007732713579510649,
+          "observations": 960
+        },
+        "selected": {
+          "strict_win_rate": 0.61875,
+          "tie_rate": 0.0,
+          "mean_margin": 0.009974497898171345,
+          "observations": 960
+        },
+        "selected_minus_original": {
+          "strict_win_rate": {
+            "point": 0.19270833333333334,
+            "interval_95": [
+              0.14791666666666667,
+              0.24270833333333333
+            ]
+          },
+          "mean_margin": {
+            "point": 0.017707211477681995,
+            "interval_95": [
+              0.014390043490178262,
+              0.02126903808287655
+            ]
+          }
+        }
+      },
+      "by_prediction_head": {
+        "Vector": {
+          "original": {
+            "strict_win_rate": 0.41875,
+            "tie_rate": 0.0,
+            "mean_margin": -0.0015389163590346774,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.646875,
+            "tie_rate": 0.0,
+            "mean_margin": 0.02197555681535353,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.228125,
+              "interval_95": [
+                0.16145833333333334,
+                0.3
+              ]
+            },
+            "mean_margin": {
+              "point": 0.023514473174388206,
+              "interval_95": [
+                0.019302989889789995,
+                0.028096122818921387
+              ]
+            }
+          }
+        },
+        "Pop_Art": {
+          "original": {
+            "strict_win_rate": 0.5104166666666666,
+            "tie_rate": 0.0,
+            "mean_margin": -0.0016270257144545516,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.7125,
+            "tie_rate": 0.0,
+            "mean_margin": 0.021964005283856145,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.2020833333333333,
+              "interval_95": [
+                0.14583333333333334,
+                0.2635416666666667
+              ]
+            },
+            "mean_margin": {
+              "point": 0.023591030998310697,
+              "interval_95": [
+                0.019479544484444583,
+                0.02809416565888872
+              ]
+            }
+          }
+        },
+        "LEGO": {
+          "original": {
+            "strict_win_rate": 0.5166666666666667,
+            "tie_rate": 0.0,
+            "mean_margin": 0.002060051834754025,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.709375,
+            "tie_rate": 0.0,
+            "mean_margin": 0.025311011485367393,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.19270833333333334,
+              "interval_95": [
+                0.13333333333333333,
+                0.25625000000000003
+              ]
+            },
+            "mean_margin": {
+              "point": 0.023250959650613367,
+              "interval_95": [
+                0.01884937923401594,
+                0.028129518589121286
+              ]
+            }
+          }
+        },
+        "Line": {
+          "original": {
+            "strict_win_rate": 0.5135416666666667,
+            "tie_rate": 0.0,
+            "mean_margin": -0.001096172157364587,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.7114583333333333,
+            "tie_rate": 0.0,
+            "mean_margin": 0.021778199035907164,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.19791666666666666,
+              "interval_95": [
+                0.13749999999999998,
+                0.2635416666666666
+              ]
+            },
+            "mean_margin": {
+              "point": 0.02287437119327175,
+              "interval_95": [
+                0.018361695534646668,
+                0.027557990584997846
+              ]
+            }
+          }
+        },
+        "Poly": {
+          "original": {
+            "strict_win_rate": 0.45208333333333334,
+            "tie_rate": 0.0,
+            "mean_margin": -0.0033744848566129803,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.6833333333333333,
+            "tie_rate": 0.0,
+            "mean_margin": 0.018424127864030502,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.23124999999999998,
+              "interval_95": [
+                0.1552083333333333,
+                0.315625
+              ]
+            },
+            "mean_margin": {
+              "point": 0.02179861272064348,
+              "interval_95": [
+                0.018429991812251197,
+                0.025458007221847465
+              ]
+            }
+          }
+        },
+        "Origami": {
+          "original": {
+            "strict_win_rate": 0.5,
+            "tie_rate": 0.0,
+            "mean_margin": -0.0010486882490416368,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.71875,
+            "tie_rate": 0.0,
+            "mean_margin": 0.02439768463373184,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.21875,
+              "interval_95": [
+                0.1552083333333333,
+                0.28750000000000003
+              ]
+            },
+            "mean_margin": {
+              "point": 0.025446372882773478,
+              "interval_95": [
+                0.02117066115955822,
+                0.030189906271019327
+              ]
+            }
+          }
+        },
+        "Oil_Painting": {
+          "original": {
+            "strict_win_rate": 0.4791666666666667,
+            "tie_rate": 0.0,
+            "mean_margin": -0.0008048534470920762,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.68125,
+            "tie_rate": 0.0,
+            "mean_margin": 0.020842573357125124,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.2020833333333333,
+              "interval_95": [
+                0.13020833333333334,
+                0.28020833333333334
+              ]
+            },
+            "mean_margin": {
+              "point": 0.0216474268042172,
+              "interval_95": [
+                0.017433157760921553,
+                0.026276163120831673
+              ]
+            }
+          }
+        },
+        "3D_Chibi": {
+          "original": {
+            "strict_win_rate": 0.49270833333333336,
+            "tie_rate": 0.0,
+            "mean_margin": -0.0021690779947675766,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.6947916666666667,
+            "tie_rate": 0.0,
+            "mean_margin": 0.019839197339024395,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.20208333333333336,
+              "interval_95": [
+                0.14479166666666668,
+                0.2625
+              ]
+            },
+            "mean_margin": {
+              "point": 0.022008275333791974,
+              "interval_95": [
+                0.018153124206680027,
+                0.02621166697557782
+              ]
+            }
+          }
+        },
+        "Rick_Morty": {
+          "original": {
+            "strict_win_rate": 0.4583333333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.0006557574806114037,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.64375,
+            "tie_rate": 0.0,
+            "mean_margin": 0.02297711935049544,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.18541666666666667,
+              "interval_95": [
+                0.12708333333333333,
+                0.24583333333333335
+              ]
+            },
+            "mean_margin": {
+              "point": 0.023632876831106837,
+              "interval_95": [
+                0.01929714719221617,
+                0.028440969105771118
+              ]
+            }
+          }
+        },
+        "Ghibli": {
+          "original": {
+            "strict_win_rate": 0.4895833333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.005402487904454271,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.65625,
+            "tie_rate": 0.0,
+            "mean_margin": 0.017175966299449404,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.16666666666666666,
+              "interval_95": [
+                0.11041666666666668,
+                0.2260416666666667
+              ]
+            },
+            "mean_margin": {
+              "point": 0.02257845420390368,
+              "interval_95": [
+                0.018751432942808607,
+                0.026590169327294765
+              ]
+            }
+          }
+        }
+      }
+    },
+    "degraded": {
+      "overall_all_heads": {
+        "original": {
+          "strict_win_rate": 0.49291666666666667,
+          "tie_rate": 0.0,
+          "mean_margin": 0.0004211674756758536,
+          "observations": 9600
+        },
+        "selected": {
+          "strict_win_rate": 0.5342708333333334,
+          "tie_rate": 0.0,
+          "mean_margin": 0.0029407867552557337,
+          "observations": 9600
+        },
+        "selected_minus_original": {
+          "strict_win_rate": {
+            "point": 0.041354166666666664,
+            "interval_95": [
+              -0.007500000000000001,
+              0.08968749999999999
+            ]
+          },
+          "mean_margin": {
+            "point": 0.0025196192795798804,
+            "interval_95": [
+              -0.0021695971946464857,
+              0.006957314669678453
+            ]
+          }
+        }
+      },
+      "matching_style_head_only": {
+        "original": {
+          "strict_win_rate": 0.45729166666666665,
+          "tie_rate": 0.0,
+          "mean_margin": 0.000776931798706452,
+          "observations": 960
+        },
+        "selected": {
+          "strict_win_rate": 0.4979166666666667,
+          "tie_rate": 0.0,
+          "mean_margin": 0.002803813961024086,
+          "observations": 960
+        },
+        "selected_minus_original": {
+          "strict_win_rate": {
+            "point": 0.040625,
+            "interval_95": [
+              -0.014583333333333332,
+              0.096875
+            ]
+          },
+          "mean_margin": {
+            "point": 0.0020268821623176335,
+            "interval_95": [
+              -0.0018375374772585924,
+              0.005702637338545173
+            ]
+          }
+        }
+      },
+      "by_prediction_head": {
+        "Vector": {
+          "original": {
+            "strict_win_rate": 0.4166666666666667,
+            "tie_rate": 0.0,
+            "mean_margin": -0.00571518165525049,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.4666666666666667,
+            "tie_rate": 0.0,
+            "mean_margin": -0.003085545163291196,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.049999999999999996,
+              "interval_95": [
+                0.008333333333333333,
+                0.096875
+              ]
+            },
+            "mean_margin": {
+              "point": 0.002629636491959294,
+              "interval_95": [
+                -0.0023538937124734124,
+                0.007320053989533335
+              ]
+            }
+          }
+        },
+        "Pop_Art": {
+          "original": {
+            "strict_win_rate": 0.32083333333333336,
+            "tie_rate": 0.0,
+            "mean_margin": -0.011292517309387524,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.40520833333333334,
+            "tie_rate": 0.0,
+            "mean_margin": -0.008458704664371907,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.08437499999999999,
+              "interval_95": [
+                0.030208333333333334,
+                0.14166666666666664
+              ]
+            },
+            "mean_margin": {
+              "point": 0.0028338126450156175,
+              "interval_95": [
+                -0.0018453820480499414,
+                0.0072751254584485035
+              ]
+            }
+          }
+        },
+        "LEGO": {
+          "original": {
+            "strict_win_rate": 0.2947916666666667,
+            "tie_rate": 0.0,
+            "mean_margin": -0.02249780134879984,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.30104166666666665,
+            "tie_rate": 0.0,
+            "mean_margin": -0.019919762085191906,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.006250000000000001,
+              "interval_95": [
+                -0.04583333333333334,
+                0.056249999999999994
+              ]
+            },
+            "mean_margin": {
+              "point": 0.0025780392636079335,
+              "interval_95": [
+                -0.0023178858265843396,
+                0.007250598915027997
+              ]
+            }
+          }
+        },
+        "Line": {
+          "original": {
+            "strict_win_rate": 0.6114583333333333,
+            "tie_rate": 0.0,
+            "mean_margin": 0.014544382128709307,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.6229166666666667,
+            "tie_rate": 0.0,
+            "mean_margin": 0.01705270407255739,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.011458333333333333,
+              "interval_95": [
+                -0.04583333333333334,
+                0.071875
+              ]
+            },
+            "mean_margin": {
+              "point": 0.0025083219438480834,
+              "interval_95": [
+                -0.0019857222544184578,
+                0.006755226800839105
+              ]
+            }
+          }
+        },
+        "Poly": {
+          "original": {
+            "strict_win_rate": 0.2916666666666667,
+            "tie_rate": 0.0,
+            "mean_margin": -0.011073588952422142,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.3885416666666667,
+            "tie_rate": 0.0,
+            "mean_margin": -0.008645901860048374,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.096875,
+              "interval_95": [
+                0.036458333333333336,
+                0.16041666666666668
+              ]
+            },
+            "mean_margin": {
+              "point": 0.0024276870923737683,
+              "interval_95": [
+                -0.002216118632738168,
+                0.006849251827225087
+              ]
+            }
+          }
+        },
+        "Origami": {
+          "original": {
+            "strict_win_rate": 0.5666666666666667,
+            "tie_rate": 0.0,
+            "mean_margin": 0.0047284056820596256,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.6072916666666667,
+            "tie_rate": 0.0,
+            "mean_margin": 0.007545468932949007,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.040624999999999994,
+              "interval_95": [
+                -0.025000000000000005,
+                0.10729166666666667
+              ]
+            },
+            "mean_margin": {
+              "point": 0.0028170632508893807,
+              "interval_95": [
+                -0.002233502454667662,
+                0.007627659055481974
+              ]
+            }
+          }
+        },
+        "Oil_Painting": {
+          "original": {
+            "strict_win_rate": 0.7791666666666667,
+            "tie_rate": 0.0,
+            "mean_margin": 0.024445434908072154,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.7854166666666667,
+            "tie_rate": 0.0,
+            "mean_margin": 0.026074831113995365,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.006249999999999994,
+              "interval_95": [
+                -0.05520833333333333,
+                0.06145833333333333
+              ]
+            },
+            "mean_margin": {
+              "point": 0.0016293962059232099,
+              "interval_95": [
+                -0.0028439454290977054,
+                0.0058631437066166345
+              ]
+            }
+          }
+        },
+        "3D_Chibi": {
+          "original": {
+            "strict_win_rate": 0.6791666666666667,
+            "tie_rate": 0.0,
+            "mean_margin": 0.009994841184622297,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.7010416666666667,
+            "tie_rate": 0.0,
+            "mean_margin": 0.012496900620559852,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.021875000000000006,
+              "interval_95": [
+                -0.04791666666666666,
+                0.09166666666666667
+              ]
+            },
+            "mean_margin": {
+              "point": 0.002502059435937554,
+              "interval_95": [
+                -0.0020835907115057724,
+                0.006785578368677912
+              ]
+            }
+          }
+        },
+        "Rick_Morty": {
+          "original": {
+            "strict_win_rate": 0.30625,
+            "tie_rate": 0.0,
+            "mean_margin": -0.012343455269001425,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.3697916666666667,
+            "tie_rate": 0.0,
+            "mean_margin": -0.009741923306137323,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.06354166666666668,
+              "interval_95": [
+                0.018750000000000003,
+                0.10520833333333333
+              ]
+            },
+            "mean_margin": {
+              "point": 0.002601531962864101,
+              "interval_95": [
+                -0.002120988262662043,
+                0.0070942079225399845
+              ]
+            }
+          }
+        },
+        "Ghibli": {
+          "original": {
+            "strict_win_rate": 0.6625,
+            "tie_rate": 0.0,
+            "mean_margin": 0.013421155388156573,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.6947916666666667,
+            "tie_rate": 0.0,
+            "mean_margin": 0.016089799891536433,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.03229166666666667,
+              "interval_95": [
+                -0.044791666666666674,
+                0.10833333333333334
+              ]
+            },
+            "mean_margin": {
+              "point": 0.0026686445033798616,
+              "interval_95": [
+                -0.002007831174026554,
+                0.007085331533065377
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "reference_protocol": "Original Kodak image is matched. Wrong reference is the next Kodak source cyclically at the same nominal rate and target style. A stable variant-zero degradation of the matched original is fixed per source. Both models see the same pairs. These comparisons measure preference for reference conditions."
+}

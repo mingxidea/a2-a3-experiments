@@ -1,0 +1,6 @@
+{
+  "updated_tensors_by_group": {
+    "head": 4
+  },
+  "frozen_bn_modules": 53
+}

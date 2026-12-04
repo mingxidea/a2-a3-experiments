@@ -1,0 +1,79 @@
+[
+  {
+    "path": "results-r01/fr-official-head-only/best.pt",
+    "asset": "fr-official-head-only.pt",
+    "bytes": 144064577,
+    "sha256": "331d18e0f383486067014a5e5f55b2f911d1ff75917e77c97182fb04fb6f049c",
+    "url": "https://github.com/mingxidea/a2-a3-experiments/releases/download/style-topiq-r02/fr-official-head-only.pt"
+  },
+  {
+    "path": "results-r01/fr-official-layer4/best.pt",
+    "asset": "fr-official-layer4.pt",
+    "bytes": 144064577,
+    "sha256": "11690e2397d510149b98f0a23ee714d03bd0c8eec1cf7067fc22e2bdf210ee97",
+    "url": "https://github.com/mingxidea/a2-a3-experiments/releases/download/style-topiq-r02/fr-official-layer4.pt"
+  },
+  {
+    "path": "results-r01/fr-official-post-attention/best.pt",
+    "asset": "fr-official-post-attention.pt",
+    "bytes": 144064577,
+    "sha256": "df401dda5c170cf590673df271b4d4aed31e98a17b1c58ff76bb49952c9a3660",
+    "url": "https://github.com/mingxidea/a2-a3-experiments/releases/download/style-topiq-r02/fr-official-post-attention.pt"
+  },
+  {
+    "path": "results-r01/fr-transfer-nr-head-only/best.pt",
+    "asset": "fr-transfer-nr-head-only.pt",
+    "bytes": 144064577,
+    "sha256": "c9a20b8cd4ef15e4ae358b84053adc64bf87602b6b650247bd5b85c4b68f0aee",
+    "url": "https://github.com/mingxidea/a2-a3-experiments/releases/download/style-topiq-r02/fr-transfer-nr-head-only.pt"
+  },
+  {
+    "path": "results-r01/fr-transfer-nr-layer4/best.pt",
+    "asset": "fr-transfer-nr-layer4.pt",
+    "bytes": 144064577,
+    "sha256": "e5e4c018cf88dce7339fec5aa7eb17ece6c08120e4cc74f6cc649e410836e8ef",
+    "url": "https://github.com/mingxidea/a2-a3-experiments/releases/download/style-topiq-r02/fr-transfer-nr-layer4.pt"
+  },
+  {
+    "path": "results-r01/fr-transfer-nr-post-attention/best.pt",
+    "asset": "fr-transfer-nr-post-attention.pt",
+    "bytes": 144064577,
+    "sha256": "9dc200756fa7197bbdccf9af0ed66946bd54f07307d77ff9ac040df5eb716fa9",
+    "url": "https://github.com/mingxidea/a2-a3-experiments/releases/download/style-topiq-r02/fr-transfer-nr-post-attention.pt"
+  },
+  {
+    "path": "results-r01/fr-transfer-nr-post-attention-b8-e24/best.pt",
+    "asset": "fr-transfer-nr-post-attention-b8-e24.pt",
+    "bytes": 144064577,
+    "sha256": "148ee46f8dbebbf3fa5633b21f844b05365adadf42a7d3d1c8542e7983a4503c",
+    "url": "https://github.com/mingxidea/a2-a3-experiments/releases/download/style-topiq-r02/fr-transfer-nr-post-attention-b8-e24.pt"
+  },
+  {
+    "path": "results-r01/nr-layer3+4/best.pt",
+    "asset": "nr-layer3+4.pt",
+    "bytes": 180701583,
+    "sha256": "09944bca4fb283d1d0881d3361413e31cb676a7c4e149ce426b0da4a7f7f2d08",
+    "url": "https://github.com/mingxidea/a2-a3-experiments/releases/download/style-topiq-r02/nr-layer3+4.pt"
+  },
+  {
+    "path": "results-r01/nr-layer4/best.pt",
+    "asset": "nr-layer4.pt",
+    "bytes": 180701583,
+    "sha256": "5b4178de145c13e1469c6c4ea26a8b9c2c5965b176d045e16da6ec91a4f47ab4",
+    "url": "https://github.com/mingxidea/a2-a3-experiments/releases/download/style-topiq-r02/nr-layer4.pt"
+  },
+  {
+    "path": "results-r01/nr-post-attention/best.pt",
+    "asset": "nr-post-attention.pt",
+    "bytes": 180701583,
+    "sha256": "d8a25f91f4c6bf1a3c16de12bd3442480887f1d1a1b033ff65a629ea86b5e206",
+    "url": "https://github.com/mingxidea/a2-a3-experiments/releases/download/style-topiq-r02/nr-post-attention.pt"
+  },
+  {
+    "path": "results-r01/nr-post-attention-b8-e24/best.pt",
+    "asset": "nr-post-attention-b8-e24.pt",
+    "bytes": 180701583,
+    "sha256": "73dfd59e658b6a84548fc2ee629fe0c017054570a8db8a6c2a6638e61bcaf348",
+    "url": "https://github.com/mingxidea/a2-a3-experiments/releases/download/style-topiq-r02/nr-post-attention-b8-e24.pt"
+  }
+]

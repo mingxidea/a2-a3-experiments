@@ -1,0 +1,226 @@
+{
+  "calibration_split": "train_only",
+  "n": 1529,
+  "matched": {
+    "n": 1529,
+    "mean": 0.5267448425292969,
+    "std": 0.15922921895980835,
+    "min": -0.04142359644174576,
+    "max": 0.930884599685669,
+    "p90": 0.7360531568527222,
+    "p95": 0.7851452827453612
+  },
+  "mismatched": {
+    "n": 1529,
+    "mean": 0.10971742123365402,
+    "std": 0.10167525708675385,
+    "min": -0.09203881025314331,
+    "max": 0.5565284490585327,
+    "p90": 0.24353724122047427,
+    "p95": 0.30142543315887427
+  },
+  "tau_low": 0.30142543315887427,
+  "tau_high": 0.7360531568527222,
+  "negative_shift": 12,
+  "dinov2_sha256": {
+    "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+    "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828",
+    "REVISION": "41584b74f6dc492e92b9a230064ea79846b890aa8e748e2c0bcc6a281d3d4321"
+  },
+  "external_coco": {
+    "grades": {
+      "P": {
+        "n": 159,
+        "mean": 0.8566536353297601
+      },
+      "M": {
+        "n": 21,
+        "mean": 0.5542599696159389
+      },
+      "F": {
+        "n": 0,
+        "mean": null
+      }
+    },
+    "strict_monotonic": false,
+    "used_for_tuning": false
+  },
+  "degraded_coverage_train": {
+    "pairs": 1529,
+    "initial_in_band": 1138,
+    "final_in_band": 1247,
+    "residual": 282,
+    "below": 186,
+    "above": 96,
+    "searches": [
+      {
+        "variant": 6,
+        "candidates": 391,
+        "unique_changes": 391,
+        "new_in_band": 16
+      },
+      {
+        "variant": 7,
+        "candidates": 375,
+        "unique_changes": 375,
+        "new_in_band": 16
+      },
+      {
+        "variant": 8,
+        "candidates": 359,
+        "unique_changes": 359,
+        "new_in_band": 15
+      },
+      {
+        "variant": 9,
+        "candidates": 344,
+        "unique_changes": 343,
+        "new_in_band": 10
+      },
+      {
+        "variant": 10,
+        "candidates": 334,
+        "unique_changes": 333,
+        "new_in_band": 5
+      },
+      {
+        "variant": 11,
+        "candidates": 329,
+        "unique_changes": 326,
+        "new_in_band": 13
+      },
+      {
+        "variant": 12,
+        "candidates": 316,
+        "unique_changes": 313,
+        "new_in_band": 7
+      },
+      {
+        "variant": 13,
+        "candidates": 309,
+        "unique_changes": 303,
+        "new_in_band": 6
+      },
+      {
+        "variant": 14,
+        "candidates": 303,
+        "unique_changes": 301,
+        "new_in_band": 9
+      },
+      {
+        "variant": 15,
+        "candidates": 294,
+        "unique_changes": 291,
+        "new_in_band": 5
+      },
+      {
+        "variant": 16,
+        "candidates": 289,
+        "unique_changes": 285,
+        "new_in_band": 4
+      },
+      {
+        "variant": 17,
+        "candidates": 285,
+        "unique_changes": 282,
+        "new_in_band": 3
+      }
+    ],
+    "mean_by_tier": {
+      "matched_c": 0.518156084386304,
+      "degraded_c": 0.3951249395036516,
+      "mismatched_c": 0.007268562447777341
+    },
+    "matched_above_degraded": 1009
+  },
+  "degraded_coverage_dev": {
+    "pairs": 429,
+    "initial_in_band": 339,
+    "final_in_band": 372,
+    "residual": 57,
+    "below": 37,
+    "above": 20,
+    "searches": [
+      {
+        "variant": 6,
+        "candidates": 90,
+        "unique_changes": 90,
+        "new_in_band": 6
+      },
+      {
+        "variant": 7,
+        "candidates": 84,
+        "unique_changes": 84,
+        "new_in_band": 6
+      },
+      {
+        "variant": 8,
+        "candidates": 78,
+        "unique_changes": 78,
+        "new_in_band": 4
+      },
+      {
+        "variant": 9,
+        "candidates": 74,
+        "unique_changes": 74,
+        "new_in_band": 3
+      },
+      {
+        "variant": 10,
+        "candidates": 71,
+        "unique_changes": 70,
+        "new_in_band": 2
+      },
+      {
+        "variant": 11,
+        "candidates": 69,
+        "unique_changes": 69,
+        "new_in_band": 3
+      },
+      {
+        "variant": 12,
+        "candidates": 66,
+        "unique_changes": 66,
+        "new_in_band": 3
+      },
+      {
+        "variant": 13,
+        "candidates": 63,
+        "unique_changes": 63,
+        "new_in_band": 0
+      },
+      {
+        "variant": 14,
+        "candidates": 63,
+        "unique_changes": 63,
+        "new_in_band": 3
+      },
+      {
+        "variant": 15,
+        "candidates": 60,
+        "unique_changes": 60,
+        "new_in_band": 3
+      },
+      {
+        "variant": 16,
+        "candidates": 57,
+        "unique_changes": 56,
+        "new_in_band": 0
+      },
+      {
+        "variant": 17,
+        "candidates": 57,
+        "unique_changes": 55,
+        "new_in_band": 0
+      }
+    ],
+    "mean_by_tier": {
+      "matched_c": 0.5340842260159452,
+      "degraded_c": 0.4062126923557764,
+      "mismatched_c": 0.010218601595744784
+    },
+    "matched_above_degraded": 281
+  },
+  "degraded_max_seeded_attempts": 18
+}

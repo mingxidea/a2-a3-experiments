@@ -1,0 +1,431 @@
+{
+  "split": "dev",
+  "n_targets": 429,
+  "styles": [
+    "Vector",
+    "Pop_Art",
+    "LEGO",
+    "Line",
+    "Poly",
+    "Origami",
+    "Oil_Painting",
+    "3D_Chibi",
+    "Rick_Morty",
+    "Ghibli"
+  ],
+  "input_sha256": {
+    "dataset": {
+      "image-index.csv": "4c475a0d09d64f9cb3a01d0f9c7752d9ef406f35f703e25c31be39f1f307a514",
+      "phase2-split.csv": "2ec8bd6df079c20ed3478fc88dc7dcf4f0aceffea815dd0393b91820fecd0196",
+      "source_pairs.csv": "3b4f3028ec883d9b416b9b7133fd95c679bbb25a204765ed499347b40ced70fa",
+      "ratings.csv": "0fd8940500e4d3b07cc3e21b15767187f62abc548b39a033bf93b48bb9a25a6a",
+      "weighted_ratings.csv": "f28a44efd91dc67f468cece3a41232660d06c8ea2971576ad9a91a662e4dac9e"
+    },
+    "archive": {
+      "dev_pairs.csv": "cab3686bf13830ea58a5356ff5d1a8471b1b1e0febd2d7d37faf44723ccc213e",
+      "content_calibration.json": "6c2213e774f15460fcc18c0a413a71b7d369832dcbc1aba315869bb747cc15bc"
+    }
+  },
+  "label_definitions": {
+    "pure_style": "R01 weighted preferences mapped from [1, 10] to [0, 1]",
+    "joint": "max(style, 1e-6)^0.6 * max(calibrated DINOv2 content, 1e-6)^0.4"
+  },
+  "archived_content_proxy": {
+    "calibration": {
+      "source": "Frozen archived DINOv2 scores, calibrated on train only",
+      "tau_low": 0.30142543315887427,
+      "tau_high": 0.7360531568527222,
+      "negative_shift": 12,
+      "checkpoint_files_sha256": {
+        "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+        "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+        "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828",
+        "REVISION": "41584b74f6dc492e92b9a230064ea79846b890aa8e748e2c0bcc6a281d3d4321"
+      }
+    },
+    "tier_mean": {
+      "matched": 0.5340842260159452,
+      "mismatched": 0.010218601595744784,
+      "degraded": 0.40621269235577645
+    },
+    "paired": {
+      "matched_vs_mismatched": {
+        "mean_difference": 0.5238656244202005,
+        "win_rate": 0.9347319347319347,
+        "tie_rate": 0.06526806526806526
+      },
+      "matched_vs_degraded": {
+        "mean_difference": 0.12787153366016873,
+        "win_rate": 0.655011655011655,
+        "tie_rate": 0.037296037296037296
+      },
+      "degraded_vs_mismatched": {
+        "mean_difference": 0.39599409076003167,
+        "win_rate": 0.9603729603729604,
+        "tie_rate": 0.03496503496503497
+      }
+    },
+    "tier_quantiles": {
+      "matched": {
+        "p10": 0.07933634667295147,
+        "p50": 0.5534049881928346,
+        "p90": 0.9781350207859653
+      },
+      "mismatched": {
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0
+      },
+      "degraded": {
+        "p10": 0.16425808497911795,
+        "p50": 0.4328284788131486,
+        "p90": 0.6281837492062364
+      }
+    },
+    "degraded_in_archived_content_band": 372,
+    "interpretation": "Calibrated DINOv2 similarity is a content retention proxy. DINOv2 scores were also used to select degraded references. Independent human content labels are unavailable."
+  },
+  "run": {
+    "mode": "fr",
+    "variant": "head-only",
+    "report_sha256": "050acb3ca49dfa20575748fae584620f74adbd8a3269d3d9e3faefcb54bca461",
+    "dev_predictions_sha256": "d4d3b3e7ee23713bae865d26f0e99e22892b5658346adb10002ed6be413c906d"
+  },
+  "matched_reference": {
+    "macro": {
+      "pure_style": {
+        "srcc": 0.5397166845558161,
+        "plcc": 0.5267663945284791,
+        "rmse": 0.2211508900940542
+      },
+      "joint": {
+        "srcc": 0.3305360988303154,
+        "plcc": 0.3008734661383496,
+        "rmse": 0.21514190410637463
+      }
+    },
+    "per_style": {
+      "Vector": {
+        "pure_style": {
+          "srcc": 0.6044301951968398,
+          "plcc": 0.5978906566146454,
+          "rmse": 0.2738778902428052
+        },
+        "joint": {
+          "srcc": 0.23631901910629732,
+          "plcc": 0.20989137263168248,
+          "rmse": 0.23565111716103512
+        }
+      },
+      "Pop_Art": {
+        "pure_style": {
+          "srcc": 0.7593982598131768,
+          "plcc": 0.7288590026699022,
+          "rmse": 0.19058780756435367
+        },
+        "joint": {
+          "srcc": 0.27479020805919396,
+          "plcc": 0.20179355157455936,
+          "rmse": 0.19924431266013184
+        }
+      },
+      "LEGO": {
+        "pure_style": {
+          "srcc": 0.4948841060313896,
+          "plcc": 0.44050268003117915,
+          "rmse": 0.214076805103266
+        },
+        "joint": {
+          "srcc": 0.14920874204993478,
+          "plcc": 0.12159688031718674,
+          "rmse": 0.2008292776124451
+        }
+      },
+      "Line": {
+        "pure_style": {
+          "srcc": 0.5429735811694327,
+          "plcc": 0.5573111599386973,
+          "rmse": 0.21659277347929112
+        },
+        "joint": {
+          "srcc": 0.1458406820849413,
+          "plcc": 0.08175090475953309,
+          "rmse": 0.20464333082350575
+        }
+      },
+      "Poly": {
+        "pure_style": {
+          "srcc": 0.40164203419402045,
+          "plcc": 0.4508628587845393,
+          "rmse": 0.2518558584618193
+        },
+        "joint": {
+          "srcc": 0.2958338989118588,
+          "plcc": 0.319825866161444,
+          "rmse": 0.23579786648732154
+        }
+      },
+      "Origami": {
+        "pure_style": {
+          "srcc": 0.2629873767827703,
+          "plcc": 0.2616565376899956,
+          "rmse": 0.17892326133984945
+        },
+        "joint": {
+          "srcc": 0.4597104738109529,
+          "plcc": 0.4338156647859209,
+          "rmse": 0.19382050094279082
+        }
+      },
+      "Oil_Painting": {
+        "pure_style": {
+          "srcc": 0.719956200843911,
+          "plcc": 0.713089189538321,
+          "rmse": 0.23007236974772718
+        },
+        "joint": {
+          "srcc": 0.6987063156344723,
+          "plcc": 0.6776593111018034,
+          "rmse": 0.23854565713151993
+        }
+      },
+      "3D_Chibi": {
+        "pure_style": {
+          "srcc": 0.5911148214507141,
+          "plcc": 0.5424466318879626,
+          "rmse": 0.26262733945046673
+        },
+        "joint": {
+          "srcc": 0.24869703805945592,
+          "plcc": 0.24136264906919577,
+          "rmse": 0.23232840447682535
+        }
+      },
+      "Rick_Morty": {
+        "pure_style": {
+          "srcc": 0.7263563617169984,
+          "plcc": 0.7031036079620366,
+          "rmse": 0.2080558728124219
+        },
+        "joint": {
+          "srcc": 0.3156735381858271,
+          "plcc": 0.2669828462250077,
+          "rmse": 0.2005484088295583
+        }
+      },
+      "Ghibli": {
+        "pure_style": {
+          "srcc": 0.2934239083589068,
+          "plcc": 0.271941620167511,
+          "rmse": 0.18483892273854152
+        },
+        "joint": {
+          "srcc": 0.4805810724002195,
+          "plcc": 0.45405561475716266,
+          "rmse": 0.21001016493861224
+        }
+      }
+    }
+  },
+  "reference_swap": {
+    "overall": {
+      "n_comparisons": 4290,
+      "mean_matched_minus_mismatched": -0.000490638620647795,
+      "mean_abs_prediction_change": 0.036951514182390864,
+      "matched_win_rate": 0.462004662004662,
+      "tie_rate": 0.0
+    },
+    "per_style": {
+      "Vector": {
+        "n_comparisons": 429,
+        "mean_matched_minus_mismatched": -0.027842186825536627,
+        "mean_abs_prediction_change": 0.0288007289935381,
+        "matched_win_rate": 0.06060606060606061,
+        "tie_rate": 0.0
+      },
+      "Pop_Art": {
+        "n_comparisons": 429,
+        "mean_matched_minus_mismatched": -0.02814074933945716,
+        "mean_abs_prediction_change": 0.03242618352661044,
+        "matched_win_rate": 0.17249417249417248,
+        "tie_rate": 0.0
+      },
+      "LEGO": {
+        "n_comparisons": 429,
+        "mean_matched_minus_mismatched": -0.006527710141557635,
+        "mean_abs_prediction_change": 0.021441033044895093,
+        "matched_win_rate": 0.48484848484848486,
+        "tie_rate": 0.0
+      },
+      "Line": {
+        "n_comparisons": 429,
+        "mean_matched_minus_mismatched": -0.04600729232345706,
+        "mean_abs_prediction_change": 0.04677937782449878,
+        "matched_win_rate": 0.04195804195804196,
+        "tie_rate": 0.0
+      },
+      "Poly": {
+        "n_comparisons": 429,
+        "mean_matched_minus_mismatched": 0.003071493480033252,
+        "mean_abs_prediction_change": 0.023176666739937308,
+        "matched_win_rate": 0.4965034965034965,
+        "tie_rate": 0.0
+      },
+      "Origami": {
+        "n_comparisons": 429,
+        "mean_matched_minus_mismatched": 0.03245954357938611,
+        "mean_abs_prediction_change": 0.033152111343570524,
+        "matched_win_rate": 0.9324009324009324,
+        "tie_rate": 0.0
+      },
+      "Oil_Painting": {
+        "n_comparisons": 429,
+        "mean_matched_minus_mismatched": 0.06779096530867623,
+        "mean_abs_prediction_change": 0.06906541042672448,
+        "matched_win_rate": 0.9533799533799534,
+        "tie_rate": 0.0
+      },
+      "3D_Chibi": {
+        "n_comparisons": 429,
+        "mean_matched_minus_mismatched": -0.0035862329400780596,
+        "mean_abs_prediction_change": 0.020071739083403473,
+        "matched_win_rate": 0.4988344988344988,
+        "tie_rate": 0.0
+      },
+      "Rick_Morty": {
+        "n_comparisons": 429,
+        "mean_matched_minus_mismatched": -0.043189256410776596,
+        "mean_abs_prediction_change": 0.04505538864013476,
+        "matched_win_rate": 0.08391608391608392,
+        "tie_rate": 0.0
+      },
+      "Ghibli": {
+        "n_comparisons": 429,
+        "mean_matched_minus_mismatched": 0.04706503940628959,
+        "mean_abs_prediction_change": 0.049546502200595706,
+        "matched_win_rate": 0.8951048951048951,
+        "tie_rate": 0.0
+      }
+    },
+    "mismatched_against_same_pure_style": {
+      "macro": {
+        "srcc": 0.4333611334360571,
+        "plcc": 0.4441812068223022,
+        "rmse": 0.23336803411200627
+      },
+      "per_style": {
+        "Vector": {
+          "srcc": 0.5092471229153726,
+          "plcc": 0.5133720891824597,
+          "rmse": 0.27859320252774505
+        },
+        "Pop_Art": {
+          "srcc": 0.6794466706832198,
+          "plcc": 0.6982981420971994,
+          "rmse": 0.1984273672156057
+        },
+        "LEGO": {
+          "srcc": 0.3205122431551824,
+          "plcc": 0.3263798704188106,
+          "rmse": 0.22244776107330155
+        },
+        "Line": {
+          "srcc": 0.44345213317908067,
+          "plcc": 0.44963902519102494,
+          "rmse": 0.24130304753960488
+        },
+        "Poly": {
+          "srcc": 0.19424113293130932,
+          "plcc": 0.25581772674117986,
+          "rmse": 0.26007305047840185
+        },
+        "Origami": {
+          "srcc": 0.2161474815568109,
+          "plcc": 0.21803743719202082,
+          "rmse": 0.1880749504144231
+        },
+        "Oil_Painting": {
+          "srcc": 0.6075472106689701,
+          "plcc": 0.6172406169598189,
+          "rmse": 0.2573909494641349
+        },
+        "3D_Chibi": {
+          "srcc": 0.46203124005970153,
+          "plcc": 0.4357399753767659,
+          "rmse": 0.2701807104065577
+        },
+        "Rick_Morty": {
+          "srcc": 0.6940298321125776,
+          "plcc": 0.6866517834517752,
+          "rmse": 0.22432371396550593
+        },
+        "Ghibli": {
+          "srcc": 0.206956267098346,
+          "plcc": 0.2406354016119666,
+          "rmse": 0.1928655880347821
+        }
+      }
+    },
+    "archive_mismatched_pair_ids_agree": true,
+    "interpretation": "Target images stay fixed and reference identities change to a cross-group permutation. Paired win rates measure reference sensitivity. No FR predictions for degraded references or human content-retention labels are available.",
+    "mismatched_against_joint": {
+      "macro": {
+        "srcc": 0.3973095193658608,
+        "plcc": 0.05540378262133326,
+        "rmse": 0.49661433646287173
+      },
+      "per_style": {
+        "Vector": {
+          "srcc": 0.4469029601350452,
+          "plcc": 0.02480723427851131,
+          "rmse": 0.5601352275481959
+        },
+        "Pop_Art": {
+          "srcc": 0.6167261087541743,
+          "plcc": 0.09135545152860906,
+          "rmse": 0.5110466237924043
+        },
+        "LEGO": {
+          "srcc": 0.3123848098939211,
+          "plcc": 0.09520898813311329,
+          "rmse": 0.46777005091724255
+        },
+        "Line": {
+          "srcc": 0.39205233550530816,
+          "plcc": -0.0005450169678760623,
+          "rmse": 0.5258264609630575
+        },
+        "Poly": {
+          "srcc": 0.17445998275002447,
+          "plcc": 0.0426200956129488,
+          "rmse": 0.5066874480606831
+        },
+        "Origami": {
+          "srcc": 0.210208775020391,
+          "plcc": 0.03598416615009135,
+          "rmse": 0.451960242206237
+        },
+        "Oil_Painting": {
+          "srcc": 0.5616708881949619,
+          "plcc": 0.06483166886412188,
+          "rmse": 0.4668181726208814
+        },
+        "3D_Chibi": {
+          "srcc": 0.46073673915920815,
+          "plcc": 0.12368013690492911,
+          "rmse": 0.47929998778300537
+        },
+        "Rick_Morty": {
+          "srcc": 0.6159517025058733,
+          "plcc": 0.04515993139985441,
+          "rmse": 0.5172153429351927
+        },
+        "Ghibli": {
+          "srcc": 0.18200089173969983,
+          "plcc": 0.03093517030902946,
+          "rmse": 0.47938380780181733
+        }
+      }
+    }
+  }
+}

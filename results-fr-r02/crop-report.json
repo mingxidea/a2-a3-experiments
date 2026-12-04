@@ -1,0 +1,1349 @@
+{
+  "predictions_sha256": "68014fb0edebe25afa75f1062d8abdd813aace093541aeae7957e33afd680306",
+  "targets": 960,
+  "source_groups": 24,
+  "comparisons": {
+    "crop80": {
+      "retained_width_and_height_fraction": 0.8,
+      "target_style_head_only": {
+        "original": {
+          "strict_win_rate": 0.43020833333333336,
+          "tie_rate": 0.0,
+          "mean_margin": -0.007476974775393804,
+          "observations": 960
+        },
+        "selected": {
+          "strict_win_rate": 0.46875,
+          "tie_rate": 0.0,
+          "mean_margin": -0.005463491550957164,
+          "observations": 960
+        },
+        "selected_minus_original": {
+          "strict_win_rate": {
+            "point": 0.03854166666666667,
+            "interval_95": [
+              0.014583333333333332,
+              0.06979166666666665
+            ]
+          },
+          "mean_margin": {
+            "point": 0.0020134832244366407,
+            "interval_95": [
+              0.00046949328854680074,
+              0.0036698814636717246
+            ]
+          }
+        }
+      },
+      "all_ten_heads": {
+        "original": {
+          "strict_win_rate": 0.47197916666666667,
+          "tie_rate": 0.0,
+          "mean_margin": -0.0026967065071221443,
+          "observations": 9600
+        },
+        "selected": {
+          "strict_win_rate": 0.5052083333333334,
+          "tie_rate": 0.0,
+          "mean_margin": 0.0006512084723605464,
+          "observations": 9600
+        },
+        "selected_minus_original": {
+          "strict_win_rate": {
+            "point": 0.03322916666666667,
+            "interval_95": [
+              0.016143229166666672,
+              0.052085937499999964
+            ]
+          },
+          "mean_margin": {
+            "point": 0.00334791497948269,
+            "interval_95": [
+              0.0014621587339109588,
+              0.005394608217359441
+            ]
+          }
+        }
+      },
+      "target_style_head_by_style": {
+        "Vector": {
+          "original": {
+            "strict_win_rate": 0.3333333333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.011171117424964905,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.4270833333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.009487887844443321,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.09375,
+              "interval_95": [
+                0.020833333333333332,
+                0.17708333333333334
+              ]
+            },
+            "mean_margin": {
+              "point": 0.0016832295805215836,
+              "interval_95": [
+                -0.0011629530073453984,
+                0.004613997290531794
+              ]
+            }
+          }
+        },
+        "Pop_Art": {
+          "original": {
+            "strict_win_rate": 0.5208333333333334,
+            "tie_rate": 0.0,
+            "mean_margin": -0.00030020996928215027,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.5625,
+            "tie_rate": 0.0,
+            "mean_margin": 0.0016573723405599594,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.041666666666666664,
+              "interval_95": [
+                0.0,
+                0.11458333333333333
+              ]
+            },
+            "mean_margin": {
+              "point": 0.0019575823098421097,
+              "interval_95": [
+                0.0007795005260656277,
+                0.0031615604180842633
+              ]
+            }
+          }
+        },
+        "LEGO": {
+          "original": {
+            "strict_win_rate": 0.5416666666666666,
+            "tie_rate": 0.0,
+            "mean_margin": -0.006065680645406246,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.5416666666666666,
+            "tie_rate": 0.0,
+            "mean_margin": -0.006465603907903035,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "mean_margin": {
+              "point": -0.0003999232624967893,
+              "interval_95": [
+                -0.0023946927239497503,
+                0.0015704068200041844
+              ]
+            }
+          }
+        },
+        "Line": {
+          "original": {
+            "strict_win_rate": 0.4375,
+            "tie_rate": 0.0,
+            "mean_margin": -0.007152944182356198,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.46875,
+            "tie_rate": 0.0,
+            "mean_margin": -0.005835691622147958,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.03125,
+              "interval_95": [
+                -0.020833333333333332,
+                0.08333333333333333
+              ]
+            },
+            "mean_margin": {
+              "point": 0.0013172525602082412,
+              "interval_95": [
+                -0.0025838129416418574,
+                0.005270713125355541
+              ]
+            }
+          }
+        },
+        "Poly": {
+          "original": {
+            "strict_win_rate": 0.5,
+            "tie_rate": 0.0,
+            "mean_margin": -0.004540121182799339,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.5,
+            "tie_rate": 0.0,
+            "mean_margin": -0.00336616113781929,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.0,
+              "interval_95": [
+                -0.041666666666666664,
+                0.041666666666666664
+              ]
+            },
+            "mean_margin": {
+              "point": 0.0011739600449800491,
+              "interval_95": [
+                -0.0006118839140981436,
+                0.0030569913797080512
+              ]
+            }
+          }
+        },
+        "Origami": {
+          "original": {
+            "strict_win_rate": 0.3854166666666667,
+            "tie_rate": 0.0,
+            "mean_margin": -0.011787535001834234,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.4791666666666667,
+            "tie_rate": 0.0,
+            "mean_margin": -0.007243127872546514,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.09375,
+              "interval_95": [
+                0.020833333333333332,
+                0.1875
+              ]
+            },
+            "mean_margin": {
+              "point": 0.00454440712928772,
+              "interval_95": [
+                0.0015046630209932725,
+                0.007975759046773116
+              ]
+            }
+          }
+        },
+        "Oil_Painting": {
+          "original": {
+            "strict_win_rate": 0.625,
+            "tie_rate": 0.0,
+            "mean_margin": 0.014657404584189257,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.6875,
+            "tie_rate": 0.0,
+            "mean_margin": 0.019278110315402348,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.0625,
+              "interval_95": [
+                0.010416666666666666,
+                0.11458333333333333
+              ]
+            },
+            "mean_margin": {
+              "point": 0.004620705731213093,
+              "interval_95": [
+                0.0026911655906587837,
+                0.006662473175674676
+              ]
+            }
+          }
+        },
+        "3D_Chibi": {
+          "original": {
+            "strict_win_rate": 0.2708333333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.02462672721594572,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.3020833333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.021178961110611755,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.03125,
+              "interval_95": [
+                -0.010416666666666666,
+                0.07291666666666667
+              ]
+            },
+            "mean_margin": {
+              "point": 0.003447766105333964,
+              "interval_95": [
+                0.0007000117562711239,
+                0.0063817271807541445
+              ]
+            }
+          }
+        },
+        "Rick_Morty": {
+          "original": {
+            "strict_win_rate": 0.125,
+            "tie_rate": 0.0,
+            "mean_margin": -0.031640421909590564,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.14583333333333334,
+            "tie_rate": 0.0,
+            "mean_margin": -0.029552162314454716,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.020833333333333332,
+              "interval_95": [
+                -0.041666666666666664,
+                0.08333333333333333
+              ]
+            },
+            "mean_margin": {
+              "point": 0.0020882595951358476,
+              "interval_95": [
+                -0.0007603788282722235,
+                0.005044620313371221
+              ]
+            }
+          }
+        },
+        "Ghibli": {
+          "original": {
+            "strict_win_rate": 0.5625,
+            "tie_rate": 0.0,
+            "mean_margin": 0.007857605194052061,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.5729166666666666,
+            "tie_rate": 0.0,
+            "mean_margin": 0.00755919764439265,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.010416666666666666,
+              "interval_95": [
+                -0.052083333333333336,
+                0.07291666666666667
+              ]
+            },
+            "mean_margin": {
+              "point": -0.00029840754965941113,
+              "interval_95": [
+                -0.0034106205838421977,
+                0.0025171238152931134
+              ]
+            }
+          }
+        }
+      },
+      "all_heads_by_prediction_head": {
+        "Vector": {
+          "original": {
+            "strict_win_rate": 0.4083333333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.010364202627291283,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.44583333333333336,
+            "tie_rate": 0.0,
+            "mean_margin": -0.007148444768972695,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.0375,
+              "interval_95": [
+                0.013541666666666667,
+                0.06354166666666668
+              ]
+            },
+            "mean_margin": {
+              "point": 0.0032157578583185873,
+              "interval_95": [
+                0.0012773247587028892,
+                0.005328567622733924
+              ]
+            }
+          }
+        },
+        "Pop_Art": {
+          "original": {
+            "strict_win_rate": 0.4375,
+            "tie_rate": 0.0,
+            "mean_margin": -0.009306868988399703,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.4708333333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.005718409130349755,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.03333333333333333,
+              "interval_95": [
+                0.010416666666666666,
+                0.059375000000000004
+              ]
+            },
+            "mean_margin": {
+              "point": 0.0035884598580499492,
+              "interval_95": [
+                0.0017201738470854857,
+                0.005610138020516993
+              ]
+            }
+          }
+        },
+        "LEGO": {
+          "original": {
+            "strict_win_rate": 0.43020833333333336,
+            "tie_rate": 0.0,
+            "mean_margin": -0.010562978549084315,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.46770833333333334,
+            "tie_rate": 0.0,
+            "mean_margin": -0.0068556589520691585,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.0375,
+              "interval_95": [
+                0.017708333333333333,
+                0.06041666666666667
+              ]
+            },
+            "mean_margin": {
+              "point": 0.003707319597015158,
+              "interval_95": [
+                0.0017245430777741908,
+                0.005901688016553332
+              ]
+            }
+          }
+        },
+        "Line": {
+          "original": {
+            "strict_win_rate": 0.4864583333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.0031632665467138093,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.5260416666666666,
+            "tie_rate": 0.0,
+            "mean_margin": -4.6595977619290355e-05,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.03958333333333333,
+              "interval_95": [
+                0.019791666666666666,
+                0.06044270833333296
+              ]
+            },
+            "mean_margin": {
+              "point": 0.0031166705690945187,
+              "interval_95": [
+                0.0011779732055341204,
+                0.005286547613407794
+              ]
+            }
+          }
+        },
+        "Poly": {
+          "original": {
+            "strict_win_rate": 0.43333333333333335,
+            "tie_rate": 0.0,
+            "mean_margin": -0.006224681173140804,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.47291666666666665,
+            "tie_rate": 0.0,
+            "mean_margin": -0.0034064024997254214,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.03958333333333333,
+              "interval_95": [
+                0.01875,
+                0.0625
+              ]
+            },
+            "mean_margin": {
+              "point": 0.002818278673415383,
+              "interval_95": [
+                0.0011036955398352195,
+                0.004643436832896744
+              ]
+            }
+          }
+        },
+        "Origami": {
+          "original": {
+            "strict_win_rate": 0.5104166666666666,
+            "tie_rate": 0.0,
+            "mean_margin": 0.0007667410963525374,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.5416666666666666,
+            "tie_rate": 0.0,
+            "mean_margin": 0.004629841594335934,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.03125,
+              "interval_95": [
+                0.013541666666666665,
+                0.049999999999999996
+              ]
+            },
+            "mean_margin": {
+              "point": 0.003863100497983396,
+              "interval_95": [
+                0.001774007718389233,
+                0.006158050644056249
+              ]
+            }
+          }
+        },
+        "Oil_Painting": {
+          "original": {
+            "strict_win_rate": 0.61875,
+            "tie_rate": 0.0,
+            "mean_margin": 0.015739258355461062,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.640625,
+            "tie_rate": 0.0,
+            "mean_margin": 0.018951441227303197,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.021874999999999995,
+              "interval_95": [
+                0.004166666666666667,
+                0.04270833333333333
+              ]
+            },
+            "mean_margin": {
+              "point": 0.003212182871842136,
+              "interval_95": [
+                0.0013726039885659702,
+                0.005252766888976717
+              ]
+            }
+          }
+        },
+        "3D_Chibi": {
+          "original": {
+            "strict_win_rate": 0.45729166666666665,
+            "tie_rate": 0.0,
+            "mean_margin": -0.00017232635679344336,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.49895833333333334,
+            "tie_rate": 0.0,
+            "mean_margin": 0.002967852771204586,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.041666666666666664,
+              "interval_95": [
+                0.016666666666666666,
+                0.06874999999999999
+              ]
+            },
+            "mean_margin": {
+              "point": 0.003140179127998029,
+              "interval_95": [
+                0.0013756255459641882,
+                0.005045953221463907
+              ]
+            }
+          }
+        },
+        "Rick_Morty": {
+          "original": {
+            "strict_win_rate": 0.378125,
+            "tie_rate": 0.0,
+            "mean_margin": -0.012911576630237202,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.4125,
+            "tie_rate": 0.0,
+            "mean_margin": -0.009623713853458563,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.034374999999999996,
+              "interval_95": [
+                0.013541666666666667,
+                0.057291666666666664
+              ]
+            },
+            "mean_margin": {
+              "point": 0.0032878627767786387,
+              "interval_95": [
+                0.0013356717749654005,
+                0.005418638838843131
+              ]
+            }
+          }
+        },
+        "Ghibli": {
+          "original": {
+            "strict_win_rate": 0.559375,
+            "tie_rate": 0.0,
+            "mean_margin": 0.00923283634862552,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.575,
+            "tie_rate": 0.0,
+            "mean_margin": 0.01276217431295663,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.015624999999999998,
+              "interval_95": [
+                -0.006250000000000001,
+                0.0375
+              ]
+            },
+            "mean_margin": {
+              "point": 0.00352933796433111,
+              "interval_95": [
+                0.0015722856117645278,
+                0.005632287707606641
+              ]
+            }
+          }
+        }
+      }
+    },
+    "crop50": {
+      "retained_width_and_height_fraction": 0.5,
+      "target_style_head_only": {
+        "original": {
+          "strict_win_rate": 0.4979166666666667,
+          "tie_rate": 0.0,
+          "mean_margin": -0.003914897733678421,
+          "observations": 960
+        },
+        "selected": {
+          "strict_win_rate": 0.5489583333333333,
+          "tie_rate": 0.0,
+          "mean_margin": 0.006734870824341973,
+          "observations": 960
+        },
+        "selected_minus_original": {
+          "strict_win_rate": {
+            "point": 0.05104166666666667,
+            "interval_95": [
+              0.03125,
+              0.07395833333333333
+            ]
+          },
+          "mean_margin": {
+            "point": 0.010649768558020392,
+            "interval_95": [
+              0.007079764272008712,
+              0.014588045455748213
+            ]
+          }
+        }
+      },
+      "all_ten_heads": {
+        "original": {
+          "strict_win_rate": 0.45645833333333335,
+          "tie_rate": 0.0,
+          "mean_margin": -0.013053228242400412,
+          "observations": 9600
+        },
+        "selected": {
+          "strict_win_rate": 0.515625,
+          "tie_rate": 0.0,
+          "mean_margin": 0.0009932663931977003,
+          "observations": 9600
+        },
+        "selected_minus_original": {
+          "strict_win_rate": {
+            "point": 0.05916666666666667,
+            "interval_95": [
+              0.04135416666666667,
+              0.07833333333333332
+            ]
+          },
+          "mean_margin": {
+            "point": 0.014046494635598114,
+            "interval_95": [
+              0.009804412856208122,
+              0.018680222539075957
+            ]
+          }
+        }
+      },
+      "target_style_head_by_style": {
+        "Vector": {
+          "original": {
+            "strict_win_rate": 0.4895833333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.017690634354948997,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.5520833333333334,
+            "tie_rate": 0.0,
+            "mean_margin": -0.00744071789085865,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.0625,
+              "interval_95": [
+                -0.010416666666666666,
+                0.13541666666666666
+              ]
+            },
+            "mean_margin": {
+              "point": 0.010249916464090347,
+              "interval_95": [
+                0.0048667496070265775,
+                0.015705663959185285
+              ]
+            }
+          }
+        },
+        "Pop_Art": {
+          "original": {
+            "strict_win_rate": 0.7916666666666666,
+            "tie_rate": 0.0,
+            "mean_margin": 0.03480545493463675,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.8333333333333334,
+            "tie_rate": 0.0,
+            "mean_margin": 0.04666593732933203,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.041666666666666664,
+              "interval_95": [
+                0.010416666666666666,
+                0.08333333333333333
+              ]
+            },
+            "mean_margin": {
+              "point": 0.011860482394695282,
+              "interval_95": [
+                0.007912600614751379,
+                0.016425762604922053
+              ]
+            }
+          }
+        },
+        "LEGO": {
+          "original": {
+            "strict_win_rate": 0.4895833333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.007669333678980668,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.5,
+            "tie_rate": 0.0,
+            "mean_margin": -0.005032820006211598,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.010416666666666666,
+              "interval_95": [
+                0.0,
+                0.03125
+              ]
+            },
+            "mean_margin": {
+              "point": 0.0026365136727690697,
+              "interval_95": [
+                -0.00289730760268867,
+                0.007929553293312588
+              ]
+            }
+          }
+        },
+        "Line": {
+          "original": {
+            "strict_win_rate": 0.4895833333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.013199161427716414,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.4895833333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.0056870087670783205,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.0,
+              "interval_95": [
+                -0.03125,
+                0.03125
+              ]
+            },
+            "mean_margin": {
+              "point": 0.007512152660638094,
+              "interval_95": [
+                0.0007000463393827279,
+                0.014323349871362245
+              ]
+            }
+          }
+        },
+        "Poly": {
+          "original": {
+            "strict_win_rate": 0.3645833333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.023543476437528927,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.4270833333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.01682368541757266,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.0625,
+              "interval_95": [
+                0.0,
+                0.13541666666666666
+              ]
+            },
+            "mean_margin": {
+              "point": 0.006719791019956271,
+              "interval_95": [
+                0.0017282734469821056,
+                0.012020045363654693
+              ]
+            }
+          }
+        },
+        "Origami": {
+          "original": {
+            "strict_win_rate": 0.3020833333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.028161907258133095,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.4166666666666667,
+            "tie_rate": 0.0,
+            "mean_margin": -0.01624999629954497,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.11458333333333333,
+              "interval_95": [
+                0.03125,
+                0.21875
+              ]
+            },
+            "mean_margin": {
+              "point": 0.011911910958588123,
+              "interval_95": [
+                0.006416687734114627,
+                0.01815831575853129
+              ]
+            }
+          }
+        },
+        "Oil_Painting": {
+          "original": {
+            "strict_win_rate": 0.7916666666666666,
+            "tie_rate": 0.0,
+            "mean_margin": 0.05778042692691088,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.875,
+            "tie_rate": 0.0,
+            "mean_margin": 0.08265624660998583,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.08333333333333333,
+              "interval_95": [
+                0.03125,
+                0.15625
+              ]
+            },
+            "mean_margin": {
+              "point": 0.02487581968307495,
+              "interval_95": [
+                0.019317079692458113,
+                0.03029166432097554
+              ]
+            }
+          }
+        },
+        "3D_Chibi": {
+          "original": {
+            "strict_win_rate": 0.3229166666666667,
+            "tie_rate": 0.0,
+            "mean_margin": -0.035424421851833664,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.3541666666666667,
+            "tie_rate": 0.0,
+            "mean_margin": -0.024886948987841606,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.03125,
+              "interval_95": [
+                0.0,
+                0.0625
+              ]
+            },
+            "mean_margin": {
+              "point": 0.010537472863992056,
+              "interval_95": [
+                0.005629231012426316,
+                0.015963761547269917
+              ]
+            }
+          }
+        },
+        "Rick_Morty": {
+          "original": {
+            "strict_win_rate": 0.28125,
+            "tie_rate": 0.0,
+            "mean_margin": -0.036061594573160015,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.3645833333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.02473322922984759,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.08333333333333333,
+              "interval_95": [
+                0.010416666666666666,
+                0.17708333333333334
+              ]
+            },
+            "mean_margin": {
+              "point": 0.011328365343312422,
+              "interval_95": [
+                0.005932569961684445,
+                0.01739735995264103
+              ]
+            }
+          }
+        },
+        "Ghibli": {
+          "original": {
+            "strict_win_rate": 0.65625,
+            "tie_rate": 0.0,
+            "mean_margin": 0.030015670383969944,
+            "observations": 96
+          },
+          "selected": {
+            "strict_win_rate": 0.6770833333333334,
+            "tie_rate": 0.0,
+            "mean_margin": 0.038880930903057255,
+            "observations": 96
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.020833333333333332,
+              "interval_95": [
+                0.0,
+                0.052083333333333336
+              ]
+            },
+            "mean_margin": {
+              "point": 0.008865260519087315,
+              "interval_95": [
+                0.003233674044410388,
+                0.014102233837669094
+              ]
+            }
+          }
+        }
+      },
+      "all_heads_by_prediction_head": {
+        "Vector": {
+          "original": {
+            "strict_win_rate": 0.3645833333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.036902674955005446,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.43645833333333334,
+            "tie_rate": 0.0,
+            "mean_margin": -0.023305054024482765,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.07187500000000001,
+              "interval_95": [
+                0.043750000000000004,
+                0.10104166666666665
+              ]
+            },
+            "mean_margin": {
+              "point": 0.01359762093052268,
+              "interval_95": [
+                0.009313349241468434,
+                0.01830792703394157
+              ]
+            }
+          }
+        },
+        "Pop_Art": {
+          "original": {
+            "strict_win_rate": 0.51875,
+            "tie_rate": 0.0,
+            "mean_margin": -0.005230261649315556,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.5822916666666667,
+            "tie_rate": 0.0,
+            "mean_margin": 0.010001680437320222,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.06354166666666666,
+              "interval_95": [
+                0.036458333333333336,
+                0.09375
+              ]
+            },
+            "mean_margin": {
+              "point": 0.015231942086635778,
+              "interval_95": [
+                0.010819165454013275,
+                0.020074802851983497
+              ]
+            }
+          }
+        },
+        "LEGO": {
+          "original": {
+            "strict_win_rate": 0.40208333333333335,
+            "tie_rate": 0.0,
+            "mean_margin": -0.03046455797739327,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.45,
+            "tie_rate": 0.0,
+            "mean_margin": -0.014778805180685594,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.04791666666666667,
+              "interval_95": [
+                0.030208333333333337,
+                0.06770833333333333
+              ]
+            },
+            "mean_margin": {
+              "point": 0.015685752796707676,
+              "interval_95": [
+                0.011242513051838614,
+                0.020559834571758983
+              ]
+            }
+          }
+        },
+        "Line": {
+          "original": {
+            "strict_win_rate": 0.5416666666666666,
+            "tie_rate": 0.0,
+            "mean_margin": 0.007746627011025946,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.6041666666666666,
+            "tie_rate": 0.0,
+            "mean_margin": 0.02124683551567917,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.0625,
+              "interval_95": [
+                0.03333333333333333,
+                0.09583333333333333
+              ]
+            },
+            "mean_margin": {
+              "point": 0.013500208504653227,
+              "interval_95": [
+                0.009118558584790055,
+                0.018223982286872338
+              ]
+            }
+          }
+        },
+        "Poly": {
+          "original": {
+            "strict_win_rate": 0.33541666666666664,
+            "tie_rate": 0.0,
+            "mean_margin": -0.041903029296857616,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.3927083333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.030945086129941048,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.057291666666666664,
+              "interval_95": [
+                0.03541666666666667,
+                0.08125
+              ]
+            },
+            "mean_margin": {
+              "point": 0.010957943166916569,
+              "interval_95": [
+                0.007068691829141851,
+                0.01513646232856748
+              ]
+            }
+          }
+        },
+        "Origami": {
+          "original": {
+            "strict_win_rate": 0.3927083333333333,
+            "tie_rate": 0.0,
+            "mean_margin": -0.026179105726381144,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.46041666666666664,
+            "tie_rate": 0.0,
+            "mean_margin": -0.010857886937446892,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.06770833333333333,
+              "interval_95": [
+                0.04479166666666667,
+                0.09166666666666667
+              ]
+            },
+            "mean_margin": {
+              "point": 0.015321218788934249,
+              "interval_95": [
+                0.010751072033502474,
+                0.02028055724338628
+              ]
+            }
+          }
+        },
+        "Oil_Painting": {
+          "original": {
+            "strict_win_rate": 0.640625,
+            "tie_rate": 0.0,
+            "mean_margin": 0.03191798107388119,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.6864583333333333,
+            "tie_rate": 0.0,
+            "mean_margin": 0.04546333987576266,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.04583333333333334,
+              "interval_95": [
+                0.02916666666666667,
+                0.0625
+              ]
+            },
+            "mean_margin": {
+              "point": 0.013545358801881473,
+              "interval_95": [
+                0.009518669706691678,
+                0.01798776405863464
+              ]
+            }
+          }
+        },
+        "3D_Chibi": {
+          "original": {
+            "strict_win_rate": 0.47708333333333336,
+            "tie_rate": 0.0,
+            "mean_margin": -0.0013020020793192088,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.540625,
+            "tie_rate": 0.0,
+            "mean_margin": 0.012625219496355082,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.06354166666666666,
+              "interval_95": [
+                0.040625,
+                0.08645833333333335
+              ]
+            },
+            "mean_margin": {
+              "point": 0.01392722157567429,
+              "interval_95": [
+                0.00976771162080695,
+                0.018432904063180707
+              ]
+            }
+          }
+        },
+        "Rick_Morty": {
+          "original": {
+            "strict_win_rate": 0.378125,
+            "tie_rate": 0.0,
+            "mean_margin": -0.029652971060325703,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.44375,
+            "tie_rate": 0.0,
+            "mean_margin": -0.01556879107374698,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.065625,
+              "interval_95": [
+                0.036458333333333336,
+                0.10729166666666666
+              ]
+            },
+            "mean_margin": {
+              "point": 0.014084179986578724,
+              "interval_95": [
+                0.009609951047265593,
+                0.01904046600645718
+              ]
+            }
+          }
+        },
+        "Ghibli": {
+          "original": {
+            "strict_win_rate": 0.5135416666666667,
+            "tie_rate": 0.0,
+            "mean_margin": 0.0014377122356866797,
+            "observations": 960
+          },
+          "selected": {
+            "strict_win_rate": 0.559375,
+            "tie_rate": 0.0,
+            "mean_margin": 0.01605121195316315,
+            "observations": 960
+          },
+          "selected_minus_original": {
+            "strict_win_rate": {
+              "point": 0.04583333333333334,
+              "interval_95": [
+                0.02395833333333333,
+                0.07083333333333335
+              ]
+            },
+            "mean_margin": {
+              "point": 0.01461349971747647,
+              "interval_95": [
+                0.010292192829268364,
+                0.019148966040617475
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "bootstrap": {
+    "method": "paired percentile",
+    "unit": "Kodak source",
+    "confidence": 0.95,
+    "samples": 10000,
+    "seed": 20261204
+  },
+  "protocol": "Within each untouched target image, compare the intact version with two fixed center crops, both resized to the original resolution with bicubic resampling. Round crop dimensions to the nearest integer with half rounded up. Both FR models use the identical correct original source reference throughout. Results are preference for preserving the target field of view under this controlled intervention."
+}

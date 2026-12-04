@@ -5,6 +5,7 @@
 - **A3**：在**单图单风格**口径下，系统评估后训练量化（PTQ）、内容降维与 VAA Stage 2 率失真训练（RD）。在固定 3 源图 × 4 风格上，`K=32768` 七档 RD 的实测码率覆盖 **`0.0200–0.2139 bpp`**，并已进一步扩展至全量 **Kodak24 × 新十类风格**。
 
 **核心入口**：
+- **风格偏好模型**：[NR R01 训练与选模](results-r01/实验报告.md) · [FR R02 内容保留与 Kodak24 复验](results-fr-r02/实验报告.md) · [Kodak24 逐图评分](results-fr-r02/Kodak24-FR.csv) · [模型权重](https://github.com/mingxidea/a2-a3-experiments/releases/tag/style-topiq-r02)
 - **A2 双向量基线**：[A2 实现原理总结](A2实现原理总结.md) · [A2 全量报告](results/A2/report.md)
 - **A3 早期三阶段实验**：[A3 完整报告](results/A3/report.md) · [码率-画质曲线](results/A3/rate-quality-003-030.png) · [低码率视觉对照](results/A3/kodim23-kodim13-near005.jpg)
 - **A3 明细与溯源**：[Phase 0 逐点结果](results/A3/a3-points.csv) · [Phase 1 降维扫描](results/A3/phase1_dim_scan_summary.csv) · [Phase 2 RD 曲线](results/A3/phase2_rd_curve.csv) · [实验溯源](results/A3/provenance.md) · [校验记录](results/A3/verification.log)

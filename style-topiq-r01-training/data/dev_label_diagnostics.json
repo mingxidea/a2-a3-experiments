@@ -1,0 +1,43 @@
+{
+  "label_rows": 429,
+  "matched_joint_label_vs_weighted_style_macro_srcc": 0.6442556071225112,
+  "matched_joint_label_vs_weighted_style_per_profile": {
+    "Vector": 0.6599568303838479,
+    "Pop_Art": 0.5560499959046722,
+    "LEGO": 0.5680204226817487,
+    "Line": 0.6166396465753401,
+    "Poly": 0.6807040764991089,
+    "Origami": 0.5790518083488125,
+    "Oil_Painting": 0.8625991757868936,
+    "3D_Chibi": 0.5871594480938421,
+    "Rick_Morty": 0.6346078753123816,
+    "Ghibli": 0.6977667916384643
+  },
+  "raw_oil_vs_adjusted_oil_dev_srcc": 0.9947753184564672,
+  "interpretation": "Development label diagnostics using archived DINO content and the weighted labels. No model was trained or scored in this diagnostic.",
+  "archived_dino_content_dev": {
+    "tier_mean": {
+      "matched": 0.5340842260159452,
+      "mismatched": 0.010218601595744784,
+      "degraded": 0.40621269235577645
+    },
+    "paired": {
+      "matched_vs_mismatched": {
+        "mean_difference": 0.5238656244202005,
+        "win_rate": 0.9347319347319347,
+        "tie_rate": 0.06526806526806526
+      },
+      "matched_vs_degraded": {
+        "mean_difference": 0.12787153366016873,
+        "win_rate": 0.655011655011655,
+        "tie_rate": 0.037296037296037296
+      },
+      "degraded_vs_mismatched": {
+        "mean_difference": 0.39599409076003167,
+        "win_rate": 0.9603729603729604,
+        "tie_rate": 0.03496503496503497
+      }
+    }
+  },
+  "matched_degraded_mismatch_source": "results/A3/joint-topiq-fr/dev_pairs.csv"
+}

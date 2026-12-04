@@ -1,0 +1,1021 @@
+{
+  "split": "dev",
+  "n_images": 429,
+  "dataset_sha256": {
+    "image-index.csv": "4c475a0d09d64f9cb3a01d0f9c7752d9ef406f35f703e25c31be39f1f307a514",
+    "phase2-split.csv": "2ec8bd6df079c20ed3478fc88dc7dcf4f0aceffea815dd0393b91820fecd0196",
+    "source_pairs.csv": "3b4f3028ec883d9b416b9b7133fd95c679bbb25a204765ed499347b40ced70fa",
+    "ratings.csv": "0fd8940500e4d3b07cc3e21b15767187f62abc548b39a033bf93b48bb9a25a6a",
+    "weighted_ratings.csv": "f28a44efd91dc67f468cece3a41232660d06c8ea2971576ad9a91a662e4dac9e"
+  },
+  "frozen_v1": {
+    "predictions": "server-work/runs/nr-v1/dev_predictions.csv",
+    "predictions_sha256": "b7d182b46274c0076a0aa8ab5653c9556ef5d1d3302e6ffa7d503b5a07acc6bc",
+    "run_metadata": {
+      "mode": "nr",
+      "variant": "frozen-v1",
+      "report_sha256": "41e030aa510f76336c4c0b6a6d2be6f84699cc0b9101ad5ce6de73cb3ad73ded"
+    }
+  },
+  "bootstrap": {
+    "difference": "candidate_minus_frozen_v1",
+    "unit": "frozen_source_group",
+    "method": "paired_percentile",
+    "confidence": 0.95,
+    "samples": 2000,
+    "n_source_groups": 267,
+    "seed": 20261120
+  },
+  "candidates": [
+    {
+      "predictions": "server-work/runs/nr-post-attention/dev_predictions.csv",
+      "predictions_sha256": "83fda104a10b1de6305813249eea657b05494035134596c441aea7359f749464",
+      "run_metadata": {
+        "mode": "nr",
+        "variant": "post-attention",
+        "report_sha256": "da78b55f5b587f94bcd655ea8791647b863ccf134cb8ab619628329d05acb833"
+      },
+      "macro": {
+        "srcc": {
+          "point_estimate": 0.08215012554557577,
+          "interval": [
+            0.07204181647982312,
+            0.09278682506445693
+          ],
+          "valid_samples": 2000,
+          "undefined_samples": 0
+        },
+        "plcc": {
+          "point_estimate": 0.08186757880958351,
+          "interval": [
+            0.07231938325175334,
+            0.0914764264881491
+          ],
+          "valid_samples": 2000,
+          "undefined_samples": 0
+        },
+        "rmse": {
+          "point_estimate": -0.03079295285310607,
+          "interval": [
+            -0.03528473850119359,
+            -0.026540412763966383
+          ],
+          "valid_samples": 2000,
+          "undefined_samples": 0
+        }
+      },
+      "per_style": {
+        "Vector": {
+          "srcc": {
+            "point_estimate": 0.04847845203767831,
+            "interval": [
+              0.03038555412566856,
+              0.06981836977963964
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.04751873885011093,
+            "interval": [
+              0.030664203024157913,
+              0.06777544814588324
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.055357464893900366,
+            "interval": [
+              -0.0659788040142665,
+              -0.04455722537207986
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Pop_Art": {
+          "srcc": {
+            "point_estimate": 0.08406047789730342,
+            "interval": [
+              0.05622933632679496,
+              0.11637719886383148
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.07330945975647396,
+            "interval": [
+              0.04750374408797222,
+              0.10265871232077417
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": 0.0005455754521412337,
+            "interval": [
+              -0.012176445197764793,
+              0.012900494158707533
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "LEGO": {
+          "srcc": {
+            "point_estimate": 0.022555476656298756,
+            "interval": [
+              0.00038220137401479037,
+              0.044657528167307295
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.028073037426964764,
+            "interval": [
+              0.006630360919905321,
+              0.04949223252733226
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": 0.004886469751545594,
+            "interval": [
+              -0.0043483545194706996,
+              0.014327005844198189
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Line": {
+          "srcc": {
+            "point_estimate": 0.11591975994364057,
+            "interval": [
+              0.08838975384647665,
+              0.14753018072674645
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.1346838067435635,
+            "interval": [
+              0.1062937130657408,
+              0.1630929816613029
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.10753529011850976,
+            "interval": [
+              -0.12237618094819416,
+              -0.0931029631435312
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Poly": {
+          "srcc": {
+            "point_estimate": 0.08854481195065511,
+            "interval": [
+              0.06343232679044927,
+              0.11731431865756346
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.10348544189022324,
+            "interval": [
+              0.07793708220351842,
+              0.13124389025009683
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.035615656550747804,
+            "interval": [
+              -0.04844176053121776,
+              -0.022733593842075565
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Origami": {
+          "srcc": {
+            "point_estimate": 0.06748553516435374,
+            "interval": [
+              0.03876411253753191,
+              0.09693562859292648
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.07383056532025234,
+            "interval": [
+              0.049479979587209476,
+              0.09918390296047402
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": 0.03343181404752535,
+            "interval": [
+              0.024986922388691324,
+              0.04169767564634368
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Oil_Painting": {
+          "srcc": {
+            "point_estimate": 0.0667692990633395,
+            "interval": [
+              0.04827246420470249,
+              0.086827552614593
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.05981168302461082,
+            "interval": [
+              0.04349598519939299,
+              0.07740230899151665
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.04274554230535735,
+            "interval": [
+              -0.05387856036184501,
+              -0.031507807078431635
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "3D_Chibi": {
+          "srcc": {
+            "point_estimate": 0.10614080532545045,
+            "interval": [
+              0.07759663528653755,
+              0.13961491059673492
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.06302401387882672,
+            "interval": [
+              0.039281529964713104,
+              0.08941804647548295
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.03201073310295319,
+            "interval": [
+              -0.042556357942384104,
+              -0.021307089492712417
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Rick_Morty": {
+          "srcc": {
+            "point_estimate": 0.08417954097574354,
+            "interval": [
+              0.05892482718688741,
+              0.11154272451771885
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.07405620117349954,
+            "interval": [
+              0.04889550528851992,
+              0.10116430427387586
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.04494801066203348,
+            "interval": [
+              -0.055462863590715894,
+              -0.0345460212112703
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Ghibli": {
+          "srcc": {
+            "point_estimate": 0.1373670964412952,
+            "interval": [
+              0.09599599382499238,
+              0.18203156308268695
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.16088284003130904,
+            "interval": [
+              0.12315157546006873,
+              0.20188226370993995
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.028580690148770793,
+            "interval": [
+              -0.03748184074789454,
+              -0.01984265154197577
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        }
+      }
+    },
+    {
+      "predictions": "server-work/runs/nr-layer4/dev_predictions.csv",
+      "predictions_sha256": "1cddcdcd5bc4008830b1a2e6edbecff52bc05118c7ca5ea381450958f6d7a9a9",
+      "run_metadata": {
+        "mode": "nr",
+        "variant": "layer4",
+        "report_sha256": "8154a01038bda0ca2407e27429c2b1f25dc9ddaf4cd3b7469f676ae2ef5f5740"
+      },
+      "macro": {
+        "srcc": {
+          "point_estimate": 0.08021163888639615,
+          "interval": [
+            0.06967377565203853,
+            0.09142890630032297
+          ],
+          "valid_samples": 2000,
+          "undefined_samples": 0
+        },
+        "plcc": {
+          "point_estimate": 0.07797916787435766,
+          "interval": [
+            0.0683286253546126,
+            0.08765838619583016
+          ],
+          "valid_samples": 2000,
+          "undefined_samples": 0
+        },
+        "rmse": {
+          "point_estimate": -0.0289537411802806,
+          "interval": [
+            -0.03313666417711247,
+            -0.02518158571233912
+          ],
+          "valid_samples": 2000,
+          "undefined_samples": 0
+        }
+      },
+      "per_style": {
+        "Vector": {
+          "srcc": {
+            "point_estimate": 0.057740033359660825,
+            "interval": [
+              0.04042656204491861,
+              0.07825127361151035
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.04952981960009295,
+            "interval": [
+              0.03283268615227493,
+              0.07002689259561061
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.04459439179159694,
+            "interval": [
+              -0.055565152693208046,
+              -0.03418592005227243
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Pop_Art": {
+          "srcc": {
+            "point_estimate": 0.07607625080556801,
+            "interval": [
+              0.047922558190912935,
+              0.10833476131243133
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.06738929056742615,
+            "interval": [
+              0.04159426057086487,
+              0.096021724256521
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.009789084453667635,
+            "interval": [
+              -0.021679571571032567,
+              0.0013667178164028188
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "LEGO": {
+          "srcc": {
+            "point_estimate": 0.0265733924848216,
+            "interval": [
+              0.008065369237810033,
+              0.045967598593451946
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.02263756217114532,
+            "interval": [
+              0.004924682769650461,
+              0.04068357156994412
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": 0.0018262597952236198,
+            "interval": [
+              -0.005686440758901941,
+              0.008792127386722378
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Line": {
+          "srcc": {
+            "point_estimate": 0.11669428395474535,
+            "interval": [
+              0.08858199924804032,
+              0.14911283811371037
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.13527550584507197,
+            "interval": [
+              0.11107924100973673,
+              0.1636715767970122
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.11395344514728625,
+            "interval": [
+              -0.1274543459327922,
+              -0.10162095212081823
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Poly": {
+          "srcc": {
+            "point_estimate": 0.07800269535557158,
+            "interval": [
+              0.05306496358557602,
+              0.1047607134421018
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.08905251286368532,
+            "interval": [
+              0.06305177855119456,
+              0.11666116988338125
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.011359198412827898,
+            "interval": [
+              -0.02409927381850272,
+              0.0022499311722678147
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Origami": {
+          "srcc": {
+            "point_estimate": 0.07402086847024103,
+            "interval": [
+              0.04157611425042576,
+              0.10523394290622426
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.07534860505634433,
+            "interval": [
+              0.044985066330255785,
+              0.10426556217581477
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": 0.016129842995262822,
+            "interval": [
+              0.00731791156220352,
+              0.02555564777723571
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Oil_Painting": {
+          "srcc": {
+            "point_estimate": 0.06009687148009568,
+            "interval": [
+              0.04301420206536336,
+              0.07929123812510754
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.05298163202711581,
+            "interval": [
+              0.03784137995387946,
+              0.06872814018310432
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.04305025090507614,
+            "interval": [
+              -0.0518001482383725,
+              -0.03367465656265791
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "3D_Chibi": {
+          "srcc": {
+            "point_estimate": 0.10856720844782819,
+            "interval": [
+              0.0797892487614771,
+              0.14388147832313214
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.07597256100946181,
+            "interval": [
+              0.05352940993584419,
+              0.09978798805814716
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.03840248672612981,
+            "interval": [
+              -0.05064168361876918,
+              -0.027558315471328938
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Rick_Morty": {
+          "srcc": {
+            "point_estimate": 0.0628687254309025,
+            "interval": [
+              0.038113159605075816,
+              0.08954035241319376
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.05273070833696447,
+            "interval": [
+              0.026609686403078828,
+              0.07974421642639588
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.03238957735191153,
+            "interval": [
+              -0.0433907827405672,
+              -0.021460468570238
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Ghibli": {
+          "srcc": {
+            "point_estimate": 0.14147605907452776,
+            "interval": [
+              0.10206663098722459,
+              0.18498179229351366
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.15887348126627054,
+            "interval": [
+              0.12303708283189085,
+              0.19900659307638502
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.013955079804796156,
+            "interval": [
+              -0.022756536374337524,
+              -0.00525536333303979
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        }
+      }
+    },
+    {
+      "predictions": "server-work/runs/nr-layer3+4/dev_predictions.csv",
+      "predictions_sha256": "fc16c7862e0df45f00a83b9db35e7f56984e66c6a6df33e9dbc29f27b7e7ee14",
+      "run_metadata": {
+        "mode": "nr",
+        "variant": "layer3+4",
+        "report_sha256": "e0cbc64c305a4acb4bf7098a00aa9fee40cfd7f734d0d351b3eb1d5eeb527766"
+      },
+      "macro": {
+        "srcc": {
+          "point_estimate": 0.0819556912539886,
+          "interval": [
+            0.07081979500536126,
+            0.09374738748185518
+          ],
+          "valid_samples": 2000,
+          "undefined_samples": 0
+        },
+        "plcc": {
+          "point_estimate": 0.07850695569483401,
+          "interval": [
+            0.06846806592980056,
+            0.08884432563293819
+          ],
+          "valid_samples": 2000,
+          "undefined_samples": 0
+        },
+        "rmse": {
+          "point_estimate": -0.028599062984926066,
+          "interval": [
+            -0.0330114598905747,
+            -0.0242161687377226
+          ],
+          "valid_samples": 2000,
+          "undefined_samples": 0
+        }
+      },
+      "per_style": {
+        "Vector": {
+          "srcc": {
+            "point_estimate": 0.057153583786538564,
+            "interval": [
+              0.03930000907261658,
+              0.07715199370917929
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.051407936025493206,
+            "interval": [
+              0.033756293126033884,
+              0.07235181870164316
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.0656266186508862,
+            "interval": [
+              -0.07621604667317965,
+              -0.05515364132861878
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Pop_Art": {
+          "srcc": {
+            "point_estimate": 0.08458654296680934,
+            "interval": [
+              0.05634755114316219,
+              0.11753688727270005
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.07900380535978158,
+            "interval": [
+              0.053659110787396984,
+              0.10794340899289008
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.009077629789976963,
+            "interval": [
+              -0.021629107493495683,
+              0.0027857415809288176
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "LEGO": {
+          "srcc": {
+            "point_estimate": 0.038251850806653054,
+            "interval": [
+              0.019974038915804584,
+              0.057394901981655616
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.03421464634019422,
+            "interval": [
+              0.018318069349018237,
+              0.05125921901031208
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": 0.004929276709097888,
+            "interval": [
+              -0.0041678426924703586,
+              0.0140980771003117
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Line": {
+          "srcc": {
+            "point_estimate": 0.12237594826715203,
+            "interval": [
+              0.09232594378502255,
+              0.15660498227471964
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.14111579355815929,
+            "interval": [
+              0.11424229625646982,
+              0.17102056407523097
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.0951049215628856,
+            "interval": [
+              -0.11252572050244816,
+              -0.07849828652786502
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Poly": {
+          "srcc": {
+            "point_estimate": 0.08773521234620663,
+            "interval": [
+              0.06197894060798292,
+              0.11601233273093109
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.0942974043199758,
+            "interval": [
+              0.06917018671508303,
+              0.12257810053390744
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.019479540937999,
+            "interval": [
+              -0.03221839115808096,
+              -0.006638885811796414
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Origami": {
+          "srcc": {
+            "point_estimate": 0.061711768928799815,
+            "interval": [
+              0.03178422019808288,
+              0.09262987255650265
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.055611612574752445,
+            "interval": [
+              0.02695029674490634,
+              0.08412528963186745
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": 0.02167655234330476,
+            "interval": [
+              0.013035607435152531,
+              0.03016701029211857
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Oil_Painting": {
+          "srcc": {
+            "point_estimate": 0.0670596265302833,
+            "interval": [
+              0.0488201376676403,
+              0.08820970809562177
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.058003885541377365,
+            "interval": [
+              0.041403285692519054,
+              0.07576777206986181
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.0452918273590376,
+            "interval": [
+              -0.05525027008202962,
+              -0.03378990628124092
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "3D_Chibi": {
+          "srcc": {
+            "point_estimate": 0.10069160186183324,
+            "interval": [
+              0.06958374126586395,
+              0.13494469088422203
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.07238290859656249,
+            "interval": [
+              0.04872320065905394,
+              0.09716015267626474
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.03751300966001264,
+            "interval": [
+              -0.05034114777940118,
+              -0.02576806956982338
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Rick_Morty": {
+          "srcc": {
+            "point_estimate": 0.0697673662646322,
+            "interval": [
+              0.04570248821756192,
+              0.09500961466633424
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.05659922479560331,
+            "interval": [
+              0.03380321102808225,
+              0.08103517211505235
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.025948400090155588,
+            "interval": [
+              -0.036157948643081216,
+              -0.016041495796907716
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        },
+        "Ghibli": {
+          "srcc": {
+            "point_estimate": 0.130223410780978,
+            "interval": [
+              0.08359146793354369,
+              0.18021736150662013
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "plcc": {
+            "point_estimate": 0.142432339836441,
+            "interval": [
+              0.10083527019456934,
+              0.18779826164386976
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          },
+          "rmse": {
+            "point_estimate": -0.014554510850709496,
+            "interval": [
+              -0.025500554090882553,
+              -0.0041120195608037
+            ],
+            "valid_samples": 2000,
+            "undefined_samples": 0
+          }
+        }
+      }
+    }
+  ]
+}

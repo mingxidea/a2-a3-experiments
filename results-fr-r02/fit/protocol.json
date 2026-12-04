@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "base_checkpoint_sha256": "9dc200756fa7197bbdccf9af0ed66946bd54f07307d77ff9ac040df5eb716fa9",
+  "r01_predictions_sha256": "748ceb149fa594b5c5165d3ede6f0f642309773007b0ab3f37167b42e51f46a8",
+  "train_dev_input_sha256": {
+    "image-index.csv": "4c475a0d09d64f9cb3a01d0f9c7752d9ef406f35f703e25c31be39f1f307a514",
+    "phase2-split.csv": "2ec8bd6df079c20ed3478fc88dc7dcf4f0aceffea815dd0393b91820fecd0196",
+    "source_pairs.csv": "3b4f3028ec883d9b416b9b7133fd95c679bbb25a204765ed499347b40ced70fa",
+    "ratings.csv": "0fd8940500e4d3b07cc3e21b15767187f62abc548b39a033bf93b48bb9a25a6a",
+    "weighted_ratings.csv": "f28a44efd91dc67f468cece3a41232660d06c8ea2971576ad9a91a662e4dac9e"
+  },
+  "archive_sha256": {
+    "train_pairs.csv": "5f2f330f3f17b008acef3b6180db3582f991cf8c4542502d89cbf20f1eb41ac3",
+    "dev_pairs.csv": "cab3686bf13830ea58a5356ff5d1a8471b1b1e0febd2d7d37faf44723ccc213e",
+    "content_calibration.json": "6c2213e774f15460fcc18c0a413a71b7d369832dcbc1aba315869bb747cc15bc"
+  },
+  "code_sha256": {
+    "fr_fit.py": "6287755131ea941de21aa314dee9229b744db6496f82c98f492d018fa7a09a88",
+    "fr_content.py": "18abd38bb9774a765ac8af15385c56642ce72845986c10d147545ae9efb1cebb",
+    "fr_pairs.py": "ea733ad2fe08ed429ea69c0627ad847ef90b617e02d127d73ec9843501892c11"
+  },
+  "verified_assets": {
+    "train": {
+      "original_images": 3058,
+      "degraded_pngs": 1529,
+      "pairs": 4587
+    },
+    "dev": {
+      "original_images": 858,
+      "degraded_pngs": 429,
+      "pairs": 1287
+    }
+  },
+  "incumbent_inference_batch_size": 4,
+  "incumbent_abs_tolerance": 2e-05,
+  "incumbent_max_absolute_difference": {
+    "matched": 0.0,
+    "mismatched": 0.0
+  },
+  "anchor": 0.5026374459266663,
+  "anchor_definition": "mean fitted content prediction on matched train pairs",
+  "fit_only_split": "train",
+  "candidate_grid": {
+    "a0125": 0.125,
+    "a025": 0.25,
+    "a05": 0.5,
+    "a075": 0.75,
+    "a1": 1.0,
+    "a15": 1.5,
+    "a2": 2.0,
+    "a3": 3.0
+  },
+  "settings": {
+    "repo": "/root/style-topiq-r01/verified-repo",
+    "ratings": "/root/style-topiq-r01/launch-3BZtlD3S/data/ratings_derived_reconstructed.csv",
+    "assets": "/root/style-topiq-r01/launch-3BZtlD3S/server-work/assets",
+    "base": "/root/style-topiq-r01/launch-3BZtlD3S/server-work/runs/fr-transfer-nr-post-attention/best.pt",
+    "output": "output/fit",
+    "archive": "/root/style-topiq-r01/fr-r02-A7XkzM42/fr-r02/archive",
+    "ratings_sha256": null,
+    "device": "cuda",
+    "batch_size": 4,
+    "workers": 4,
+    "verify_workers": 12,
+    "threads": 2,
+    "epochs": 30,
+    "fit_batch_size": 128,
+    "hidden_dim": 48,
+    "learning_rate": 0.001,
+    "seed": 20261120,
+    "incumbent_atol": 2e-05
+  },
+  "prediction_scale": [
+    0,
+    1
+  ],
+  "tiers": [
+    "matched",
+    "mismatched",
+    "degraded"
+  ],
+  "styles": [
+    "Vector",
+    "Pop_Art",
+    "LEGO",
+    "Line",
+    "Poly",
+    "Origami",
+    "Oil_Painting",
+    "3D_Chibi",
+    "Rick_Morty",
+    "Ghibli"
+  ],
+  "torch": "2.8.0+cu128",
+  "outputs_sha256": {
+    "a0125.csv": "997498d925e82345e18bb7a032a4818e1965f3af5f0740217dca332a0624bc53",
+    "a0125.pt": "b81da139a51edd620d7fd47c664e1518080c5ff09d174cb217973f5bdfcbf31d",
+    "a025.csv": "bb0887fb71064e8f7e0dc7342a835a2c8d2ee8ea1265783d59c449e57d22fc60",
+    "a025.pt": "5d36a70b6fdd39a7dd810720c8373237325ff70d8e8d37d4367f888ab871fd4e",
+    "a05.csv": "9eb1c7d49d384e62f5e99b913a3e2252d456bb57940cd9552ca5592d81fdca22",
+    "a05.pt": "e4aa58de862734af2d5db75a2f830cfa87743c1a0568cf9a76eccf4572ad6b99",
+    "a075.csv": "5c780cc9a68dd345ceb66aadb895bf9444db05822a8b712bbce202469d2fdf7f",
+    "a075.pt": "e3677d82bcca0688b90d503c34e8728aee4ebcc6f74b70bc3c509d799f232162",
+    "a1.csv": "bad15d1072ef0923accf3f7e12fe9d1e924e513fb24a4c4f8f51ddf0cbb40c29",
+    "a1.pt": "93816d398a4a47b11d868704d5dc4f9809342780e888411ae6f3209a71f3c1f8",
+    "a15.csv": "94c7447e5c219b6b1e7aaf9088d1650f6a8839782fe881194690cb8973b42b12",
+    "a15.pt": "244bfa6006f3c3be0346eeb4df7dc265aee3a1430b1c783cdb8dd95f85d0d5fa",
+    "a2.csv": "4286d39bbd93432b095a23b31781ae578ed3740c510ebae0aa0ca1cb1cd3c0ce",
+    "a2.pt": "5cf051d8493a1bf7e6ef27c682bb3240679747a2b778477415db43622be88ca8",
+    "a3.csv": "d7ed0273557f201b1ebfd99cd208a01ccf61f301b8c32140542d0afadfbb622b",
+    "a3.pt": "b1801b53d81ddc270e0ef953858ab22ef98122d21515d75e31000564a6a8428d",
+    "original.csv": "5e85bb53f952b80e0ede2c36d1649eff474daa3631b64449179aef0883123ff3"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "source": {
+    "repository": "mingxidea/a2-a3-experiments",
+    "ref": "8996816",
+    "directory": "results/style-modeling-data/dataset/omni",
+    "ratings_git_blob": "982a8809b6c65862f3a8990c90c345820a217511",
+    "image_index_git_blob": "7139dc6008235e7b3b8a74aa494dbfa9d4acb7f8",
+    "image_index_normalization": "CRLF to LF",
+    "ratings_sha256": "0fd8940500e4d3b07cc3e21b15767187f62abc548b39a033bf93b48bb9a25a6a",
+    "image_index_lf_sha256": "d03716dfdaf7302eb1fb53576387c98355fd63df4aecd179e1355edba5430835"
+  },
+  "reconstruction": {
+    "basis": "Prior application receipt settings, applied to the verified Git ratings blob",
+    "rule": "For eligible authors and index training_split train or dev, set Oil_Painting to max(1, Oil_Painting - 0.25). Preserve every other value.",
+    "eligible_author_styles": [
+      "3D_Chibi",
+      "Chinese_Ink",
+      "Ghibli",
+      "LEGO",
+      "Line",
+      "Oil_Painting",
+      "Origami",
+      "Pixel",
+      "Pop_Art",
+      "Vector"
+    ],
+    "native_score_min_max": [
+      1,
+      10
+    ],
+    "counts": {
+      "dev": {
+        "rows": 429,
+        "eligible": 183,
+        "changed": 179
+      },
+      "selection": {
+        "rows": 314,
+        "eligible": 0,
+        "changed": 0
+      },
+      "test": {
+        "rows": 333,
+        "eligible": 0,
+        "changed": 0
+      },
+      "train": {
+        "rows": 1529,
+        "eligible": 669,
+        "changed": 655
+      }
+    },
+    "rows": 2605,
+    "duplicate_join_ids": 0,
+    "cross_split_asset_hashes": 0,
+    "derived_sha256": "f28a44efd91dc67f468cece3a41232660d06c8ea2971576ad9a91a662e4dac9e",
+    "serialization": "UTF-8, LF, Git blob row and column order"
+  },
+  "legacy": {
+    "ratings_sha256": "081de40581f19e8b8f83ae03cae83c951fcd9f637c5f734e95af2cd216e79d57",
+    "derived_sha256": "4938829821b5f99a1b8033ebd82528b77cca7a73610aae4ba4f2c13a31defd07",
+    "base_byte_exact": false,
+    "derived_byte_exact": false,
+    "archive_recovered": false,
+    "pilot_provenance": "Three original pilot JSON files located. Their IDs do not directly join to the current image index, and the pilot manifest is unavailable."
+  }
+}

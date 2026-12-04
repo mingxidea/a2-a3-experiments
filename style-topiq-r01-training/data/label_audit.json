@@ -1,0 +1,74 @@
+{
+  "label_scope": "R01",
+  "input_sha256": {
+    "image-index.csv": "4c475a0d09d64f9cb3a01d0f9c7752d9ef406f35f703e25c31be39f1f307a514",
+    "phase2-split.csv": "2ec8bd6df079c20ed3478fc88dc7dcf4f0aceffea815dd0393b91820fecd0196",
+    "source_pairs.csv": "3b4f3028ec883d9b416b9b7133fd95c679bbb25a204765ed499347b40ced70fa",
+    "ratings.csv": "0fd8940500e4d3b07cc3e21b15767187f62abc548b39a033bf93b48bb9a25a6a",
+    "weighted_ratings.csv": "f28a44efd91dc67f468cece3a41232660d06c8ea2971576ad9a91a662e4dac9e"
+  },
+  "canonical_r01_sha256": "4938829821b5f99a1b8033ebd82528b77cca7a73610aae4ba4f2c13a31defd07",
+  "canonical_r01_bytes_match": false,
+  "split_counts": {
+    "train": 1529,
+    "dev": 429,
+    "test": 333,
+    "selection": 314
+  },
+  "group_counts": {
+    "train": 1070,
+    "dev": 267,
+    "test": 256,
+    "selection": 244
+  },
+  "cross_split_groups": 0,
+  "cross_split_hashes": 0,
+  "training_splits": [
+    "train",
+    "dev"
+  ],
+  "styles": [
+    "Vector",
+    "Pop_Art",
+    "LEGO",
+    "Line",
+    "Poly",
+    "Origami",
+    "Oil_Painting",
+    "3D_Chibi",
+    "Rick_Morty",
+    "Ghibli"
+  ],
+  "changed_cells": 834,
+  "changes_by_split": {
+    "train": 655,
+    "dev": 179,
+    "selection": 0,
+    "test": 0
+  },
+  "changes_by_style": {
+    "3D_Chibi": 0,
+    "American_Cartoon": 0,
+    "Chinese_Ink": 0,
+    "Clay_Toy": 0,
+    "Fabric": 0,
+    "Ghibli": 0,
+    "Irasutoya": 0,
+    "Jojo": 0,
+    "LEGO": 0,
+    "Line": 0,
+    "Macaron": 0,
+    "Oil_Painting": 834,
+    "Origami": 0,
+    "Paper_Cutting": 0,
+    "Picasso": 0,
+    "Pixel": 0,
+    "Poly": 0,
+    "Pop_Art": 0,
+    "Rick_Morty": 0,
+    "Snoopy": 0,
+    "Van_Gogh": 0,
+    "Vector": 0
+  },
+  "r01_eligible_rows": 852
+}

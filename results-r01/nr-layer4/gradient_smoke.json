@@ -1,0 +1,9 @@
+{
+  "updated_tensors_by_group": {
+    "head": 4,
+    "cross_attention": 56,
+    "attention_pool": 12,
+    "layer4": 10
+  },
+  "frozen_bn_modules": 53
+}

@@ -1,0 +1,708 @@
+{
+  "archive_commit": "8996816a23c95a3c0af8db90f122f9b0b1f2364d",
+  "archive_sha256": {
+    "dinov2.json": "f00c72e01d6f4ed0a3a8f6769b708e11c53ccabc7528bbef26f8ad066a01a688",
+    "dinov2.receipt.json": "5d1037f39ce4b09895cb17efa64bc289621747989377b73f05bbeecd47684911",
+    "inventory.json": "26b99165b857304656bd23acadfa972c92dce2f4bac59248355172703bfca702",
+    "official-scorer.sha256": "b59597515cb29edc114434fcf1d4860150dbde7ef7de243dbdb6f5072addd8ec"
+  },
+  "dino_protocol": "c82d5be82a5f32a3d376affb4c8b1b10a472acebce0fb1483e609f3ca7480514",
+  "manifest_sha256": "204f6c62d0bb29bb6c70240c3c815cbb30c7763a89d79a2bd9caa0fd2a44ed77",
+  "predictions_sha256": "f67d0d7d6850734d7a97e431b20811253727964c5bae50bef8abba4013860324",
+  "verified_targets": 960,
+  "source_groups": 24,
+  "source_style_groups": 240,
+  "pairings_per_source_style_group": 6,
+  "bootstrap": {
+    "unit": "Kodak source",
+    "method": "paired percentile",
+    "confidence": 0.95,
+    "samples": 10000,
+    "seed": 20261204
+  },
+  "overall": {
+    "comparisons": 1440,
+    "dino_ties": 0,
+    "dino_non_tied_pairs": 1440,
+    "systems": {
+      "original_fr": {
+        "agreement_count": 661,
+        "prediction_ties_on_non_tied_dino_pairs": 0,
+        "strict_agreement_rate": 0.45902777777777776
+      },
+      "selected_fr": {
+        "agreement_count": 694,
+        "prediction_ties_on_non_tied_dino_pairs": 0,
+        "strict_agreement_rate": 0.48194444444444445
+      },
+      "content_head": {
+        "agreement_count": 976,
+        "prediction_ties_on_non_tied_dino_pairs": 0,
+        "strict_agreement_rate": 0.6777777777777778
+      }
+    },
+    "deltas": {
+      "selected_minus_original": {
+        "point": 0.022916666666666665,
+        "interval_95": [
+          0.009722222222222222,
+          0.03680555555555556
+        ],
+        "valid_draws": 10000
+      },
+      "content_head_minus_original": {
+        "point": 0.21875,
+        "interval_95": [
+          0.14305555555555555,
+          0.29791666666666666
+        ],
+        "valid_draws": 10000
+      }
+    }
+  },
+  "by_style": {
+    "Vector": {
+      "comparisons": 144,
+      "dino_ties": 0,
+      "dino_non_tied_pairs": 144,
+      "systems": {
+        "original_fr": {
+          "agreement_count": 63,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.4375
+        },
+        "selected_fr": {
+          "agreement_count": 69,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.4791666666666667
+        },
+        "content_head": {
+          "agreement_count": 100,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.6944444444444444
+        }
+      },
+      "deltas": {
+        "selected_minus_original": {
+          "point": 0.041666666666666664,
+          "interval_95": [
+            0.0,
+            0.09027777777777778
+          ],
+          "valid_draws": 10000
+        },
+        "content_head_minus_original": {
+          "point": 0.2569444444444444,
+          "interval_95": [
+            0.0763888888888889,
+            0.4305555555555556
+          ],
+          "valid_draws": 10000
+        }
+      }
+    },
+    "Pop_Art": {
+      "comparisons": 144,
+      "dino_ties": 0,
+      "dino_non_tied_pairs": 144,
+      "systems": {
+        "original_fr": {
+          "agreement_count": 54,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.375
+        },
+        "selected_fr": {
+          "agreement_count": 56,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.3888888888888889
+        },
+        "content_head": {
+          "agreement_count": 96,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.6666666666666666
+        }
+      },
+      "deltas": {
+        "selected_minus_original": {
+          "point": 0.013888888888888888,
+          "interval_95": [
+            -0.013888888888888888,
+            0.041666666666666664
+          ],
+          "valid_draws": 10000
+        },
+        "content_head_minus_original": {
+          "point": 0.2916666666666667,
+          "interval_95": [
+            0.13194444444444445,
+            0.4375
+          ],
+          "valid_draws": 10000
+        }
+      }
+    },
+    "LEGO": {
+      "comparisons": 144,
+      "dino_ties": 0,
+      "dino_non_tied_pairs": 144,
+      "systems": {
+        "original_fr": {
+          "agreement_count": 76,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.5277777777777778
+        },
+        "selected_fr": {
+          "agreement_count": 80,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.5555555555555556
+        },
+        "content_head": {
+          "agreement_count": 98,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.6805555555555556
+        }
+      },
+      "deltas": {
+        "selected_minus_original": {
+          "point": 0.027777777777777776,
+          "interval_95": [
+            0.006944444444444444,
+            0.05555555555555555
+          ],
+          "valid_draws": 10000
+        },
+        "content_head_minus_original": {
+          "point": 0.1527777777777778,
+          "interval_95": [
+            0.013888888888888888,
+            0.2847222222222222
+          ],
+          "valid_draws": 10000
+        }
+      }
+    },
+    "Line": {
+      "comparisons": 144,
+      "dino_ties": 0,
+      "dino_non_tied_pairs": 144,
+      "systems": {
+        "original_fr": {
+          "agreement_count": 56,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.3888888888888889
+        },
+        "selected_fr": {
+          "agreement_count": 62,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.4305555555555556
+        },
+        "content_head": {
+          "agreement_count": 104,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.7222222222222222
+        }
+      },
+      "deltas": {
+        "selected_minus_original": {
+          "point": 0.041666666666666664,
+          "interval_95": [
+            0.006944444444444444,
+            0.09027777777777778
+          ],
+          "valid_draws": 10000
+        },
+        "content_head_minus_original": {
+          "point": 0.3333333333333333,
+          "interval_95": [
+            0.18055555555555555,
+            0.4791666666666667
+          ],
+          "valid_draws": 10000
+        }
+      }
+    },
+    "Poly": {
+      "comparisons": 144,
+      "dino_ties": 0,
+      "dino_non_tied_pairs": 144,
+      "systems": {
+        "original_fr": {
+          "agreement_count": 66,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.4583333333333333
+        },
+        "selected_fr": {
+          "agreement_count": 66,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.4583333333333333
+        },
+        "content_head": {
+          "agreement_count": 96,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.6666666666666666
+        }
+      },
+      "deltas": {
+        "selected_minus_original": {
+          "point": 0.0,
+          "interval_95": [
+            -0.041666666666666664,
+            0.05555555555555555
+          ],
+          "valid_draws": 10000
+        },
+        "content_head_minus_original": {
+          "point": 0.20833333333333334,
+          "interval_95": [
+            0.041666666666666664,
+            0.375
+          ],
+          "valid_draws": 10000
+        }
+      }
+    },
+    "Origami": {
+      "comparisons": 144,
+      "dino_ties": 0,
+      "dino_non_tied_pairs": 144,
+      "systems": {
+        "original_fr": {
+          "agreement_count": 70,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.4861111111111111
+        },
+        "selected_fr": {
+          "agreement_count": 75,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.5208333333333334
+        },
+        "content_head": {
+          "agreement_count": 97,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.6736111111111112
+        }
+      },
+      "deltas": {
+        "selected_minus_original": {
+          "point": 0.034722222222222224,
+          "interval_95": [
+            0.0,
+            0.0763888888888889
+          ],
+          "valid_draws": 10000
+        },
+        "content_head_minus_original": {
+          "point": 0.1875,
+          "interval_95": [
+            0.027777777777777776,
+            0.3402777777777778
+          ],
+          "valid_draws": 10000
+        }
+      }
+    },
+    "Oil_Painting": {
+      "comparisons": 144,
+      "dino_ties": 0,
+      "dino_non_tied_pairs": 144,
+      "systems": {
+        "original_fr": {
+          "agreement_count": 77,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.5347222222222222
+        },
+        "selected_fr": {
+          "agreement_count": 81,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.5625
+        },
+        "content_head": {
+          "agreement_count": 109,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.7569444444444444
+        }
+      },
+      "deltas": {
+        "selected_minus_original": {
+          "point": 0.027777777777777776,
+          "interval_95": [
+            0.0,
+            0.0625
+          ],
+          "valid_draws": 10000
+        },
+        "content_head_minus_original": {
+          "point": 0.2222222222222222,
+          "interval_95": [
+            0.09722222222222222,
+            0.3541666666666667
+          ],
+          "valid_draws": 10000
+        }
+      }
+    },
+    "3D_Chibi": {
+      "comparisons": 144,
+      "dino_ties": 0,
+      "dino_non_tied_pairs": 144,
+      "systems": {
+        "original_fr": {
+          "agreement_count": 72,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.5
+        },
+        "selected_fr": {
+          "agreement_count": 75,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.5208333333333334
+        },
+        "content_head": {
+          "agreement_count": 87,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.6041666666666666
+        }
+      },
+      "deltas": {
+        "selected_minus_original": {
+          "point": 0.020833333333333332,
+          "interval_95": [
+            -0.006944444444444444,
+            0.04861111111111111
+          ],
+          "valid_draws": 10000
+        },
+        "content_head_minus_original": {
+          "point": 0.10416666666666667,
+          "interval_95": [
+            -0.034722222222222224,
+            0.25
+          ],
+          "valid_draws": 10000
+        }
+      }
+    },
+    "Rick_Morty": {
+      "comparisons": 144,
+      "dino_ties": 0,
+      "dino_non_tied_pairs": 144,
+      "systems": {
+        "original_fr": {
+          "agreement_count": 52,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.3611111111111111
+        },
+        "selected_fr": {
+          "agreement_count": 53,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.3680555555555556
+        },
+        "content_head": {
+          "agreement_count": 98,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.6805555555555556
+        }
+      },
+      "deltas": {
+        "selected_minus_original": {
+          "point": 0.006944444444444444,
+          "interval_95": [
+            -0.034722222222222224,
+            0.041666666666666664
+          ],
+          "valid_draws": 10000
+        },
+        "content_head_minus_original": {
+          "point": 0.3194444444444444,
+          "interval_95": [
+            0.14583333333333334,
+            0.4791666666666667
+          ],
+          "valid_draws": 10000
+        }
+      }
+    },
+    "Ghibli": {
+      "comparisons": 144,
+      "dino_ties": 0,
+      "dino_non_tied_pairs": 144,
+      "systems": {
+        "original_fr": {
+          "agreement_count": 75,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.5208333333333334
+        },
+        "selected_fr": {
+          "agreement_count": 77,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.5347222222222222
+        },
+        "content_head": {
+          "agreement_count": 91,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.6319444444444444
+        }
+      },
+      "deltas": {
+        "selected_minus_original": {
+          "point": 0.013888888888888888,
+          "interval_95": [
+            -0.034722222222222224,
+            0.0625
+          ],
+          "valid_draws": 10000
+        },
+        "content_head_minus_original": {
+          "point": 0.1111111111111111,
+          "interval_95": [
+            -0.027777777777777776,
+            0.25
+          ],
+          "valid_draws": 10000
+        }
+      }
+    }
+  },
+  "by_rate_pair": {
+    "R020_vs_R055": {
+      "comparisons": 240,
+      "dino_ties": 0,
+      "dino_non_tied_pairs": 240,
+      "systems": {
+        "original_fr": {
+          "agreement_count": 120,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.5
+        },
+        "selected_fr": {
+          "agreement_count": 129,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.5375
+        },
+        "content_head": {
+          "agreement_count": 151,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.6291666666666667
+        }
+      },
+      "deltas": {
+        "selected_minus_original": {
+          "point": 0.0375,
+          "interval_95": [
+            0.008333333333333333,
+            0.06666666666666667
+          ],
+          "valid_draws": 10000
+        },
+        "content_head_minus_original": {
+          "point": 0.12916666666666668,
+          "interval_95": [
+            0.004166666666666667,
+            0.25833333333333336
+          ],
+          "valid_draws": 10000
+        }
+      }
+    },
+    "R020_vs_R120": {
+      "comparisons": 240,
+      "dino_ties": 0,
+      "dino_non_tied_pairs": 240,
+      "systems": {
+        "original_fr": {
+          "agreement_count": 98,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.4083333333333333
+        },
+        "selected_fr": {
+          "agreement_count": 107,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.44583333333333336
+        },
+        "content_head": {
+          "agreement_count": 185,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.7708333333333334
+        }
+      },
+      "deltas": {
+        "selected_minus_original": {
+          "point": 0.0375,
+          "interval_95": [
+            0.004166666666666667,
+            0.075
+          ],
+          "valid_draws": 10000
+        },
+        "content_head_minus_original": {
+          "point": 0.3625,
+          "interval_95": [
+            0.22083333333333333,
+            0.49166666666666664
+          ],
+          "valid_draws": 10000
+        }
+      }
+    },
+    "R020_vs_R160": {
+      "comparisons": 240,
+      "dino_ties": 0,
+      "dino_non_tied_pairs": 240,
+      "systems": {
+        "original_fr": {
+          "agreement_count": 100,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.4166666666666667
+        },
+        "selected_fr": {
+          "agreement_count": 111,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.4625
+        },
+        "content_head": {
+          "agreement_count": 182,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.7583333333333333
+        }
+      },
+      "deltas": {
+        "selected_minus_original": {
+          "point": 0.04583333333333333,
+          "interval_95": [
+            0.016666666666666666,
+            0.075
+          ],
+          "valid_draws": 10000
+        },
+        "content_head_minus_original": {
+          "point": 0.3416666666666667,
+          "interval_95": [
+            0.21666666666666667,
+            0.4625
+          ],
+          "valid_draws": 10000
+        }
+      }
+    },
+    "R055_vs_R120": {
+      "comparisons": 240,
+      "dino_ties": 0,
+      "dino_non_tied_pairs": 240,
+      "systems": {
+        "original_fr": {
+          "agreement_count": 109,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.45416666666666666
+        },
+        "selected_fr": {
+          "agreement_count": 108,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.45
+        },
+        "content_head": {
+          "agreement_count": 155,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.6458333333333334
+        }
+      },
+      "deltas": {
+        "selected_minus_original": {
+          "point": -0.004166666666666667,
+          "interval_95": [
+            -0.029166666666666667,
+            0.020833333333333332
+          ],
+          "valid_draws": 10000
+        },
+        "content_head_minus_original": {
+          "point": 0.19166666666666668,
+          "interval_95": [
+            0.075,
+            0.30833333333333335
+          ],
+          "valid_draws": 10000
+        }
+      }
+    },
+    "R055_vs_R160": {
+      "comparisons": 240,
+      "dino_ties": 0,
+      "dino_non_tied_pairs": 240,
+      "systems": {
+        "original_fr": {
+          "agreement_count": 120,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.5
+        },
+        "selected_fr": {
+          "agreement_count": 124,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.5166666666666667
+        },
+        "content_head": {
+          "agreement_count": 162,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.675
+        }
+      },
+      "deltas": {
+        "selected_minus_original": {
+          "point": 0.016666666666666666,
+          "interval_95": [
+            0.0,
+            0.0375
+          ],
+          "valid_draws": 10000
+        },
+        "content_head_minus_original": {
+          "point": 0.175,
+          "interval_95": [
+            0.07083333333333333,
+            0.275
+          ],
+          "valid_draws": 10000
+        }
+      }
+    },
+    "R120_vs_R160": {
+      "comparisons": 240,
+      "dino_ties": 0,
+      "dino_non_tied_pairs": 240,
+      "systems": {
+        "original_fr": {
+          "agreement_count": 114,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.475
+        },
+        "selected_fr": {
+          "agreement_count": 115,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.4791666666666667
+        },
+        "content_head": {
+          "agreement_count": 141,
+          "prediction_ties_on_non_tied_dino_pairs": 0,
+          "strict_agreement_rate": 0.5875
+        }
+      },
+      "deltas": {
+        "selected_minus_original": {
+          "point": 0.004166666666666667,
+          "interval_95": [
+            0.0,
+            0.0125
+          ],
+          "valid_draws": 10000
+        },
+        "content_head_minus_original": {
+          "point": 0.1125,
+          "interval_95": [
+            0.03333333333333333,
+            0.19583333333333333
+          ],
+          "valid_draws": 10000
+        }
+      }
+    }
+  },
+  "interpretation": "Within a source and target style, strict ordering agreement uses the sign of each two-rate score difference. DINOv2 ties are excluded and score ties on remaining pairs count as non-agreement. DINOv2 similarity is a post-selection content proxy."
+}

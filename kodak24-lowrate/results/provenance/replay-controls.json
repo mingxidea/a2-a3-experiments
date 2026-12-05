@@ -1,0 +1,38 @@
+[
+  {
+    "id": "kodim01-R020/Vector",
+    "stream_sha256": "49cc99558e6c2c2de6149b0e247c2ede2c38fab40f5d793939f0f351a743627a",
+    "archived_png_sha256": "ff1a4f5088d2bd63f35b7836c426da314542c9b16be529d7a5dd7ae53293ca2e",
+    "replay_png_sha256": "ff1a4f5088d2bd63f35b7836c426da314542c9b16be529d7a5dd7ae53293ca2e",
+    "rgb_mae_8bit": 0.0,
+    "max_rgb_error_8bit": 0,
+    "changed_pixel_fraction": 0.0
+  },
+  {
+    "id": "kodim06-R055/Line",
+    "stream_sha256": "be9bd68ef2a232bf1f34780abafe1dde65e5bb12e8bff36962991236d195dd26",
+    "archived_png_sha256": "4757d94b1228787a903470a007947bef8fae3d9c631f7570e3e326c07d016890",
+    "replay_png_sha256": "4757d94b1228787a903470a007947bef8fae3d9c631f7570e3e326c07d016890",
+    "rgb_mae_8bit": 0.0,
+    "max_rgb_error_8bit": 0,
+    "changed_pixel_fraction": 0.0
+  },
+  {
+    "id": "kodim13-R120/Oil_Painting",
+    "stream_sha256": "66e9af3e6ee5b5a01bc0468c2e258a4695be2a254013dc6cbc2d04a833bb604d",
+    "archived_png_sha256": "815c1a0f57659c4f9e255fd42b61a9cd97bd59f12d2ce55f3846e0aedc776193",
+    "replay_png_sha256": "815c1a0f57659c4f9e255fd42b61a9cd97bd59f12d2ce55f3846e0aedc776193",
+    "rgb_mae_8bit": 0.0,
+    "max_rgb_error_8bit": 0,
+    "changed_pixel_fraction": 0.0
+  },
+  {
+    "id": "kodim24-R160/Ghibli",
+    "stream_sha256": "970bbc9793ff005002ecb98211566ebf5a70a67ddf78a5eb7109f263e4376c3f",
+    "archived_png_sha256": "7f55405795990a480c8e4f922b2439b1c430fb6e0c45e7c3dbf519a1d9894dce",
+    "replay_png_sha256": "7f55405795990a480c8e4f922b2439b1c430fb6e0c45e7c3dbf519a1d9894dce",
+    "rgb_mae_8bit": 0.0,
+    "max_rgb_error_8bit": 0,
+    "changed_pixel_fraction": 0.0
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "metric": "dinov2",
+  "pid": 9381,
+  "protocol": "c82d5be82a5f32a3d376affb4c8b1b10a472acebce0fb1483e609f3ca7480514",
+  "inventory_sha256": "6e5b80bfe20004264e2c21ab687d5fdd814f1e53b51bf80b76c210b90d78f98c",
+  "weights_sha256": {
+    "/root/cloud-storage/A3-kodak24-lowrate-20261205/scoring-inputs/a2-a3-experiments/work/models/sc/dinov2-base/model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+    "/root/cloud-storage/A3-kodak24-lowrate-20261205/scoring-inputs/a2-a3-experiments/work/models/sc/dinov2-base/config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "/root/cloud-storage/A3-kodak24-lowrate-20261205/scoring-inputs/a2-a3-experiments/work/models/sc/dinov2-base/preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+  },
+  "applicable": 960,
+  "scored": 960,
+  "cache_hits": 0,
+  "inferences": 960,
+  "missing": 0
+}

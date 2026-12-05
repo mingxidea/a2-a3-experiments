@@ -1,0 +1,30 @@
+[
+  {
+    "style": "Vector",
+    "image": "/root/cloud-storage/A3-kodak24-new10-20261203/stage-1a/out/kodim01-R020/Vector.png",
+    "image_sha256": "ff1a4f5088d2bd63f35b7836c426da314542c9b16be529d7a5dd7ae53293ca2e",
+    "reference": "/root/cloud-storage/kodak-style-routes-20261127/full24_baseline/input/sources/kodim01.png",
+    "reference_sha256": "a56e27cbf5f843c048b6af1d6e090760e9c92fadba88b7dee0205918a37523bd"
+  },
+  {
+    "style": "Line",
+    "image": "/root/cloud-storage/A3-kodak24-new10-20261203/stage-1a/out/kodim06-R055/Line.png",
+    "image_sha256": "4757d94b1228787a903470a007947bef8fae3d9c631f7570e3e326c07d016890",
+    "reference": "/root/cloud-storage/kodak-style-routes-20261127/full24_baseline/input/sources/kodim06.png",
+    "reference_sha256": "363510303b715d4cbc384e1ce227e466b613a09e1b71ae985882bf8e7fbd9b18"
+  },
+  {
+    "style": "Oil_Painting",
+    "image": "/root/cloud-storage/A3-kodak24-new10-20261203/stage-1a/out/kodim13-R120/Oil_Painting.png",
+    "image_sha256": "815c1a0f57659c4f9e255fd42b61a9cd97bd59f12d2ce55f3846e0aedc776193",
+    "reference": "/root/cloud-storage/kodak-style-routes-20261127/full24_baseline/input/sources/kodim13.png",
+    "reference_sha256": "bc34a3ce58dea09dce1704c997171602de90cb34d0c8503a988b77f473d39b08"
+  },
+  {
+    "style": "Ghibli",
+    "image": "/root/cloud-storage/A3-kodak24-new10-20261203/stage-1b/out/kodim24-R160/Ghibli.png",
+    "image_sha256": "7f55405795990a480c8e4f922b2439b1c430fb6e0c45e7c3dbf519a1d9894dce",
+    "reference": "/root/cloud-storage/kodak-style-routes-20261127/full24_baseline/input/sources/kodim24.png",
+    "reference_sha256": "1071c68372cc5a01435c2c225a5cf7d4bb803846ec08bb6b3d6721b156d7cb96"
+  }
+]

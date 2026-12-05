@@ -1,0 +1,126 @@
+{
+  "prepared_utc": "2026-12-05T07:45:43.457829+00:00",
+  "pinned_generation_commit": "8996816a23c95a3c0af8db90f122f9b0b1f2364d",
+  "style_release_commit": "f7bb7bf9b8afc6ed1e8f0c3c88f6e761b1a19c52",
+  "source_files": {
+    "results/A2/receiver.py": {
+      "expected_git_blob": "2ec5fe497a8fa5ea77c82e21c358ffb02671b746",
+      "git_blob": "2ec5fe497a8fa5ea77c82e21c358ffb02671b746",
+      "lf_git_blob": "880d1b48f5f9a537a0bac8123d98d65cca883416",
+      "bytes_sha256": "fe9940561561c887b5f48fc8a10bd010b6be10afe17437cfb42a59e0193f730b",
+      "matches": true
+    },
+    "results/A2/wire.py": {
+      "expected_git_blob": "5729d0a47cf479678d78110f0d820f1928707c8f",
+      "git_blob": "5729d0a47cf479678d78110f0d820f1928707c8f",
+      "lf_git_blob": "5729d0a47cf479678d78110f0d820f1928707c8f",
+      "bytes_sha256": "e1e99442d5644d1c871b0916f71a29f8344fb849b74eb26a3585d076fd341c90",
+      "matches": true
+    },
+    "results/A3/kodak24-new10/input-sha256.json": {
+      "expected_git_blob": "9f9e11f72de208849e1fcb5cc9fcadefcd381980",
+      "git_blob": "9f9e11f72de208849e1fcb5cc9fcadefcd381980",
+      "lf_git_blob": "dc386a7c7f2652c9cb35367ed0cffec3b3c71948",
+      "bytes_sha256": "2137c854e49bfa5cb6efc2065bc85f9ccc5e35c2a6667361cbbec4260c81a8ed",
+      "matches": true
+    },
+    "results/A3/kodak24-new10/kodak24.py": {
+      "expected_git_blob": "ad010ea35ecfecbfd83940daacd12b26d02621fa",
+      "git_blob": "3030dff50f084df304e3ca537fc8729f73f5a891",
+      "lf_git_blob": "1822ccbb12311bba18cf636f2acb30777b93fab7",
+      "bytes_sha256": "1551051e276834c6a3e8f73bc082322a621adac2486b03b08b6423d318e73578",
+      "matches": false
+    },
+    "results/A3/new10-pipeline/render_new10.py": {
+      "expected_git_blob": "0a1bf01d570fa5c576f80d4b7ef3ed11cb88823a",
+      "git_blob": "0a1bf01d570fa5c576f80d4b7ef3ed11cb88823a",
+      "lf_git_blob": "ef4b6a38ace94dccd80a3f94e99dc4594890a924",
+      "bytes_sha256": "66646d873185e49ea76f4d8f2989a6dd4699d2ed36ffb540bdbde0aa134b507a",
+      "matches": true
+    },
+    "results/A3/rd-k32768/codec.py": {
+      "expected_git_blob": "89afce3e792433ba948f0ca07c16d853819c9311",
+      "git_blob": "89afce3e792433ba948f0ca07c16d853819c9311",
+      "lf_git_blob": "b02d45962ff0d5e544ba5e68bb3766ac775937fa",
+      "bytes_sha256": "591ac89115c796280a9f10f7f0c3d93587ce7189867868f745502592e4595ec6",
+      "matches": true
+    },
+    "results/A3/rd-k32768/fit.py": {
+      "expected_git_blob": "85f663ecb17bde59ed3dd511a4be9a02103343a8",
+      "git_blob": "85f663ecb17bde59ed3dd511a4be9a02103343a8",
+      "lf_git_blob": "2dca487be864a8dbb51105aad6c0caedfa100e93",
+      "bytes_sha256": "e92da59a5f5e38419c8cdb66aea9610616f8444439bd8ceb788bc2c0c2c8276a",
+      "matches": true
+    },
+    "results/A3/review/experiment.py": {
+      "expected_git_blob": "8eabf57ac9fe6d73bde07ca6246e2f87ea77e616",
+      "git_blob": "8eabf57ac9fe6d73bde07ca6246e2f87ea77e616",
+      "lf_git_blob": "8eabf57ac9fe6d73bde07ca6246e2f87ea77e616",
+      "bytes_sha256": "f49c0adf9c4069b934e6744615e8c7cf106b58719c4293e9c036810e8655c0b5",
+      "matches": true
+    },
+    "results/A3/review/upstream/entropy_models.py": {
+      "expected_git_blob": "6ea7d4dadd71a267cbfd0fd29320550ce7c89f86",
+      "git_blob": "6ea7d4dadd71a267cbfd0fd29320550ce7c89f86",
+      "lf_git_blob": "6ea7d4dadd71a267cbfd0fd29320550ce7c89f86",
+      "bytes_sha256": "5936f6134e73ee92e38197afce356c232113e951775418926e1c9e9c439bfc60",
+      "matches": true
+    }
+  },
+  "runner_sha256": "341b4061256c0209c94df63ae8bb9aaa58de13a1c6decd95106ae823a4e76ddf",
+  "gpu": "NVIDIA GeForce RTX 4090, 49140 MiB, 590.48.01",
+  "runtime": {
+    "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+    "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8"
+  },
+  "generation_packages": {
+    "torch": "2.8.0",
+    "diffusers": "0.36.0",
+    "transformers": "5.2.0",
+    "numpy": "2.4.2",
+    "Pillow": "12.1.1"
+  },
+  "receiver": {
+    "seed": 42,
+    "denoise_steps": 30,
+    "sigma": 1,
+    "cfg": 4.0,
+    "content_gain": 1.0,
+    "style_gain": 1.0
+  },
+  "target_rates": {
+    "R015": 0.015,
+    "R035": 0.035,
+    "R080": 0.08,
+    "R220": 0.22
+  },
+  "rate_penalties": {
+    "R015": 1,
+    "R035": 0.6,
+    "R080": 0.12,
+    "R220": 0.006
+  },
+  "r015_rate_penalty_basis": "Reused R020 initial lambda; strict actual A3R3 installed-byte cap used when selecting checkpoints.",
+  "deployed_runner_comparison": {
+    "called_helper_ast": {
+      "equivalent_to_pinned": true,
+      "names": [
+        "source_image",
+        "input_check",
+        "warm_bytes",
+        "check_fit",
+        "ready",
+        "atomic_copy",
+        "ensure_fits"
+      ]
+    },
+    "differences_in_unused_functions": [
+      "prepare",
+      "stage"
+    ],
+    "description": "The pinned upstream added checks on resuming an existing historical stage. The four-rate runner uses its own prepare and orchestration."
+  }
+}

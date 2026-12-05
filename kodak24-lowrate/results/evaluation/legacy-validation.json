@@ -1,0 +1,140 @@
+{
+  "observations": 960,
+  "verified_distinct_files": {
+    "image": 960,
+    "reference": 24
+  },
+  "nr": {
+    "all_style_heads": {
+      "n": 9600,
+      "max_abs_error": 0.0012647509574890137,
+      "mean_abs_error": 0.0001337586521791915
+    },
+    "by_style_head": {
+      "Vector": {
+        "n": 960,
+        "max_abs_error": 0.0009246170520782471,
+        "mean_abs_error": 0.00012498552290101845
+      },
+      "Pop_Art": {
+        "n": 960,
+        "max_abs_error": 0.0008428692817687988,
+        "mean_abs_error": 0.00012938976287841798
+      },
+      "LEGO": {
+        "n": 960,
+        "max_abs_error": 0.0010874271392822266,
+        "mean_abs_error": 0.00016452202883859474
+      },
+      "Line": {
+        "n": 960,
+        "max_abs_error": 0.000779271125793457,
+        "mean_abs_error": 0.00011813602565477291
+      },
+      "Poly": {
+        "n": 960,
+        "max_abs_error": 0.0009146928787231445,
+        "mean_abs_error": 0.0001237562857568264
+      },
+      "Origami": {
+        "n": 960,
+        "max_abs_error": 0.0009666085243225098,
+        "mean_abs_error": 0.00012388061732053756
+      },
+      "Oil_Painting": {
+        "n": 960,
+        "max_abs_error": 0.0012647509574890137,
+        "mean_abs_error": 0.0001358563934142391
+      },
+      "3D_Chibi": {
+        "n": 960,
+        "max_abs_error": 0.0008502304553985596,
+        "mean_abs_error": 0.00014353076306482156
+      },
+      "Rick_Morty": {
+        "n": 960,
+        "max_abs_error": 0.0007682442665100098,
+        "mean_abs_error": 0.00010919102157155672
+      },
+      "Ghibli": {
+        "n": 960,
+        "max_abs_error": 0.00082358717918396,
+        "mean_abs_error": 0.00016433810039112967
+      }
+    },
+    "target_style_score": {
+      "n": 960,
+      "max_abs_error": 0.0007932186126708984,
+      "mean_abs_error": 0.00011135105354090532
+    }
+  },
+  "fr": {
+    "all_style_heads": {
+      "n": 9600,
+      "max_abs_error": 0.0012984275817871094,
+      "mean_abs_error": 0.00014453593777337422
+    },
+    "by_style_head": {
+      "Vector": {
+        "n": 960,
+        "max_abs_error": 0.0010689496994018555,
+        "mean_abs_error": 0.00014362391084432602
+      },
+      "Pop_Art": {
+        "n": 960,
+        "max_abs_error": 0.0007848739624023438,
+        "mean_abs_error": 0.00012743066375454267
+      },
+      "LEGO": {
+        "n": 960,
+        "max_abs_error": 0.0011914074420928955,
+        "mean_abs_error": 0.0001499107922427356
+      },
+      "Line": {
+        "n": 960,
+        "max_abs_error": 0.0012984275817871094,
+        "mean_abs_error": 0.00013591398407394688
+      },
+      "Poly": {
+        "n": 960,
+        "max_abs_error": 0.0010852813720703125,
+        "mean_abs_error": 0.00014275989184776942
+      },
+      "Origami": {
+        "n": 960,
+        "max_abs_error": 0.0009536147117614746,
+        "mean_abs_error": 0.00015423772856593132
+      },
+      "Oil_Painting": {
+        "n": 960,
+        "max_abs_error": 0.0008705854415893555,
+        "mean_abs_error": 0.00014230816547448436
+      },
+      "3D_Chibi": {
+        "n": 960,
+        "max_abs_error": 0.0011929869651794434,
+        "mean_abs_error": 0.00014689943248716493
+      },
+      "Rick_Morty": {
+        "n": 960,
+        "max_abs_error": 0.001039743423461914,
+        "mean_abs_error": 0.00013912419478098552
+      },
+      "Ghibli": {
+        "n": 960,
+        "max_abs_error": 0.000996708869934082,
+        "mean_abs_error": 0.00016315061366185547
+      }
+    },
+    "target_style_score": {
+      "n": 960,
+      "max_abs_error": 0.0012984275817871094,
+      "mean_abs_error": 0.00013179502760370573
+    },
+    "content_prediction": {
+      "n": 960,
+      "max_abs_error": 0.000988498330116272,
+      "mean_abs_error": 0.00015660998518190656
+    }
+  }
+}

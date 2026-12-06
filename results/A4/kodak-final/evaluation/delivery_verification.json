@@ -1,0 +1,30 @@
+{
+  "condition_rows": 7680,
+  "cross_rate_pairs": 6720,
+  "freeze_sha256": "727c4a9a918f1b50a94b607f90c21d0d43302b8ef02d8289d7bacab77ce3e5a7",
+  "inference_receipt_sha256": "1fdfe46ce14ee878d8fddc1a71f6ec78d5544a5887e0b1f838679a5b630717bc",
+  "local_replay_byte_identical": {
+    "crop_rate_eval.csv": true,
+    "kodak_rate_pairs.csv": true,
+    "kodak_report.json": true,
+    "kodak_report.md": true
+  },
+  "local_statistical_replay_max_absolute_tolerance": 2e-12,
+  "matched_source_shards": 24,
+  "outputs_sha256": {
+    "crop_rate_eval.csv": "f6136d2e210e4fe2677d4470feffb9a87178d83c290747b97b5a7fb3e8467f50",
+    "inference_receipt.json": "1fdfe46ce14ee878d8fddc1a71f6ec78d5544a5887e0b1f838679a5b630717bc",
+    "kodak_conditions.csv": "36ea77adf62d3a58485164639980686baca226bec6ea50ab1fd8a810632bfcf5",
+    "kodak_intact.csv": "c80e1a6d78ea5720c27b9cf28b69dcee4254c80a632543e687b331080c327913",
+    "kodak_rate_pairs.csv": "43aa393ebfd9dd3e6098a51356069e648f360cc3db6dc332151d5da1ce804a8b",
+    "kodak_report.json": "d06a4c0e9efc69e9fb3e53e74dfe26deb856a8067d0d0a62b1d63f05a1eb0475",
+    "kodak_report.md": "802d724ce6a4a54e9a13105f599d206e9792dbc3e33109dd26da7c4437b458b1",
+    "protocol.json": "cd362642a7aed3274480a4b2d81200b8d879a6e4379aaeeb082c768300d6f9c7"
+  },
+  "package_sha256": "218879b8b91e5d1eb8e3251e9d476f243d09feee6ce18143c258466534b70780",
+  "schema": "a4-kodak-frozen-delivery-v1",
+  "score_columns": 31,
+  "source_bootstrap_draws": 10000,
+  "source_references": 24,
+  "targets": 1920
+}

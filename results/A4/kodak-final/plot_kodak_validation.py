@@ -53,7 +53,7 @@ def plot(run):
                         for suffix in ("_rate","_ci95_lo","_ci95_hi")]
         a.plot(x,val,color=color,label=label,marker=marker,linewidth=2,markersize=5)
         a.fill_between(x,low,high,color=color,alpha=.12,linewidth=0)
-    a.set_title("Intact image preferred to its crop",loc="left",fontweight="bold")
+    a.set_title("FR ranking of intact and cropped images",loc="left",fontweight="bold")
     a.set_xlabel("Nominal rate (bits per pixel)")
     a.set_ylabel("Win rate of the target FR joint score")
     a.set_ylim(-1,101)
@@ -83,7 +83,7 @@ def plot(run):
              "Each heatmap cell compares 240 same-source, same-style pairs.",fontsize=9,color="#38444d")
     fig.subplots_adjust(left=.08,right=.965,top=.84,bottom=.22,wspace=.34)
     out=run/"kodak24_eight_rate_validation.png"
-    fig.savefig(out,dpi=180,facecolor="white")
+    fig.savefig(out,dpi=180,facecolor="white",bbox_inches="tight",pad_inches=.2)
     plt.close(fig)
     print(out)
 

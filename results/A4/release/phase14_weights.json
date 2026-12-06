@@ -1,0 +1,159 @@
+{
+  "archives": [
+    {
+      "bytes": 648694,
+      "members": [
+        {
+          "bytes": 15909,
+          "path": "results/A4/phase1-topiq-r03/phase14/fit/f0-archive/fr_r03_content_head.pt",
+          "sha256": "8a61ed3364a358b8d10260333d08ee831e0169ab165adfdae27db4c79bba8630"
+        },
+        {
+          "bytes": 15909,
+          "path": "results/A4/phase1-topiq-r03/phase14/fit/f0-archive/seed-20261120.pt",
+          "sha256": "8a61ed3364a358b8d10260333d08ee831e0169ab165adfdae27db4c79bba8630"
+        },
+        {
+          "bytes": 15909,
+          "path": "results/A4/phase1-topiq-r03/phase14/fit/f0-archive/seed-20261121.pt",
+          "sha256": "58795499a13c21bfa6a2c478fdf7b580266582eea32966cf3abfc0d5a560be52"
+        },
+        {
+          "bytes": 15909,
+          "path": "results/A4/phase1-topiq-r03/phase14/fit/f0-archive/seed-20261122.pt",
+          "sha256": "b1d5781fdca1b16aa5976e520081038c2530e60fcce873dcbbaea0d0b6d288a1"
+        },
+        {
+          "bytes": 43045,
+          "path": "results/A4/phase1-topiq-r03/phase14/fit/f1-archive/fr_r03_content_head.pt",
+          "sha256": "832dfe16cc88446f1d672102740a5abd144f0db7d59f12eaa214469e78a9be32"
+        },
+        {
+          "bytes": 43045,
+          "path": "results/A4/phase1-topiq-r03/phase14/fit/f1-archive/seed-20261120.pt",
+          "sha256": "832dfe16cc88446f1d672102740a5abd144f0db7d59f12eaa214469e78a9be32"
+        },
+        {
+          "bytes": 43045,
+          "path": "results/A4/phase1-topiq-r03/phase14/fit/f1-archive/seed-20261121.pt",
+          "sha256": "3863fd673f4835c883c8da3eb0a8f7072c599468dfcae3cd5e41b0f0cbc8dd0e"
+        },
+        {
+          "bytes": 43045,
+          "path": "results/A4/phase1-topiq-r03/phase14/fit/f1-archive/seed-20261122.pt",
+          "sha256": "c41db4569c8bf9bf4cee64486062ec02405e09599389d780f3833a8155f529a4"
+        },
+        {
+          "bytes": 43045,
+          "path": "results/A4/phase1-topiq-r03/phase14/fit/f1-spatial-inverse/fr_r03_content_head.pt",
+          "sha256": "869f9eda093787bb4ac0cc35306701b06cc40e9e4cbede92f7a8e9be73431b46"
+        },
+        {
+          "bytes": 43045,
+          "path": "results/A4/phase1-topiq-r03/phase14/fit/f1-spatial-inverse/seed-20261120.pt",
+          "sha256": "869f9eda093787bb4ac0cc35306701b06cc40e9e4cbede92f7a8e9be73431b46"
+        },
+        {
+          "bytes": 43045,
+          "path": "results/A4/phase1-topiq-r03/phase14/fit/f1-spatial-inverse/seed-20261121.pt",
+          "sha256": "da46f22e752b4cd7b9fe3893a424d69cf358c1253367f0c2e466255c1b970ca3"
+        },
+        {
+          "bytes": 43045,
+          "path": "results/A4/phase1-topiq-r03/phase14/fit/f1-spatial-inverse/seed-20261122.pt",
+          "sha256": "7f042e51491308aca71c359c218cede382398a3eca02a5711d8163f97119040a"
+        },
+        {
+          "bytes": 43045,
+          "path": "results/A4/phase1-topiq-r03/phase14/fit/f1-spatial/fr_r03_content_head.pt",
+          "sha256": "4d45006d74ce810a7f987849e33c4d2065e826a042d6210e9a95ef95cbe1067a"
+        },
+        {
+          "bytes": 43045,
+          "path": "results/A4/phase1-topiq-r03/phase14/fit/f1-spatial/seed-20261120.pt",
+          "sha256": "4d45006d74ce810a7f987849e33c4d2065e826a042d6210e9a95ef95cbe1067a"
+        },
+        {
+          "bytes": 43045,
+          "path": "results/A4/phase1-topiq-r03/phase14/fit/f1-spatial/seed-20261121.pt",
+          "sha256": "cb07a352d1421552910de598048372abdf4694b8ce6a36fb36add8db4bfcf30c"
+        },
+        {
+          "bytes": 43045,
+          "path": "results/A4/phase1-topiq-r03/phase14/fit/f1-spatial/seed-20261122.pt",
+          "sha256": "7941a9a8c5b1640fd07188fd7cacbc06d1895e3afbbf637c674671be4272bdde"
+        },
+        {
+          "bytes": 15909,
+          "path": "results/A4/phase1-topiq-r03/phase14/rank-refinement/within-degraded/fr_r03_content_head.pt",
+          "sha256": "27eaae1cf1c50d99f6c3b8b6ca73244c99042dbd28c3957b5e49c50130780e0f"
+        },
+        {
+          "bytes": 15909,
+          "path": "results/A4/phase1-topiq-r03/phase14/rank-refinement/within-degraded/seed-20261120.pt",
+          "sha256": "27eaae1cf1c50d99f6c3b8b6ca73244c99042dbd28c3957b5e49c50130780e0f"
+        },
+        {
+          "bytes": 15909,
+          "path": "results/A4/phase1-topiq-r03/phase14/rank-refinement/within-degraded/seed-20261121.pt",
+          "sha256": "8a8c2f1d83fc902639ca326559231b697bad2aefd7cfe1d594912a0513568974"
+        },
+        {
+          "bytes": 15909,
+          "path": "results/A4/phase1-topiq-r03/phase14/rank-refinement/within-degraded/seed-20261122.pt",
+          "sha256": "ab292a18857df2c065fb971318d9d117b13810d26f67d931f9e5e2b3ab70c94a"
+        }
+      ],
+      "name": "a4-phase1-4-content-01.zip",
+      "sha256": "99cd8439ed00d219cdd58b3d0d608e2dce7fd54373af8e658ff030ded1562888"
+    }
+  ],
+  "comparison_path": "results/A4/phase1-topiq-r03/phase14/final/paired_rank_dev.json",
+  "comparison_sha256": "7dcbc07d3d3459d99ed1fdff47f10a43908fdc17fd5a4e4f706c8c34c666999e",
+  "content_configuration": "f0-archive",
+  "content_decision_rule": "original_core_selection",
+  "content_selection_status": "development_gate_failed",
+  "families": {
+    "f0-archive": {
+      "fit_report_path": "results/A4/phase1-topiq-r03/phase14/fit/f0-archive/fit_report.json",
+      "fit_report_sha256": "dc34ba19170c7ccf66ffa9ef523502642b7260dc0ef75ddcad3af9f2bb7bc0c4",
+      "primary_seed_alias": "results/A4/phase1-topiq-r03/phase14/fit/f0-archive/fr_r03_content_head.pt"
+    },
+    "f1-archive": {
+      "fit_report_path": "results/A4/phase1-topiq-r03/phase14/fit/f1-archive/fit_report.json",
+      "fit_report_sha256": "7e285349dfbeb7186f666d652ae8360f044f7ac5b2782888214914eb1ba04c86",
+      "primary_seed_alias": "results/A4/phase1-topiq-r03/phase14/fit/f1-archive/fr_r03_content_head.pt"
+    },
+    "f1-spatial": {
+      "fit_report_path": "results/A4/phase1-topiq-r03/phase14/fit/f1-spatial/fit_report.json",
+      "fit_report_sha256": "6c997a1d271fcaa8c94073e9896d91c96d2b1e7bb62c62e82b77734a054bef58",
+      "primary_seed_alias": "results/A4/phase1-topiq-r03/phase14/fit/f1-spatial/fr_r03_content_head.pt"
+    },
+    "f1-spatial-inverse": {
+      "fit_report_path": "results/A4/phase1-topiq-r03/phase14/fit/f1-spatial-inverse/fit_report.json",
+      "fit_report_sha256": "bd2d28065f9325423de7a6876e103c0f6738dba9195202989ddd290bbb595dea",
+      "primary_seed_alias": "results/A4/phase1-topiq-r03/phase14/fit/f1-spatial-inverse/fr_r03_content_head.pt"
+    },
+    "within-degraded": {
+      "fit_report_path": "results/A4/phase1-topiq-r03/phase14/rank-refinement/within-degraded/fit_report.json",
+      "fit_report_sha256": "f3cce03a28d4168d7b6d13cbd347550864c930524de5a97de5c2ccb2fc8c8241",
+      "primary_seed_alias": "results/A4/phase1-topiq-r03/phase14/rank-refinement/within-degraded/fr_r03_content_head.pt"
+    }
+  },
+  "file_count": 20,
+  "final_selection_path": "results/A4/phase1-topiq-r03/phase14/final/fr_content_freeze.json",
+  "final_selection_sha256": "867bebcc574050683bd61f0990a88a9398509a1be57bf4a44622b493a64bb359",
+  "freeze_path": "results/A4/kodak-final/r03_frozen.json",
+  "freeze_sha256": "727c4a9a918f1b50a94b607f90c21d0d43302b8ef02d8289d7bacab77ce3e5a7",
+  "original_four_selection_sha256": "6a22361354c9f4f7e2ebd1c1067885da694d2c95ad572d80ad8a6f9d84dfee43",
+  "primary_aliases": 5,
+  "primary_seed": 20261120,
+  "schema": "a4-release-content-weights-1",
+  "seed_checkpoints": 15,
+  "tag": "a4-style-topiq-r03",
+  "train_seeds": [
+    20261120,
+    20261121,
+    20261122
+  ]
+}

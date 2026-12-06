@@ -65,3 +65,15 @@ python "$D/kodak_report.py" --run "$RUN" --freeze "$FREEZE" --freeze-sha256 "$FR
 逐档摘要 `crop_rate_eval.csv` 有 36 行。八个码率和全体汇总各有四行，分别记录 NR 目标画像、FR 纯风格目标画像、FR 联合目标画像及内容分。每一档有 240 个目标图，列出完整图严格优于 crop80 和 crop50 的胜率、正确参考优于错配的胜率、正确参考减错配的平均分差，以及各自的 24 来源 95% 区间。平分计零胜，同时保留平分数。同档内不计算跨码率一致率，该组列留空。`ALL` 行给出 1,920 张图的干预结果及全部 6,720 个同源同风格码率对与历史 DINO CLS 的一致率。
 
 其余输出为 `kodak_intact.csv`、`kodak_conditions.csv`、`kodak_rate_pairs.csv`、`kodak_report.json` 及 `kodak_report.md`。开发集遴选状态保留在回执，Kodak 数据用于此次外部验证。
+
+## 本轮实际输出与独立复算
+
+本轮总锁 SHA-256 为 `727c4a9a918f1b50a94b607f90c21d0d43302b8ef02d8289d7bacab77ce3e5a7`，GPU 推理回执为 `1fdfe46ce14ee878d8fddc1a71f6ec78d5544a5887e0b1f838679a5b630717bc`。完整逐图表有 1,920 行、96 列，保留历史指标并增加三组十画像预测、一个内容分和三个目标画像分。[冻结清单](r03_frozen.json) · [GPU 推理回执](evaluation/inference_receipt.json) · [八档逐图表](evaluation/kodak24_8rate_full_metrics_r03.csv) · [分来源核验](evaluation/delivery_verification.json)
+
+在仓库根运行以下命令，可直接从已发布的逐图 CSV 复算三种干预胜率、同风格跨码率一致率，以及目标风格与其余九个版本的二选一胜率。该步骤只需 Python 标准库。[独立计数及联合分改判](evaluation/score_recount.json) · [八档验证报告](evaluation/kodak_report.md)
+
+```sh
+python3 results/A4/kodak-final/recount_predictions.py \
+  --run results/A4/kodak-final/evaluation \
+  --history results/A4/phase0-audit/kodak24_8rate_full_metrics.csv
+```

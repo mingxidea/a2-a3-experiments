@@ -1,0 +1,63 @@
+{
+  "archives": [
+    {
+      "bytes": 324844271,
+      "members": [
+        {
+          "bytes": 144094983,
+          "path": "results/A4/phase1-topiq-r03/phase13/runs/fr-256-main10-narrow-noise-s20261120/best.pt",
+          "sha256": "8ccd1fe673d02fdfc06a4d74dbbd8925324fb5327d739f8ecd16d788471bbecb"
+        },
+        {
+          "bytes": 180732595,
+          "path": "results/A4/phase1-topiq-r03/phase13/runs/nr-256-main10-narrow-s20261120/best.pt",
+          "sha256": "ed434f0fe1d28ed260f9eedb78c5a23e0184b2996571430fedb179a98d9e431b"
+        },
+        {
+          "bytes": 15909,
+          "path": "results/A4/phase1-topiq-r03/phase14/fit/f0-archive/fr_r03_content_head.pt",
+          "sha256": "8a61ed3364a358b8d10260333d08ee831e0169ab165adfdae27db4c79bba8630"
+        }
+      ],
+      "name": "a4-r03-frozen-models-01.zip",
+      "sha256": "c737ee45eb67f1e18d80cce91815516bd4cf9e51ca1f985be95d9811e8fd4b5b"
+    }
+  ],
+  "comparison_path": "results/A4/phase1-topiq-r03/phase14/final/paired_rank_dev.json",
+  "comparison_sha256": "7dcbc07d3d3459d99ed1fdff47f10a43908fdc17fd5a4e4f706c8c34c666999e",
+  "content_configuration": "f0-archive",
+  "content_decision_rule": "original_core_selection",
+  "content_selection_status": "development_gate_failed",
+  "direct_assets": [
+    {
+      "bytes": 180732595,
+      "name": "nr_r03.pt",
+      "path": "results/A4/phase1-topiq-r03/phase13/runs/nr-256-main10-narrow-s20261120/best.pt",
+      "role": "nr",
+      "sha256": "ed434f0fe1d28ed260f9eedb78c5a23e0184b2996571430fedb179a98d9e431b"
+    },
+    {
+      "bytes": 144094983,
+      "name": "fr_base_r03.pt",
+      "path": "results/A4/phase1-topiq-r03/phase13/runs/fr-256-main10-narrow-noise-s20261120/best.pt",
+      "role": "fr",
+      "sha256": "8ccd1fe673d02fdfc06a4d74dbbd8925324fb5327d739f8ecd16d788471bbecb"
+    },
+    {
+      "bytes": 15909,
+      "name": "fr_r03_content_head.pt",
+      "path": "results/A4/phase1-topiq-r03/phase14/fit/f0-archive/fr_r03_content_head.pt",
+      "role": "content",
+      "sha256": "8a61ed3364a358b8d10260333d08ee831e0169ab165adfdae27db4c79bba8630"
+    }
+  ],
+  "file_count": 3,
+  "final_selection_path": "results/A4/phase1-topiq-r03/phase14/final/fr_content_freeze.json",
+  "final_selection_sha256": "867bebcc574050683bd61f0990a88a9398509a1be57bf4a44622b493a64bb359",
+  "freeze_path": "results/A4/kodak-final/r03_frozen.json",
+  "freeze_sha256": "727c4a9a918f1b50a94b607f90c21d0d43302b8ef02d8289d7bacab77ce3e5a7",
+  "original_four_selection_sha256": "6a22361354c9f4f7e2ebd1c1067885da694d2c95ad572d80ad8a6f9d84dfee43",
+  "primary_seed": 20261120,
+  "schema": "a4-release-selected-weights-1",
+  "tag": "a4-style-topiq-r03"
+}

@@ -195,6 +195,37 @@ def intervals(labels,groups,families,mode,n):
     return {k:contrast(v) for k,v in jobs.items()}
 
 
+def compare_legacy(args,mode,selected,paths):
+    """Run the archived comparator, supplying the already verified dev-only labels."""
+    module_name="_phase13_selected_legacy_comparator"
+    spec=importlib.util.spec_from_file_location(module_name,comp.__file__)
+    comparator=importlib.util.module_from_spec(spec)
+    sys.modules[module_name]=comparator
+    try:
+        spec.loader.exec_module(comparator)
+    finally:
+        sys.modules.pop(module_name,None)
+    def dev_only(manifest, unused):
+        ids,groups,labels=roster(manifest)
+        return ids,groups,labels,plan.MANIFEST
+    comparator.read_labels=dev_only
+    prefix="nr-post-attention" if mode=="nr" else "fr-transfer-nr-post-attention"
+    legacy=args.legacy_runs or (args.repo or args.archive.resolve().parents[2])/"results-r01"
+    names=(("frozen-v1",legacy/(mode+"-v1")),("R01-b4",legacy/prefix),("R01-b8",legacy/(prefix+"-b8-e24")))
+    options=SimpleNamespace(manifest=args.manifest,ratings=None,mode=mode,baseline=names,
+                            candidate=[("selected",p) for p in paths],bootstrap_samples=args.bootstrap,seed=SEED)
+    result=comparator.evaluate(options)
+    record=result["candidates"]["selected"]
+    recorded=sorted(record["seeds"],key=lambda r:r["training_seed"])
+    if [r["training_seed"] for r in recorded]!=list(plan.SEEDS) or set(result["baselines"])!={k for k,p in names}:
+        raise ValueError("Legacy comparison omitted a required seed or baseline")
+    result.update(selected_configuration=selected,deployment_seed=plan.SEEDS[0],
+                  deployment_checkpoint_sha256=recorded[0]["checkpoint_sha256"],
+                  comparator_sha256=plan.digest(Path(comp.__file__)),
+                  label_adapter="pinned A4 development rows; historical four-split table was not reopened")
+    return result
+
+
 def main(args):
     global comp
     comp=comparison_api(args.repo.resolve() if args.repo else args.archive.resolve().parents[2])
@@ -236,7 +267,7 @@ def main(args):
         checked.loaded=runs
         checked.run()
         winner=checked.decisions
-    data,rows,per_seed,representatives,tier_profiles={},{},[],{},[]
+    data,rows,per_seed,representatives,tier_profiles,legacy_results={},{},[],{},[],{}
     for mode in modes:
         families=defaultdict(dict)
         for (m,k,s),entry in runs.items():
@@ -299,6 +330,7 @@ def main(args):
                 root="phase12_parents" if k==PARENT else "phase13_runs",
                 checkpoints=[dict(seed=s,relative=str((seeds[s]["path"]/"best.pt").relative_to(common)),
                                  sha256=seeds[s]["report"]["checkpoint_sha256"]) for s in plan.SEEDS])
+            legacy_results[mode]=compare_legacy(args,mode,k,[seeds[s]["path"] for s in plan.SEEDS])
     args.output.mkdir(parents=True,exist_ok=True)
     suffix="_partial" if args.partial else ""
     def dest(name,ext):
@@ -308,6 +340,11 @@ def main(args):
     write_csv(dest("phase13_per_seed","csv"),per_seed)
     if tier_profiles:
         write_csv(dest("phase13_fr_by_style","csv"),tier_profiles)
+    legacy_sha={}
+    for mode,result in legacy_results.items():
+        target=dest("paired_selected_legacy_"+mode,"json")
+        plan.save_json(target,result)
+        legacy_sha[mode]=plan.digest(target)
     plan.save_json(dest("phase13_paired_intervals","json"),dict(split="dev",images=429,groups=267,
         samples=args.bootstrap,seed=SEED,confidence=.95,unit="whole source group, paired across arms and seeds",
         seed_statistic="mean metric across three seeds; CIs condition on these seeds",comparisons=data))
@@ -316,6 +353,7 @@ def main(args):
         decisions=winner,representatives=representatives,
         first_train_batch_by_seed_sha256={s:comp.object_sha(batch) for s,batch in first_batch.items()},
         report_source_sha256=plan.digest(Path(__file__)),schedule_source_sha256=plan.digest(Path(plan.__file__)),
+        paired_selected_legacy_sha256=legacy_sha,
         source_dev_pairs_sha256=PAIR_SHA,
         csv_sha256=plan.digest(dest("phase1_style_ablation_table","csv")),
         seeds_csv_sha256=plan.digest(dest("phase13_per_seed","csv")),
@@ -336,6 +374,24 @@ def main(args):
                +("该配置达到本阶段预设开发集门槛。" if w["target_met"] else "该配置仍有开发集门槛未达到。")]
     if args.partial:
         notes+=["","训练尚在进行，阶段选模须等规定配置和三种子全部核验。部署种子已预定为 20261120，与 FR 内容头一致。"]
+    if legacy_results:
+        notes+=["","## 与冻结 v1 和 R01 的同图比较","",
+            "表中前三项为入选配置三种子的平均指标减去历史模型的对应指标，括号为 267 个来源组的配对 95% 区间。最后一列单列部署种子。RMSE 的负值表示误差减小。","",
+            "|模式|历史模型|宏 SRCC 差|宏 PLCC 差|宏 RMSE 差|20261120 宏 SRCC 差|",
+            "|---|---|---:|---:|---:|---:|"]
+        for mode,result in legacy_results.items():
+            selected=result["candidates"]["selected"]
+            deploy=next(r for r in selected["seeds"] if r["training_seed"]==plan.SEEDS[0])
+            for baseline in ("frozen-v1","R01-b4","R01-b8"):
+                summary=selected["paired_differences_of_seed_mean"][baseline]["macro"]
+                pieces=[]
+                for metric in ("srcc","plcc","rmse"):
+                    v=summary[metric]
+                    lo,hi=v["interval"]
+                    pieces.append(f"{v['point_estimate']:+.4f} [{lo:+.4f}, {hi:+.4f}]")
+                v=deploy["paired_differences"][baseline]["macro"]["srcc"]["point_estimate"]
+                notes.append("|"+"|".join([mode.upper(),baseline,*pieces,f"{v:+.4f}"])+"|")
+        notes+=["","[NR 逐种子与逐画像配对结果](paired_selected_legacy_nr.json) · [FR 逐种子与逐画像配对结果](paired_selected_legacy_fr.json)"]
     notes+=["",f"双因素的逐项效应、交互项以及同源配对 95% 区间见[配对结果](phase13_paired_intervals{suffix}.json)。置信区间以相同图像来源作重采样，条件于这三个训练种子。"
             ,"","十画像目标来自校准后的 VLM 评分。参考胜率按同一目标图和画像严格大于另一参考计数，平分留在分母。"]
     dest("phase13_report","md").write_text("\n".join(notes)+"\n",encoding="utf-8")
@@ -346,6 +402,7 @@ if __name__=="__main__":
     for key in ("manifest","runs","parents","archive","output"):
         p.add_argument("--"+key,type=Path,required=True)
     p.add_argument("--repo",type=Path,help="source checkout if the archived dev_pairs.csv was staged separately")
+    p.add_argument("--legacy-runs",type=Path,help="directory containing the frozen v1 and two R01 dev runs for each mode")
     p.add_argument("--mode", choices=("both","fr","nr"),default="both")
     p.add_argument("--bootstrap",type=int,default=2000)
     p.add_argument("--partial",action="store_true",help="write provisional *_partial files without choosing a winner")

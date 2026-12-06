@@ -1,0 +1,120 @@
+{
+  "schema": "r03-coco-receiver-audit-1",
+  "reviewer": "simulated",
+  "n_ballots": 360,
+  "n_source_groups": 12,
+  "n_requested_target_styles": 10,
+  "content_grade_counts": {
+    "P": 315,
+    "M": 45
+  },
+  "unique_target_paths": 260,
+  "unique_target_sha256": 232,
+  "pixel_groups_with_disagreeing_content_grade": 2,
+  "unique_target_images_available": 0,
+  "unique_references_available": 12,
+  "verified_ballot_pairs": 0,
+  "eligible_for_receiver_eval": false,
+  "per_source": [
+    {
+      "source": "coco-val2017-000000028993",
+      "n": 30,
+      "grade_M": 1,
+      "usable_pairs": 0
+    },
+    {
+      "source": "coco-val2017-000000116068",
+      "n": 30,
+      "grade_M": 0,
+      "usable_pairs": 0
+    },
+    {
+      "source": "coco-val2017-000000176778",
+      "n": 30,
+      "grade_M": 12,
+      "usable_pairs": 0
+    },
+    {
+      "source": "coco-val2017-000000225184",
+      "n": 30,
+      "grade_M": 2,
+      "usable_pairs": 0
+    },
+    {
+      "source": "coco-val2017-000000230362",
+      "n": 30,
+      "grade_M": 7,
+      "usable_pairs": 0
+    },
+    {
+      "source": "coco-val2017-000000295316",
+      "n": 30,
+      "grade_M": 7,
+      "usable_pairs": 0
+    },
+    {
+      "source": "coco-val2017-000000300039",
+      "n": 30,
+      "grade_M": 3,
+      "usable_pairs": 0
+    },
+    {
+      "source": "coco-val2017-000000341973",
+      "n": 30,
+      "grade_M": 2,
+      "usable_pairs": 0
+    },
+    {
+      "source": "coco-val2017-000000366225",
+      "n": 30,
+      "grade_M": 2,
+      "usable_pairs": 0
+    },
+    {
+      "source": "coco-val2017-000000415741",
+      "n": 30,
+      "grade_M": 1,
+      "usable_pairs": 0
+    },
+    {
+      "source": "coco-val2017-000000499266",
+      "n": 30,
+      "grade_M": 7,
+      "usable_pairs": 0
+    },
+    {
+      "source": "coco-val2017-000000561335",
+      "n": 30,
+      "grade_M": 1,
+      "usable_pairs": 0
+    }
+  ],
+  "disjoint_exact_sha256": {
+    "omni_dev": [],
+    "omni_train": [],
+    "excluded_reference_sources": []
+  },
+  "isolation_scope": "COCO target and reference file bytes vs Omni train/dev target and reference digests, and 24 excluded reference digests. No excluded outcomes opened.",
+  "metadata_sha256": {
+    "ratings": "8b9ad41c3396bf5f961efd82d24af7f81c4d08f0c5d9a508cae017710a789171",
+    "assets": "24c8974ee4d37e6e60292f56fa39b835eaca305f5e3134b91b5a9010e0fa7f62",
+    "references": "c66b4bb515b010c95996ba4163334b39ed07ab0622f1c4e1d22fe161e3ec7736"
+  },
+  "manifest_sha256": "a055b77732363a302dd59942ffc46dc33814d4228dc80cf56487f1e60e9f4403",
+  "excluded_source_list_sha256": "bd3ae806c9b8052356b1821488858fa84e6f3996bd49da498fe10d8929cd869b",
+  "inventory_csv_sha256": "ad8ea0ab9131a94a23f08631d4cc2123e9d2d056cd29eb995c0548b35508438e",
+  "script_sha256": "5c41fe9c676f6ea61fa1a0910304c02166e974fcf1a1ca1bc72d6224d3cea1f2",
+  "input_artifact_kind": "actual decoded targets plus original source required",
+  "historical_delivery_search": {
+    "sha256": "1e6681bfd0e7c36c30157a345bf6eb1a20c1c83eb4b1ca1328fd9f4b53932460",
+    "retirement_index_files": 90035,
+    "retirement_index_matches": 0,
+    "loose_by_size": 7,
+    "archives": 80,
+    "archive_members_by_size": 0,
+    "recovered_unique_target_sha256": 0
+  },
+  "status": "r03_receiver_calibration_unverified",
+  "r03_receiver_fitted": false,
+  "r03_receiver_evaluated": false
+}

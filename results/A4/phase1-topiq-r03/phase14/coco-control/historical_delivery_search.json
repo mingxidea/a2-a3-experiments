@@ -1,0 +1,14 @@
+{
+  "expected_unique_sha256": 232,
+  "expected_paths": 260,
+  "retirement_index_files": 90035,
+  "retirement_index_matches": [],
+  "search_counts": {
+    "loose_by_size": 7,
+    "archives": 80,
+    "archive_members_by_size": 0
+  },
+  "recovered_count": 0,
+  "recovered_sha256_to_locations": {},
+  "archive_errors": []
+}

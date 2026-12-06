@@ -1,0 +1,15 @@
+250/3438 RGB objects, 0 reused, 0 errors
+500/3438 RGB objects, 0 reused, 0 errors
+750/3438 RGB objects, 0 reused, 0 errors
+1000/3438 RGB objects, 0 reused, 0 errors
+1250/3438 RGB objects, 0 reused, 0 errors
+1500/3438 RGB objects, 0 reused, 0 errors
+1750/3438 RGB objects, 0 reused, 0 errors
+2000/3438 RGB objects, 0 reused, 0 errors
+2250/3438 RGB objects, 0 reused, 0 errors
+2500/3438 RGB objects, 0 reused, 0 errors
+2750/3438 RGB objects, 0 reused, 0 errors
+3000/3438 RGB objects, 0 reused, 0 errors
+3250/3438 RGB objects, 0 reused, 0 errors
+3438/3438 RGB objects, 0 reused, 0 errors
+{"paths": 3916, "unique_objects": 3438, "reused": 0, "built": 3438, "unique_images": 3438, "ordered_source_and_384_rgb_sha256": "048a1915418cc5e85cac40c9ea09702144670730d4345eea3bc1f657afe0cb0f", "index_sha256": "8f79e2a40ad824ed0b80ae903621f90e687118b874d5a652bcf29239b976546f", "preprocess": {"exif_transpose": true, "mode": "RGB", "pillow": "12.1.1", "resample": "BICUBIC", "size": [384, 384]}, "manifest_sha256": "a055b77732363a302dd59942ffc46dc33814d4228dc80cf56487f1e60e9f4403"}

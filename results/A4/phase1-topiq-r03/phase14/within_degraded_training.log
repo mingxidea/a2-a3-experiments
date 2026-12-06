@@ -1,0 +1,7 @@
+train-only CV f0 0.2 0.37828094124798994 17
+train-only CV f0 0.5 0.3798697715458083 17
+train-only CV f1 0.2 0.3663559690143177 16
+train-only CV f1 0.5 0.3694566174105245 16
+dev {'seed': 20261120, 'epoch': 17, 'report': 'dev_seed-20261120.json', 'degraded_srcc': 0.27784320198894613, 'crop80': 0.9324009324009324, 'joint_vs_wrong': 0.8414918414918415, 'style_macro_srcc': 0.8740010084317676, 'dev_eligible': False}
+dev {'seed': 20261121, 'epoch': 17, 'report': 'dev_seed-20261121.json', 'degraded_srcc': 0.2973155158752476, 'crop80': 0.9487179487179487, 'joint_vs_wrong': 0.8214452214452215, 'style_macro_srcc': 0.8743145344535297, 'dev_eligible': False}
+dev {'seed': 20261122, 'epoch': 17, 'report': 'dev_seed-20261122.json', 'degraded_srcc': 0.2865707394607706, 'crop80': 0.958041958041958, 'joint_vs_wrong': 0.8324009324009324, 'style_macro_srcc': 0.8738897283459914, 'dev_eligible': False}

@@ -119,9 +119,29 @@ def exercise(source_root, fallback):
         print(f"OK {chosen}: real NR/FR checkpoint evidence; synthetic head; no images")
 
 
+def refinement_rule():
+    from select_content_refinement import EXTENSION, KEYS, SCOPES, decide
+    core = {name:{scope:dict(zip(KEYS,({"mean":v} for v in (.20,.94,.84,-.001)),strict=True))
+                  for scope in SCOPES} for name in fm.FAMILIES}
+    def check(primary, mean, expected):
+        extra={scope:{k:{"mean":v} for k,v in zip(KEYS,scores,strict=True)}
+               for scope,scores in zip(SCOPES,(primary,mean),strict=True)}
+        assert decide({**core,EXTENSION:extra})[:3]==expected
+    formal=(.46,.88,.91,-.001)
+    experimental=(.25,.92,.85,-.001)
+    failed=("f0-archive","development_gate_failed","original_core_selection")
+    check(formal,formal,(EXTENSION,"development_pass","formal_targets"))
+    check(experimental,experimental,(EXTENSION,"development_gate_failed","experimental_improvement"))
+    check(formal,experimental,failed)
+    check((None,.95,.91,-.001),experimental,failed)
+    check((.25,.95,.82,-.001),experimental,failed)
+    print("OK final decision: both scopes jointly satisfy a single rule; undefined or regressed scores fail")
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--artifact-root", type=Path, required=True)
     root = p.parse_args().artifact_root.resolve(strict=True)
     for fallback in (False, True):
         exercise(root, fallback)
+    refinement_rule()

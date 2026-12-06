@@ -1,0 +1,15 @@
+{
+  "stage": "complete",
+  "pid": 58958,
+  "utc": "2026-12-06T14:54:02.290603+00:00",
+  "selected": {
+    "nr": "256-main10-narrow",
+    "fr": "256-main10-narrow-noise"
+  },
+  "selection_sha256": "b81d3678ac6a11444cf4f9603dc703f726299a3e0f992a7f58653e94f250d760",
+  "files": 49,
+  "bundle_sha256": "6c77c898fb8f28e647463e73cc8bd5de4ae669dcc66e928488f1ebc78e9a9daa",
+  "head_sha256": "8a61ed3364a358b8d10260333d08ee831e0169ab165adfdae27db4c79bba8630",
+  "development": "development_gate_failed",
+  "content": "f0-archive"
+}

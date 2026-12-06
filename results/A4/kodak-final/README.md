@@ -22,12 +22,20 @@ python "$D/kodak_final.py" verify-inputs --repo "$OLD_REPO" \
 python "$D/freeze_models.py" --artifact-root "$MODEL_BUNDLE"
 ```
 
-默认读取 `phase1-topiq-r03/phase13/runs/phase13_status_both.json` 以及 `phase1-topiq-r03/phase14/fit/fr_content_freeze.json`。后者若绑定独立的 FR 遴选回执，请加 `--fr-status results/A4/phase1-topiq-r03/phase13/runs/phase13_status_fr.json`。生成器会逐字段比较该 FR 决定与总回执。当结果选中 `phase12` 时取 1.2 原模型。开发集未达标的诊断快照会保留 `phase13_target_met` 和内容 `selection_status` 的实际值。冻结文件中的实验路径均相对仓库根，重新生成时须得到相同字节。
+默认读取 `phase1-topiq-r03/phase13/runs/phase13_status_both.json` 以及 `phase1-topiq-r03/phase14/final/fr_content_freeze.json`。后者若绑定独立的 FR 遴选回执，请加 `--fr-status results/A4/phase1-topiq-r03/phase13/runs/phase13_status_fr.json`。生成器会逐字段比较该 FR 决定与总回执。当结果选中 `phase12` 时取 1.2 原模型。开发集未达标的诊断快照会保留 `phase13_target_met` 和内容 `selection_status` 的实际值。冻结文件中的实验路径均相对仓库根，重新生成时须得到相同字节。
 
 用发布的两对真实主种子风格权重可回归测试窄头和 1.2 回退、重复生成、错误摘要及未完成遴选的处理。该测试在临时目录使用合成内容头，无需任何 Kodak 图像。
 
 ```sh
 python "$D/test_freeze_models.py" --artifact-root "$MODEL_BUNDLE"
+```
+
+本轮原四个内容头的开发门槛均未通过。完整的降质档内排序扩展训练结果位于 `phase14/rank-refinement/within-degraded/`。最终推理使用独立的 `phase14/final/fr_content_freeze.json`。先重算扩展与原四组的 267 来源配对区间和开发门槛，然后显式指定最终选择回执。
+
+```sh
+P=results/A4/phase1-topiq-r03
+python "$P/select_content_refinement.py" --phase-root "$MODEL_BUNDLE/$P"
+python "$D/freeze_models.py" --artifact-root "$MODEL_BUNDLE" --content-freeze "$P/phase14/final/fr_content_freeze.json"
 ```
 
 ```sh

@@ -1,0 +1,320 @@
+{
+  "protocol": {
+    "schema": "fr-r03-content-1",
+    "configuration": {
+      "seeds": [
+        20261120,
+        20261121,
+        20261122
+      ],
+      "feature_set": "f0",
+      "rank_strength": 0.5,
+      "epochs": 17,
+      "feature_grid": [
+        "f0",
+        "f1"
+      ],
+      "strength_grid": [
+        0.2,
+        0.5
+      ],
+      "hidden": 64,
+      "bootstrap_samples": 2000,
+      "quantiles": [
+        0.25,
+        0.5,
+        0.75,
+        0.9
+      ],
+      "alpha_grid": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0,
+        16.0
+      ],
+      "max_epochs": 48,
+      "threads": 2
+    },
+    "base": {
+      "mode": "fr",
+      "variant": "mid-bridge",
+      "version": "R03",
+      "training_seed": 20261120,
+      "predictions": "results/A4/phase1-topiq-r03/phase13/runs/fr-256-main10-narrow-noise-s20261120/dev_predictions.csv",
+      "predictions_sha256": "754606f77c196b2c91003972ec5a37fb35a20c80925cb4219fb3008f63fd332f",
+      "report_sha256": "d1b407c3f98d0bc915424171a499a6df4a75dc4607bfe95524137060e9652806",
+      "checkpoint_sha256": "8ccd1fe673d02fdfc06a4d74dbbd8925324fb5327d739f8ecd16d788471bbecb",
+      "init_checkpoint_sha256": "51278aeced3c37befe2b43ee2f023a91d0a5aa99f66261137dbceef472c27866",
+      "training_config_sha256_excluding_seed": "1f321b0b48f033a234363d502072a415e206928cdcb0a21ea959a058f6fa05ff",
+      "training_settings": {
+        "batch_size": 32,
+        "epochs": 16,
+        "patience": 16,
+        "head_lr": 0.0001,
+        "rank_loss": "plcc",
+        "plcc_weight": 0.15,
+        "plcc_queue_size": 0,
+        "precision": "bf16",
+        "gate_init": "kadid",
+        "size": 256,
+        "crop": true,
+        "no_flip": false,
+        "reference_rank_weight": 0.05
+      },
+      "selected_epoch": 6,
+      "selected_weights": "ema",
+      "three_tier_style_sha256": "96e874f59d6ac2c5705b0742cd2546ee39666011a8df4f1936e6a8f9d6a38426",
+      "dev_labels_projection_sha256": "45c346be492937b53b777a4deec9febb08e0a3f625c8d20539edd7710ea251cb",
+      "dev_labels_original_source_sha256": "f28a44efd91dc67f468cece3a41232660d06c8ea2971576ad9a91a662e4dac9e",
+      "dev_labels_projection_receipt_sha256": "9741c51199516acffc961cdfd7594dd13ccce90e1017046a4ed4187d35d6e395"
+    },
+    "manifest_sha256": "a055b77732363a302dd59942ffc46dc33814d4228dc80cf56487f1e60e9f4403",
+    "train_features": {
+      "sha256": "b3010c072b999a909a6cdfc89e34585f156b1b2c29ed37b1590f4dc463538151",
+      "protocol": {
+        "archive_sha256": {
+          "content_calibration.json": "6c2213e774f15460fcc18c0a413a71b7d369832dcbc1aba315869bb747cc15bc",
+          "train_pairs.csv": "5f2f330f3f17b008acef3b6180db3582f991cf8c4542502d89cbf20f1eb41ac3"
+        },
+        "backbone": {
+          "name": "official_koniq_resnet50",
+          "sha256": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"
+        },
+        "batch_size": 4,
+        "code_sha256": {
+          "fr_content.py": "18abd38bb9774a765ac8af15385c56642ce72845986c10d147545ae9efb1cebb",
+          "fr_pairs.py": "ea733ad2fe08ed429ea69c0627ad847ef90b617e02d127d73ec9843501892c11",
+          "fr_r03_features.py": "e311c732d41e3871ce94ffa96ee0f3bebeea2c1d3555b9bfebdd82a7d30d4f01",
+          "fr_target_crop.py": "fe95c6c28a44b1b782c2449b04ca8e5b0732bee0442eb8bfd0f9acf7d2be5568",
+          "r03_model.py": "82d38ca30ec79a0ce8b331f4dfb712d658124bea3c699a00bb7c8c8973f5a640",
+          "topiq.py": "e7d32bca7304222f28e7689e8cafe58cdd90092761800a5eb11d21842c21cc55",
+          "verify_dino_teacher_spatial.py": "a0d650c0b1aee31287a9f5f50b702d332f186c807aef7c6d80f2e3a1e9bfbf74"
+        },
+        "complete_split": true,
+        "cuda": "12.8",
+        "cudnn": 91002,
+        "device_name": "cpu",
+        "device_type": "cpu",
+        "dino_archive_validation": {
+          "all_three_tiers_required": true,
+          "legacy_high_vs_archived_max_abs_calibrated": 0.001
+        },
+        "dino_cross_precision_adapter": "fr-r03-teacher-audit-1",
+        "dino_input": null,
+        "dino_sha256": {
+          "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+          "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+          "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+        },
+        "dino_teacher": "FP32 R03 spatial teacher, .5 CLS + .35 grid + .15 patch p20; raw cosine",
+        "feature_dimensions": {
+          "features_f0": 35,
+          "features_f1": 129
+        },
+        "geometry": "target only, at original EXIF RGB dimensions; matching source reference fixed",
+        "geometry_target_formula": "Three archival targets exactly authoritative; geometry clip(archive_matched + (spatial_mix_geometry-spatial_mix_matched)/(tau_high-tau_low),0,1).",
+        "legacy_cls_reproduction_pass": false,
+        "manifest_sha256": "a055b77732363a302dd59942ffc46dc33814d4228dc80cf56487f1e60e9f4403",
+        "pixel_sha256": "SHA256 of C-order 256x256 RGB uint8 pixels after bicubic square resize",
+        "precision": "fp32",
+        "row_order": "sorted image id, then protocol tiers",
+        "sample_count": 1529,
+        "schema": 1,
+        "seed": 20261120,
+        "source_verification": {
+          "degraded_pngs": 1529,
+          "original_images": 3058,
+          "pairs": 4587
+        },
+        "spatial_stability_criteria": {
+          "first_processor_pixel_tensor_max_abs": 0,
+          "maximum": 0.005,
+          "rmse": 0.001
+        },
+        "split": "train",
+        "teacher_role": "archive-anchored-spatial-increments",
+        "tiers": [
+          "matched",
+          "mismatched",
+          "degraded",
+          "crop85",
+          "crop70",
+          "crop50",
+          "shift10",
+          "swap25",
+          "erase25"
+        ],
+        "versions": {
+          "Pillow": "12.1.1",
+          "numpy": "1.26.4",
+          "pyiqa": "0.1.13",
+          "timm": "1.0.31",
+          "torch": "2.8.0",
+          "torchvision": "0.23.0"
+        }
+      }
+    },
+    "dev_features": {
+      "sha256": "9657e079890381031ac324176ed122a9d5f8de2d2b377006319c28423465fb41",
+      "protocol": {
+        "archive_sha256": {
+          "content_calibration.json": "6c2213e774f15460fcc18c0a413a71b7d369832dcbc1aba315869bb747cc15bc",
+          "dev_pairs.csv": "cab3686bf13830ea58a5356ff5d1a8471b1b1e0febd2d7d37faf44723ccc213e"
+        },
+        "backbone": {
+          "name": "official_koniq_resnet50",
+          "sha256": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"
+        },
+        "batch_size": 4,
+        "code_sha256": {
+          "fr_content.py": "18abd38bb9774a765ac8af15385c56642ce72845986c10d147545ae9efb1cebb",
+          "fr_pairs.py": "ea733ad2fe08ed429ea69c0627ad847ef90b617e02d127d73ec9843501892c11",
+          "fr_r03_features.py": "e311c732d41e3871ce94ffa96ee0f3bebeea2c1d3555b9bfebdd82a7d30d4f01",
+          "fr_target_crop.py": "fe95c6c28a44b1b782c2449b04ca8e5b0732bee0442eb8bfd0f9acf7d2be5568",
+          "r03_model.py": "82d38ca30ec79a0ce8b331f4dfb712d658124bea3c699a00bb7c8c8973f5a640",
+          "topiq.py": "e7d32bca7304222f28e7689e8cafe58cdd90092761800a5eb11d21842c21cc55",
+          "verify_dino_teacher_spatial.py": "a0d650c0b1aee31287a9f5f50b702d332f186c807aef7c6d80f2e3a1e9bfbf74"
+        },
+        "complete_split": true,
+        "cuda": "12.8",
+        "cudnn": 91002,
+        "device_name": "cpu",
+        "device_type": "cpu",
+        "dino_archive_validation": {
+          "all_three_tiers_required": true,
+          "legacy_high_vs_archived_max_abs_calibrated": 0.001
+        },
+        "dino_cross_precision_adapter": "fr-r03-teacher-audit-1",
+        "dino_input": null,
+        "dino_sha256": {
+          "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+          "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+          "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+        },
+        "dino_teacher": "FP32 R03 spatial teacher, .5 CLS + .35 grid + .15 patch p20; raw cosine",
+        "feature_dimensions": {
+          "features_f0": 35,
+          "features_f1": 129
+        },
+        "geometry": "target only, at original EXIF RGB dimensions; matching source reference fixed",
+        "geometry_target_formula": "Three archival targets exactly authoritative; geometry clip(archive_matched + (spatial_mix_geometry-spatial_mix_matched)/(tau_high-tau_low),0,1).",
+        "legacy_cls_reproduction_pass": false,
+        "manifest_sha256": "a055b77732363a302dd59942ffc46dc33814d4228dc80cf56487f1e60e9f4403",
+        "pixel_sha256": "SHA256 of C-order 256x256 RGB uint8 pixels after bicubic square resize",
+        "precision": "fp32",
+        "row_order": "sorted image id, then protocol tiers",
+        "sample_count": 429,
+        "schema": 1,
+        "seed": 20261120,
+        "source_verification": {
+          "degraded_pngs": 429,
+          "original_images": 858,
+          "pairs": 1287
+        },
+        "spatial_stability_criteria": {
+          "first_processor_pixel_tensor_max_abs": 0,
+          "maximum": 0.005,
+          "rmse": 0.001
+        },
+        "split": "dev",
+        "teacher_role": "archive-anchored-spatial-increments",
+        "tiers": [
+          "matched",
+          "mismatched",
+          "degraded",
+          "crop80"
+        ],
+        "versions": {
+          "Pillow": "12.1.1",
+          "numpy": "1.26.4",
+          "pyiqa": "0.1.13",
+          "timm": "1.0.31",
+          "torch": "2.8.0",
+          "torchvision": "0.23.0"
+        }
+      }
+    },
+    "core_four_selection_sha256": "6a22361354c9f4f7e2ebd1c1067885da694d2c95ad572d80ad8a6f9d84dfee43",
+    "training_cv_sha256": "d0816149801bfadfed7ea2c0f72018ca3caa5103280bb58ec094ed0f03d61b44",
+    "code_sha256": {
+      "train_degraded_rank.py": "f7feacf16f201667901f77ad28238f46c31712ba6336955678a3a2a6c24c7d60",
+      "fit_isolated_inputs.py": "f42728ebce05fde5af4f8ba7da43ac722f17b000da07ab6592478b611f22b539",
+      "fr_r03_content.py": "2f2b4734c036f7eafbf2fd034aebabfc560c82b6615bf77850204b6cb0990885",
+      "compare_runs.py": "3618fba242679646526f0a4fb1f101e87f7d51f75eb31abf7f30e4d75d0fc40f",
+      "rank_refinement_protocol.md": "ea1299a1fe2d80ff59934de7881269f7dd8bb4a0d324382cbb42153b860f0bb2"
+    },
+    "torch": "2.8.0+cu128",
+    "numpy": "1.26.4"
+  },
+  "protocol_sha256": "38eb1d40e6f00d1c62e15413a5f7e8b561d3da66892f7c3af67cbed93e36a000",
+  "seeds": [
+    {
+      "seed": 20261120,
+      "epoch": 17,
+      "report": "dev_seed-20261120.json",
+      "degraded_srcc": 0.27784320198894613,
+      "crop80": 0.9324009324009324,
+      "joint_vs_wrong": 0.8414918414918415,
+      "style_macro_srcc": 0.8740010084317676,
+      "dev_eligible": false
+    },
+    {
+      "seed": 20261121,
+      "epoch": 17,
+      "report": "dev_seed-20261121.json",
+      "degraded_srcc": 0.2973155158752476,
+      "crop80": 0.9487179487179487,
+      "joint_vs_wrong": 0.8214452214452215,
+      "style_macro_srcc": 0.8743145344535297,
+      "dev_eligible": false
+    },
+    {
+      "seed": 20261122,
+      "epoch": 17,
+      "report": "dev_seed-20261122.json",
+      "degraded_srcc": 0.2865707394607706,
+      "crop80": 0.958041958041958,
+      "joint_vs_wrong": 0.8324009324009324,
+      "style_macro_srcc": 0.8738897283459914,
+      "dev_eligible": false
+    }
+  ],
+  "summary_across_training_seeds": {
+    "degraded_srcc": {
+      "mean": 0.28724315244165477,
+      "seed_sample_sd": 0.009753556091718994
+    },
+    "crop80": {
+      "mean": 0.9463869463869464,
+      "seed_sample_sd": 0.012978471708228499
+    },
+    "joint_vs_wrong": {
+      "mean": 0.8317793317793317,
+      "seed_sample_sd": 0.010037755442476566
+    },
+    "style_macro_srcc": {
+      "mean": 0.874068423743763,
+      "seed_sample_sd": 0.00022028090128065248
+    }
+  },
+  "frozen_seed": 20261120,
+  "frozen_on": "Omni training and development only",
+  "external_validation": "pending",
+  "outputs_sha256": {
+    "dev_predictions_seed-20261120.csv": "b9bed8a4aab39ea17126120767f67708eab56bc0ee98bab0c1a1ca6a1c70e0e9",
+    "dev_predictions_seed-20261121.csv": "429fa25bb63b777bfabe8083109f571c34b913591eaf6561697e3df99cbb3258",
+    "dev_predictions_seed-20261122.csv": "fc795d718e2d65792ecaeb7508575bc821a525b208746f90c2965f731cb4f6db",
+    "dev_seed-20261120.json": "8c40624efa81d6e4537b394932a6bcc63046e9896ddb3264cffa3953c07b4221",
+    "dev_seed-20261121.json": "c4bd63eb6bff432fb73c24045c9c80c2840b631098d8927b6b84745631a747b3",
+    "dev_seed-20261122.json": "09250bc39b6e301da863d47a930fc8bd0e8bdf4f5d9024830a14635317690c10",
+    "fr_r03_content_head.pt": "27eaae1cf1c50d99f6c3b8b6ca73244c99042dbd28c3957b5e49c50130780e0f",
+    "seed-20261120.pt": "27eaae1cf1c50d99f6c3b8b6ca73244c99042dbd28c3957b5e49c50130780e0f",
+    "seed-20261121.pt": "8a8c2f1d83fc902639ca326559231b697bad2aefd7cfe1d594912a0513568974",
+    "seed-20261122.pt": "ab292a18857df2c065fb971318d9d117b13810d26f67d931f9e5e2b3ab70c94a",
+    "training_group_cv.json": "d0816149801bfadfed7ea2c0f72018ca3caa5103280bb58ec094ed0f03d61b44"
+  }
+}

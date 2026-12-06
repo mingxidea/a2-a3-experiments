@@ -1,0 +1,137 @@
+{
+  "batch_size": 1,
+  "deployment_seed": 20261120,
+  "device": "cpu",
+  "entrypoint_sha256": "0ebf006058ed10eb46071691ae098f6702e6c9f39f07990865479301d7b263d1",
+  "group": "g-ccb5905719f0840abe5d",
+  "id": "Vector/tar/127.png",
+  "machine": "arm64",
+  "manifest_sha256": "a055b77732363a302dd59942ffc46dc33814d4228dc80cf56487f1e60e9f4403",
+  "modes": {
+    "fr": {
+      "checkpoint_sha256": "8ccd1fe673d02fdfc06a4d74dbbd8925324fb5327d739f8ecd16d788471bbecb",
+      "configuration": "256-main10-narrow-noise",
+      "cpu_csv_sha256": "699b6847b1e255bcb4a72b027cb8d48911807c1dfa9348e60abd402f6fa673bf",
+      "dev_predictions_sha256": "754606f77c196b2c91003972ec5a37fb35a20c80925cb4219fb3008f63fd332f",
+      "maximum_absolute_difference": 6.556510925292969e-07,
+      "profiles": {
+        "3D_Chibi": {
+          "absolute_difference": 3.8743019104003906e-07,
+          "archived_gpu": 0.4069642722606659,
+          "cpu": 0.40696465969085693
+        },
+        "Ghibli": {
+          "absolute_difference": 1.7881393432617188e-07,
+          "archived_gpu": 0.7305827140808105,
+          "cpu": 0.7305828928947449
+        },
+        "LEGO": {
+          "absolute_difference": 5.960464477539062e-07,
+          "archived_gpu": 0.47708800435066223,
+          "cpu": 0.4770874083042145
+        },
+        "Line": {
+          "absolute_difference": 1.1920928955078125e-07,
+          "archived_gpu": 0.4531838893890381,
+          "cpu": 0.45318400859832764
+        },
+        "Oil_Painting": {
+          "absolute_difference": 2.384185791015625e-07,
+          "archived_gpu": 0.6323531866073608,
+          "cpu": 0.6323529481887817
+        },
+        "Origami": {
+          "absolute_difference": 5.960464477539063e-08,
+          "archived_gpu": 0.6854168772697449,
+          "cpu": 0.6854168176651001
+        },
+        "Poly": {
+          "absolute_difference": 0.0,
+          "archived_gpu": 0.883723258972168,
+          "cpu": 0.883723258972168
+        },
+        "Pop_Art": {
+          "absolute_difference": 1.7881393432617188e-07,
+          "archived_gpu": 0.6138458251953125,
+          "cpu": 0.6138460040092468
+        },
+        "Rick_Morty": {
+          "absolute_difference": 0.0,
+          "archived_gpu": 0.7220139503479004,
+          "cpu": 0.7220139503479004
+        },
+        "Vector": {
+          "absolute_difference": 6.556510925292969e-07,
+          "archived_gpu": 0.8520850539207458,
+          "cpu": 0.8520857095718384
+        }
+      }
+    },
+    "nr": {
+      "checkpoint_sha256": "ed434f0fe1d28ed260f9eedb78c5a23e0184b2996571430fedb179a98d9e431b",
+      "configuration": "256-main10-narrow",
+      "cpu_csv_sha256": "1ec7483cf3d888e6d03dbee83937f3255ebabc2bceb9159537075ea6100e63b8",
+      "dev_predictions_sha256": "92ac4d8bbeacacebda609f8007a0e9c6976d7659ea6e46ee1dca628a809eca67",
+      "maximum_absolute_difference": 2.980232238769531e-07,
+      "profiles": {
+        "3D_Chibi": {
+          "absolute_difference": 2.9802322387695312e-08,
+          "archived_gpu": 0.3389604687690735,
+          "cpu": 0.3389604389667511
+        },
+        "Ghibli": {
+          "absolute_difference": 5.960464477539063e-08,
+          "archived_gpu": 0.7462584972381592,
+          "cpu": 0.746258556842804
+        },
+        "LEGO": {
+          "absolute_difference": 2.384185791015625e-07,
+          "archived_gpu": 0.5540568232536316,
+          "cpu": 0.5540570616722107
+        },
+        "Line": {
+          "absolute_difference": 2.086162567138672e-07,
+          "archived_gpu": 0.2993735074996948,
+          "cpu": 0.29937371611595154
+        },
+        "Oil_Painting": {
+          "absolute_difference": 2.980232238769531e-07,
+          "archived_gpu": 0.543205738067627,
+          "cpu": 0.5432060360908508
+        },
+        "Origami": {
+          "absolute_difference": 2.980232238769531e-07,
+          "archived_gpu": 0.6119828224182129,
+          "cpu": 0.6119831204414368
+        },
+        "Poly": {
+          "absolute_difference": 0.0,
+          "archived_gpu": 0.9021950960159302,
+          "cpu": 0.9021950960159302
+        },
+        "Pop_Art": {
+          "absolute_difference": 1.1920928955078125e-07,
+          "archived_gpu": 0.6784287095069885,
+          "cpu": 0.678428590297699
+        },
+        "Rick_Morty": {
+          "absolute_difference": 1.1920928955078125e-07,
+          "archived_gpu": 0.6977817416191101,
+          "cpu": 0.6977816224098206
+        },
+        "Vector": {
+          "absolute_difference": 1.7881393432617188e-07,
+          "archived_gpu": 0.8372805118560791,
+          "cpu": 0.8372803330421448
+        }
+      }
+    }
+  },
+  "reference_sha256": "55e2c9c5600c09f728b3e674d4e254e8390611c6bc7406a76a86370b4978796d",
+  "schema": 1,
+  "selection_receipt_sha256": "57e707f63730b6949d840afe41f622af07bd47718fff14b874878d49e7c7067d",
+  "split": "dev",
+  "strict_absolute_tolerance": 2e-05,
+  "target_sha256": "1875aa9a83d6f57e865f185d77a3d8b609b6e59c85016096bde0b16c0ff3cf27",
+  "threads": 2
+}

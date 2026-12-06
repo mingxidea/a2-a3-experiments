@@ -87,6 +87,34 @@ def selected_style(root, mode, decision, runs, parents):
     return entry
 
 
+def final_head(root, receipt_path, receipt):
+    from select_content_refinement import CORE_FREEZE, CORE_PAIRED, DRAWS, EXTENSION, decide
+    stage = receipt["final_selection"]
+    local = receipt_path.parent
+    def bound(entry):
+        p = in_root(root,local/entry["path"])
+        require(digest(p)==entry["sha256"],f"Final selection evidence changed: {p.name}")
+        return p
+    original = bound(stage["original_receipt"])
+    report = read(bound(stage["report"]))
+    require(digest(original)==CORE_FREEZE and report["core_receipt"]==stage["original_receipt"]
+            and digest(bound(report["core_comparison"]))==CORE_PAIRED
+            and report["schema"]=="a4-fr-final-refinement-comparison-v1" and report["style_base"]==receipt["style_base"]
+            and report["dev_images"]==429 and report["source_groups"]==267 and report["samples"]==DRAWS
+            and report["training_seeds"]==list(SEEDS) and report["bootstrap_seed"]==SELECTED_SEED,
+            "Final selection does not bind the original Omni comparison and paired resampling")
+    chosen,status,rule,criteria = decide(report["absolute"])
+    require(chosen==receipt["selected_configuration"]==report["selected_configuration"]
+            and status==receipt["status"]==report["status"] and rule==stage["rule"]==report["decision_rule"]
+            and criteria==report["criteria"],"Final selection does not reproduce its prescribed development rule")
+    candidates = {name:original.parent/name for name in FAMILIES}
+    candidates[EXTENSION]=original.parent.parent/"rank-refinement"/EXTENSION
+    require(candidates.keys()==report["fit_reports"].keys(),"Missing one of the five fit reports")
+    for name,directory in candidates.items():
+        require(bound(report["fit_reports"][name])==directory/"fit_report.json","Wrong final candidate fit evidence")
+    return candidates[chosen]/"fr_r03_content_head.pt"
+
+
 def select_content(root, receipt_path, receipt, fr, selection_sha):
     base = receipt["style_base"]
     require(receipt["schema"] == "style-topiq-fr-content-freeze-1" and
@@ -102,12 +130,17 @@ def select_content(root, receipt_path, receipt, fr, selection_sha):
     source = in_root(root, receipt_path.parent/receipt["style_checkpoint_path"])
     require(rel(root, source) == fr["path"], "Style checkpoint path differs from the selected arm")
     family = receipt["selected_configuration"]
-    require(family in FAMILIES, "Unknown content-head family")
+    if "final_selection" in receipt:
+        expected_head=final_head(root,receipt_path,receipt)
+    else:
+        require(family in FAMILIES, "Unknown content-head family")
+        expected_head=receipt_path.parent/family/"fr_r03_content_head.pt"
     head_path = in_root(root, receipt_path.parent/receipt["head_path"])
-    require(head_path == in_root(root, receipt_path.parent/family/"fr_r03_content_head.pt")
+    require(head_path == in_root(root, expected_head)
             and digest(head_path) == receipt["head_sha256"], "Content-head file or SHA differs from its selection")
     state = torch.load(head_path, weights_only=True, map_location="cpu")
-    feature_set = FAMILIES[family]
+    feature_set = FAMILIES.get(family,receipt["feature_set"])
+    require(feature_set in ("f0","f1"),"Unknown final content feature family")
     feature_names = list(F0_NAMES if feature_set == "f0" else F1_NAMES)
     require(state["schema"] == "fr-r03-content-1" and state["seed"] == SELECTED_SEED and
             state["styles"] == list(STYLES) and state["style_checkpoint_sha256"] == fr["sha256"] and
@@ -193,7 +226,7 @@ def main():
     p.add_argument("--fr-status",type=Path,help="Separate completed FR decision consumed by 1.4, if applicable")
     p.add_argument("--phase13-runs",type=Path,default=PHASE/"phase13/runs")
     p.add_argument("--parents",type=Path,default=PHASE/"runs")
-    p.add_argument("--content-freeze",type=Path,default=PHASE/"phase14/fit/fr_content_freeze.json")
+    p.add_argument("--content-freeze",type=Path,default=PHASE/"phase14/final/fr_content_freeze.json")
     p.add_argument("--output",type=Path,default=Path("results/A4/kodak-final/r03_frozen.json"))
     a=p.parse_args()
     value=freeze(a)

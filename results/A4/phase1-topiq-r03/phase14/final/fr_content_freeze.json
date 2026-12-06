@@ -1,0 +1,128 @@
+{
+  "alphas_sha256": "184cf038ac8ce17c4255f1d561c744255aeddc70573f045077d83e3a859945ca",
+  "anchors_sha256": "d4db8fb282a15975b4d6f67f25020855e2711b1af370b3fd82f93cb6aa453313",
+  "coefficients": {
+    "alpha": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "style_order": [
+      "Vector",
+      "Pop_Art",
+      "LEGO",
+      "Line",
+      "Poly",
+      "Origami",
+      "Oil_Painting",
+      "3D_Chibi",
+      "Rick_Morty",
+      "Ghibli"
+    ],
+    "tau": [
+      0.6816057562828064,
+      0.2672826647758484,
+      0.5984258651733398,
+      0.19126582145690918,
+      0.7028380036354065,
+      0.6503738164901733,
+      0.7010000944137573,
+      0.6641086339950562,
+      0.4756031036376953,
+      0.6887849569320679
+    ]
+  },
+  "coefficients_sha256": "8f4b1fefb89366a448018cdf4232d169b78febc97e27af2ead8aa1ecc0773696",
+  "decision_data": "Omni train/dev only",
+  "dev_features_sha256": "9657e079890381031ac324176ed122a9d5f8de2d2b377006319c28423465fb41",
+  "feature_backbone_sha256": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c",
+  "feature_names": [
+    "stem.spatial_mean",
+    "stem.spatial_std",
+    "stem.global_cos",
+    "stem.grid2_00",
+    "stem.grid2_01",
+    "stem.grid2_10",
+    "stem.grid2_11",
+    "layer1.spatial_mean",
+    "layer1.spatial_std",
+    "layer1.global_cos",
+    "layer1.grid2_00",
+    "layer1.grid2_01",
+    "layer1.grid2_10",
+    "layer1.grid2_11",
+    "layer2.spatial_mean",
+    "layer2.spatial_std",
+    "layer2.global_cos",
+    "layer2.grid2_00",
+    "layer2.grid2_01",
+    "layer2.grid2_10",
+    "layer2.grid2_11",
+    "layer3.spatial_mean",
+    "layer3.spatial_std",
+    "layer3.global_cos",
+    "layer3.grid2_00",
+    "layer3.grid2_01",
+    "layer3.grid2_10",
+    "layer3.grid2_11",
+    "layer4.spatial_mean",
+    "layer4.spatial_std",
+    "layer4.global_cos",
+    "layer4.grid2_00",
+    "layer4.grid2_01",
+    "layer4.grid2_10",
+    "layer4.grid2_11"
+  ],
+  "feature_set": "f0",
+  "final_selection": {
+    "original_receipt": {
+      "path": "../fit/fr_content_freeze.json",
+      "sha256": "6a22361354c9f4f7e2ebd1c1067885da694d2c95ad572d80ad8a6f9d84dfee43"
+    },
+    "report": {
+      "path": "paired_rank_dev.json",
+      "sha256": "7dcbc07d3d3459d99ed1fdff47f10a43908fdc17fd5a4e4f706c8c34c666999e"
+    },
+    "rule": "original_core_selection"
+  },
+  "gates": {
+    "crop80_reported": true,
+    "degraded_archive_srcc_min": 0.45,
+    "joint_matched_gt_mismatched_min": 0.9,
+    "max_joint_minus_base_pure_srcc_drop": 0.002
+  },
+  "head_path": "../fit/f0-archive/fr_r03_content_head.pt",
+  "head_seed": 20261120,
+  "head_sha256": "8a61ed3364a358b8d10260333d08ee831e0169ab165adfdae27db4c79bba8630",
+  "inference": {
+    "content": "one value from frozen content head",
+    "joint": "optional per-profile one-sided logit penalty",
+    "pure_style": "10 probabilities produced by frozen FR base"
+  },
+  "manifest_sha256": "a055b77732363a302dd59942ffc46dc33814d4228dc80cf56487f1e60e9f4403",
+  "receiver_calibration": "none",
+  "schema": "style-topiq-fr-content-freeze-1",
+  "selected_configuration": "f0-archive",
+  "single_array_sha256_encoding": "contiguous little-endian float32 in style_order",
+  "status": "development_gate_failed",
+  "style_base": {
+    "checkpoint_sha256": "8ccd1fe673d02fdfc06a4d74dbbd8925324fb5327d739f8ecd16d788471bbecb",
+    "configuration": "256-main10-narrow-noise",
+    "dev_predictions_sha256": "754606f77c196b2c91003972ec5a37fb35a20c80925cb4219fb3008f63fd332f",
+    "dev_report_sha256": "d1b407c3f98d0bc915424171a499a6df4a75dc4607bfe95524137060e9652806",
+    "dev_three_tier_sha256": "96e874f59d6ac2c5705b0742cd2546ee39666011a8df4f1936e6a8f9d6a38426",
+    "phase13_selection_sha256": "b81d3678ac6a11444cf4f9603dc703f726299a3e0f992a7f58653e94f250d760",
+    "protocol_sha256": "ebd1a2ea28b4b3c2412deeac6c48f275d00697f82dcccc87b642fa6037c2b51b",
+    "reference_rank_weight": 0.05,
+    "seed": 20261120
+  },
+  "style_checkpoint_path": "../../phase13/runs/fr-256-main10-narrow-noise-s20261120/best.pt",
+  "train_features_sha256": "b3010c072b999a909a6cdfc89e34585f156b1b2c29ed37b1590f4dc463538151"
+}

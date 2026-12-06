@@ -1,0 +1,49 @@
+{
+  "schema": "r03-post-transfer-content-verification-1",
+  "checkpoint_files_checked": 12,
+  "n_numeric_dev_labels": 4290,
+  "n_dev_sources": 267,
+  "bootstrap_samples_recomputed": 2000,
+  "win_interval_triplets_recomputed": 40,
+  "families": {
+    "f0-archive": {
+      "n_seeds": 3,
+      "dev_rows_per_seed": 1716,
+      "n_reference_comparisons_per_style_model": 4290,
+      "scipy_metric_checks": 7,
+      "max_joint_error_from_serialized_scores": 2.2743775751621342e-09,
+      "max_content_error_on_independent_cpu": 1.4792633051818882e-07
+    },
+    "f1-archive": {
+      "n_seeds": 3,
+      "dev_rows_per_seed": 1716,
+      "n_reference_comparisons_per_style_model": 4290,
+      "scipy_metric_checks": 7,
+      "max_joint_error_from_serialized_scores": 2.694370893063791e-09,
+      "max_content_error_on_independent_cpu": 1.8062896733894718e-07
+    },
+    "f1-spatial": {
+      "n_seeds": 3,
+      "dev_rows_per_seed": 1716,
+      "n_reference_comparisons_per_style_model": 4290,
+      "scipy_metric_checks": 7,
+      "max_joint_error_from_serialized_scores": 4.884750381961567e-09,
+      "max_content_error_on_independent_cpu": 1.489936828358296e-07
+    },
+    "f1-spatial-inverse": {
+      "n_seeds": 3,
+      "dev_rows_per_seed": 1716,
+      "n_reference_comparisons_per_style_model": 4290,
+      "scipy_metric_checks": 7,
+      "max_joint_error_from_serialized_scores": 5.277883352583501e-09,
+      "max_content_error_on_independent_cpu": 1.489936828358296e-07
+    }
+  },
+  "selected": "f0-archive",
+  "selected_development_status": "development_gate_failed",
+  "style_base_sha256": "8ccd1fe673d02fdfc06a4d74dbbd8925324fb5327d739f8ecd16d788471bbecb",
+  "frozen_content_sha256": "8a61ed3364a358b8d10260333d08ee831e0169ab165adfdae27db4c79bba8630",
+  "paired_content_dev_sha256": "b8da99494d4828e3de859b69f7324688ff54be44c7ac02ba20964020069811f0",
+  "dev_label_projection_sha256": "45c346be492937b53b777a4deec9febb08e0a3f625c8d20539edd7710ea251cb",
+  "script_sha256": "40a637a742035bee8ba3c89bcd34f2fbbf63d2b5a3118e22cfce33e0b7c6ae61"
+}

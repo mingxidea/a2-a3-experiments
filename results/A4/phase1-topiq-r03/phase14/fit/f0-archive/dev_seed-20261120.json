@@ -1,0 +1,904 @@
+{
+  "seed": 20261120,
+  "best": {
+    "epoch": 1,
+    "train_loss": 0.2401246419036365,
+    "degraded_archive_srcc": 0.23186134071387074,
+    "crop80_win_rate": 0.9370629370629371,
+    "matched_teacher_rmse": 0.27163639664649963,
+    "selection_score": 0.2990959603767694
+  },
+  "metrics": {
+    "style_metrics": {
+      "macro": {
+        "srcc": 0.8758829413723339,
+        "plcc": 0.8939707284883027,
+        "rmse": 0.10310383976677132
+      },
+      "per_style": {
+        "Vector": {
+          "srcc": 0.9490584018089995,
+          "plcc": 0.9534779449932471,
+          "rmse": 0.08961163577768197
+        },
+        "Pop_Art": {
+          "srcc": 0.8818439599697336,
+          "plcc": 0.8919464338627783,
+          "rmse": 0.09942175131577144
+        },
+        "LEGO": {
+          "srcc": 0.8661301172385385,
+          "plcc": 0.9100523698797421,
+          "rmse": 0.08884611033227545
+        },
+        "Line": {
+          "srcc": 0.8923328615114194,
+          "plcc": 0.9039794751019984,
+          "rmse": 0.10443214512742903
+        },
+        "Poly": {
+          "srcc": 0.9050505777130208,
+          "plcc": 0.9115271380144526,
+          "rmse": 0.10757355401264229
+        },
+        "Origami": {
+          "srcc": 0.7904437160264388,
+          "plcc": 0.8281868687947734,
+          "rmse": 0.11672473784640416
+        },
+        "Oil_Painting": {
+          "srcc": 0.9510324102890352,
+          "plcc": 0.9545405218826536,
+          "rmse": 0.08594049738294335
+        },
+        "3D_Chibi": {
+          "srcc": 0.8255118902657731,
+          "plcc": 0.8695955403058703,
+          "rmse": 0.12219083049724146
+        },
+        "Rick_Morty": {
+          "srcc": 0.9393417535274015,
+          "plcc": 0.9338066312351249,
+          "rmse": 0.08997984998419377
+        },
+        "Ghibli": {
+          "srcc": 0.7580837253729784,
+          "plcc": 0.7825943608123875,
+          "rmse": 0.12631728539113035
+        }
+      }
+    },
+    "joint_against_pure_style": {
+      "macro": {
+        "srcc": 0.8745070843796345,
+        "plcc": 0.892509870416521,
+        "rmse": 0.10488185294060645
+      },
+      "per_style": {
+        "Vector": {
+          "srcc": 0.9482950135106271,
+          "plcc": 0.9524810154426481,
+          "rmse": 0.09037654856627078
+        },
+        "Pop_Art": {
+          "srcc": 0.8815784289526251,
+          "plcc": 0.8915083422772729,
+          "rmse": 0.09963985956368465
+        },
+        "LEGO": {
+          "srcc": 0.8609866445243608,
+          "plcc": 0.9072605241502597,
+          "rmse": 0.09176275332682965
+        },
+        "Line": {
+          "srcc": 0.8922408083744542,
+          "plcc": 0.9039654827309093,
+          "rmse": 0.10443041045028104
+        },
+        "Poly": {
+          "srcc": 0.9038581370573349,
+          "plcc": 0.9091237847440462,
+          "rmse": 0.11075161028271424
+        },
+        "Origami": {
+          "srcc": 0.7905732358146881,
+          "plcc": 0.8266315176756357,
+          "rmse": 0.11949278492514717
+        },
+        "Oil_Painting": {
+          "srcc": 0.9511216187549998,
+          "plcc": 0.954482493112344,
+          "rmse": 0.08822721864708886
+        },
+        "3D_Chibi": {
+          "srcc": 0.822403835212135,
+          "plcc": 0.8676686207309053,
+          "rmse": 0.12297162141914074
+        },
+        "Rick_Morty": {
+          "srcc": 0.9374312780000905,
+          "plcc": 0.9320950654705761,
+          "rmse": 0.09078111802632997
+        },
+        "Ghibli": {
+          "srcc": 0.7565818435950286,
+          "plcc": 0.7798818578306108,
+          "rmse": 0.1303846041985775
+        }
+      }
+    },
+    "joint_against_archived_joint_label": {
+      "macro": {
+        "srcc": 0.5870325059425859,
+        "plcc": 0.5260470215735559,
+        "rmse": 0.2190433705832313
+      },
+      "per_style": {
+        "Vector": {
+          "srcc": 0.6553535821252892,
+          "plcc": 0.6008402624046587,
+          "rmse": 0.25117558576156884
+        },
+        "Pop_Art": {
+          "srcc": 0.48838698951172105,
+          "plcc": 0.4470051887588154,
+          "rmse": 0.2217363006014684
+        },
+        "LEGO": {
+          "srcc": 0.5119421997322371,
+          "plcc": 0.371439407530855,
+          "rmse": 0.21447849872227484
+        },
+        "Line": {
+          "srcc": 0.5249164068552755,
+          "plcc": 0.41497780971223686,
+          "rmse": 0.2338862531665832
+        },
+        "Poly": {
+          "srcc": 0.6095052876448205,
+          "plcc": 0.5671981863104437,
+          "rmse": 0.24305203324783164
+        },
+        "Origami": {
+          "srcc": 0.506762877913471,
+          "plcc": 0.4823972926327027,
+          "rmse": 0.21386473829012978
+        },
+        "Oil_Painting": {
+          "srcc": 0.8456986923981139,
+          "plcc": 0.8215187391471532,
+          "rmse": 0.17150467428168917
+        },
+        "3D_Chibi": {
+          "srcc": 0.5027273668963621,
+          "plcc": 0.41443328590735834,
+          "rmse": 0.23160894330328027
+        },
+        "Rick_Morty": {
+          "srcc": 0.6290980156573865,
+          "plcc": 0.5812505325746077,
+          "rmse": 0.2140895690691333
+        },
+        "Ghibli": {
+          "srcc": 0.595933640691182,
+          "plcc": 0.5594095107567285,
+          "rmse": 0.19503710938835347
+        }
+      }
+    },
+    "base_matched_gt_wrong": {
+      "wins": 3076,
+      "ties": 0,
+      "n": 4290,
+      "win_rate": 0.717016317016317,
+      "mean_difference": 0.027053489306798347
+    },
+    "joint_matched_gt_wrong": {
+      "wins": 3380,
+      "ties": 0,
+      "n": 4290,
+      "win_rate": 0.7878787878787878,
+      "mean_difference": 0.03810246002719673
+    },
+    "content_against_archive": {
+      "matched": {
+        "srcc": 0.5306659318771771,
+        "plcc": 0.48984392482993416,
+        "rmse": 0.2716363849050889
+      },
+      "mismatched": {
+        "srcc": 0.12710453217633658,
+        "plcc": 0.11909351537457923,
+        "rmse": 0.22734421787947512
+      },
+      "degraded": {
+        "srcc": 0.23186134071387074,
+        "plcc": 0.2410566720248529,
+        "rmse": 0.22748201296467685
+      }
+    },
+    "content_by_author": {
+      "3D_Chibi": {
+        "n": 24,
+        "matched_content_mean": 0.646774411201477,
+        "matched_archive_mean": 0.3716964331231553,
+        "matched_gt_degraded": {
+          "wins": 24,
+          "ties": 0,
+          "n": 24,
+          "win_rate": 1.0,
+          "mean_difference": 0.16534876823425293
+        },
+        "degraded_archive_srcc": -0.14307458481299565
+      },
+      "American_Cartoon": {
+        "n": 23,
+        "matched_content_mean": 0.49110886454582214,
+        "matched_archive_mean": 0.524843400720506,
+        "matched_gt_degraded": {
+          "wins": 23,
+          "ties": 0,
+          "n": 23,
+          "win_rate": 1.0,
+          "mean_difference": 0.17298124730587006
+        },
+        "degraded_archive_srcc": -0.30632411067193677
+      },
+      "Chinese_Ink": {
+        "n": 25,
+        "matched_content_mean": 0.6923612952232361,
+        "matched_archive_mean": 0.7032822943861439,
+        "matched_gt_degraded": {
+          "wins": 25,
+          "ties": 0,
+          "n": 25,
+          "win_rate": 1.0,
+          "mean_difference": 0.19904083013534546
+        },
+        "degraded_archive_srcc": 0.38076923076923075
+      },
+      "Clay_Toy": {
+        "n": 21,
+        "matched_content_mean": 0.6548012495040894,
+        "matched_archive_mean": 0.48841738278581914,
+        "matched_gt_degraded": {
+          "wins": 20,
+          "ties": 0,
+          "n": 21,
+          "win_rate": 0.9523809523809523,
+          "mean_difference": 0.2028677761554718
+        },
+        "degraded_archive_srcc": -0.05714285714285714
+      },
+      "Fabric": {
+        "n": 20,
+        "matched_content_mean": 0.7043007612228394,
+        "matched_archive_mean": 0.8695710873212414,
+        "matched_gt_degraded": {
+          "wins": 20,
+          "ties": 0,
+          "n": 20,
+          "win_rate": 1.0,
+          "mean_difference": 0.3065869212150574
+        },
+        "degraded_archive_srcc": 0.14135338345864662
+      },
+      "Ghibli": {
+        "n": 13,
+        "matched_content_mean": 0.6870216131210327,
+        "matched_archive_mean": 0.7395613266573301,
+        "matched_gt_degraded": {
+          "wins": 13,
+          "ties": 0,
+          "n": 13,
+          "win_rate": 1.0,
+          "mean_difference": 0.2038225531578064
+        },
+        "degraded_archive_srcc": 0.1978021978021978
+      },
+      "Irasutoya": {
+        "n": 16,
+        "matched_content_mean": 0.5022597312927246,
+        "matched_archive_mean": 0.2844130257079585,
+        "matched_gt_degraded": {
+          "wins": 13,
+          "ties": 0,
+          "n": 16,
+          "win_rate": 0.8125,
+          "mean_difference": 0.11329798400402069
+        },
+        "degraded_archive_srcc": 0.19705882352941176
+      },
+      "Jojo": {
+        "n": 16,
+        "matched_content_mean": 0.5252265930175781,
+        "matched_archive_mean": 0.6293043377907525,
+        "matched_gt_degraded": {
+          "wins": 16,
+          "ties": 0,
+          "n": 16,
+          "win_rate": 1.0,
+          "mean_difference": 0.21727538108825684
+        },
+        "degraded_archive_srcc": 0.011764705882352941
+      },
+      "LEGO": {
+        "n": 17,
+        "matched_content_mean": 0.5472267270088196,
+        "matched_archive_mean": 0.3218229215835226,
+        "matched_gt_degraded": {
+          "wins": 16,
+          "ties": 0,
+          "n": 17,
+          "win_rate": 0.9411764705882353,
+          "mean_difference": 0.1797804832458496
+        },
+        "degraded_archive_srcc": -0.19251996261128196
+      },
+      "Line": {
+        "n": 14,
+        "matched_content_mean": 0.2275761067867279,
+        "matched_archive_mean": 0.20414232263563475,
+        "matched_gt_degraded": {
+          "wins": 9,
+          "ties": 0,
+          "n": 14,
+          "win_rate": 0.6428571428571429,
+          "mean_difference": 0.04408106580376625
+        },
+        "degraded_archive_srcc": 0.4356438279737521
+      },
+      "Macaron": {
+        "n": 14,
+        "matched_content_mean": 0.5750492811203003,
+        "matched_archive_mean": 0.30307929648608717,
+        "matched_gt_degraded": {
+          "wins": 13,
+          "ties": 0,
+          "n": 14,
+          "win_rate": 0.9285714285714286,
+          "mean_difference": 0.10664879530668259
+        },
+        "degraded_archive_srcc": 0.36963718737166845
+      },
+      "Oil_Painting": {
+        "n": 15,
+        "matched_content_mean": 0.7097544074058533,
+        "matched_archive_mean": 0.9310611268583869,
+        "matched_gt_degraded": {
+          "wins": 13,
+          "ties": 0,
+          "n": 15,
+          "win_rate": 0.8666666666666667,
+          "mean_difference": 0.13135801255702972
+        },
+        "degraded_archive_srcc": 0.7392857142857143
+      },
+      "Origami": {
+        "n": 14,
+        "matched_content_mean": 0.47387275099754333,
+        "matched_archive_mean": 0.2943857116949528,
+        "matched_gt_degraded": {
+          "wins": 14,
+          "ties": 0,
+          "n": 14,
+          "win_rate": 1.0,
+          "mean_difference": 0.16408631205558777
+        },
+        "degraded_archive_srcc": -0.024175824175824177
+      },
+      "Paper_Cutting": {
+        "n": 25,
+        "matched_content_mean": 0.34973812103271484,
+        "matched_archive_mean": 0.45258535893915025,
+        "matched_gt_degraded": {
+          "wins": 21,
+          "ties": 0,
+          "n": 25,
+          "win_rate": 0.84,
+          "mean_difference": 0.07854755222797394
+        },
+        "degraded_archive_srcc": 0.40307692307692305
+      },
+      "Picasso": {
+        "n": 17,
+        "matched_content_mean": 0.33721646666526794,
+        "matched_archive_mean": 0.2659998584203692,
+        "matched_gt_degraded": {
+          "wins": 14,
+          "ties": 0,
+          "n": 17,
+          "win_rate": 0.8235294117647058,
+          "mean_difference": 0.09655962139368057
+        },
+        "degraded_archive_srcc": -0.08578431372549021
+      },
+      "Pixel": {
+        "n": 14,
+        "matched_content_mean": 0.4908783435821533,
+        "matched_archive_mean": 0.6974276260983154,
+        "matched_gt_degraded": {
+          "wins": 11,
+          "ties": 0,
+          "n": 14,
+          "win_rate": 0.7857142857142857,
+          "mean_difference": 0.10144036263227463
+        },
+        "degraded_archive_srcc": 0.1076923076923077
+      },
+      "Poly": {
+        "n": 41,
+        "matched_content_mean": 0.6864710450172424,
+        "matched_archive_mean": 0.8154534604819406,
+        "matched_gt_degraded": {
+          "wins": 41,
+          "ties": 0,
+          "n": 41,
+          "win_rate": 1.0,
+          "mean_difference": 0.2233385443687439
+        },
+        "degraded_archive_srcc": 0.13292682926829266
+      },
+      "Pop_Art": {
+        "n": 28,
+        "matched_content_mean": 0.32746508717536926,
+        "matched_archive_mean": 0.5551746612669113,
+        "matched_gt_degraded": {
+          "wins": 23,
+          "ties": 0,
+          "n": 28,
+          "win_rate": 0.8214285714285714,
+          "mean_difference": 0.08045635372400284
+        },
+        "degraded_archive_srcc": 0.006568144499178983
+      },
+      "Rick_Morty": {
+        "n": 16,
+        "matched_content_mean": 0.3653183579444885,
+        "matched_archive_mean": 0.34793395413384676,
+        "matched_gt_degraded": {
+          "wins": 13,
+          "ties": 0,
+          "n": 16,
+          "win_rate": 0.8125,
+          "mean_difference": 0.10290345549583435
+        },
+        "degraded_archive_srcc": 0.17941176470588235
+      },
+      "Snoopy": {
+        "n": 18,
+        "matched_content_mean": 0.2616989016532898,
+        "matched_archive_mean": 0.13722046756756032,
+        "matched_gt_degraded": {
+          "wins": 10,
+          "ties": 0,
+          "n": 18,
+          "win_rate": 0.5555555555555556,
+          "mean_difference": 0.04843263328075409
+        },
+        "degraded_archive_srcc": 0.017580182378792133
+      },
+      "Van_Gogh": {
+        "n": 19,
+        "matched_content_mean": 0.46756693720817566,
+        "matched_archive_mean": 0.6529162143660381,
+        "matched_gt_degraded": {
+          "wins": 17,
+          "ties": 0,
+          "n": 19,
+          "win_rate": 0.8947368421052632,
+          "mean_difference": 0.16461919248104095
+        },
+        "degraded_archive_srcc": -0.2824561403508771
+      },
+      "Vector": {
+        "n": 19,
+        "matched_content_mean": 0.6189665794372559,
+        "matched_archive_mean": 0.6834300767595686,
+        "matched_gt_degraded": {
+          "wins": 17,
+          "ties": 0,
+          "n": 19,
+          "win_rate": 0.8947368421052632,
+          "mean_difference": 0.20965608954429626
+        },
+        "degraded_archive_srcc": 0.143859649122807
+      }
+    },
+    "content_against_teacher": {
+      "matched": {
+        "srcc": 0.5306659318771771,
+        "plcc": 0.4898439347743988,
+        "rmse": 0.27163639664649963
+      },
+      "mismatched": {
+        "srcc": 0.12710453217633658,
+        "plcc": 0.11909350752830505,
+        "rmse": 0.22734422981739044
+      },
+      "degraded": {
+        "srcc": 0.23186134071387074,
+        "plcc": 0.2410566508769989,
+        "rmse": 0.22748202085494995
+      }
+    },
+    "content_matched_gt_control": {
+      "mismatched": {
+        "wins": 404,
+        "ties": 0,
+        "n": 429,
+        "win_rate": 0.9417249417249417,
+        "mean_difference": 0.3171137869358063
+      },
+      "degraded": {
+        "wins": 386,
+        "ties": 0,
+        "n": 429,
+        "win_rate": 0.8997668997668997,
+        "mean_difference": 0.15559987723827362
+      },
+      "crop80": {
+        "wins": 402,
+        "ties": 0,
+        "n": 429,
+        "win_rate": 0.9370629370629371,
+        "mean_difference": 0.09901127964258194
+      }
+    },
+    "anchors": {
+      "Vector": {
+        "train_n": 77,
+        "tau": 0.6816057562828064,
+        "alpha": 0.25
+      },
+      "Pop_Art": {
+        "train_n": 84,
+        "tau": 0.2672826647758484,
+        "alpha": 0.25
+      },
+      "LEGO": {
+        "train_n": 64,
+        "tau": 0.5984258651733398,
+        "alpha": 0.25
+      },
+      "Line": {
+        "train_n": 48,
+        "tau": 0.19126582145690918,
+        "alpha": 0.25
+      },
+      "Poly": {
+        "train_n": 127,
+        "tau": 0.7028380036354065,
+        "alpha": 0.25
+      },
+      "Origami": {
+        "train_n": 74,
+        "tau": 0.6503738164901733,
+        "alpha": 0.25
+      },
+      "Oil_Painting": {
+        "train_n": 56,
+        "tau": 0.7010000944137573,
+        "alpha": 0.25
+      },
+      "3D_Chibi": {
+        "train_n": 78,
+        "tau": 0.6641086339950562,
+        "alpha": 0.25
+      },
+      "Rick_Morty": {
+        "train_n": 54,
+        "tau": 0.4756031036376953,
+        "alpha": 0.25
+      },
+      "Ghibli": {
+        "train_n": 60,
+        "tau": 0.6887849569320679,
+        "alpha": 0.25
+      }
+    },
+    "alpha_grid": [
+      {
+        "alpha": 0.0,
+        "alpha_by_style": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "style_macro_srcc": 0.8758829413723339,
+        "delta_vs_base": 0.0,
+        "joint_matched_gt_wrong": 0.717016317016317
+      },
+      {
+        "alpha": 0.25,
+        "alpha_by_style": [
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "style_macro_srcc": 0.8745070843796345,
+        "delta_vs_base": -0.0013758569926993758,
+        "joint_matched_gt_wrong": 0.7878787878787878
+      },
+      {
+        "alpha": 0.5,
+        "alpha_by_style": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "style_macro_srcc": 0.871821096596799,
+        "delta_vs_base": -0.004061844775534951,
+        "joint_matched_gt_wrong": 0.8324009324009324
+      },
+      {
+        "alpha": 1.0,
+        "alpha_by_style": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "style_macro_srcc": 0.863870392367349,
+        "delta_vs_base": -0.01201254900498494,
+        "joint_matched_gt_wrong": 0.8682983682983683
+      },
+      {
+        "alpha": 2.0,
+        "alpha_by_style": [
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ],
+        "style_macro_srcc": 0.8396837739458748,
+        "delta_vs_base": -0.03619916742645912,
+        "joint_matched_gt_wrong": 0.8958041958041958
+      },
+      {
+        "alpha": 4.0,
+        "alpha_by_style": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "style_macro_srcc": 0.776693571835327,
+        "delta_vs_base": -0.09918936953700697,
+        "joint_matched_gt_wrong": 0.9128205128205128
+      },
+      {
+        "alpha": 8.0,
+        "alpha_by_style": [
+          8.0,
+          8.0,
+          8.0,
+          8.0,
+          8.0,
+          8.0,
+          8.0,
+          8.0,
+          8.0,
+          8.0
+        ],
+        "style_macro_srcc": 0.6443356621582383,
+        "delta_vs_base": -0.23154727921409557,
+        "joint_matched_gt_wrong": 0.920979020979021
+      }
+    ],
+    "selected_alpha": 0.25,
+    "dev_gates": {
+      "degraded_archive_srcc_at_least_0.45": false,
+      "matched_joint_style_srcc_drop_at_most_0.002": true,
+      "joint_matched_gt_wrong_at_least_0.90": false
+    },
+    "dev_eligible": false,
+    "base_matched_gt_degraded": {
+      "wins": 2993,
+      "ties": 0,
+      "n": 4290,
+      "win_rate": 0.6976689976689977,
+      "mean_difference": 0.015011461946618307
+    },
+    "joint_matched_gt_degraded": {
+      "wins": 3222,
+      "ties": 0,
+      "n": 4290,
+      "win_rate": 0.7510489510489511,
+      "mean_difference": 0.019933046768747683
+    },
+    "source_intervals": {
+      "unit": "paired Omni development source group",
+      "n_groups": 267,
+      "samples": 2000,
+      "seed": 20261120,
+      "statistics": {
+        "joint_minus_base_matched_pure_style_macro_srcc": {
+          "point": -0.0013758569926993758,
+          "interval95": [
+            -0.0022487569026061888,
+            -0.0005578382325381278
+          ],
+          "valid_draws": 2000
+        },
+        "joint_matched_gt_wrong": {
+          "point": 0.7878787878787878,
+          "interval95": [
+            0.7711727670142947,
+            0.8046465273533007
+          ],
+          "valid_draws": 2000
+        },
+        "joint_minus_base_matched_gt_wrong": {
+          "point": 0.07086247086247088,
+          "interval95": [
+            0.061904457435147976,
+            0.08027210884353742
+          ],
+          "valid_draws": 2000
+        },
+        "content_matched_gt_wrong": {
+          "point": 0.9417249417249417,
+          "interval95": [
+            0.9209899800250093,
+            0.9617981550508165
+          ],
+          "valid_draws": 2000
+        },
+        "content_matched_gt_degraded": {
+          "point": 0.8997668997668997,
+          "interval95": [
+            0.8707583499501496,
+            0.9309484963400653
+          ],
+          "valid_draws": 2000
+        },
+        "degraded_archive_srcc": {
+          "point": 0.23186134071387074,
+          "interval95": [
+            0.13010575452076026,
+            0.322082050455924
+          ],
+          "valid_draws": 2000
+        },
+        "matched_teacher_rmse": {
+          "point": 0.2716363851783025,
+          "interval95": [
+            0.25516140065137155,
+            0.2891415294547613
+          ],
+          "valid_draws": 2000
+        },
+        "joint_matched_gt_degraded": {
+          "point": 0.7510489510489511,
+          "interval95": [
+            0.7330165702530999,
+            0.7683113584181488
+          ],
+          "valid_draws": 2000
+        },
+        "content_matched_gt_crop80": {
+          "point": 0.9370629370629371,
+          "interval95": [
+            0.9134560502283104,
+            0.9581400214070254
+          ],
+          "valid_draws": 2000
+        }
+      }
+    }
+  },
+  "trace": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2401246419036365,
+      "degraded_archive_srcc": 0.23186134071387074,
+      "crop80_win_rate": 0.9370629370629371,
+      "matched_teacher_rmse": 0.27163639664649963,
+      "selection_score": 0.2990959603767694
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1604106383650345,
+      "degraded_archive_srcc": 0.20173058191696705,
+      "crop80_win_rate": 0.958041958041958,
+      "matched_teacher_rmse": 0.2683212161064148,
+      "selection_score": 0.2971504412841701
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.14343948358215483,
+      "degraded_archive_srcc": 0.17966345916772367,
+      "crop80_win_rate": 0.972027972027972,
+      "matched_teacher_rmse": 0.25903382897377014,
+      "selection_score": 0.29755253407397514
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.13621169725339188,
+      "degraded_archive_srcc": 0.16041381368490215,
+      "crop80_win_rate": 0.972027972027972,
+      "matched_teacher_rmse": 0.25307172536849976,
+      "selection_score": 0.2931233534481248
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.13238512984360645,
+      "degraded_archive_srcc": 0.15654698306856518,
+      "crop80_win_rate": 0.9696969696969697,
+      "matched_teacher_rmse": 0.24880345165729523,
+      "selection_score": 0.29248016703607993
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.12920333076685062,
+      "degraded_archive_srcc": 0.14320739779114625,
+      "crop80_win_rate": 0.9627039627039627,
+      "matched_teacher_rmse": 0.2463666945695877,
+      "selection_score": 0.28651488864184044
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.12678674029574977,
+      "degraded_archive_srcc": 0.14094271573527498,
+      "crop80_win_rate": 0.965034965034965,
+      "matched_teacher_rmse": 0.24506665766239166,
+      "selection_score": 0.28697034103594943
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.12417129419885327,
+      "degraded_archive_srcc": 0.1265039237042949,
+      "crop80_win_rate": 0.965034965034965,
+      "matched_teacher_rmse": 0.24241973459720612,
+      "selection_score": 0.28303971804735123
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.1228394772859864,
+      "degraded_archive_srcc": 0.13952432560471184,
+      "crop80_win_rate": 0.9673659673659674,
+      "matched_teacher_rmse": 0.24335657060146332,
+      "selection_score": 0.28784457412307196
+    }
+  ]
+}

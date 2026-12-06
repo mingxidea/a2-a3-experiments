@@ -427,6 +427,31 @@ def main(args):
         notes+=["",f"{mode.upper()} 依预先规定的规则选择 {w['selected']}，部署使用固定种子 {r['deployment_seed']}。"
                +f"开发联合分居中的种子为 {r['median_joint_seed_descriptive_only']}，用于描述三种子敏感性。"
                +("该配置达到本阶段预设开发集门槛。" if w["target_met"] else "该配置仍有开发集门槛未达到。")]
+        highest=max((v for (m,k),v in rows.items() if m==mode and v["n"]==3),key=lambda v:v["srcc_mean"])
+        chosen=rows[mode,w["selected"]]
+        notes.append(f"实测宏 SRCC 最高的配置为 {highest['configuration']}（{highest['srcc_mean']:.5f}），"
+                     f"部署配置的宏 SRCC 为 {chosen['srcc_mean']:.5f}。")
+    control=plan.Arm().name()
+    wide=plan.Arm(head="wide").name()
+    fresh=plan.Arm(head="fresh-narrow").name()
+    if all(("fr",k) in rows and rows["fr",k]["n"]==3 for k in (wide,fresh,control)):
+        cw,cr,cc=[rows["fr",k] for k in (wide,fresh,control)]
+        diff=data["fr"][wide+"_minus_fresh-narrow"]["matched_preference_win_rate"]["mismatched"]
+        lo,hi=diff["interval"]
+        d=100*diff["point_estimate"]
+        notes+=["","## FR 宽头的两个对照","",
+            f"与继承 1.2 评分头的窄头相比，C1 宽头的宏 SRCC 从 {cc['srcc_mean']:.5f} 提高到 {cw['srcc_mean']:.5f}，"
+            f"匹配胜过错配从 {100*cc['mismatched_mean']:.2f}% 提高到 {100*cw['mismatched_mean']:.2f}%，"
+            f"匹配胜过降质从 {100*cc['degraded_mean']:.2f}% 提高到 {100*cw['degraded_mean']:.2f}%。","",
+            f"控制重新初始化评分头的影响时，对照窄头的正确对错配胜率为 {100*cr['mismatched_mean']:.4f}%，"
+            f"宽头为 {100*cw['mismatched_mean']:.4f}%，差 {d:+.4f} 个百分点，配对 95% 区间为 "
+            f"[{100*lo:+.2f}, {100*hi:+.2f}] 个百分点。该对照的宏 SRCC 差为 "
+            f"{cw['srcc_mean']-cr['srcc_mean']:+.5f}，正确对降质胜率差为 "
+            f"{100*(cw['degraded_mean']-cr['degraded_mean']):+.4f} 个百分点。"]
+        failure=next(v for v in checks if v["mode"]=="fr" and v["configuration"]==wide and v["control"]==fresh)
+        if failure["failed_checks"]=="正确对错配胜率降幅超过 1 个百分点":
+            notes.append(f"按事先规定的三种子均值，每一项参考胜率最多允许下降 1.0000 个百分点。"
+                         f"宽头在该错配对照上多降 {abs(d)-1:.4f} 个百分点，这是它在 C 阶段被淘汰的唯一指标。")
     if checks:
         notes+=["",f"各配置相对同预算对照及上一阶段起点的逐项增减和具体淘汰原因见[遴选明细](phase13_gate_evidence{suffix}.csv)。"]
     if args.partial:

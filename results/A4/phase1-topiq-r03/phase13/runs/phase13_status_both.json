@@ -1,0 +1,73 @@
+{
+  "at_unix": 1796568696.6141634,
+  "candidate": null,
+  "decisions": {
+    "fr": {
+      "capacity": {
+        "continued_control": "256-main10-narrow",
+        "selected": "256-main10-narrow",
+        "tested": [
+          "256-main10-fresh-narrow",
+          "256-main10-wide",
+          "256-main10-query"
+        ]
+      },
+      "factor": "256-main10-narrow",
+      "labels": {
+        "continued_control": "256-main10-narrow",
+        "selected": "256-main10-narrow-noise",
+        "tested": [
+          "256-main10-narrow-invvar",
+          "256-main10-narrow-noise"
+        ]
+      },
+      "metrics": {
+        "3D_Chibi": 0.832451135215652,
+        "Ghibli": 0.7667441677691381,
+        "Origami": 0.7905675103282302,
+        "degraded": 0.6874125874125874,
+        "joint": 0.8360779367460575,
+        "mismatched": 0.7185703185703186,
+        "plcc": 0.8959502498431491,
+        "rmse": 0.10272852166102334,
+        "srcc": 0.8789341453099893,
+        "weak_mean": 0.7786558390486842
+      },
+      "selected": "256-main10-narrow-noise",
+      "target_met": false
+    },
+    "nr": {
+      "capacity": {
+        "continued_control": "256-main10-narrow",
+        "selected": "256-main10-narrow",
+        "tested": [
+          "256-main10-fresh-narrow",
+          "256-main10-wide",
+          "256-main10-query"
+        ]
+      },
+      "factor": "256-main10-narrow",
+      "labels": {
+        "continued_control": "256-main10-narrow",
+        "selected": "256-main10-narrow",
+        "tested": [
+          "256-main10-narrow-invvar",
+          "256-main10-narrow-noise"
+        ]
+      },
+      "metrics": {
+        "3D_Chibi": 0.8569095934758504,
+        "Ghibli": 0.7843066033482744,
+        "Origami": 0.8119658712024758,
+        "joint": 0.8458683591342178,
+        "plcc": 0.902237549346371,
+        "rmse": 0.09903896607634896,
+        "srcc": 0.8885381349984133,
+        "weak_mean": 0.7981362372753752
+      },
+      "selected": "256-main10-narrow",
+      "target_met": false
+    }
+  },
+  "status": "complete"
+}

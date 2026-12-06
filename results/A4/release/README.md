@@ -19,4 +19,6 @@ python3 results/A4/release/restore_weights.py \
 | 1.4 各内容头与种子 | `a4-phase1-4-content-*.zip` | [phase14_weights.json](phase14_weights.json) |
 | Kodak24 定型组合 | `a4-r03-frozen-models-01.zip` | [frozen_weights.json](frozen_weights.json) |
 
+发布页也提供三份独立文件，便于只下载某一分支。清单的 `direct_assets` 记录它们对应的原始训练路径。[NR](https://github.com/mingxidea/a2-a3-experiments/releases/download/a4-style-topiq-r03/nr_r03.pt) · [FR 风格基座](https://github.com/mingxidea/a2-a3-experiments/releases/download/a4-style-topiq-r03/fr_base_r03.pt) · [FR 内容头](https://github.com/mingxidea/a2-a3-experiments/releases/download/a4-style-topiq-r03/fr_r03_content_head.pt)
+
 推理还使用项目固定的官方权重和对应环境。Kodak24 分数与训练数据分开存放，冻结清单同时绑定风格头、内容头、官方 KonIQ 特征骨干及校准系数。[八档验证说明](../kodak-final/README.md) · [GitHub 权重下载](https://github.com/mingxidea/a2-a3-experiments/releases/tag/a4-style-topiq-r03)

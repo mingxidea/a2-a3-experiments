@@ -1,0 +1,961 @@
+{
+  "checkpoint_sha256": "63a7c9d6192be9c12b88811cf8ea3e9fe63bd85e7a9e96b7d9c0f27488a91cd8",
+  "dev": {
+    "macro": {
+      "plcc": 0.8930540680354341,
+      "rmse": 0.10588595646245928,
+      "srcc": 0.8772950879892998
+    },
+    "per_style": {
+      "3D_Chibi": {
+        "plcc": 0.8689609200403163,
+        "rmse": 0.12412639693662497,
+        "srcc": 0.8280655196512691
+      },
+      "Ghibli": {
+        "plcc": 0.7875710423010688,
+        "rmse": 0.1313185544863953,
+        "srcc": 0.764803165910701
+      },
+      "LEGO": {
+        "plcc": 0.9087441028834029,
+        "rmse": 0.09182872913431119,
+        "srcc": 0.8750526501082295
+      },
+      "Line": {
+        "plcc": 0.9172607140473764,
+        "rmse": 0.09733198995849691,
+        "srcc": 0.9127984443424604
+      },
+      "Oil_Painting": {
+        "plcc": 0.9431120289229062,
+        "rmse": 0.09293082597462389,
+        "srcc": 0.9424600175980561
+      },
+      "Origami": {
+        "plcc": 0.8181295679140483,
+        "rmse": 0.116953309603667,
+        "srcc": 0.7846584988179691
+      },
+      "Poly": {
+        "plcc": 0.9038966714115357,
+        "rmse": 0.11098906612857799,
+        "srcc": 0.8958382493539668
+      },
+      "Pop_Art": {
+        "plcc": 0.9048925629123277,
+        "rmse": 0.09530711486339488,
+        "srcc": 0.8942426594399929
+      },
+      "Rick_Morty": {
+        "plcc": 0.9314836011811262,
+        "rmse": 0.09591529995509106,
+        "srcc": 0.9378077838667491
+      },
+      "Vector": {
+        "plcc": 0.9464894687402322,
+        "rmse": 0.10215827758340978,
+        "srcc": 0.9372238908036047
+      }
+    }
+  },
+  "dev_predictions_sha256": "65db140c4db00ffd8b6f56c9925be9b905648d631db29d89f27b15a5e12d4dae",
+  "dev_reference_tiers": {
+    "csv_sha256": "698ef004ca006c1129a2f3eb66e430d02d6d2986aed38742f10d0e6d1473100c",
+    "matched_minus_degraded": {
+      "matched_preference_win_rate": 0.7396270396270396,
+      "mean_abs_prediction_change": 0.025560659329930107,
+      "mean_matched_minus_changed": 0.017622546530339546,
+      "n_comparisons": 4290,
+      "per_style": {
+        "3D_Chibi": {
+          "mean_delta": 0.01489812839072901,
+          "ties": 0,
+          "win_rate": 0.7202797202797203
+        },
+        "Ghibli": {
+          "mean_delta": 0.025924319483878175,
+          "ties": 0,
+          "win_rate": 0.7808857808857809
+        },
+        "LEGO": {
+          "mean_delta": 0.011556204868641212,
+          "ties": 0,
+          "win_rate": 0.717948717948718
+        },
+        "Line": {
+          "mean_delta": 0.010666619552112682,
+          "ties": 0,
+          "win_rate": 0.6783216783216783
+        },
+        "Oil_Painting": {
+          "mean_delta": 0.022951739573186927,
+          "ties": 0,
+          "win_rate": 0.8111888111888111
+        },
+        "Origami": {
+          "mean_delta": 0.02953110541497077,
+          "ties": 0,
+          "win_rate": 0.8251748251748252
+        },
+        "Poly": {
+          "mean_delta": 0.0229650911265042,
+          "ties": 0,
+          "win_rate": 0.7878787878787878
+        },
+        "Pop_Art": {
+          "mean_delta": 0.01212385882100303,
+          "ties": 0,
+          "win_rate": 0.6783216783216783
+        },
+        "Rick_Morty": {
+          "mean_delta": 0.012111739209898702,
+          "ties": 0,
+          "win_rate": 0.7016317016317016
+        },
+        "Vector": {
+          "mean_delta": 0.013496658862470748,
+          "ties": 0,
+          "win_rate": 0.6946386946386947
+        }
+      },
+      "ties": 0
+    },
+    "matched_minus_mismatched": {
+      "matched_preference_win_rate": 0.7578088578088578,
+      "mean_abs_prediction_change": 0.04534959363944325,
+      "mean_matched_minus_changed": 0.034455897171041625,
+      "n_comparisons": 4290,
+      "per_style": {
+        "3D_Chibi": {
+          "mean_delta": 0.026267348669278316,
+          "ties": 0,
+          "win_rate": 0.717948717948718
+        },
+        "Ghibli": {
+          "mean_delta": 0.04347330573208127,
+          "ties": 0,
+          "win_rate": 0.745920745920746
+        },
+        "LEGO": {
+          "mean_delta": 0.025773062468408704,
+          "ties": 0,
+          "win_rate": 0.7342657342657343
+        },
+        "Line": {
+          "mean_delta": 0.016836624983307364,
+          "ties": 0,
+          "win_rate": 0.6899766899766899
+        },
+        "Oil_Painting": {
+          "mean_delta": 0.027240094466087144,
+          "ties": 0,
+          "win_rate": 0.7226107226107226
+        },
+        "Origami": {
+          "mean_delta": 0.04890689771353226,
+          "ties": 0,
+          "win_rate": 0.8041958041958042
+        },
+        "Poly": {
+          "mean_delta": 0.047451842715203904,
+          "ties": 0,
+          "win_rate": 0.8041958041958042
+        },
+        "Pop_Art": {
+          "mean_delta": 0.030030894251692267,
+          "ties": 0,
+          "win_rate": 0.7995337995337995
+        },
+        "Rick_Morty": {
+          "mean_delta": 0.03583772863437246,
+          "ties": 0,
+          "win_rate": 0.8018648018648019
+        },
+        "Vector": {
+          "mean_delta": 0.04274117207645258,
+          "ties": 0,
+          "win_rate": 0.7575757575757576
+        }
+      },
+      "ties": 0
+    },
+    "mean_style_prediction_vs_archived_content_srcc": {
+      "degraded": -0.1461539163371275,
+      "matched": -0.15285617412376928,
+      "mismatched": 0.027807432983556177
+    },
+    "n": 429,
+    "split": "dev",
+    "status": "complete"
+  },
+  "gradient_smoke": {
+    "backbone_input_shapes": [
+      [
+        32,
+        3,
+        384,
+        384
+      ],
+      [
+        32,
+        3,
+        384,
+        384
+      ],
+      [
+        8,
+        3,
+        384,
+        384
+      ],
+      [
+        8,
+        3,
+        384,
+        384
+      ],
+      [
+        8,
+        3,
+        384,
+        384
+      ],
+      [
+        8,
+        3,
+        384,
+        384
+      ]
+    ],
+    "changed_buffers": [],
+    "changed_frozen_parameters": [],
+    "checked_bn_affine_tensors": 106,
+    "checked_bn_buffers": 159,
+    "checked_buffers": 159,
+    "checked_optimizer_decay": true,
+    "device": "cuda",
+    "frozen_bn_modules": 53,
+    "frozen_bn_names": [
+      "semantic_model.bn1",
+      "semantic_model.layer1.0.bn1",
+      "semantic_model.layer1.0.bn2",
+      "semantic_model.layer1.0.bn3",
+      "semantic_model.layer1.0.downsample.1",
+      "semantic_model.layer1.1.bn1",
+      "semantic_model.layer1.1.bn2",
+      "semantic_model.layer1.1.bn3",
+      "semantic_model.layer1.2.bn1",
+      "semantic_model.layer1.2.bn2",
+      "semantic_model.layer1.2.bn3",
+      "semantic_model.layer2.0.bn1",
+      "semantic_model.layer2.0.bn2",
+      "semantic_model.layer2.0.bn3",
+      "semantic_model.layer2.0.downsample.1",
+      "semantic_model.layer2.1.bn1",
+      "semantic_model.layer2.1.bn2",
+      "semantic_model.layer2.1.bn3",
+      "semantic_model.layer2.2.bn1",
+      "semantic_model.layer2.2.bn2",
+      "semantic_model.layer2.2.bn3",
+      "semantic_model.layer2.3.bn1",
+      "semantic_model.layer2.3.bn2",
+      "semantic_model.layer2.3.bn3",
+      "semantic_model.layer3.0.bn1",
+      "semantic_model.layer3.0.bn2",
+      "semantic_model.layer3.0.bn3",
+      "semantic_model.layer3.0.downsample.1",
+      "semantic_model.layer3.1.bn1",
+      "semantic_model.layer3.1.bn2",
+      "semantic_model.layer3.1.bn3",
+      "semantic_model.layer3.2.bn1",
+      "semantic_model.layer3.2.bn2",
+      "semantic_model.layer3.2.bn3",
+      "semantic_model.layer3.3.bn1",
+      "semantic_model.layer3.3.bn2",
+      "semantic_model.layer3.3.bn3",
+      "semantic_model.layer3.4.bn1",
+      "semantic_model.layer3.4.bn2",
+      "semantic_model.layer3.4.bn3",
+      "semantic_model.layer3.5.bn1",
+      "semantic_model.layer3.5.bn2",
+      "semantic_model.layer3.5.bn3",
+      "semantic_model.layer4.0.bn1",
+      "semantic_model.layer4.0.bn2",
+      "semantic_model.layer4.0.bn3",
+      "semantic_model.layer4.0.downsample.1",
+      "semantic_model.layer4.1.bn1",
+      "semantic_model.layer4.1.bn2",
+      "semantic_model.layer4.1.bn3",
+      "semantic_model.layer4.2.bn1",
+      "semantic_model.layer4.2.bn2",
+      "semantic_model.layer4.2.bn3"
+    ],
+    "frozen_decoder_self_attention": 4,
+    "frozen_parameter_tensors": 177,
+    "frozen_parameters_with_grad": [],
+    "gate_initialization": "kadid",
+    "geometry": "square",
+    "group_lr": {
+      "attention_pool": 1e-05,
+      "cross_attention": 1e-05,
+      "dim_reduce": 3e-06,
+      "head": 1e-05,
+      "sa_attn_blks": 3e-06,
+      "weight_pool": 3e-06
+    },
+    "groups": {
+      "attention_pool": {
+        "parameter_delta_abs_max": 1.0132789611816406e-05,
+        "raw_gradient_abs_max": 0.002105712890625,
+        "raw_gradient_nonzero": 789720,
+        "tensors_with_gradient": 12,
+        "tensors_with_gradient_backed_update": 12,
+        "trainable_tensors": 12
+      },
+      "cross_attention": {
+        "parameter_delta_abs_max": 1.0132789611816406e-05,
+        "raw_gradient_abs_max": 0.006092071533203125,
+        "raw_gradient_nonzero": 3160919,
+        "tensors_with_gradient": 56,
+        "tensors_with_gradient_backed_update": 56,
+        "trainable_tensors": 56
+      },
+      "dim_reduce": {
+        "parameter_delta_abs_max": 3.0100345611572266e-06,
+        "raw_gradient_abs_max": 0.040771484375,
+        "raw_gradient_nonzero": 2995507,
+        "tensors_with_gradient": 10,
+        "tensors_with_gradient_backed_update": 10,
+        "trainable_tensors": 10
+      },
+      "head": {
+        "parameter_delta_abs_max": 1.0013580322265625e-05,
+        "raw_gradient_abs_max": 0.039306640625,
+        "raw_gradient_nonzero": 17878,
+        "tensors_with_gradient": 4,
+        "tensors_with_gradient_backed_update": 4,
+        "trainable_tensors": 4
+      },
+      "sa_attn_blks": {
+        "parameter_delta_abs_max": 3.0994415283203125e-06,
+        "raw_gradient_abs_max": 0.011474609375,
+        "raw_gradient_nonzero": 3948576,
+        "tensors_with_gradient": 60,
+        "tensors_with_gradient_backed_update": 60,
+        "trainable_tensors": 60
+      },
+      "weight_pool": {
+        "parameter_delta_abs_max": 3.0100345611572266e-06,
+        "raw_gradient_abs_max": 0.00347900390625,
+        "raw_gradient_nonzero": 437664,
+        "tensors_with_gradient": 30,
+        "tensors_with_gradient_backed_update": 30,
+        "trainable_tensors": 30
+      }
+    },
+    "head_kind": "narrow",
+    "input_main10_sha256": "117994ac5075d670584f3b9f91bf47d5736050f49494525ed536313e7d459a0c",
+    "loss": 0.15428487956523895,
+    "mode": "fr",
+    "ordering": 0.38742363452911377,
+    "output_row_gradient_backed_updates": {
+      "readout": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "passed": true,
+    "precision": "bf16",
+    "preclip_grad_norm": 1.22110915184021,
+    "public_dev_profile_count": 10,
+    "queue_rows_before": 0,
+    "real_batch_size": 32,
+    "reference_penalty": 0.015508189797401428,
+    "regression": 0.09539591521024704,
+    "size": 384,
+    "train_ids": [
+      "Fabric/tar/136.png",
+      "3D_Chibi/tar/112.png",
+      "Jojo/tar/031.png",
+      "Rick_Morty/tar/082.png",
+      "Fabric/tar/071.png",
+      "Paper_Cutting/tar/069.png",
+      "Picasso/tar/087.png",
+      "Macaron/tar/090.png",
+      "Fabric/tar/046.png",
+      "Picasso/tar/039.png",
+      "American_Cartoon/tar/022.png",
+      "Fabric/tar/145.png",
+      "Poly/tar/108.png",
+      "Clay_Toy/tar/026.png",
+      "Van_Gogh/tar/111.png",
+      "Clay_Toy/tar/028.png",
+      "Oil_Painting/tar/027.png",
+      "Chinese_Ink/tar/098.png",
+      "Oil_Painting/tar/013.png",
+      "Origami/tar/042.png",
+      "Ghibli/tar/056.png",
+      "Irasutoya/tar/048.png",
+      "Oil_Painting/tar/034.png",
+      "Irasutoya/tar/101.png",
+      "LEGO/tar/006.png",
+      "Paper_Cutting/tar/007.png",
+      "LEGO/tar/025.png",
+      "Jojo/tar/076.png",
+      "Picasso/tar/052.png",
+      "Origami/tar/065.png",
+      "Poly/tar/105.png",
+      "Pixel/tar/017.png"
+    ],
+    "train_images_decoded_online": true,
+    "train_profile_count": 22,
+    "variant": "mid-bridge",
+    "violations": [],
+    "weight_pool_convs": {
+      "weight_pool.0.0.weight": {
+        "delta_from_decay_only_abs_max": 3.0025839805603027e-06,
+        "gradient_backed_update": true,
+        "gradient_present": true,
+        "parameter_changed": true,
+        "parameter_delta_abs_max": 3.0100345611572266e-06,
+        "raw_gradient_abs_max": 0.0002384185791015625,
+        "raw_gradient_nonzero": 4096,
+        "trainable": true
+      },
+      "weight_pool.0.2.weight": {
+        "delta_from_decay_only_abs_max": 2.998858690261841e-06,
+        "gradient_backed_update": true,
+        "gradient_present": true,
+        "parameter_changed": true,
+        "parameter_delta_abs_max": 3.0025839805603027e-06,
+        "raw_gradient_abs_max": 2.1457672119140625e-05,
+        "raw_gradient_nonzero": 36862,
+        "trainable": true
+      },
+      "weight_pool.0.4.weight": {
+        "delta_from_decay_only_abs_max": 2.9993243515491486e-06,
+        "gradient_backed_update": true,
+        "gradient_present": true,
+        "parameter_changed": true,
+        "parameter_delta_abs_max": 3.0025839805603027e-06,
+        "raw_gradient_abs_max": 4.363059997558594e-05,
+        "raw_gradient_nonzero": 576,
+        "trainable": true
+      },
+      "weight_pool.1.0.weight": {
+        "delta_from_decay_only_abs_max": 3.0025839805603027e-06,
+        "gradient_backed_update": true,
+        "gradient_present": true,
+        "parameter_changed": true,
+        "parameter_delta_abs_max": 3.0100345611572266e-06,
+        "raw_gradient_abs_max": 6.961822509765625e-05,
+        "raw_gradient_nonzero": 16384,
+        "trainable": true
+      },
+      "weight_pool.1.2.weight": {
+        "delta_from_decay_only_abs_max": 2.998858690261841e-06,
+        "gradient_backed_update": true,
+        "gradient_present": true,
+        "parameter_changed": true,
+        "parameter_delta_abs_max": 3.0025839805603027e-06,
+        "raw_gradient_abs_max": 2.09808349609375e-05,
+        "raw_gradient_nonzero": 36864,
+        "trainable": true
+      },
+      "weight_pool.1.4.weight": {
+        "delta_from_decay_only_abs_max": 2.9997900128364563e-06,
+        "gradient_backed_update": true,
+        "gradient_present": true,
+        "parameter_changed": true,
+        "parameter_delta_abs_max": 3.0025839805603027e-06,
+        "raw_gradient_abs_max": 0.0001220703125,
+        "raw_gradient_nonzero": 576,
+        "trainable": true
+      },
+      "weight_pool.2.0.weight": {
+        "delta_from_decay_only_abs_max": 3.0025839805603027e-06,
+        "gradient_backed_update": true,
+        "gradient_present": true,
+        "parameter_changed": true,
+        "parameter_delta_abs_max": 3.0100345611572266e-06,
+        "raw_gradient_abs_max": 0.00156402587890625,
+        "raw_gradient_nonzero": 32767,
+        "trainable": true
+      },
+      "weight_pool.2.2.weight": {
+        "delta_from_decay_only_abs_max": 2.9997900128364563e-06,
+        "gradient_backed_update": true,
+        "gradient_present": true,
+        "parameter_changed": true,
+        "parameter_delta_abs_max": 3.0025839805603027e-06,
+        "raw_gradient_abs_max": 0.00012683868408203125,
+        "raw_gradient_nonzero": 36864,
+        "trainable": true
+      },
+      "weight_pool.2.4.weight": {
+        "delta_from_decay_only_abs_max": 3.0007213354110718e-06,
+        "gradient_backed_update": true,
+        "gradient_present": true,
+        "parameter_changed": true,
+        "parameter_delta_abs_max": 3.0025839805603027e-06,
+        "raw_gradient_abs_max": 0.000240325927734375,
+        "raw_gradient_nonzero": 576,
+        "trainable": true
+      },
+      "weight_pool.3.0.weight": {
+        "delta_from_decay_only_abs_max": 3.0025839805603027e-06,
+        "gradient_backed_update": true,
+        "gradient_present": true,
+        "parameter_changed": true,
+        "parameter_delta_abs_max": 3.0025839805603027e-06,
+        "raw_gradient_abs_max": 0.000743865966796875,
+        "raw_gradient_nonzero": 65519,
+        "trainable": true
+      },
+      "weight_pool.3.2.weight": {
+        "delta_from_decay_only_abs_max": 3.0025839805603027e-06,
+        "gradient_backed_update": true,
+        "gradient_present": true,
+        "parameter_changed": true,
+        "parameter_delta_abs_max": 3.0100345611572266e-06,
+        "raw_gradient_abs_max": 0.000408172607421875,
+        "raw_gradient_nonzero": 36858,
+        "trainable": true
+      },
+      "weight_pool.3.4.weight": {
+        "delta_from_decay_only_abs_max": 3.0007213354110718e-06,
+        "gradient_backed_update": true,
+        "gradient_present": true,
+        "parameter_changed": true,
+        "parameter_delta_abs_max": 3.0025839805603027e-06,
+        "raw_gradient_abs_max": 0.00347900390625,
+        "raw_gradient_nonzero": 576,
+        "trainable": true
+      },
+      "weight_pool.4.0.weight": {
+        "delta_from_decay_only_abs_max": 3.0007213354110718e-06,
+        "gradient_backed_update": true,
+        "gradient_present": true,
+        "parameter_changed": true,
+        "parameter_delta_abs_max": 3.0025839805603027e-06,
+        "raw_gradient_abs_max": 0.0002803802490234375,
+        "raw_gradient_nonzero": 131062,
+        "trainable": true
+      },
+      "weight_pool.4.2.weight": {
+        "delta_from_decay_only_abs_max": 2.9997900128364563e-06,
+        "gradient_backed_update": true,
+        "gradient_present": true,
+        "parameter_changed": true,
+        "parameter_delta_abs_max": 3.0025839805603027e-06,
+        "raw_gradient_abs_max": 8.392333984375e-05,
+        "raw_gradient_nonzero": 36863,
+        "trainable": true
+      },
+      "weight_pool.4.4.weight": {
+        "delta_from_decay_only_abs_max": 3.0007213354110718e-06,
+        "gradient_backed_update": true,
+        "gradient_present": true,
+        "parameter_changed": true,
+        "parameter_delta_abs_max": 3.0025839805603027e-06,
+        "raw_gradient_abs_max": 0.0003261566162109375,
+        "raw_gradient_nonzero": 576,
+        "trainable": true
+      }
+    }
+  },
+  "mode": "fr",
+  "protocol": {
+    "ablation": {
+      "aux12": true,
+      "auxiliary_loss_weight": 0.25,
+      "auxiliary_styles": [
+        "American_Cartoon",
+        "Chinese_Ink",
+        "Clay_Toy",
+        "Fabric",
+        "Irasutoya",
+        "Jojo",
+        "Macaron",
+        "Paper_Cutting",
+        "Picasso",
+        "Pixel",
+        "Snoopy",
+        "Van_Gogh"
+      ],
+      "batching": "shuffle full batch, forward exact matching tensor shapes, concatenate before loss",
+      "dev_columns": 10,
+      "head": "narrow",
+      "inverse_variance": false,
+      "label_noise_sigma": 0.0,
+      "loss_profile_weights": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "resize_mode": "square",
+      "short_side_alignment": "preserve aspect; fit reference in target frame; edge-pad to stride 32",
+      "size": 384,
+      "train_columns": 22,
+      "train_std": [
+        0.2871422000720083,
+        0.2060959514544686,
+        0.20723028752283065,
+        0.22643204138152023,
+        0.24874816636157493,
+        0.18744003519340588,
+        0.2686232664755303,
+        0.2370120822434899,
+        0.2390270092686444,
+        0.18491444167112886,
+        0.22974478525013045,
+        0.18747564285697765,
+        0.24234855537432204,
+        0.24384590073542753,
+        0.23399202714310074,
+        0.19275269184480853,
+        0.2228301432427647,
+        0.24701733125544878,
+        0.2138926656579421,
+        0.20386598308668366,
+        0.24932324611209872,
+        0.2225340672197693
+      ],
+      "weak_profiles": [
+        "Ghibli",
+        "Origami",
+        "3D_Chibi"
+      ]
+    },
+    "augmentation_order": "apply selected geometry, synchronized light crop and flip, optional stride padding",
+    "batch_size": 32,
+    "clip_grad_norm": 5.0,
+    "crop": true,
+    "cuda": "12.8",
+    "cudnn": 91002,
+    "dev_precision": "fp32",
+    "device_name": "NVIDIA GeForce RTX 4090",
+    "device_type": "cuda",
+    "ema_decay": 0.995,
+    "epochs": 16,
+    "eval_batch_size": 32,
+    "gate_init": "kadid",
+    "head_lr": 0.0001,
+    "init_checkpoint_sha256": "5ccf43871a18c296065f1ddab83d719c1253700dab8720948943a4d7e158799f",
+    "input_sha256": "a055b77732363a302dd59942ffc46dc33814d4228dc80cf56487f1e60e9f4403",
+    "main10_sha256": "117994ac5075d670584f3b9f91bf47d5736050f49494525ed536313e7d459a0c",
+    "mode": "fr",
+    "no_flip": false,
+    "official_sha256": {
+      "kadid": "2c4cc61d1377b16d3ae85e19b7c0bb46ab70f285aada61a42692ef7908765c5e",
+      "koniq": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"
+    },
+    "optimizer": "AdamW",
+    "package_versions": {
+      "Pillow": "12.1.1",
+      "numpy": "1.26.4",
+      "pyiqa": "0.1.13",
+      "scipy": "1.17.1",
+      "timm": "1.0.31",
+      "torch": "2.8.0",
+      "torchvision": "0.23.0"
+    },
+    "pairwise_margin": 0.05,
+    "patience": 16,
+    "plcc_queue_size": 0,
+    "plcc_weight": 0.15,
+    "precision": "bf16",
+    "queue_source": "previous train updates only",
+    "rank_loss": "plcc",
+    "reference_rank_fraction": 0.25,
+    "reference_rank_margin": 0.02,
+    "reference_rank_weight": 0.05,
+    "rgb384_cache": {
+      "index_sha256": "8f79e2a40ad824ed0b80ae903621f90e687118b874d5a652bcf29239b976546f",
+      "verified_chw_sha256": "048a1915418cc5e85cac40c9ea09702144670730d4345eea3bc1f657afe0cb0f"
+    },
+    "rgb_cache": false,
+    "schema": 1,
+    "seed": 20261122,
+    "selection_score": "0.5 * (macro SRCC + macro PLCC - macro RMSE)",
+    "size": 384,
+    "smooth_l1_beta": 0.1,
+    "source_sha256": {
+      "new_topiq_fr.py": "f7ae5e7c351a3923327d2371c39e3383ec87d019e633fbdda23c624e9fe214d1",
+      "phase13_cache384.py": "fc5259ed398ed0705ce09c6dd4d7ffdec2254340620b3d67b6cd247914ed617f",
+      "phase13_cached_train.py": "005e066a14a0eebf8679c91fd10ee6837bb2ca136ae06e59fbad23406a83a62c",
+      "r03_model.py": "82d38ca30ec79a0ce8b331f4dfb712d658124bea3c699a00bb7c8c8973f5a640",
+      "r03_objective.py": "1ac4d4e37b987d8e9be27e72092fd3e7b5ccb26dc3c10e0fc63d098769b09fb6",
+      "r03_pool.py": "d8afba27d0c50032e662c35fa00029aeb5a0f8844498d25cad6f602c4001d4dd",
+      "rgb_cache.py": "9a0ab66fde0232589acc63222908e7952a2bcc0d757ff2e28abdfa391d8820d3",
+      "style_topiq.py": "bb3eb2fa125355f63dcac2a1267ce24272a1adcd16375ea7307d2f9c5e361514",
+      "topiq.py": "e7d32bca7304222f28e7689e8cafe58cdd90092761800a5eb11d21842c21cc55",
+      "topiq_arch.py": "3e551d21c042a47a6d44babd52a0d398349e5c3dc1ed3c86b80e22acfd65c632",
+      "topiq_data.py": "34a2cbab37553c3b458ee381f68679df01bfabc3bd0780f54e46bb3d373c6bfc",
+      "topiq_evaluate.py": "63d468d657e91fa4053412da1db2111cfaffd04f69e683153e7fe789bd8c52a6",
+      "topiq_train.py": "a9bcb5ded236eb5005ad0f8df763f54f2b618073b1c3445f31c2820edf7f750e",
+      "train_style_ablation.py": "ce115bc5cc17c69b444e07b8ceb878fe3489d3dd6d17aec1707ae7a1a5d5641e",
+      "train_style_r03.py": "c3c5bd96c649318ae02d197439bc93f9287f6ab9177ef71fbbc69625613fe119"
+    },
+    "styles": [
+      "Vector",
+      "Pop_Art",
+      "LEGO",
+      "Line",
+      "Poly",
+      "Origami",
+      "Oil_Painting",
+      "3D_Chibi",
+      "Rick_Morty",
+      "Ghibli"
+    ],
+    "threads": 2,
+    "train_drop_last": true,
+    "variant": "mid-bridge",
+    "warmup_fraction": 0.1,
+    "warmup_start_factor": 0.1,
+    "weight_decay": 0.01
+  },
+  "ref_mismatch": {
+    "matched_preference_win_rate": 0.7578088578088578,
+    "mean_abs_prediction_change": 0.04534959283707303,
+    "mean_matched_minus_changed": 0.03445589486639816,
+    "mean_matched_minus_mismatched": 0.03445589486639816,
+    "metrics_against_same_preference_labels": {
+      "macro": {
+        "plcc": 0.8788874222322194,
+        "rmse": 0.12360921920097638,
+        "srcc": 0.8610986691286918
+      },
+      "per_style": {
+        "3D_Chibi": {
+          "plcc": 0.872133723687584,
+          "rmse": 0.12447557868861252,
+          "srcc": 0.8312707882231175
+        },
+        "Ghibli": {
+          "plcc": 0.7324922194795026,
+          "rmse": 0.16029201691621955,
+          "srcc": 0.7025766361765112
+        },
+        "LEGO": {
+          "plcc": 0.8994728117310006,
+          "rmse": 0.10614088515353177,
+          "srcc": 0.8691537846804506
+        },
+        "Line": {
+          "plcc": 0.9150590140367323,
+          "rmse": 0.10231562875810649,
+          "srcc": 0.9050349629325318
+        },
+        "Oil_Painting": {
+          "plcc": 0.9311019725274103,
+          "rmse": 0.10886908213563014,
+          "srcc": 0.9325961209587434
+        },
+        "Origami": {
+          "plcc": 0.8023324384639049,
+          "rmse": 0.13642040188584137,
+          "srcc": 0.7546258464604825
+        },
+        "Poly": {
+          "plcc": 0.8752996395673712,
+          "rmse": 0.13950072919009557,
+          "srcc": 0.866801039418936
+        },
+        "Pop_Art": {
+          "plcc": 0.9043143269221494,
+          "rmse": 0.10732532947155025,
+          "srcc": 0.8926776100924843
+        },
+        "Rick_Morty": {
+          "plcc": 0.9244256925926561,
+          "rmse": 0.1179610427195576,
+          "srcc": 0.934818923061484
+        },
+        "Vector": {
+          "plcc": 0.9322423833138829,
+          "rmse": 0.13279149709061838,
+          "srcc": 0.9214309792821763
+        }
+      }
+    },
+    "n_comparisons": 4290,
+    "per_style": {
+      "3D_Chibi": {
+        "mean_delta": 0.026267346741505715,
+        "ties": 0,
+        "win_rate": 0.717948717948718
+      },
+      "Ghibli": {
+        "mean_delta": 0.043473305436836814,
+        "ties": 0,
+        "win_rate": 0.745920745920746
+      },
+      "LEGO": {
+        "mean_delta": 0.02577306208632765,
+        "ties": 0,
+        "win_rate": 0.7342657342657343
+      },
+      "Line": {
+        "mean_delta": 0.016836625295919137,
+        "ties": 0,
+        "win_rate": 0.6899766899766899
+      },
+      "Oil_Painting": {
+        "mean_delta": 0.02724009151364262,
+        "ties": 0,
+        "win_rate": 0.7226107226107226
+      },
+      "Origami": {
+        "mean_delta": 0.04890688993297257,
+        "ties": 0,
+        "win_rate": 0.8041958041958042
+      },
+      "Poly": {
+        "mean_delta": 0.04745183685373315,
+        "ties": 0,
+        "win_rate": 0.8041958041958042
+      },
+      "Pop_Art": {
+        "mean_delta": 0.030030899357684566,
+        "ties": 0,
+        "win_rate": 0.7995337995337995
+      },
+      "Rick_Morty": {
+        "mean_delta": 0.0358377261942639,
+        "ties": 0,
+        "win_rate": 0.8018648018648019
+      },
+      "Vector": {
+        "mean_delta": 0.04274116525109553,
+        "ties": 0,
+        "win_rate": 0.7575757575757576
+      }
+    },
+    "ties": 0
+  },
+  "seed": 20261122,
+  "selection": {
+    "dev": {
+      "macro": {
+        "plcc": 0.8930540680354341,
+        "rmse": 0.10588595646245928,
+        "srcc": 0.8772950879892998
+      },
+      "per_style": {
+        "3D_Chibi": {
+          "plcc": 0.8689609200403163,
+          "rmse": 0.12412639693662497,
+          "srcc": 0.8280655196512691
+        },
+        "Ghibli": {
+          "plcc": 0.7875710423010688,
+          "rmse": 0.1313185544863953,
+          "srcc": 0.764803165910701
+        },
+        "LEGO": {
+          "plcc": 0.9087441028834029,
+          "rmse": 0.09182872913431119,
+          "srcc": 0.8750526501082295
+        },
+        "Line": {
+          "plcc": 0.9172607140473764,
+          "rmse": 0.09733198995849691,
+          "srcc": 0.9127984443424604
+        },
+        "Oil_Painting": {
+          "plcc": 0.9431120289229062,
+          "rmse": 0.09293082597462389,
+          "srcc": 0.9424600175980561
+        },
+        "Origami": {
+          "plcc": 0.8181295679140483,
+          "rmse": 0.116953309603667,
+          "srcc": 0.7846584988179691
+        },
+        "Poly": {
+          "plcc": 0.9038966714115357,
+          "rmse": 0.11098906612857799,
+          "srcc": 0.8958382493539668
+        },
+        "Pop_Art": {
+          "plcc": 0.9048925629123277,
+          "rmse": 0.09530711486339488,
+          "srcc": 0.8942426594399929
+        },
+        "Rick_Morty": {
+          "plcc": 0.9314836011811262,
+          "rmse": 0.09591529995509106,
+          "srcc": 0.9378077838667491
+        },
+        "Vector": {
+          "plcc": 0.9464894687402322,
+          "rmse": 0.10215827758340978,
+          "srcc": 0.9372238908036047
+        }
+      }
+    },
+    "epoch": 13,
+    "score": 0.8322315997811374,
+    "weights": "ema"
+  },
+  "variant": "mid-bridge",
+  "weak_profiles": {
+    "3D_Chibi": {
+      "plcc": 0.8689609200403163,
+      "rmse": 0.12412639693662497,
+      "srcc": 0.8280655196512691
+    },
+    "Ghibli": {
+      "plcc": 0.7875710423010688,
+      "rmse": 0.1313185544863953,
+      "srcc": 0.764803165910701
+    },
+    "Origami": {
+      "plcc": 0.8181295679140483,
+      "rmse": 0.116953309603667,
+      "srcc": 0.7846584988179691
+    }
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "n_development_ids": 429,
+  "original_groups": 297,
+  "canonical_groups": 267,
+  "n_unchanged_groups_by_members": 248,
+  "image_counts": {
+    "same_name_same_members": 345,
+    "different_name_same_members": 0,
+    "same_name_different_members": 0,
+    "different_name_different_members": 84
+  },
+  "new_groups_by_number_of_original_groups": {
+    "1": 248,
+    "2": 10,
+    "3": 7,
+    "4": 2
+  },
+  "old_groups_split_across_new_groups": {},
+  "merged_groups_with_original_members": [
+    {
+      "canonical_group": "g-1e4ed26eacaba5fc36fd",
+      "old_group_members": {
+        "g-7fe6b2b573e0b345e17d": [
+          "Irasutoya/tar/043.png"
+        ],
+        "g-965405ba7f3edd0328a8": [
+          "Paper_Cutting/tar/051.png",
+          "Vector/tar/060.png"
+        ],
+        "g-f43a18e4f7a891aaf0d7": [
+          "Line/tar/049.png"
+        ]
+      },
+      "n_images": 4
+    },
+    {
+      "canonical_group": "g-21f25f4d7c3ca26ac44a",
+      "old_group_members": {
+        "g-57e84af2af1ae1779065": [
+          "Chinese_Ink/tar/089.png",
+          "Line/tar/066.png"
+        ],
+        "g-6ee0ba267ce809cd2d4d": [
+          "Irasutoya/tar/058.png",
+          "Jojo/tar/067.png",
+          "Rick_Morty/tar/075.png"
+        ]
+      },
+      "n_images": 5
+    },
+    {
+      "canonical_group": "g-24729c477eca062a7e25",
+      "old_group_members": {
+        "g-14a869cfbc7595950c38": [
+          "American_Cartoon/tar/124.png",
+          "Picasso/tar/071.png",
+          "Poly/tar/214.png",
+          "Snoopy/tar/101.png"
+        ],
+        "g-6589a2303498aaa4efb7": [
+          "Van_Gogh/tar/066.png"
+        ],
+        "g-ee8b30beff5f3e8e9821": [
+          "LEGO/tar/053.png",
+          "Paper_Cutting/tar/061.png",
+          "Vector/tar/072.png"
+        ]
+      },
+      "n_images": 8
+    },
+    {
+      "canonical_group": "g-3e1631c4d0d8c53500cf",
+      "old_group_members": {
+        "g-42168f9d727028464d38": [
+          "Pixel/tar/055.png"
+        ],
+        "g-e44dd717e6358d158cb4": [
+          "Origami/tar/036.png"
+        ]
+      },
+      "n_images": 2
+    },
+    {
+      "canonical_group": "g-5bc1bdaf43e5df24c994",
+      "old_group_members": {
+        "g-7f1f030e590e7353cfb5": [
+          "3D_Chibi/tar/115.png",
+          "American_Cartoon/tar/123.png",
+          "Chinese_Ink/tar/083.png",
+          "Pop_Art/tar/093.png",
+          "Rick_Morty/tar/089.png",
+          "Snoopy/tar/100.png",
+          "Vector/tar/079.png"
+        ],
+        "g-c2ce6c099ad1ccb4ccbd": [
+          "Fabric/tar/109.png",
+          "LEGO/tar/070.png"
+        ]
+      },
+      "n_images": 9
+    },
+    {
+      "canonical_group": "g-809dd0d51a64e1f99f20",
+      "old_group_members": {
+        "g-2070f941cdd6e5dc6e17": [
+          "Rick_Morty/tar/044.png",
+          "Snoopy/tar/054.png"
+        ],
+        "g-4ac6a650be157aeff939": [
+          "Origami/tar/020.png",
+          "Poly/tar/110.png"
+        ],
+        "g-e2e63ef1fdd5d2fbb182": [
+          "American_Cartoon/tar/057.png",
+          "Poly/tar/106.png",
+          "Rick_Morty/tar/043.png",
+          "Snoopy/tar/053.png"
+        ]
+      },
+      "n_images": 8
+    },
+    {
+      "canonical_group": "g-88d96e1300c15df7ac04",
+      "old_group_members": {
+        "g-2854015aeee0e9094466": [
+          "Fabric/tar/121.png"
+        ],
+        "g-8b21531f743010d28a79": [
+          "LEGO/tar/084.png"
+        ]
+      },
+      "n_images": 2
+    },
+    {
+      "canonical_group": "g-9bfc69d52b09c989362a",
+      "old_group_members": {
+        "g-3c39929615bf6d89d8c9": [
+          "Ghibli/tar/032.png"
+        ],
+        "g-6d7d394390250de8a1ff": [
+          "Ghibli/tar/030.png",
+          "Picasso/tar/025.png"
+        ]
+      },
+      "n_images": 3
+    },
+    {
+      "canonical_group": "g-a3d09d122e80937c8c25",
+      "old_group_members": {
+        "g-2aea5b475aafd092a7ca": [
+          "Ghibli/tar/067.png"
+        ],
+        "g-88e5cab80f651b2bdfc7": [
+          "Ghibli/tar/049.png"
+        ]
+      },
+      "n_images": 2
+    },
+    {
+      "canonical_group": "g-a6571a8519266556e1e0",
+      "old_group_members": {
+        "g-2346c6dbb4fedd073aa9": [
+          "Paper_Cutting/tar/041.png",
+          "Pixel/tar/044.png"
+        ],
+        "g-61d30954ad5b7bc3758a": [
+          "Pixel/tar/029.png"
+        ]
+      },
+      "n_images": 3
+    },
+    {
+      "canonical_group": "g-aa8afc5bf05a0d6c289f",
+      "old_group_members": {
+        "g-26c063546c143383fc34": [
+          "Line/tar/061.png",
+          "Paper_Cutting/tar/070.png",
+          "Poly/tar/190.png"
+        ],
+        "g-51f1e8bcc9809f3030b3": [
+          "Van_Gogh/tar/063.png",
+          "Vector/tar/081.png"
+        ],
+        "g-6d8b34ddfe4dd0b84664": [
+          "Chinese_Ink/tar/078.png",
+          "Vector/tar/080.png"
+        ],
+        "g-e36064fa7c84cd71be36": [
+          "Fabric/tar/085.png",
+          "Macaron/tar/062.png",
+          "Poly/tar/189.png",
+          "Rick_Morty/tar/067.png",
+          "Snoopy/tar/087.png"
+        ]
+      },
+      "n_images": 12
+    },
+    {
+      "canonical_group": "g-b123f8faac8fdf5bd61e",
+      "old_group_members": {
+        "g-9e6e71c3b56a9dd50470": [
+          "Poly/tar/134.png"
+        ],
+        "g-a5f22d14f90972b5d166": [
+          "Snoopy/tar/068.png"
+        ],
+        "g-d6b9bd3f14505dbca4f0": [
+          "Van_Gogh/tar/047.png"
+        ]
+      },
+      "n_images": 3
+    },
+    {
+      "canonical_group": "g-b5532fe0b29003bbb85c",
+      "old_group_members": {
+        "g-4b29c696fb0c421e06d7": [
+          "Pop_Art/tar/084.png"
+        ],
+        "g-51b353d881d2c9402395": [
+          "Picasso/tar/066.png"
+        ],
+        "g-6fac863fced351a11a53": [
+          "American_Cartoon/tar/106.png",
+          "Fabric/tar/086.png"
+        ]
+      },
+      "n_images": 4
+    },
+    {
+      "canonical_group": "g-b9590efe6e191fa2c949",
+      "old_group_members": {
+        "g-93cccc27b61411ab63a3": [
+          "American_Cartoon/tar/064.png",
+          "Poly/tar/115.png"
+        ],
+        "g-97f75772faefd435e9de": [
+          "American_Cartoon/tar/063.png"
+        ]
+      },
+      "n_images": 3
+    },
+    {
+      "canonical_group": "g-c3be37e05dda9a68a853",
+      "old_group_members": {
+        "g-b6202b284da5d19d907b": [
+          "Paper_Cutting/tar/024.png"
+        ],
+        "g-dc8b9f252a32ec0c891c": [
+          "Oil_Painting/tar/025.png"
+        ],
+        "g-f97fe33c5c3e5c1a86eb": [
+          "3D_Chibi/tar/079.png"
+        ]
+      },
+      "n_images": 3
+    },
+    {
+      "canonical_group": "g-c3f8f977ad2de0f6d9bb",
+      "old_group_members": {
+        "g-227da52ce03990d336db": [
+          "Poly/tar/122.png"
+        ],
+        "g-2c9001a147aa04b8a0b2": [
+          "Poly/tar/121.png"
+        ],
+        "g-6ba8a458b17a535c7a8a": [
+          "Poly/tar/120.png",
+          "Van_Gogh/tar/035.png"
+        ],
+        "g-ea2e61c31ef1a8f9c247": [
+          "American_Cartoon/tar/067.png"
+        ]
+      },
+      "n_images": 5
+    },
+    {
+      "canonical_group": "g-c87356ebe8be10697b26",
+      "old_group_members": {
+        "g-01efc0cbcf08960d0d21": [
+          "LEGO/tar/049.png"
+        ],
+        "g-f7c4b7bfb94aa1179b53": [
+          "Chinese_Ink/tar/075.png",
+          "Macaron/tar/059.png"
+        ]
+      },
+      "n_images": 3
+    },
+    {
+      "canonical_group": "g-cc4bd99c127f77519db6",
+      "old_group_members": {
+        "g-31401c936f09cadc367d": [
+          "Pop_Art/tar/005.png"
+        ],
+        "g-5a09f23fc566fad03ee0": [
+          "Pop_Art/tar/004.png"
+        ],
+        "g-c55ff698d8abde7c639c": [
+          "Fabric/tar/003.png"
+        ]
+      },
+      "n_images": 3
+    },
+    {
+      "canonical_group": "g-d46cc0837c1b2b9d6559",
+      "old_group_members": {
+        "g-61370e43de817c0f7cc1": [
+          "Van_Gogh/tar/013.png"
+        ],
+        "g-fdad571924a6dc346c88": [
+          "LEGO/tar/016.png"
+        ]
+      },
+      "n_images": 2
+    }
+  ],
+  "within_group_pairs_of_distinct_ids": {
+    "in_both": 215,
+    "only_old": 0,
+    "only_canonical": 150
+  },
+  "bootstrap": "canonical manifest source groups across the same 429 IDs",
+  "roster_sha256": "45c346be492937b53b777a4deec9febb08e0a3f625c8d20539edd7710ea251cb",
+  "code_sha256": "cdffd05b02ee31c24eab03329f8b1f947a81a6d0cac421d2429f9c5d930c3d1c"
+}

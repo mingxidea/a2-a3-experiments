@@ -1,0 +1,13 @@
+{
+  "schema": "r03-dev-label-projection-1",
+  "n_rows": 429,
+  "n_source_groups": 267,
+  "n_profile_cells": 4290,
+  "source_sha256": "f28a44efd91dc67f468cece3a41232660d06c8ea2971576ad9a91a662e4dac9e",
+  "manifest_sha256": "a055b77732363a302dd59942ffc46dc33814d4228dc80cf56487f1e60e9f4403",
+  "projection_sha256": "45c346be492937b53b777a4deec9febb08e0a3f625c8d20539edd7710ea251cb",
+  "projection_script_sha256": "f42728ebce05fde5af4f8ba7da43ac722f17b000da07ab6592478b611f22b539",
+  "n_different_legacy_group_identifiers": 84,
+  "grouping": "Frozen Omni experiment group from train_dev.json",
+  "retained_split": "current Omni development only"
+}

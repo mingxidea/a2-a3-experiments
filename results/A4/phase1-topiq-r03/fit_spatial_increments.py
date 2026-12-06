@@ -1,4 +1,4 @@
-"""Fit the R03 content head with archived core targets and paired spatial geometry increments.
+"""Fit isolated R03 archive controls or heads with paired spatial geometry increments.
 
 The archived fit engine, loss, hinge, early stopping and frozen scorer remain the shared
 implementations. This entry point sets and independently verifies the actual regression
@@ -15,6 +15,7 @@ import numpy as np
 import torch
 
 import fr_r03_content as fit
+import fit_isolated_inputs as isolated
 
 
 def require(ok, reason):
@@ -71,27 +72,39 @@ def anchored_panel(path, split, rows, pairs, sha, calibration):
 
 
 def run(args):
-    rows, pairs, labels, style, base, sha = fit.inputs(args)
+    rows, pairs, labels, style, base, sha = isolated.inputs(args)
     calibration = json.loads((args.archive/"content_calibration.json").read_bytes())
-    train, train_sup = anchored_panel(args.train_features, "train", rows["train"], pairs["train"], sha, calibration)
-    dev, dev_sup = anchored_panel(args.dev_features, "dev", rows["dev"], pairs["dev"], sha, calibration)
+    def load(path, split):
+        common=(path,split,rows[split],pairs[split],sha)
+        if args.teacher=="spatial":
+            require(args.features=="f1","Spatial distillation arm requires F1 features")
+            return anchored_panel(*common,calibration)
+        panel=fit.read_panel(*common,args.features,"archive")
+        core=panel.y.numpy()[:,:3]
+        require(np.array_equal(core,panel.archive[:,:3].astype(np.float32))
+                and panel.mask[:,:3].all() and not panel.mask[:,3:].any(),"Archive/geometry loss mask changed")
+        return panel,{"role":"archive","core_f32_sha256":array_sha(core),"n_core":int(core.size),
+                      "n_geometry_continuous":0,"geometry_ranked":True}
+    train,train_sup=load(args.train_features,"train")
+    dev,dev_sup=load(args.dev_features,"dev")
     require(train.names == dev.names and base["checkpoint_sha256"] and
             all(train.provenance["protocol"][k] == dev.provenance["protocol"][k]
                 for k in ("dino_sha256", "backbone", "code_sha256")),
             "Frozen identities differ between train and development")
     configuration = {k:getattr(args,k) for k in ("seeds","epochs","patience","batch_size","hidden","learning_rate",
                      "rank_weights","anchor_quantile","alpha","strength","bootstrap_samples","device","threads")}
-    configuration.update(feature_set="f1", teacher="archive-anchored-spatial-increments",
+    configuration.update(feature_set=args.features, teacher=train_sup["role"],
         core_targets="unchanged archived matched, mismatched and degraded values cast to float32",
-        geometry_targets="clip(archived_matched + (mix_geometry - mix_matched)/(tau_high - tau_low), 0, 1)",
-        mix=".50 CLS + .35 aligned grid-4x4 mean + .15 aligned native patch p20",
+        geometry_targets=("clip(archived_matched + (mix_geometry - mix_matched)/(tau_high - tau_low), 0, 1)"
+                          if args.teacher=="spatial" else "ranking only; no geometry regression"),
+        mix=".50 CLS + .35 aligned grid-4x4 mean + .15 aligned native patch p20" if args.teacher=="spatial" else None,
         smooth_l1_beta=.1, rank_margins=[.20,.08,.08], dropout=.15, optimizer="AdamW",
         weight_decay=.01, cosine=True, deterministic_algorithms=torch.are_deterministic_algorithms_enabled(),
         selection="(archived degraded SRCC + held-out crop80 strict win - archived matched RMSE)/3")
     protocol = dict(schema=fit.SCHEMA, configuration=configuration, base=base, manifest_sha256=sha,
                     train_features=train.provenance, dev_features=dev.provenance,
                     supervision={"train":train_sup, "dev":dev_sup}, torch=str(torch.__version__), numpy=np.__version__,
-                    code_sha256={f:fit.digest(fit.HERE/f) for f in ("fr_r03_content.py","compare_runs.py",Path(__file__).name)},
+                    code_sha256={f:fit.digest(fit.HERE/f) for f in ("fr_r03_content.py","compare_runs.py","fit_isolated_inputs.py",Path(__file__).name)},
                     n_train_targets=len(pairs["train"]), n_dev_targets=len(pairs["dev"]),
                     n_train_groups=len({r.group for r in pairs["train"]}), n_dev_groups=len({r.group for r in pairs["dev"]}))
     key = hashlib.sha256(fit.canonical_bytes(protocol)).hexdigest()
@@ -112,7 +125,7 @@ def run(args):
             pt = stage/f"seed-{seed}.pt"
             torch.save(dict(schema=fit.SCHEMA, styles=list(fit.STYLES), feature_names=train.names,
                        backbone_sha256=fit.KONIQ_SHA, style_checkpoint_sha256=base["checkpoint_sha256"],
-                       feature_set="f1", hidden=args.hidden, seed=seed, epoch=best["epoch"],
+                       feature_set=args.features, hidden=args.hidden, seed=seed, epoch=best["epoch"],
                        head=head.state_dict(), dev_eligible=stats["dev_eligible"], protocol_sha256=key), pt)
             restored = fit.load_frozen(pt, feature_names=dev.names, feature_backbone_sha256=fit.KONIQ_SHA,
                                        style_checkpoint_sha256=base["checkpoint_sha256"])
@@ -143,11 +156,13 @@ def run(args):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--manifest", type=Path, default=fit.HERE/"train_dev.json")
-    parser.add_argument("--ratings", type=Path, default=fit.LEGACY/"data"/fit.RATINGS_FILE)
+    parser.add_argument("--ratings", type=Path, default=isolated.PROJECTION)
     parser.add_argument("--archive", type=Path, default=fit.ARCHIVE_ROOT)
     for name in ("train-features","dev-features","base-run","output"):
         parser.add_argument("--"+name, type=Path, required=True)
     parser.add_argument("--strength", choices=("tied","inverse-spread"), required=True)
+    parser.add_argument("--features", choices=("f0","f1"), default="f1")
+    parser.add_argument("--teacher", choices=("archive","spatial"), default="spatial")
     parser.add_argument("--device", default="cpu")
     parser.add_argument("--seeds", nargs="+", type=int, default=[20261120,20261121,20261122])
     parser.add_argument("--threads", type=int, default=2)

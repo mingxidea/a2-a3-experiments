@@ -226,6 +226,51 @@ def compare_legacy(args,mode,selected,paths):
     return result
 
 
+def gate_rows(mode,families):
+    means={name:plan.mean_metrics([rs[s]["report"] for s in plan.SEEDS])
+           for name,rs in families.items() if set(rs)==set(plan.SEEDS)}
+    output=[]
+    for name,m in means.items():
+        if name==PARENT:
+            continue
+        size,supervision=name.split("-",2)[:2]
+        donors=[PARENT]
+        if name.endswith(("-invvar","-noise")):
+            donors += [name.rsplit("-",1)[0]]
+        elif name.endswith(("-wide","-query")):
+            prefix=size+"-"+supervision+"-"
+            donors += [prefix+"narrow",prefix+"fresh-narrow"]
+        elif not name.endswith("-fresh-narrow"):
+            donors += [plan.Arm().name()]
+        for ref in dict.fromkeys(donors):
+            if ref not in means or ref==name:
+                continue
+            b=means[ref]
+            delta={k:m[k]-b[k] for k in b}
+            failures=[]
+            if m["joint"]<=b["joint"]:
+                failures.append("联合分未增加")
+            if m["srcc"]<=b["srcc"] and m["weak_mean"]<=b["weak_mean"]:
+                failures.append("宏 SRCC 和 Ghibli/Origami 平均 SRCC 均未增加")
+            if m["srcc"]<b["srcc"]-.002:
+                failures.append("宏 SRCC 降幅超过 0.002")
+            if m["rmse"]>b["rmse"]+.002:
+                failures.append("RMSE 升幅超过 0.002")
+            for k in plan.WEAK:
+                if m[k]<b[k]-.005:
+                    failures.append(k+" SRCC 降幅超过 0.005")
+            for k,label in (("mismatched","正确对错配"),("degraded","正确对降质")):
+                if mode=="fr" and m[k]<b[k]-.01:
+                    failures.append(label+"胜率降幅超过 1 个百分点")
+            eligible=plan.improves(mode,m,b)
+            if eligible!= (not failures):
+                raise ValueError("Diagnostic criteria differ from the fixed scheduler")
+            output.append(dict(mode=mode,configuration=name,control=ref,passed=eligible,
+                failed_checks=" / ".join(failures),**{k+"_delta":delta.get(k) for k in
+                ("joint","srcc","plcc","rmse","Ghibli","Origami","3D_Chibi","weak_mean","mismatched","degraded")}))
+    return output
+
+
 def main(args):
     global comp
     comp=comparison_api(args.repo.resolve() if args.repo else args.archive.resolve().parents[2])
@@ -256,8 +301,14 @@ def main(args):
             continue
         mode,size,aux,head,weight,seed=match.groups()
         report=json.loads(path.read_bytes())
-        if mode=="fr" and report["dev_reference_tiers"]["status"]!="complete" and args.partial:
-            continue
+        if args.partial:
+            expected=["best.pt","protocol.json","gradient_smoke.json","dev_trace.json","dev_predictions.csv"]
+            if mode=="fr":
+                expected.append("dev_reference_tiers.csv")
+                if report["dev_reference_tiers"]["status"]!="complete":
+                    continue
+            if not all((path.parent/n).is_file() for n in expected):
+                continue  # a still-transferring checkpoint is reconsidered on the next pass
         arm=plan.Arm(int(size),aux=="aux22",head,weight or "uniform")
         add(mode,arm.name(),int(seed),arm,path.parent)
     winner={}
@@ -267,13 +318,14 @@ def main(args):
         checked.loaded=runs
         checked.run()
         winner=checked.decisions
-    data,rows,per_seed,representatives,tier_profiles,legacy_results={},{},[],{},[],{}
+    data,rows,per_seed,representatives,tier_profiles,legacy_results,checks={},{},[],{},[],{},[]
     for mode in modes:
         families=defaultdict(dict)
         for (m,k,s),entry in runs.items():
             if m==mode:
                 families[k][s]=entry
         data[mode]=intervals(labels,groups,families,mode,args.bootstrap)
+        checks.extend(gate_rows(mode,families))
         for name,seeds in families.items():
             individual=[]
             for seed,entry in seeds.items():
@@ -340,6 +392,8 @@ def main(args):
     write_csv(dest("phase13_per_seed","csv"),per_seed)
     if tier_profiles:
         write_csv(dest("phase13_fr_by_style","csv"),tier_profiles)
+    if checks:
+        write_csv(dest("phase13_gate_evidence","csv"),checks)
     legacy_sha={}
     for mode,result in legacy_results.items():
         target=dest("paired_selected_legacy_"+mode,"json")
@@ -357,6 +411,7 @@ def main(args):
         source_dev_pairs_sha256=PAIR_SHA,
         csv_sha256=plan.digest(dest("phase1_style_ablation_table","csv")),
         seeds_csv_sha256=plan.digest(dest("phase13_per_seed","csv")),
+        gate_evidence_sha256=plan.digest(dest("phase13_gate_evidence","csv")) if checks else None,
         fr_by_style_sha256=plan.digest(dest("phase13_fr_by_style","csv")) if tier_profiles else None,
         intervals_sha256=plan.digest(dest("phase13_paired_intervals","json"))))
     notes=["# Phase 1.3 风格偏好消融","", f"开发集共 429 张图、267 个来源组。已核验 {len(runs)-3*len(modes)} 次 Phase 1.3 训练。"
@@ -372,6 +427,8 @@ def main(args):
         notes+=["",f"{mode.upper()} 依预先规定的规则选择 {w['selected']}，部署使用固定种子 {r['deployment_seed']}。"
                +f"开发联合分居中的种子为 {r['median_joint_seed_descriptive_only']}，用于描述三种子敏感性。"
                +("该配置达到本阶段预设开发集门槛。" if w["target_met"] else "该配置仍有开发集门槛未达到。")]
+    if checks:
+        notes+=["",f"各配置相对同预算对照及上一阶段起点的逐项增减和具体淘汰原因见[遴选明细](phase13_gate_evidence{suffix}.csv)。"]
     if args.partial:
         notes+=["","训练尚在进行，阶段选模须等规定配置和三种子全部核验。部署种子已预定为 20261120，与 FR 内容头一致。"]
     if legacy_results:
@@ -391,7 +448,8 @@ def main(args):
                     pieces.append(f"{v['point_estimate']:+.4f} [{lo:+.4f}, {hi:+.4f}]")
                 v=deploy["paired_differences"][baseline]["macro"]["srcc"]["point_estimate"]
                 notes.append("|"+"|".join([mode.upper(),baseline,*pieces,f"{v:+.4f}"])+"|")
-        notes+=["","[NR 逐种子与逐画像配对结果](paired_selected_legacy_nr.json) · [FR 逐种子与逐画像配对结果](paired_selected_legacy_fr.json)"]
+        notes+=[""," · ".join(f"[{m.upper()} 逐种子与逐画像配对结果](paired_selected_legacy_{m}.json)"
+                              for m in legacy_results)]
     notes+=["",f"双因素的逐项效应、交互项以及同源配对 95% 区间见[配对结果](phase13_paired_intervals{suffix}.json)。置信区间以相同图像来源作重采样，条件于这三个训练种子。"
             ,"","十画像目标来自校准后的 VLM 评分。参考胜率按同一目标图和画像严格大于另一参考计数，平分留在分母。"]
     dest("phase13_report","md").write_text("\n".join(notes)+"\n",encoding="utf-8")

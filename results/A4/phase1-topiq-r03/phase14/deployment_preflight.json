@@ -1,0 +1,71 @@
+{
+  "kind": "read-only deployment preflight; existing candidate only",
+  "base_candidate": "fr-256-main10-narrow-s20261120",
+  "base_checkpoint_sha256": "f01d96060c5a2792edee5b682ca8cab408d22904431d24a7c818d221419f2af8",
+  "three_tier_development_sha256": "aaf98d5825391202ab1f0cdf2756bb114eaec28615b149cd413256acfdbed77a",
+  "pure_style_label_shape": [
+    429,
+    10
+  ],
+  "base_prediction_shape": [
+    429,
+    3,
+    10
+  ],
+  "n_numeric_label_cells": 4290,
+  "label_projection_sha256": "45c346be492937b53b777a4deec9febb08e0a3f625c8d20539edd7710ea251cb",
+  "label_export_receipt_sha256": "9741c51199516acffc961cdfd7594dd13ccce90e1017046a4ed4187d35d6e395",
+  "original_ratings_source_sha256": "f28a44efd91dc67f468cece3a41232660d06c8ea2971576ad9a91a662e4dac9e",
+  "manifest_sha256": "a055b77732363a302dd59942ffc46dc33814d4228dc80cf56487f1e60e9f4403",
+  "candidate_training": false,
+  "formal_selection": false,
+  "splits": {
+    "train": {
+      "n_ids": 1529,
+      "n_source_groups": 1070,
+      "f0": [
+        1529,
+        9,
+        35
+      ],
+      "f1": [
+        1529,
+        9,
+        129
+      ],
+      "authoritative_core_cells": 4587,
+      "geometry_cells": 9174,
+      "features_sha256": "b3010c072b999a909a6cdfc89e34585f156b1b2c29ed37b1590f4dc463538151",
+      "effective_spatial_target_sha256": "dbef639cfefdce2386f96b3ccb561204cd99a96ba770cbbab4bff9da6ad8a989"
+    },
+    "dev": {
+      "n_ids": 429,
+      "n_source_groups": 267,
+      "f0": [
+        429,
+        4,
+        35
+      ],
+      "f1": [
+        429,
+        4,
+        129
+      ],
+      "authoritative_core_cells": 1287,
+      "geometry_cells": 429,
+      "features_sha256": "9657e079890381031ac324176ed122a9d5f8de2d2b377006319c28423465fb41",
+      "effective_spatial_target_sha256": "423ec6a99e45ea64df553542ab324dc27d5980c74b83b9776367f3c6072ff134"
+    }
+  },
+  "r02_development_sha256": {
+    "a05.csv": "9eb1c7d49d384e62f5e99b913a3e2252d456bb57940cd9552ca5592d81fdca22",
+    "original.csv": "5e85bb53f952b80e0ede2c36d1649eff474daa3631b64449179aef0883123ff3"
+  },
+  "source_sha256": {
+    "run_content_stage.py": "1be67de7717848908feca89c0033061b864be050979af239be8822b1096a3d03",
+    "fit_spatial_increments.py": "14e12956929ff5a86fe7ce6b091e582cb4969b9890e7fefb0229da5d40fd63c5",
+    "fit_isolated_inputs.py": "f42728ebce05fde5af4f8ba7da43ac722f17b000da07ab6592478b611f22b539",
+    "fr_r03_content.py": "2f2b4734c036f7eafbf2fd034aebabfc560c82b6615bf77850204b6cb0990885",
+    "preflight_content_stage.py": "e235c424645142d9f75d8a79a8b02f453e5f2291a2c5f2b160bfdb57e79e276c"
+  }
+}

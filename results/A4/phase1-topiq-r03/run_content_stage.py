@@ -18,6 +18,7 @@ from scipy.stats import rankdata
 import torch
 
 import fr_r03_content as fit
+import fit_isolated_inputs as isolated
 from receiver_coco_assets import atomic
 from run_phase13 import parent_run
 
@@ -74,9 +75,7 @@ def fit_all(args):
     args.output.mkdir(parents=True,exist_ok=True)
     for name in args.arms:
         selected,teacher,strength=ARMS[name]
-        entry=([str(HERE/"fit_spatial_increments.py")] if teacher=="spatial"
-               else [str(HERE/"fr_r03_content.py"),"fit","--features",selected,"--teacher","archive"])
-        command=[sys.executable,"-B",*entry,"--base-run",str(root),
+        command=[sys.executable,"-B",str(HERE/"fit_spatial_increments.py"),"--features",selected,"--teacher",teacher,"--base-run",str(root),
                  "--train-features",str(args.features/"train_features.npz"),"--dev-features",str(args.features/"dev_features.npz"),
                  "--strength",strength,"--device",args.device,
                  "--seeds",*map(str,SEEDS),"--threads",str(args.threads),"--bootstrap-samples","2000","--output",str(args.output/name)]
@@ -98,7 +97,8 @@ def source_scores(v,y,g,idx):
                          column_correlations(x,labels).mean(),np.sqrt(np.mean((x-labels)**2,axis=0)).mean()])
     dg=column_correlations(rankdata(c[:,2:3],axis=0),rankdata(archived[:,None],axis=0))[0]
     combined,base=measures(j[:,0]),measures(s[:,0])
-    return np.asarray([dg,(c[:,0]>c[:,3]).mean(),(c[:,0]>c[:,1]).mean(),(j[:,0]>j[:,1]).mean(),
+    crop_win=(c[:,0]>c[:,3]).mean() if np.isfinite(c[:,3]).all() else np.nan
+    return np.asarray([dg,crop_win,(c[:,0]>c[:,1]).mean(),(j[:,0]>j[:,1]).mean(),
                        (j[:,0]>j[:,2]).mean(),*(combined-base),(c[:,0]>c[:,2]).mean(),*base,*combined,
                        (s[:,0]>s[:,1]).mean(),(s[:,0]>s[:,2]).mean()])
 
@@ -192,9 +192,9 @@ def report(args):
     out=args.output.resolve()
     recs={name:obj(out/name/"fit_report.json") for name in ARMS}
     from types import SimpleNamespace
-    inp=SimpleNamespace(manifest=HERE/"train_dev.json",ratings=fit.LEGACY/"data"/fit.RATINGS_FILE,
+    inp=SimpleNamespace(manifest=HERE/"train_dev.json",ratings=isolated.PROJECTION,
                         archive=fit.ARCHIVE_ROOT,base_run=base_path)
-    rows,pairs,truth,base_style,_,manifest_sha=fit.inputs(inp)
+    rows,pairs,truth,base_style,_,manifest_sha=isolated.inputs(inp)
     ids=[p.id for p in pairs["dev"]];groups=[p.group for p in pairs["dev"]]
     ordered=[np.flatnonzero(np.array(groups)==g) for g in sorted(set(groups))]
     archived=np.array([p.content[2] for p in pairs["dev"]])
@@ -227,9 +227,6 @@ def report(args):
         print("Development source intervals",name,flush=True)
         vals[name]=np.stack([source_scores(v,truth,archived,full) for v in states])
         boot[name]=np.stack([[source_scores(v,truth,archived,s) for s in samples] for v in states])
-        if name=="r02":
-            # No crop80 output exists in this archived Omni R02 file.
-            vals[name][:,1]=np.nan;boot[name][:,:,1]=np.nan
     results={};ranking=[]
     for name in ARMS:
         pt=vals[name];dr=boot[name];mean=pt.mean(axis=0)

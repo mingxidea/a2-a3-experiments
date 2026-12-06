@@ -1,0 +1,114 @@
+{
+  "metric": "LIQE KonIQ, higher is better (1 to 5)",
+  "runtime": {
+    "machine": "arm64",
+    "system": "macOS-27.0-arm64-arm-64bit",
+    "python": "3.12.14",
+    "device": "cpu",
+    "threads": 2,
+    "packages": {
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "pyiqa": "0.1.13",
+      "openai-clip": "1.0.1",
+      "setuptools": "69.5.1",
+      "timm": "1.0.31",
+      "numpy": "1.26.4",
+      "scipy": "1.17.1",
+      "Pillow": "13.0.0"
+    },
+    "implementation_sha256": {
+      "liqe_arch.py": "146e6b2bf09297205aaf9b393b94ac993ee7265a6ec9b00b220e37eb12333b36",
+      "clip_model.py": "d73c285ceeb070bc1eb00fd696c21388606d6e9c89392d72d34c6fca859a275a",
+      "clip.py": "c28fdadfc140ce89c525cd6c29c0dc71c462e8fa45315e6524f080a4dafcdf75",
+      "simple_tokenizer.py": "d1b09f10ed3d1e2c343619cb98cbfacb92363dd8607526a43aa7fe2d60d15bad",
+      "bpe_simple_vocab_16e6.txt.gz": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a"
+    }
+  },
+  "worker_revision": "cf686308fca429bbd9e042c56f3af7f981dcfe65",
+  "worker_source_sha256": {
+    "results/A3/rd-k32768/score.py": "0fefbaaeae26e6d99419f084402c7481ab3212d7c3e877c0b50c910786bc7fa9",
+    "experiments/codec_demo/fr_supplement.py": "f1bd6da24bd68edad2a0d4eb42ae6c721d62201eebe0e312348bf9abc2eb1474",
+    "experiments/codec_demo/evaluate.py": "16c66d4973e3988b14e5c9b41e55a75237b778a1de44bc41ca1efee1029dbecf"
+  },
+  "weights_sha256": {
+    "liqe_koniq.pt": "404c1a20ccfa75658b01f6a36ae0cc004b0a0ca8f950f5335b9e9f6d9bf186a3",
+    "ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+  },
+  "public_sources": {
+    "liqe_koniq.pt": "https://huggingface.co/chaofengc/IQA-PyTorch-Weights/resolve/main/liqe_koniq.pt",
+    "ViT-B-32.pt": "https://openaipublic.azureedge.net/clip/models/40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af/ViT-B-32.pt"
+  },
+  "historical_receipt_sha256": "fbfc238e54818a72b1a9f832b1c972604effc5fe3c3b60bae10eb8a2d5a7e1f7",
+  "historical_protocol": "0a8f58a56d87ce95a7ead8776e4755772b17c995a200c3247dffdb6503e72203",
+  "inventory_sha256": "2c6b7faf90fb852b8e93400d916e8a1fd4f816c1a10e86f09b4fc12892bd1bbd",
+  "historical_table_sha256": "194db7a3a3417344729019aa6ad5151642c3a45f432c9fbdcbedf83a10653b1b",
+  "controls": {
+    "n": 16,
+    "mean_signed": -3.46451997756958e-05,
+    "mean_absolute": 0.00029934942722320557,
+    "median_absolute": 0.0002980232238769531,
+    "p95_absolute": 0.0006540417671203613,
+    "max_absolute": 0.0007021427154541016,
+    "rmse": 0.0003648325422790156,
+    "spearman": 1.0,
+    "within_1e_4": 5
+  },
+  "control_worker": {
+    "metric": "liqe",
+    "protocol": "0a8f58a56d87ce95a7ead8776e4755772b17c995a200c3247dffdb6503e72203",
+    "inventory_sha256": "fe00f7ae13dc1719916dc6fc0bd9b4e289479c805e403e77809dc6d6f64613eb",
+    "applicable": 16,
+    "scored": 16,
+    "cache_hits": 0,
+    "inferences": 16,
+    "missing": 0
+  },
+  "full_worker": {
+    "metric": "liqe",
+    "protocol": "0a8f58a56d87ce95a7ead8776e4755772b17c995a200c3247dffdb6503e72203",
+    "inventory_sha256": "5e5479c980fad877bfe478f91c71e61767894fab9a413e66212c0a9c268d140a",
+    "applicable": 1920,
+    "scored": 1920,
+    "cache_hits": 0,
+    "inferences": 1920,
+    "missing": 0
+  },
+  "full_historical_agreement": {
+    "n": 960,
+    "mean_signed": 0.0002150443693002065,
+    "mean_absolute": 0.0005852662026882172,
+    "median_absolute": 0.00023984909057617188,
+    "p95_absolute": 0.0024394154548645006,
+    "max_absolute": 0.016252517700195312,
+    "rmse": 0.0012809816574823882,
+    "spearman": 0.9999953036786989,
+    "within_1e_4": 259
+  },
+  "acceptance": {
+    "max_absolute_error": 0.02,
+    "minimum_spearman": 0.995,
+    "strict_tolerance": 0.0001
+  },
+  "text_features_sha256": "7971ad4ce5252f203cd7777957dcc9455b1fe28aff8c8566dab0a7a8ffb0e3c9",
+  "number_images": 1920,
+  "unique_sources": 24,
+  "unique_styles": 10,
+  "new_image_count": 960,
+  "mean_liqe_by_rate": {
+    "R015": 4.042292436957359,
+    "R020": 4.0482487946748735,
+    "R035": 4.068902915716171,
+    "R055": 4.161760927240054,
+    "R080": 4.192071650425593,
+    "R120": 4.23356184164683,
+    "R160": 4.232531108458837,
+    "R220": 4.232708430290222
+  },
+  "sha256": {
+    "liqe_eight_rates.csv": "8f0bbb5bf3ffa5bc709eac46afd9341acf4a44bbde30dfd1ed48a9508da90b99",
+    "liqe_controls.csv": "d7a83a1b74328a66edd59c615a2183840f4c82ea189ec00b68bdf8cae5ea8eb2",
+    "fill_liqe.py": "d1911f7578a0a6c6790482760f21991961b179d776dc789777a56ed680eb0f37"
+  },
+  "elapsed_seconds": 304.1579469999997
+}

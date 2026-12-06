@@ -1,0 +1,401 @@
+{
+  "a2_original_control_criterion": {
+    "csd_absolute_tolerance": 0.002,
+    "rank_must_match": true,
+    "satisfied_for_all_40": true
+  },
+  "architecture": "24 ViT blocks / 1024 width / 14 pixel patch; 768-dimensional style projection",
+  "archives_sha256": {
+    "FILES.csv": "f41ca58c635342e3a309869b69a7cbad8bc9f3232e14f72cb3208e7e430c8699",
+    "assets.json": "bfd9ec38acc17f96f9330adfb4672a16ab7a13f599832c2c75db65c3e1c0747f",
+    "preference_model/csd/fetch.py": "4456c115496b311d39489faccec0dd7e1cd42b68365fe6098d39a97e6e11d7d4",
+    "results/A3/kodak24-new10/evaluation/metric-provenance.json": "ce38cf15fb156885a4c60de8b839989a2cd058e7de140613fc20f5acc6b0a49d",
+    "results/A3/kodak24-new10/evaluation/scores/csd.receipt.json": "1f1bb75a15659bebcede10116a1146a19aa9f02b9a0a9396fabe54b493cf3ede"
+  },
+  "centers": {
+    "archive": "a2a3-008.zip",
+    "archive_sha256": "e965c61e09cd059bf13a27f6e6e8a88958809d9ba0d99f5f21ed7dd7f315b913",
+    "bytes": 73046,
+    "dtype": "float32",
+    "names": [
+      "3D_Chibi",
+      "American_Cartoon",
+      "Chinese_Ink",
+      "Clay_Toy",
+      "Fabric",
+      "Ghibli",
+      "Irasutoya",
+      "Jojo",
+      "LEGO",
+      "Line",
+      "Macaron",
+      "Oil_Painting",
+      "Origami",
+      "Paper_Cutting",
+      "Picasso",
+      "Pixel",
+      "Poly",
+      "Pop_Art",
+      "Rick_Morty",
+      "Snoopy",
+      "Van_Gogh",
+      "Vector"
+    ],
+    "norm_max": 1.0,
+    "norm_min": 0.9999999403953552,
+    "path": "results/codec-demo/centers.npz",
+    "sha256": "fd6dac4136f4348b75b0d95b7e230519a5820b172ff369a266c5418576dc8082",
+    "shape": [
+      22,
+      768
+    ],
+    "source": "https://github.com/mingxidea/a2-a3-experiments/releases/download/a2-a3-20261202/a2a3-008.zip"
+  },
+  "cold_control_agreement": {
+    "max_absolute": 8.940696716308594e-07,
+    "max_rank_difference": 0,
+    "mean_absolute": 3.0398368835449217e-07,
+    "mean_signed": -1.0430812835693359e-08,
+    "n": 40,
+    "p95_absolute": 8.374452590942381e-07,
+    "same_target_rank": 40,
+    "spearman": 1.0,
+    "top1_changes": 0
+  },
+  "cold_control_repeats_exact": 40,
+  "cold_control_worker": {
+    "applicable": 40,
+    "cache_hits": 0,
+    "inferences": 40,
+    "inventory_sha256": "8e60164baf7032b37d08dc43e9171cdceab15f4f0b7a9e1386660e764b9bef79",
+    "metric": "csd",
+    "missing": 0,
+    "pid": 39074,
+    "protocol": "1b37a69420ad53f14659caa32eeafe9f9bed391987c9f05d63fad276b2907f86",
+    "scored": 40,
+    "weights_sha256": {
+      "centers.npz": "fd6dac4136f4348b75b0d95b7e230519a5820b172ff369a266c5418576dc8082",
+      "pytorch_model.bin": "40e92fad63a361b8136100cd234c42d401ef9b34ff1748234318929ebcc7e7a1"
+    }
+  },
+  "elapsed_seconds": 454.95023866696283,
+  "historical_protocol": "1b37a69420ad53f14659caa32eeafe9f9bed391987c9f05d63fad276b2907f86",
+  "historical_technical_table_sha256": "194db7a3a3417344729019aa6ad5151642c3a45f432c9fbdcbedf83a10653b1b",
+  "inputs": "style from archive, candidate PNG to network; reference PNG SHA retained for pairing",
+  "inventory_sha256": "2c6b7faf90fb852b8e93400d916e8a1fd4f816c1a10e86f09b4fc12892bd1bbd",
+  "metric": "CSD ViT-L/14 target style cosine and strict rank among 22 project prototypes",
+  "model": {
+    "bytes": 2438228893,
+    "id": "tomg-group-umd/CSD-ViT-L",
+    "revision": "5bc26a6fb0487f3f00a2a7313135103a005b1b67",
+    "sha256": "40e92fad63a361b8136100cd234c42d401ef9b34ff1748234318929ebcc7e7a1",
+    "source": "https://huggingface.co/tomg-group-umd/CSD-ViT-L/resolve/5bc26a6fb0487f3f00a2a7313135103a005b1b67/pytorch_model.bin"
+  },
+  "modules_sha256": {
+    "experiments/codec_demo/edition_style_eval.py": "4f1a1a696a76839831f468d5081a446dd39472738ac8eb7fdf3e20767c74db54",
+    "experiments/codec_demo/evaluate.py": "16c66d4973e3988b14e5c9b41e55a75237b778a1de44bc41ca1efee1029dbecf",
+    "experiments/codec_demo/fr_supplement.py": "f1bd6da24bd68edad2a0d4eb42ae6c721d62201eebe0e312348bf9abc2eb1474",
+    "experiments/codec_demo/measure_phase1.py": "56b775b88859a1f832d729c7502f2e9631100cf7c4c395be06d0fcbc1d6a8055",
+    "experiments/kodak_style_routes/native22/wire.py": "0f2aaf931bb5b6aad9045261480ef779815b0403e69f62581d1a671017adec0c",
+    "preference_model/__init__.py": "dd7066bf68b2b91e854ff0844df5f8a1b706ee5b48b9362f49485a68e5574f95",
+    "preference_model/csd/__init__.py": "66392eb8caeedec8ffcc1da5470574fd0711f70ddaec63672ed1f30caa131d74",
+    "preference_model/csd/model.py": "72a30bce488dca075cda0101520f947f65deca407413cfd915311c7151e565ca",
+    "results/A3/rd-k32768/score.py": "0fefbaaeae26e6d99419f084402c7481ab3212d7c3e877c0b50c910786bc7fa9",
+    "style_condition/__init__.py": "9d1cc40a8b6f343f9e529acfd1c53895ddf4245697a7ebdca58a76a954eeb475",
+    "style_condition/encoders.py": "9bbe3ab61b3655e5eb2a81e08b9ca09b29ca9cd5198ede38be3b3a7221fc47ca",
+    "style_condition/metrics.py": "ec3113cbaac5caa7729a269104dc393a39538f2fc93ab3ffd39c527520a128df"
+  },
+  "old_960_agreement": {
+    "max_absolute": 7.092952728271484e-06,
+    "max_rank_difference": 0,
+    "mean_absolute": 2.897810190916061e-07,
+    "mean_signed": -5.432715018590292e-10,
+    "n": 960,
+    "p95_absolute": 7.152557373046875e-07,
+    "same_target_rank": 960,
+    "spearman": 0.9999999864366171,
+    "top1_changes": 0
+  },
+  "outputs_sha256": {
+    "csd_controls.csv": "7bdb2c722d5c2c70da8150d97a1b1899cd9c1f53b203a2e6886812585edb8a82",
+    "csd_eight_rates.csv": "93f36398dc43c6f40a78ea82b14f839514864bbbdea6069d98108e9de686ea75"
+  },
+  "per_rate": {
+    "R015": {
+      "average_target_rank": 1.6458333333333333,
+      "csd_mean": 0.5216891978556911,
+      "n": 240,
+      "rank_histogram": {
+        "1": 168,
+        "2": 41,
+        "3": 11,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 3,
+        "8": 2,
+        "9": 1
+      },
+      "top1": 168
+    },
+    "R020": {
+      "average_target_rank": 1.6125,
+      "csd_mean": 0.5233132915571332,
+      "n": 240,
+      "rank_histogram": {
+        "1": 169,
+        "2": 38,
+        "3": 13,
+        "4": 8,
+        "5": 6,
+        "6": 2,
+        "7": 3,
+        "8": 1
+      },
+      "top1": 169
+    },
+    "R035": {
+      "average_target_rank": 1.6083333333333334,
+      "csd_mean": 0.5250895518188675,
+      "n": 240,
+      "rank_histogram": {
+        "1": 173,
+        "2": 31,
+        "3": 16,
+        "4": 8,
+        "5": 5,
+        "6": 4,
+        "7": 2,
+        "8": 1
+      },
+      "top1": 173
+    },
+    "R055": {
+      "average_target_rank": 1.5708333333333333,
+      "csd_mean": 0.5279666855931282,
+      "n": 240,
+      "rank_histogram": {
+        "1": 176,
+        "2": 33,
+        "3": 12,
+        "4": 9,
+        "5": 4,
+        "6": 3,
+        "7": 1,
+        "8": 1,
+        "10": 1
+      },
+      "top1": 176
+    },
+    "R080": {
+      "average_target_rank": 1.55,
+      "csd_mean": 0.5282557668164373,
+      "n": 240,
+      "rank_histogram": {
+        "1": 176,
+        "2": 35,
+        "3": 13,
+        "4": 7,
+        "5": 3,
+        "6": 1,
+        "7": 3,
+        "8": 1,
+        "9": 1
+      },
+      "top1": 176
+    },
+    "R120": {
+      "average_target_rank": 1.5416666666666667,
+      "csd_mean": 0.5267281866321961,
+      "n": 240,
+      "rank_histogram": {
+        "1": 174,
+        "2": 40,
+        "3": 11,
+        "4": 7,
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "9": 1,
+        "10": 1
+      },
+      "top1": 174
+    },
+    "R160": {
+      "average_target_rank": 1.575,
+      "csd_mean": 0.528129272100826,
+      "n": 240,
+      "rank_histogram": {
+        "1": 177,
+        "2": 34,
+        "3": 12,
+        "4": 6,
+        "5": 4,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "11": 1
+      },
+      "top1": 177
+    },
+    "R220": {
+      "average_target_rank": 1.5791666666666666,
+      "csd_mean": 0.5284214813262225,
+      "n": 240,
+      "rank_histogram": {
+        "1": 181,
+        "2": 28,
+        "3": 12,
+        "4": 7,
+        "5": 3,
+        "6": 4,
+        "7": 3,
+        "9": 2
+      },
+      "top1": 181
+    }
+  },
+  "preprocess": "Pillow RGB, torchvision Resize(224) bicubic preserving ratio, center crop 224, ToTensor, Normalize((.48145466,.4578275,.40821073),(.26862954,.26130258,.27577711)); unit-normalized style vector dotted with each unit center",
+  "revision": "cf686308fca429bbd9e042c56f3af7f981dcfe65",
+  "runtime": {
+    "device": "cpu",
+    "packages": {
+      "Pillow": "13.0.0",
+      "numpy": "1.26.4",
+      "scipy": "1.17.1",
+      "torch": "2.8.0",
+      "torchvision": "0.23.0"
+    },
+    "per_image_batch": 1,
+    "platform": "macOS-27.0-arm64-arm-64bit",
+    "precision": "float32",
+    "python": "3.12.14",
+    "torch_threads": 2
+  },
+  "scorer_sha256": "18da795267bdf4ea50c2be6f32d5f39c4ec8fc5ff56546fb3d6625dd3ed7b989",
+  "target_rank_definition": "1 + count(similarity > target_similarity) among all 22 centers, ties share rank",
+  "verified_outputs": 1920,
+  "verified_references": 24,
+  "worker_sessions": {
+    "R015": {
+      "applicable": 240,
+      "cache_hits": 0,
+      "inferences": 240,
+      "inventory_sha256": "8b74de9761b4a4b73b319d890605a03508de06dc9d8da533eb96f4758fc4878e",
+      "metric": "csd",
+      "missing": 0,
+      "pid": 39089,
+      "protocol": "1b37a69420ad53f14659caa32eeafe9f9bed391987c9f05d63fad276b2907f86",
+      "scored": 240,
+      "weights_sha256": {
+        "centers.npz": "fd6dac4136f4348b75b0d95b7e230519a5820b172ff369a266c5418576dc8082",
+        "pytorch_model.bin": "40e92fad63a361b8136100cd234c42d401ef9b34ff1748234318929ebcc7e7a1"
+      }
+    },
+    "R020": {
+      "applicable": 240,
+      "cache_hits": 0,
+      "inferences": 240,
+      "inventory_sha256": "885a76fc1575958f79bab45d1d91479c25c1e5258826801e51edf978f92c126f",
+      "metric": "csd",
+      "missing": 0,
+      "pid": 39116,
+      "protocol": "1b37a69420ad53f14659caa32eeafe9f9bed391987c9f05d63fad276b2907f86",
+      "scored": 240,
+      "weights_sha256": {
+        "centers.npz": "fd6dac4136f4348b75b0d95b7e230519a5820b172ff369a266c5418576dc8082",
+        "pytorch_model.bin": "40e92fad63a361b8136100cd234c42d401ef9b34ff1748234318929ebcc7e7a1"
+      }
+    },
+    "R035": {
+      "applicable": 240,
+      "cache_hits": 0,
+      "inferences": 240,
+      "inventory_sha256": "7c705f09a4afb1a054b81db3773799aeafb7a3b34b41e3cf785ddf59bec1fed1",
+      "metric": "csd",
+      "missing": 0,
+      "pid": 39152,
+      "protocol": "1b37a69420ad53f14659caa32eeafe9f9bed391987c9f05d63fad276b2907f86",
+      "scored": 240,
+      "weights_sha256": {
+        "centers.npz": "fd6dac4136f4348b75b0d95b7e230519a5820b172ff369a266c5418576dc8082",
+        "pytorch_model.bin": "40e92fad63a361b8136100cd234c42d401ef9b34ff1748234318929ebcc7e7a1"
+      }
+    },
+    "R055": {
+      "applicable": 240,
+      "cache_hits": 0,
+      "inferences": 240,
+      "inventory_sha256": "109e9197acc3a87cc26288fe10ca9ada5ba2aeb0d2753892933b1d26ac3099de",
+      "metric": "csd",
+      "missing": 0,
+      "pid": 39171,
+      "protocol": "1b37a69420ad53f14659caa32eeafe9f9bed391987c9f05d63fad276b2907f86",
+      "scored": 240,
+      "weights_sha256": {
+        "centers.npz": "fd6dac4136f4348b75b0d95b7e230519a5820b172ff369a266c5418576dc8082",
+        "pytorch_model.bin": "40e92fad63a361b8136100cd234c42d401ef9b34ff1748234318929ebcc7e7a1"
+      }
+    },
+    "R080": {
+      "applicable": 240,
+      "cache_hits": 0,
+      "inferences": 240,
+      "inventory_sha256": "2218a7791587e09904e923745e757848c7e849a05c1724886381d81a291b1382",
+      "metric": "csd",
+      "missing": 0,
+      "pid": 39198,
+      "protocol": "1b37a69420ad53f14659caa32eeafe9f9bed391987c9f05d63fad276b2907f86",
+      "scored": 240,
+      "weights_sha256": {
+        "centers.npz": "fd6dac4136f4348b75b0d95b7e230519a5820b172ff369a266c5418576dc8082",
+        "pytorch_model.bin": "40e92fad63a361b8136100cd234c42d401ef9b34ff1748234318929ebcc7e7a1"
+      }
+    },
+    "R120": {
+      "applicable": 240,
+      "cache_hits": 0,
+      "inferences": 240,
+      "inventory_sha256": "5d0139e521a3c6aad8d8f34151dc82cc0cbd51624665bd37de2540fd8476ec53",
+      "metric": "csd",
+      "missing": 0,
+      "pid": 39214,
+      "protocol": "1b37a69420ad53f14659caa32eeafe9f9bed391987c9f05d63fad276b2907f86",
+      "scored": 240,
+      "weights_sha256": {
+        "centers.npz": "fd6dac4136f4348b75b0d95b7e230519a5820b172ff369a266c5418576dc8082",
+        "pytorch_model.bin": "40e92fad63a361b8136100cd234c42d401ef9b34ff1748234318929ebcc7e7a1"
+      }
+    },
+    "R160": {
+      "applicable": 240,
+      "cache_hits": 0,
+      "inferences": 240,
+      "inventory_sha256": "1342c46bcdc850a894fc7934cc0c3d6fe92d0932f30035a6e089f3221508c308",
+      "metric": "csd",
+      "missing": 0,
+      "pid": 39236,
+      "protocol": "1b37a69420ad53f14659caa32eeafe9f9bed391987c9f05d63fad276b2907f86",
+      "scored": 240,
+      "weights_sha256": {
+        "centers.npz": "fd6dac4136f4348b75b0d95b7e230519a5820b172ff369a266c5418576dc8082",
+        "pytorch_model.bin": "40e92fad63a361b8136100cd234c42d401ef9b34ff1748234318929ebcc7e7a1"
+      }
+    },
+    "R220": {
+      "applicable": 240,
+      "cache_hits": 0,
+      "inferences": 240,
+      "inventory_sha256": "0f4ac3476942397e3cb124e46f35c1f3b74e8fa12e3eb659a5d70372d92cedd7",
+      "metric": "csd",
+      "missing": 0,
+      "pid": 39261,
+      "protocol": "1b37a69420ad53f14659caa32eeafe9f9bed391987c9f05d63fad276b2907f86",
+      "scored": 240,
+      "weights_sha256": {
+        "centers.npz": "fd6dac4136f4348b75b0d95b7e230519a5820b172ff369a266c5418576dc8082",
+        "pytorch_model.bin": "40e92fad63a361b8136100cd234c42d401ef9b34ff1748234318929ebcc7e7a1"
+      }
+    }
+  }
+}

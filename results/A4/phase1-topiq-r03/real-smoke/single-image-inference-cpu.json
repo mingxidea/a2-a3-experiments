@@ -1,0 +1,170 @@
+{
+  "batch_size": 1,
+  "device": "cpu",
+  "entrypoint_sha256": "0ebf006058ed10eb46071691ae098f6702e6c9f39f07990865479301d7b263d1",
+  "external_pretrained_weights_required": false,
+  "group": "g-ccb5905719f0840abe5d",
+  "id": "Vector/tar/127.png",
+  "image_sha256": "1875aa9a83d6f57e865f185d77a3d8b609b6e59c85016096bde0b16c0ff3cf27",
+  "image_url": "https://huggingface.co/datasets/showlab/OmniConsistency/resolve/e94c0159f71b93aa24786b737efb91a44704a4b5/Vector/tar/127.png",
+  "machine": "arm64",
+  "main_profile_order": [
+    "Vector",
+    "Pop_Art",
+    "LEGO",
+    "Line",
+    "Poly",
+    "Origami",
+    "Oil_Painting",
+    "3D_Chibi",
+    "Rick_Morty",
+    "Ghibli"
+  ],
+  "manifest_sha256": "a055b77732363a302dd59942ffc46dc33814d4228dc80cf56487f1e60e9f4403",
+  "matched_reference_sha256": "55e2c9c5600c09f728b3e674d4e254e8390611c6bc7406a76a86370b4978796d",
+  "negative_checks": [
+    "checkpoint SHA mismatch",
+    "reordered main profiles",
+    "image SHA mismatch",
+    "missing FR reference",
+    "asset path traversal"
+  ],
+  "packages": {
+    "Pillow": "13.0.0",
+    "pyiqa": "0.1.13",
+    "timm": "1.0.31",
+    "torch": "2.8.0",
+    "torchvision": "0.23.0"
+  },
+  "phase13_fixture_checks": {
+    "cases": [
+      "narrow 22 outputs / square 384",
+      "wide 22 outputs / square 256",
+      "query 22 outputs / short side 384"
+    ],
+    "checkpoint_origin": "temporary compatibility fixtures; no trained 1.3 metrics",
+    "comparison": "within 2e-6 of direct in-memory head evaluation on each row",
+    "inputs": "two generated PNG pairs with different aspect ratios",
+    "public_output_columns": 10
+  },
+  "purpose": "single real dev-row prediction replay for the standalone inference entry point",
+  "python": "3.12.14",
+  "real_checkpoint_results": {
+    "fr": {
+      "absolute_error_max": 4.76837158203125e-07,
+      "absolute_error_mean": 1.8477439880371094e-07,
+      "archived_dev_batch_size": 32,
+      "archived_dev_precision": "fp32",
+      "archived_gpu": "NVIDIA GeForce RTX 4090",
+      "checkpoint_sha256": "51278aeced3c37befe2b43ee2f023a91d0a5aa99f66261137dbceef472c27866",
+      "comparison": {
+        "3D_Chibi": {
+          "archived_gpu": 0.389983594417572,
+          "cpu": 0.38998377323150635
+        },
+        "Ghibli": {
+          "archived_gpu": 0.766939103603363,
+          "cpu": 0.7669391632080078
+        },
+        "LEGO": {
+          "archived_gpu": 0.4687928259372711,
+          "cpu": 0.46879246830940247
+        },
+        "Line": {
+          "archived_gpu": 0.4341854155063629,
+          "cpu": 0.43418559432029724
+        },
+        "Oil_Painting": {
+          "archived_gpu": 0.6268045902252197,
+          "cpu": 0.6268043518066406
+        },
+        "Origami": {
+          "archived_gpu": 0.6904799342155457,
+          "cpu": 0.6904800534248352
+        },
+        "Poly": {
+          "archived_gpu": 0.8822298049926758,
+          "cpu": 0.8822298049926758
+        },
+        "Pop_Art": {
+          "archived_gpu": 0.5960492491722107,
+          "cpu": 0.596049427986145
+        },
+        "Rick_Morty": {
+          "archived_gpu": 0.7124245166778564,
+          "cpu": 0.7124244570732117
+        },
+        "Vector": {
+          "archived_gpu": 0.8416890501976013,
+          "cpu": 0.8416895270347595
+        }
+      },
+      "cpu_csv_sha256": "52b583d39d4b3d6202322b5564d16677985ddd7ae687ef1370bfb79300eb8572",
+      "dev_predictions_sha256": "ae4950881d6d4e8a38518a63606697b3468f35bfb2938bcb9f33c3dc01954508",
+      "run": "fr-mid-bridge-l15-q0-plcc-crop-ref05-s20261120",
+      "target_style_score": 0.8416895270347595,
+      "variant": "mid-bridge"
+    },
+    "nr": {
+      "absolute_error_max": 2.384185791015625e-07,
+      "absolute_error_mean": 9.834766387939453e-08,
+      "archived_dev_batch_size": 32,
+      "archived_dev_precision": "fp32",
+      "archived_gpu": "NVIDIA GeForce RTX 4090",
+      "checkpoint_sha256": "946cd4eabae40b045efbe31dd363c35358fbd688d3c7744b5c4e7a850ce4da71",
+      "comparison": {
+        "3D_Chibi": {
+          "archived_gpu": 0.34031859040260315,
+          "cpu": 0.340318500995636
+        },
+        "Ghibli": {
+          "archived_gpu": 0.7497991919517517,
+          "cpu": 0.7497994303703308
+        },
+        "LEGO": {
+          "archived_gpu": 0.5510286092758179,
+          "cpu": 0.5510286092758179
+        },
+        "Line": {
+          "archived_gpu": 0.2960798442363739,
+          "cpu": 0.296080082654953
+        },
+        "Oil_Painting": {
+          "archived_gpu": 0.5390781164169312,
+          "cpu": 0.5390782356262207
+        },
+        "Origami": {
+          "archived_gpu": 0.6075822710990906,
+          "cpu": 0.6075825095176697
+        },
+        "Poly": {
+          "archived_gpu": 0.8984012603759766,
+          "cpu": 0.8984012603759766
+        },
+        "Pop_Art": {
+          "archived_gpu": 0.6756124496459961,
+          "cpu": 0.6756124496459961
+        },
+        "Rick_Morty": {
+          "archived_gpu": 0.6978897452354431,
+          "cpu": 0.6978897452354431
+        },
+        "Vector": {
+          "archived_gpu": 0.8370485901832581,
+          "cpu": 0.8370486497879028
+        }
+      },
+      "cpu_csv_sha256": "ff5b6ef69ec0131cc3555cbcf782179196eb061b8e51fd348832b3ea970fd0b2",
+      "dev_predictions_sha256": "c1b04de16ef46ee3827993f3436868584062a83a54c1f3919b4f2828461064df",
+      "run": "nr-mid-bridge-l50-q0-plcc-s20261120",
+      "target_style_score": 0.8370486497879028,
+      "variant": "mid-bridge"
+    }
+  },
+  "reference_url": "https://huggingface.co/datasets/showlab/OmniConsistency/resolve/e94c0159f71b93aa24786b737efb91a44704a4b5/Vector/src/127.png",
+  "report_kind": "engineering_replay",
+  "schema": 1,
+  "split": "dev",
+  "target_style": "Vector",
+  "threads": 2
+}

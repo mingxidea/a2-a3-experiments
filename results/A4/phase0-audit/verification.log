@@ -1,0 +1,37 @@
+2026-12-06  Kodak24 八档偏好捷径审计核验
+基准提交  cf686308fca429bbd9e042c56f3af7f981dcfe65
+运行环境  Python 3.12.14 / NumPy 2.3.5
+完整仓库复跑命令
+  python3 results/A4/phase0-audit/shortcut_audit.py --output results/A4/phase0-audit/shortcut_audit.json
+
+SHA-256
+2c6b7faf90fb852b8e93400d916e8a1fd4f816c1a10e86f09b4fc12892bd1bbd  kodak24-lowrate/results/八档逐图评分.csv
+f67d0d7d6850734d7a97e431b20811253727964c5bae50bef8abba4013860324  results-fr-r02/kodak-paired.csv
+abf312f961c07ca256874680b0761403c2b96c783108b4d37c27bb0278c8e796  kodak24-lowrate/results/evaluation/rate-gains/same_style_order.csv
+f1b268875e3313b3691a0253662c0925a5c2f7d7c7feaff3e288c8d68443a1b6  results/A4/phase0-audit/shortcut_audit.py
+2d8cd7fa767055f1407e8b1002dea911ac82ac22d4929c7afa65e09a627314c4  results/A4/phase0-audit/shortcut_audit.json
+
+PASS  八档完整笛卡尔积共有 1,920 个唯一 ID，24 个唯一参考摘要，各源图/风格的实测码率均严格递增。
+PASS  十个画像头的对角分逐行等于原 NR、FR 目标画像列，重算的 1,920 个跨风格胜率逐行等于两列原胜率。
+PASS  独立校验使用 csv.DictReader 以字典分组，按实际 bpp 枚举所有二元组，逐对比较标量。下列点估计计数均与输出 JSON 相同。
+      跨风格 17,280 对，NR、FR 联合严格胜数为 16,420、16,213。
+      跨码率 6,720 对，NR、FR 联合、FR 内容、码率规则严格胜数为 3,109、3,255、4,468、4,770。
+      DINOv2 升、NR 降 2,592 对，上述四种评分的严格胜数依次为 0、1,020、2,019、2,592。
+      高码率 DINOv2 升 4,770 对，上述四种评分的严格胜数依次为 2,178、2,227、3,597、4,770。
+      高码率 DINOv2 降 1,950 对，上述四种评分的严格胜数依次为 931、1,028、871、0。
+PASS  已发布同风格报告的三个模型分子与 6,720 对分母全部复现。
+PASS  在独立计数中按源图汇总 FR 内容减码率规则的胜数，用同一随机数种子及 10,000 次多项式重采样复算 95% 区间，得到 [−0.07738467261904762, −0.016517857142857143]，与 JSON 完全一致。
+PASS  历史三档参考数值按 (id, tier) 配对，960 个 ID 各有匹配、固定循环跨源错配和同源降质三条实测记录。
+      单一目标图正确参考胜错配参考，R01 风格、R02 联合、R02 内容的胜数为 409、594、921。正确参考胜降质参考为 439、478、578。
+      同风格跨四档 1,440 对，正确参考的三项胜数为 661、694、976，错配参考为 650、648、749，降质参考为 641、666、929。
+PASS  独立子进程使用相同输入和种子再次生成 JSON，字节完全相同。
+PASS  R03 接入口在只传文件未传摘要、摘要不符、缺一条 ID、图像摘要不符、参考摘要不符的五种临时元数据检查中均拒绝输入，未写出结果。
+
+Kodak24 eight-rate scoring verification
+PASS  Eight rate levels, 240 unique outputs per level, 1,920 distinct output digests, 24 distinct reference digests. All 62 output columns and the fixed historical inventory joined by identity.
+PASS  Six scorer receipts rehashed. Every current metric has 240 finite values per rate. All ten coverage counts per rate agree with the independent metric coverage table.
+PASS  Spatial proxy audit compares 6,720 same-source, same-style pairs against each of four DINOv2 measures with 10,000 shared source resamples.
+b0ebaa2175c4f1087268b6553c1db13ebc9c550e3e4d5a3bf92cfc6380e78806  kodak24_8rate_full_metrics.csv
+b1c7848fd7da5649be2d26865800b4403fd55fd4a3d4c7ea71a4d12dd46eb4ba  kodak24_8rate_full_metrics.json
+7a109df8e6ade0db9463259ac9b0e796ae200065f42d2c8f2c41c9e3ef9f6a7f  metric_coverage_8rate.csv
+4a8cf9996711cbd2c42a99d40a8b8b9267dc406c71a72599ba2f4842c909a194  spatial_proxy_agreement.json

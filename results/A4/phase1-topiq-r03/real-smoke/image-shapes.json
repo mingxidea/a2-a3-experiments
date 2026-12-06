@@ -1,0 +1,34 @@
+{
+  "dev": {
+    "target": [
+      {
+        "width": 1024,
+        "height": 1024,
+        "count": 429
+      }
+    ],
+    "reference": [
+      {
+        "width": 1024,
+        "height": 1024,
+        "count": 429
+      }
+    ]
+  },
+  "train": {
+    "target": [
+      {
+        "width": 1024,
+        "height": 1024,
+        "count": 1529
+      }
+    ],
+    "reference": [
+      {
+        "width": 1024,
+        "height": 1024,
+        "count": 1529
+      }
+    ]
+  }
+}

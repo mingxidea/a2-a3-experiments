@@ -1,0 +1,1327 @@
+{
+  "purpose": "CFANet FR gradient connectivity on procedural image pairs",
+  "device": "cpu",
+  "dtype": "torch.float32",
+  "seed": 20261120,
+  "input_shape": [
+    2,
+    3,
+    96,
+    96
+  ],
+  "supervision": "Independent seeded random ten-dimensional targets; smooth L1 beta=0.1",
+  "optimizer": {
+    "type": "AdamW",
+    "head_lr": 0.0001,
+    "middle_lr": 3e-05,
+    "weight_decay": 0.01,
+    "clip_grad_norm": 1.0
+  },
+  "versions": {
+    "torch": "2.8.0",
+    "pyiqa": "0.1.13",
+    "timm": "1.0.31"
+  },
+  "weight_sha256": {
+    "koniq": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c",
+    "kadid": "2c4cc61d1377b16d3ae85e19b7c0bb46ab70f285aada61a42692ef7908765c5e"
+  },
+  "code_sha256": {
+    "gate_probe.py": "c160bea5345f90e4de26c88cd51126ad7cb5f6302811663a21707800b89dc6d7",
+    "r03_model.py": "82d38ca30ec79a0ce8b331f4dfb712d658124bea3c699a00bb7c8c8973f5a640"
+  },
+  "nongate_initial_state_identical": true,
+  "gate_initial_states_distinct": true,
+  "all_controls_as_expected": true,
+  "controls": {
+    "transfer": {
+      "initial_state_sha256": {
+        "weight_pool": "d6ac77bb9375692983e50566b2006651463293ce26d7c9fb4367406a1395071a",
+        "remaining_state": "5cc937dc99209e55fd3f39003dfd218bb9b360acd541727f149a7b1651e417d1"
+      },
+      "steps": [
+        {
+          "step": 1,
+          "loss": 0.320614755153656,
+          "gate_output_ranges": {
+            "4": [
+              0.5,
+              0.5
+            ],
+            "3": [
+              0.5,
+              0.5
+            ],
+            "2": [
+              0.5,
+              0.5
+            ],
+            "1": [
+              0.5,
+              0.5
+            ],
+            "0": [
+              0.5,
+              0.5
+            ]
+          },
+          "gradient_backed_weights": [],
+          "control_agrees_with_chain_rule": true,
+          "audit": {
+            "passed": false,
+            "violations": [
+              "Gate convolution has no gradient-backed update: weight_pool.0.0.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.0.2.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.0.4.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.1.0.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.1.2.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.1.4.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.2.0.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.2.2.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.2.4.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.3.0.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.3.2.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.3.4.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.4.0.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.4.2.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.4.4.weight"
+            ],
+            "gate_initialization": "transfer",
+            "groups": {
+              "head": {
+                "trainable_tensors": 4,
+                "tensors_with_gradient": 4,
+                "tensors_with_gradient_backed_update": 4,
+                "raw_gradient_nonzero": 17038,
+                "raw_gradient_abs_max": 0.2813687324523926,
+                "parameter_delta_abs_max": 0.00010012835264205933
+              },
+              "cross_attention": {
+                "trainable_tensors": 56,
+                "tensors_with_gradient": 56,
+                "tensors_with_gradient_backed_update": 56,
+                "raw_gradient_nonzero": 3161006,
+                "raw_gradient_abs_max": 0.011748990043997765,
+                "parameter_delta_abs_max": 0.0001010894775390625
+              },
+              "attention_pool": {
+                "trainable_tensors": 12,
+                "tensors_with_gradient": 12,
+                "tensors_with_gradient_backed_update": 12,
+                "raw_gradient_nonzero": 789749,
+                "raw_gradient_abs_max": 0.00949695985764265,
+                "parameter_delta_abs_max": 0.0001010894775390625
+              },
+              "weight_pool": {
+                "trainable_tensors": 30,
+                "tensors_with_gradient": 30,
+                "tensors_with_gradient_backed_update": 5,
+                "raw_gradient_nonzero": 5,
+                "raw_gradient_abs_max": 0.007268194574862719,
+                "parameter_delta_abs_max": 2.99998682748992e-05
+              },
+              "dim_reduce": {
+                "trainable_tensors": 10,
+                "tensors_with_gradient": 10,
+                "tensors_with_gradient_backed_update": 10,
+                "raw_gradient_nonzero": 2028288,
+                "raw_gradient_abs_max": 0.092198446393013,
+                "parameter_delta_abs_max": 3.0055642127990723e-05
+              },
+              "sa_attn_blks": {
+                "trainable_tensors": 60,
+                "tensors_with_gradient": 60,
+                "tensors_with_gradient_backed_update": 60,
+                "raw_gradient_nonzero": 3948774,
+                "raw_gradient_abs_max": 0.019284825772047043,
+                "parameter_delta_abs_max": 3.039836883544922e-05
+              }
+            },
+            "frozen_bn_modules": 53,
+            "frozen_bn_names": [
+              "semantic_model.bn1",
+              "semantic_model.layer1.0.bn1",
+              "semantic_model.layer1.0.bn2",
+              "semantic_model.layer1.0.bn3",
+              "semantic_model.layer1.0.downsample.1",
+              "semantic_model.layer1.1.bn1",
+              "semantic_model.layer1.1.bn2",
+              "semantic_model.layer1.1.bn3",
+              "semantic_model.layer1.2.bn1",
+              "semantic_model.layer1.2.bn2",
+              "semantic_model.layer1.2.bn3",
+              "semantic_model.layer2.0.bn1",
+              "semantic_model.layer2.0.bn2",
+              "semantic_model.layer2.0.bn3",
+              "semantic_model.layer2.0.downsample.1",
+              "semantic_model.layer2.1.bn1",
+              "semantic_model.layer2.1.bn2",
+              "semantic_model.layer2.1.bn3",
+              "semantic_model.layer2.2.bn1",
+              "semantic_model.layer2.2.bn2",
+              "semantic_model.layer2.2.bn3",
+              "semantic_model.layer2.3.bn1",
+              "semantic_model.layer2.3.bn2",
+              "semantic_model.layer2.3.bn3",
+              "semantic_model.layer3.0.bn1",
+              "semantic_model.layer3.0.bn2",
+              "semantic_model.layer3.0.bn3",
+              "semantic_model.layer3.0.downsample.1",
+              "semantic_model.layer3.1.bn1",
+              "semantic_model.layer3.1.bn2",
+              "semantic_model.layer3.1.bn3",
+              "semantic_model.layer3.2.bn1",
+              "semantic_model.layer3.2.bn2",
+              "semantic_model.layer3.2.bn3",
+              "semantic_model.layer3.3.bn1",
+              "semantic_model.layer3.3.bn2",
+              "semantic_model.layer3.3.bn3",
+              "semantic_model.layer3.4.bn1",
+              "semantic_model.layer3.4.bn2",
+              "semantic_model.layer3.4.bn3",
+              "semantic_model.layer3.5.bn1",
+              "semantic_model.layer3.5.bn2",
+              "semantic_model.layer3.5.bn3",
+              "semantic_model.layer4.0.bn1",
+              "semantic_model.layer4.0.bn2",
+              "semantic_model.layer4.0.bn3",
+              "semantic_model.layer4.0.downsample.1",
+              "semantic_model.layer4.1.bn1",
+              "semantic_model.layer4.1.bn2",
+              "semantic_model.layer4.1.bn3",
+              "semantic_model.layer4.2.bn1",
+              "semantic_model.layer4.2.bn2",
+              "semantic_model.layer4.2.bn3"
+            ],
+            "frozen_decoder_self_attention": 4,
+            "checked_optimizer_decay": true,
+            "checked_bn_affine_tensors": 106,
+            "checked_bn_buffers": 159,
+            "frozen_parameter_tensors": 177,
+            "changed_frozen_parameters": [],
+            "frozen_parameters_with_grad": [],
+            "checked_buffers": 159,
+            "changed_buffers": [],
+            "weight_pool_convs": {
+              "weight_pool.0.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": false,
+                "parameter_delta_abs_max": 0.0,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.0.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": false,
+                "parameter_delta_abs_max": 0.0,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.0.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": false,
+                "parameter_delta_abs_max": 0.0,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.1.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": false,
+                "parameter_delta_abs_max": 0.0,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.1.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": false,
+                "parameter_delta_abs_max": 0.0,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.1.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": false,
+                "parameter_delta_abs_max": 0.0,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.2.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": false,
+                "parameter_delta_abs_max": 0.0,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.2.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": false,
+                "parameter_delta_abs_max": 0.0,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.2.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": false,
+                "parameter_delta_abs_max": 0.0,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.3.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": false,
+                "parameter_delta_abs_max": 0.0,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.3.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": false,
+                "parameter_delta_abs_max": 0.0,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.3.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": false,
+                "parameter_delta_abs_max": 0.0,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.4.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": false,
+                "parameter_delta_abs_max": 0.0,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.4.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": false,
+                "parameter_delta_abs_max": 0.0,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.4.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": false,
+                "parameter_delta_abs_max": 0.0,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              }
+            }
+          }
+        }
+      ]
+    },
+    "zero-last": {
+      "initial_state_sha256": {
+        "weight_pool": "c2b015b8a8f2a5e740975b4e01cc2c448695415216d22afeadbc2a3ea4e96711",
+        "remaining_state": "5cc937dc99209e55fd3f39003dfd218bb9b360acd541727f149a7b1651e417d1"
+      },
+      "steps": [
+        {
+          "step": 1,
+          "loss": 0.320614755153656,
+          "gate_output_ranges": {
+            "4": [
+              0.5,
+              0.5
+            ],
+            "3": [
+              0.5,
+              0.5
+            ],
+            "2": [
+              0.5,
+              0.5
+            ],
+            "1": [
+              0.5,
+              0.5
+            ],
+            "0": [
+              0.5,
+              0.5
+            ]
+          },
+          "gradient_backed_weights": [
+            "weight_pool.0.4.weight",
+            "weight_pool.1.4.weight",
+            "weight_pool.2.4.weight",
+            "weight_pool.3.4.weight",
+            "weight_pool.4.4.weight"
+          ],
+          "control_agrees_with_chain_rule": true,
+          "audit": {
+            "passed": false,
+            "violations": [
+              "Gate convolution has no gradient-backed update: weight_pool.0.0.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.0.2.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.1.0.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.1.2.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.2.0.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.2.2.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.3.0.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.3.2.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.4.0.weight",
+              "Gate convolution has no gradient-backed update: weight_pool.4.2.weight"
+            ],
+            "gate_initialization": "zero-last",
+            "groups": {
+              "head": {
+                "trainable_tensors": 4,
+                "tensors_with_gradient": 4,
+                "tensors_with_gradient_backed_update": 4,
+                "raw_gradient_nonzero": 17038,
+                "raw_gradient_abs_max": 0.2813687324523926,
+                "parameter_delta_abs_max": 0.00010012835264205933
+              },
+              "cross_attention": {
+                "trainable_tensors": 56,
+                "tensors_with_gradient": 56,
+                "tensors_with_gradient_backed_update": 56,
+                "raw_gradient_nonzero": 3161006,
+                "raw_gradient_abs_max": 0.011748990043997765,
+                "parameter_delta_abs_max": 0.0001010894775390625
+              },
+              "attention_pool": {
+                "trainable_tensors": 12,
+                "tensors_with_gradient": 12,
+                "tensors_with_gradient_backed_update": 12,
+                "raw_gradient_nonzero": 789749,
+                "raw_gradient_abs_max": 0.00949695985764265,
+                "parameter_delta_abs_max": 0.0001010894775390625
+              },
+              "weight_pool": {
+                "trainable_tensors": 30,
+                "tensors_with_gradient": 30,
+                "tensors_with_gradient_backed_update": 10,
+                "raw_gradient_nonzero": 2885,
+                "raw_gradient_abs_max": 0.04685770347714424,
+                "parameter_delta_abs_max": 2.999998105224222e-05
+              },
+              "dim_reduce": {
+                "trainable_tensors": 10,
+                "tensors_with_gradient": 10,
+                "tensors_with_gradient_backed_update": 10,
+                "raw_gradient_nonzero": 2028288,
+                "raw_gradient_abs_max": 0.092198446393013,
+                "parameter_delta_abs_max": 3.0055642127990723e-05
+              },
+              "sa_attn_blks": {
+                "trainable_tensors": 60,
+                "tensors_with_gradient": 60,
+                "tensors_with_gradient_backed_update": 60,
+                "raw_gradient_nonzero": 3948774,
+                "raw_gradient_abs_max": 0.019284825772047043,
+                "parameter_delta_abs_max": 3.039836883544922e-05
+              }
+            },
+            "frozen_bn_modules": 53,
+            "frozen_bn_names": [
+              "semantic_model.bn1",
+              "semantic_model.layer1.0.bn1",
+              "semantic_model.layer1.0.bn2",
+              "semantic_model.layer1.0.bn3",
+              "semantic_model.layer1.0.downsample.1",
+              "semantic_model.layer1.1.bn1",
+              "semantic_model.layer1.1.bn2",
+              "semantic_model.layer1.1.bn3",
+              "semantic_model.layer1.2.bn1",
+              "semantic_model.layer1.2.bn2",
+              "semantic_model.layer1.2.bn3",
+              "semantic_model.layer2.0.bn1",
+              "semantic_model.layer2.0.bn2",
+              "semantic_model.layer2.0.bn3",
+              "semantic_model.layer2.0.downsample.1",
+              "semantic_model.layer2.1.bn1",
+              "semantic_model.layer2.1.bn2",
+              "semantic_model.layer2.1.bn3",
+              "semantic_model.layer2.2.bn1",
+              "semantic_model.layer2.2.bn2",
+              "semantic_model.layer2.2.bn3",
+              "semantic_model.layer2.3.bn1",
+              "semantic_model.layer2.3.bn2",
+              "semantic_model.layer2.3.bn3",
+              "semantic_model.layer3.0.bn1",
+              "semantic_model.layer3.0.bn2",
+              "semantic_model.layer3.0.bn3",
+              "semantic_model.layer3.0.downsample.1",
+              "semantic_model.layer3.1.bn1",
+              "semantic_model.layer3.1.bn2",
+              "semantic_model.layer3.1.bn3",
+              "semantic_model.layer3.2.bn1",
+              "semantic_model.layer3.2.bn2",
+              "semantic_model.layer3.2.bn3",
+              "semantic_model.layer3.3.bn1",
+              "semantic_model.layer3.3.bn2",
+              "semantic_model.layer3.3.bn3",
+              "semantic_model.layer3.4.bn1",
+              "semantic_model.layer3.4.bn2",
+              "semantic_model.layer3.4.bn3",
+              "semantic_model.layer3.5.bn1",
+              "semantic_model.layer3.5.bn2",
+              "semantic_model.layer3.5.bn3",
+              "semantic_model.layer4.0.bn1",
+              "semantic_model.layer4.0.bn2",
+              "semantic_model.layer4.0.bn3",
+              "semantic_model.layer4.0.downsample.1",
+              "semantic_model.layer4.1.bn1",
+              "semantic_model.layer4.1.bn2",
+              "semantic_model.layer4.1.bn3",
+              "semantic_model.layer4.2.bn1",
+              "semantic_model.layer4.2.bn2",
+              "semantic_model.layer4.2.bn3"
+            ],
+            "frozen_decoder_self_attention": 4,
+            "checked_optimizer_decay": true,
+            "checked_bn_affine_tensors": 106,
+            "checked_bn_buffers": 159,
+            "frozen_parameter_tensors": 177,
+            "changed_frozen_parameters": [],
+            "frozen_parameters_with_grad": [],
+            "checked_buffers": 159,
+            "changed_buffers": [],
+            "weight_pool_convs": {
+              "weight_pool.0.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 1.7881393432617188e-07,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.0.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 8.940696716308594e-08,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.0.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 576,
+                "raw_gradient_abs_max": 0.04685770347714424,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 2.999998105224222e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.999998105224222e-05
+              },
+              "weight_pool.1.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 1.1920928955078125e-07,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.1.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 8.940696716308594e-08,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.1.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 576,
+                "raw_gradient_abs_max": 0.0014912209007889032,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 2.999934986291919e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.999934986291919e-05
+              },
+              "weight_pool.2.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 8.940696716308594e-08,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.2.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 8.940696716308594e-08,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.2.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 576,
+                "raw_gradient_abs_max": 0.0036894686054438353,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 2.999973548867274e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.999973548867274e-05
+              },
+              "weight_pool.3.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 5.960464477539063e-08,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.3.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 8.940696716308594e-08,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.3.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 576,
+                "raw_gradient_abs_max": 0.0057347724214196205,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 2.999983189511113e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.999983189511113e-05
+              },
+              "weight_pool.4.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 4.470348358154297e-08,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.4.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 0,
+                "raw_gradient_abs_max": 0.0,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 7.450580596923828e-08,
+                "gradient_backed_update": false,
+                "delta_from_decay_only_abs_max": 0.0
+              },
+              "weight_pool.4.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 576,
+                "raw_gradient_abs_max": 0.0011345085222274065,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 2.9999147955095395e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.9999147955095395e-05
+              }
+            }
+          }
+        },
+        {
+          "step": 2,
+          "loss": 0.20524875819683075,
+          "gate_output_ranges": {
+            "4": [
+              0.4998628795146942,
+              0.5000298023223877
+            ],
+            "3": [
+              0.5002419352531433,
+              0.5011479258537292
+            ],
+            "2": [
+              0.500549852848053,
+              0.5023396611213684
+            ],
+            "1": [
+              0.49817946553230286,
+              0.4996756613254547
+            ],
+            "0": [
+              0.5016129016876221,
+              0.5081138014793396
+            ]
+          },
+          "gradient_backed_weights": [
+            "weight_pool.0.0.weight",
+            "weight_pool.0.2.weight",
+            "weight_pool.0.4.weight",
+            "weight_pool.1.0.weight",
+            "weight_pool.1.2.weight",
+            "weight_pool.1.4.weight",
+            "weight_pool.2.0.weight",
+            "weight_pool.2.2.weight",
+            "weight_pool.2.4.weight",
+            "weight_pool.3.0.weight",
+            "weight_pool.3.2.weight",
+            "weight_pool.3.4.weight",
+            "weight_pool.4.0.weight",
+            "weight_pool.4.2.weight",
+            "weight_pool.4.4.weight"
+          ],
+          "control_agrees_with_chain_rule": true,
+          "audit": {
+            "passed": true,
+            "violations": [],
+            "gate_initialization": "zero-last",
+            "groups": {
+              "head": {
+                "trainable_tensors": 4,
+                "tensors_with_gradient": 4,
+                "tensors_with_gradient_backed_update": 4,
+                "raw_gradient_nonzero": 17068,
+                "raw_gradient_abs_max": 0.22562240064144135,
+                "parameter_delta_abs_max": 0.00010024756193161011
+              },
+              "cross_attention": {
+                "trainable_tensors": 56,
+                "tensors_with_gradient": 56,
+                "tensors_with_gradient_backed_update": 56,
+                "raw_gradient_nonzero": 3161046,
+                "raw_gradient_abs_max": 0.008113753981888294,
+                "parameter_delta_abs_max": 0.00010120868682861328
+              },
+              "attention_pool": {
+                "trainable_tensors": 12,
+                "tensors_with_gradient": 12,
+                "tensors_with_gradient_backed_update": 12,
+                "raw_gradient_nonzero": 789741,
+                "raw_gradient_abs_max": 0.007338555529713631,
+                "parameter_delta_abs_max": 0.00010120868682861328
+              },
+              "weight_pool": {
+                "trainable_tensors": 30,
+                "tensors_with_gradient": 30,
+                "tensors_with_gradient_backed_update": 30,
+                "raw_gradient_nonzero": 437701,
+                "raw_gradient_abs_max": 0.010539641603827477,
+                "parameter_delta_abs_max": 3.004040991072543e-05
+              },
+              "dim_reduce": {
+                "trainable_tensors": 10,
+                "tensors_with_gradient": 10,
+                "tensors_with_gradient_backed_update": 10,
+                "raw_gradient_nonzero": 2028288,
+                "raw_gradient_abs_max": 0.06383222341537476,
+                "parameter_delta_abs_max": 3.0100345611572266e-05
+              },
+              "sa_attn_blks": {
+                "trainable_tensors": 60,
+                "tensors_with_gradient": 60,
+                "tensors_with_gradient_backed_update": 60,
+                "raw_gradient_nonzero": 3948768,
+                "raw_gradient_abs_max": 0.01137173268944025,
+                "parameter_delta_abs_max": 3.039836883544922e-05
+              }
+            },
+            "frozen_bn_modules": 53,
+            "frozen_bn_names": [
+              "semantic_model.bn1",
+              "semantic_model.layer1.0.bn1",
+              "semantic_model.layer1.0.bn2",
+              "semantic_model.layer1.0.bn3",
+              "semantic_model.layer1.0.downsample.1",
+              "semantic_model.layer1.1.bn1",
+              "semantic_model.layer1.1.bn2",
+              "semantic_model.layer1.1.bn3",
+              "semantic_model.layer1.2.bn1",
+              "semantic_model.layer1.2.bn2",
+              "semantic_model.layer1.2.bn3",
+              "semantic_model.layer2.0.bn1",
+              "semantic_model.layer2.0.bn2",
+              "semantic_model.layer2.0.bn3",
+              "semantic_model.layer2.0.downsample.1",
+              "semantic_model.layer2.1.bn1",
+              "semantic_model.layer2.1.bn2",
+              "semantic_model.layer2.1.bn3",
+              "semantic_model.layer2.2.bn1",
+              "semantic_model.layer2.2.bn2",
+              "semantic_model.layer2.2.bn3",
+              "semantic_model.layer2.3.bn1",
+              "semantic_model.layer2.3.bn2",
+              "semantic_model.layer2.3.bn3",
+              "semantic_model.layer3.0.bn1",
+              "semantic_model.layer3.0.bn2",
+              "semantic_model.layer3.0.bn3",
+              "semantic_model.layer3.0.downsample.1",
+              "semantic_model.layer3.1.bn1",
+              "semantic_model.layer3.1.bn2",
+              "semantic_model.layer3.1.bn3",
+              "semantic_model.layer3.2.bn1",
+              "semantic_model.layer3.2.bn2",
+              "semantic_model.layer3.2.bn3",
+              "semantic_model.layer3.3.bn1",
+              "semantic_model.layer3.3.bn2",
+              "semantic_model.layer3.3.bn3",
+              "semantic_model.layer3.4.bn1",
+              "semantic_model.layer3.4.bn2",
+              "semantic_model.layer3.4.bn3",
+              "semantic_model.layer3.5.bn1",
+              "semantic_model.layer3.5.bn2",
+              "semantic_model.layer3.5.bn3",
+              "semantic_model.layer4.0.bn1",
+              "semantic_model.layer4.0.bn2",
+              "semantic_model.layer4.0.bn3",
+              "semantic_model.layer4.0.downsample.1",
+              "semantic_model.layer4.1.bn1",
+              "semantic_model.layer4.1.bn2",
+              "semantic_model.layer4.1.bn3",
+              "semantic_model.layer4.2.bn1",
+              "semantic_model.layer4.2.bn2",
+              "semantic_model.layer4.2.bn3"
+            ],
+            "frozen_decoder_self_attention": 4,
+            "checked_optimizer_decay": true,
+            "checked_bn_affine_tensors": 106,
+            "checked_bn_buffers": 159,
+            "frozen_parameter_tensors": 177,
+            "changed_frozen_parameters": [],
+            "frozen_parameters_with_grad": [],
+            "checked_buffers": 159,
+            "changed_buffers": [],
+            "weight_pool_convs": {
+              "weight_pool.0.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 4096,
+                "raw_gradient_abs_max": 2.823182740030461e-06,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 2.2063031792640686e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.205371856689453e-05
+              },
+              "weight_pool.0.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 36864,
+                "raw_gradient_abs_max": 1.286734686800628e-06,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 2.1748244762420654e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.1738000214099884e-05
+              },
+              "weight_pool.0.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 576,
+                "raw_gradient_abs_max": 0.00529845617711544,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 3.0022905775695108e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 3.0022914870642126e-05
+              },
+              "weight_pool.1.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 16384,
+                "raw_gradient_abs_max": 1.0601481790217804e-06,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 2.164393663406372e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.1614134311676025e-05
+              },
+              "weight_pool.1.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 36864,
+                "raw_gradient_abs_max": 4.0159829950425774e-07,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 2.054823562502861e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.0549632608890533e-05
+              },
+              "weight_pool.1.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 576,
+                "raw_gradient_abs_max": 0.0016174035845324397,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 2.999335811182391e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.9993367206770927e-05
+              },
+              "weight_pool.2.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 32768,
+                "raw_gradient_abs_max": 1.1769665434258059e-05,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 2.2292137145996094e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.2254884243011475e-05
+              },
+              "weight_pool.2.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 36864,
+                "raw_gradient_abs_max": 3.88926036976045e-06,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 2.2133812308311462e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.212636172771454e-05
+              },
+              "weight_pool.2.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 576,
+                "raw_gradient_abs_max": 0.010539641603827477,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 3.0036640964681283e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 3.00366500596283e-05
+              },
+              "weight_pool.3.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 65536,
+                "raw_gradient_abs_max": 4.418992830323987e-06,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 2.2143125534057617e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.215057611465454e-05
+              },
+              "weight_pool.3.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 36864,
+                "raw_gradient_abs_max": 2.920833594544092e-06,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 2.204999327659607e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.2061169147491455e-05
+              },
+              "weight_pool.3.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 576,
+                "raw_gradient_abs_max": 0.0074653951451182365,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 3.004040991072543e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 3.0040419005672447e-05
+              },
+              "weight_pool.4.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 131072,
+                "raw_gradient_abs_max": 1.2174925814179005e-06,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 2.1705287508666515e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.1705753169953823e-05
+              },
+              "weight_pool.4.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 36864,
+                "raw_gradient_abs_max": 1.3336828885712748e-07,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 1.7702579498291016e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 1.7717480659484863e-05
+              },
+              "weight_pool.4.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 576,
+                "raw_gradient_abs_max": 0.0006953289266675711,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 3.0038196200621314e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 3.0038205295568332e-05
+              }
+            }
+          }
+        }
+      ]
+    },
+    "kadid": {
+      "initial_state_sha256": {
+        "weight_pool": "7ced3f22dd8ed9c8d3047db610841e6853409e34ddc59ba4b18043e5b83deda1",
+        "remaining_state": "5cc937dc99209e55fd3f39003dfd218bb9b360acd541727f149a7b1651e417d1"
+      },
+      "steps": [
+        {
+          "step": 1,
+          "loss": 0.326307475566864,
+          "gate_output_ranges": {
+            "4": [
+              0.489968866109848,
+              0.5050931572914124
+            ],
+            "3": [
+              0.03257853165268898,
+              0.7345239520072937
+            ],
+            "2": [
+              0.09250808507204056,
+              0.5078678727149963
+            ],
+            "1": [
+              0.6390684247016907,
+              0.9737093448638916
+            ],
+            "0": [
+              0.34527671337127686,
+              0.9992357492446899
+            ]
+          },
+          "gradient_backed_weights": [
+            "weight_pool.0.0.weight",
+            "weight_pool.0.2.weight",
+            "weight_pool.0.4.weight",
+            "weight_pool.1.0.weight",
+            "weight_pool.1.2.weight",
+            "weight_pool.1.4.weight",
+            "weight_pool.2.0.weight",
+            "weight_pool.2.2.weight",
+            "weight_pool.2.4.weight",
+            "weight_pool.3.0.weight",
+            "weight_pool.3.2.weight",
+            "weight_pool.3.4.weight",
+            "weight_pool.4.0.weight",
+            "weight_pool.4.2.weight",
+            "weight_pool.4.4.weight"
+          ],
+          "control_agrees_with_chain_rule": true,
+          "audit": {
+            "passed": true,
+            "violations": [],
+            "gate_initialization": "kadid",
+            "groups": {
+              "head": {
+                "trainable_tensors": 4,
+                "tensors_with_gradient": 4,
+                "tensors_with_gradient_backed_update": 4,
+                "raw_gradient_nonzero": 17048,
+                "raw_gradient_abs_max": 0.28944844007492065,
+                "parameter_delta_abs_max": 0.00010012835264205933
+              },
+              "cross_attention": {
+                "trainable_tensors": 56,
+                "tensors_with_gradient": 56,
+                "tensors_with_gradient_backed_update": 56,
+                "raw_gradient_nonzero": 3161030,
+                "raw_gradient_abs_max": 0.01083849836140871,
+                "parameter_delta_abs_max": 0.0001010894775390625
+              },
+              "attention_pool": {
+                "trainable_tensors": 12,
+                "tensors_with_gradient": 12,
+                "tensors_with_gradient_backed_update": 12,
+                "raw_gradient_nonzero": 789751,
+                "raw_gradient_abs_max": 0.008663726970553398,
+                "parameter_delta_abs_max": 0.0001010894775390625
+              },
+              "weight_pool": {
+                "trainable_tensors": 30,
+                "tensors_with_gradient": 30,
+                "tensors_with_gradient_backed_update": 30,
+                "raw_gradient_nonzero": 437701,
+                "raw_gradient_abs_max": 0.009681799449026585,
+                "parameter_delta_abs_max": 3.0040740966796875e-05
+              },
+              "dim_reduce": {
+                "trainable_tensors": 10,
+                "tensors_with_gradient": 10,
+                "tensors_with_gradient_backed_update": 10,
+                "raw_gradient_nonzero": 2028095,
+                "raw_gradient_abs_max": 0.0884803757071495,
+                "parameter_delta_abs_max": 3.0055642127990723e-05
+              },
+              "sa_attn_blks": {
+                "trainable_tensors": 60,
+                "tensors_with_gradient": 60,
+                "tensors_with_gradient_backed_update": 60,
+                "raw_gradient_nonzero": 3948763,
+                "raw_gradient_abs_max": 0.017527809366583824,
+                "parameter_delta_abs_max": 3.039836883544922e-05
+              }
+            },
+            "frozen_bn_modules": 53,
+            "frozen_bn_names": [
+              "semantic_model.bn1",
+              "semantic_model.layer1.0.bn1",
+              "semantic_model.layer1.0.bn2",
+              "semantic_model.layer1.0.bn3",
+              "semantic_model.layer1.0.downsample.1",
+              "semantic_model.layer1.1.bn1",
+              "semantic_model.layer1.1.bn2",
+              "semantic_model.layer1.1.bn3",
+              "semantic_model.layer1.2.bn1",
+              "semantic_model.layer1.2.bn2",
+              "semantic_model.layer1.2.bn3",
+              "semantic_model.layer2.0.bn1",
+              "semantic_model.layer2.0.bn2",
+              "semantic_model.layer2.0.bn3",
+              "semantic_model.layer2.0.downsample.1",
+              "semantic_model.layer2.1.bn1",
+              "semantic_model.layer2.1.bn2",
+              "semantic_model.layer2.1.bn3",
+              "semantic_model.layer2.2.bn1",
+              "semantic_model.layer2.2.bn2",
+              "semantic_model.layer2.2.bn3",
+              "semantic_model.layer2.3.bn1",
+              "semantic_model.layer2.3.bn2",
+              "semantic_model.layer2.3.bn3",
+              "semantic_model.layer3.0.bn1",
+              "semantic_model.layer3.0.bn2",
+              "semantic_model.layer3.0.bn3",
+              "semantic_model.layer3.0.downsample.1",
+              "semantic_model.layer3.1.bn1",
+              "semantic_model.layer3.1.bn2",
+              "semantic_model.layer3.1.bn3",
+              "semantic_model.layer3.2.bn1",
+              "semantic_model.layer3.2.bn2",
+              "semantic_model.layer3.2.bn3",
+              "semantic_model.layer3.3.bn1",
+              "semantic_model.layer3.3.bn2",
+              "semantic_model.layer3.3.bn3",
+              "semantic_model.layer3.4.bn1",
+              "semantic_model.layer3.4.bn2",
+              "semantic_model.layer3.4.bn3",
+              "semantic_model.layer3.5.bn1",
+              "semantic_model.layer3.5.bn2",
+              "semantic_model.layer3.5.bn3",
+              "semantic_model.layer4.0.bn1",
+              "semantic_model.layer4.0.bn2",
+              "semantic_model.layer4.0.bn3",
+              "semantic_model.layer4.0.downsample.1",
+              "semantic_model.layer4.1.bn1",
+              "semantic_model.layer4.1.bn2",
+              "semantic_model.layer4.1.bn3",
+              "semantic_model.layer4.2.bn1",
+              "semantic_model.layer4.2.bn2",
+              "semantic_model.layer4.2.bn3"
+            ],
+            "frozen_decoder_self_attention": 4,
+            "checked_optimizer_decay": true,
+            "checked_bn_affine_tensors": 106,
+            "checked_bn_buffers": 159,
+            "frozen_parameter_tensors": 177,
+            "changed_frozen_parameters": [],
+            "frozen_parameters_with_grad": [],
+            "checked_buffers": 159,
+            "changed_buffers": [],
+            "weight_pool_convs": {
+              "weight_pool.0.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 4096,
+                "raw_gradient_abs_max": 0.002955749863758683,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 3.0040740966796875e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.9999762773513794e-05
+              },
+              "weight_pool.0.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 36864,
+                "raw_gradient_abs_max": 0.0003427688789088279,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 3.001093864440918e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.9997900128364563e-05
+              },
+              "weight_pool.0.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 576,
+                "raw_gradient_abs_max": 0.0009402799769304693,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 3.001093864440918e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.9999762773513794e-05
+              },
+              "weight_pool.1.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 16384,
+                "raw_gradient_abs_max": 0.0001043943120748736,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 3.001093864440918e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.9991380870342255e-05
+              },
+              "weight_pool.1.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 36864,
+                "raw_gradient_abs_max": 3.0848059395793825e-05,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 2.9981136322021484e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.997065894305706e-05
+              },
+              "weight_pool.1.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 576,
+                "raw_gradient_abs_max": 0.0001990485325222835,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 3.001093864440918e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.9996037483215332e-05
+              },
+              "weight_pool.2.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 32768,
+                "raw_gradient_abs_max": 0.004074922297149897,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 3.0018389225006104e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.9999762773513794e-05
+              },
+              "weight_pool.2.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 36864,
+                "raw_gradient_abs_max": 0.00029182893922552466,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 3.001093864440918e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.9996968805789948e-05
+              },
+              "weight_pool.2.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 576,
+                "raw_gradient_abs_max": 0.0006158557371236384,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 3.0018389225006104e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.9999762773513794e-05
+              },
+              "weight_pool.3.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 65536,
+                "raw_gradient_abs_max": 0.0014991214266046882,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 3.0018389225006104e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.9999762773513794e-05
+              },
+              "weight_pool.3.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 36864,
+                "raw_gradient_abs_max": 0.0009417355759069324,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 3.0018389225006104e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.9999762773513794e-05
+              },
+              "weight_pool.3.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 576,
+                "raw_gradient_abs_max": 0.009681799449026585,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 3.0018389225006104e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.9999995604157448e-05
+              },
+              "weight_pool.4.0.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 131072,
+                "raw_gradient_abs_max": 0.00043528073001652956,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 3.0007213354110718e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.9997900128364563e-05
+              },
+              "weight_pool.4.2.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 36864,
+                "raw_gradient_abs_max": 5.3405707149067894e-05,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 2.999231219291687e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.9982998967170715e-05
+              },
+              "weight_pool.4.4.weight": {
+                "trainable": true,
+                "gradient_present": true,
+                "raw_gradient_nonzero": 576,
+                "raw_gradient_abs_max": 0.00033362035173922777,
+                "parameter_changed": true,
+                "parameter_delta_abs_max": 3.0007213354110718e-05,
+                "gradient_backed_update": true,
+                "delta_from_decay_only_abs_max": 2.99972016364336e-05
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

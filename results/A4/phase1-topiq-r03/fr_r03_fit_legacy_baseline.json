@@ -1,0 +1,413 @@
+{
+  "kind": "archived R02 development control",
+  "n": 429,
+  "n_groups": 267,
+  "inputs": {
+    "manifest_sha256": "a055b77732363a302dd59942ffc46dc33814d4228dc80cf56487f1e60e9f4403",
+    "base_sha256": "9dc200756fa7197bbdccf9af0ed66946bd54f07307d77ff9ac040df5eb716fa9",
+    "r02_predictions_sha256": "9eb1c7d49d384e62f5e99b913a3e2252d456bb57940cd9552ca5592d81fdca22"
+  },
+  "metrics": {
+    "pure_style_macro": {
+      "srcc": 0.8731375397941997,
+      "plcc": 0.8796742623561549,
+      "rmse": 0.12188748964419864
+    },
+    "joint_against_pure_style_macro": {
+      "srcc": 0.8711878341694967,
+      "plcc": 0.8771887492673349,
+      "rmse": 0.1228313940378416
+    },
+    "base_matched_gt_wrong": {
+      "wins": 2127,
+      "ties": 0,
+      "n": 4290,
+      "win_rate": 0.4958041958041958,
+      "mean_difference": 0.00011971572029788594
+    },
+    "joint_matched_gt_wrong": {
+      "wins": 3644,
+      "ties": 0,
+      "n": 4290,
+      "win_rate": 0.8494172494172494,
+      "mean_difference": 0.04082517025076148
+    },
+    "content_against_archive": {
+      "matched": {
+        "srcc": 0.6425838431912991,
+        "plcc": 0.6436289477204158,
+        "rmse": 0.23864736152714086
+      },
+      "mismatched": {
+        "srcc": 0.13110041992165974,
+        "plcc": 0.22050148567632225,
+        "rmse": 0.0839925440733653
+      },
+      "degraded": {
+        "srcc": 0.14128135409906564,
+        "plcc": 0.18891323082036582,
+        "rmse": 0.2647970737414031
+      }
+    },
+    "content_by_author": {
+      "3D_Chibi": {
+        "n": 24,
+        "matched_content_mean": 0.40542686358094215,
+        "matched_archive_mean": 0.3716964331231553,
+        "matched_gt_degraded": {
+          "wins": 20,
+          "ties": 0,
+          "n": 24,
+          "win_rate": 0.8333333333333334,
+          "mean_difference": 0.13050887213709453
+        },
+        "degraded_archive_srcc": 0.3809523899580066
+      },
+      "American_Cartoon": {
+        "n": 23,
+        "matched_content_mean": 0.473062708326008,
+        "matched_archive_mean": 0.524843400720506,
+        "matched_gt_degraded": {
+          "wins": 21,
+          "ties": 0,
+          "n": 23,
+          "win_rate": 0.9130434782608695,
+          "mean_difference": 0.17706918562559978
+        },
+        "degraded_archive_srcc": -0.12944664031620554
+      },
+      "Chinese_Ink": {
+        "n": 25,
+        "matched_content_mean": 0.7484171390533447,
+        "matched_archive_mean": 0.7032822943861439,
+        "matched_gt_degraded": {
+          "wins": 25,
+          "ties": 0,
+          "n": 25,
+          "win_rate": 1.0,
+          "mean_difference": 0.2580825757980347
+        },
+        "degraded_archive_srcc": -0.13846153846153847
+      },
+      "Clay_Toy": {
+        "n": 21,
+        "matched_content_mean": 0.5837403010754358,
+        "matched_archive_mean": 0.48841738278581914,
+        "matched_gt_degraded": {
+          "wins": 21,
+          "ties": 0,
+          "n": 21,
+          "win_rate": 1.0,
+          "mean_difference": 0.26715197263374213
+        },
+        "degraded_archive_srcc": -0.06233766233766234
+      },
+      "Fabric": {
+        "n": 20,
+        "matched_content_mean": 0.7601283490657806,
+        "matched_archive_mean": 0.8695710873212414,
+        "matched_gt_degraded": {
+          "wins": 19,
+          "ties": 0,
+          "n": 20,
+          "win_rate": 0.95,
+          "mean_difference": 0.3571707786992192
+        },
+        "degraded_archive_srcc": -0.13984962406015036
+      },
+      "Ghibli": {
+        "n": 13,
+        "matched_content_mean": 0.6840719168002789,
+        "matched_archive_mean": 0.7395613266573301,
+        "matched_gt_degraded": {
+          "wins": 13,
+          "ties": 0,
+          "n": 13,
+          "win_rate": 1.0,
+          "mean_difference": 0.3237139857732333
+        },
+        "degraded_archive_srcc": 0.01098901098901099
+      },
+      "Irasutoya": {
+        "n": 16,
+        "matched_content_mean": 0.34818413807079196,
+        "matched_archive_mean": 0.2844130257079585,
+        "matched_gt_degraded": {
+          "wins": 12,
+          "ties": 0,
+          "n": 16,
+          "win_rate": 0.75,
+          "mean_difference": 0.05806543747894466
+        },
+        "degraded_archive_srcc": 0.17941176470588235
+      },
+      "Jojo": {
+        "n": 16,
+        "matched_content_mean": 0.5938664684072137,
+        "matched_archive_mean": 0.6293043377907525,
+        "matched_gt_degraded": {
+          "wins": 13,
+          "ties": 0,
+          "n": 16,
+          "win_rate": 0.8125,
+          "mean_difference": 0.31873478181660175
+        },
+        "degraded_archive_srcc": -0.047058823529411764
+      },
+      "LEGO": {
+        "n": 17,
+        "matched_content_mean": 0.4131357998532407,
+        "matched_archive_mean": 0.3218229215835226,
+        "matched_gt_degraded": {
+          "wins": 15,
+          "ties": 0,
+          "n": 17,
+          "win_rate": 0.8823529411764706,
+          "mean_difference": 0.15270423223538435
+        },
+        "degraded_archive_srcc": -0.04169222120244322
+      },
+      "Line": {
+        "n": 14,
+        "matched_content_mean": 0.15853820754481213,
+        "matched_archive_mean": 0.20414232263563475,
+        "matched_gt_degraded": {
+          "wins": 11,
+          "ties": 0,
+          "n": 14,
+          "win_rate": 0.7857142857142857,
+          "mean_difference": 0.05100529747349875
+        },
+        "degraded_archive_srcc": 0.5192522394030581
+      },
+      "Macaron": {
+        "n": 14,
+        "matched_content_mean": 0.36253201668815954,
+        "matched_archive_mean": 0.30307929648608717,
+        "matched_gt_degraded": {
+          "wins": 13,
+          "ties": 0,
+          "n": 14,
+          "win_rate": 0.9285714285714286,
+          "mean_difference": 0.14561166321592672
+        },
+        "degraded_archive_srcc": -0.03960398436125019
+      },
+      "Oil_Painting": {
+        "n": 15,
+        "matched_content_mean": 0.8846143841743469,
+        "matched_archive_mean": 0.9310611268583869,
+        "matched_gt_degraded": {
+          "wins": 14,
+          "ties": 0,
+          "n": 15,
+          "win_rate": 0.9333333333333333,
+          "mean_difference": 0.3724215706189474
+        },
+        "degraded_archive_srcc": -0.060714285714285714
+      },
+      "Origami": {
+        "n": 14,
+        "matched_content_mean": 0.3124377519956657,
+        "matched_archive_mean": 0.2943857116949528,
+        "matched_gt_degraded": {
+          "wins": 10,
+          "ties": 0,
+          "n": 14,
+          "win_rate": 0.7142857142857143,
+          "mean_difference": 0.09992547359849725
+        },
+        "degraded_archive_srcc": -0.2835164835164835
+      },
+      "Paper_Cutting": {
+        "n": 25,
+        "matched_content_mean": 0.3466525812447071,
+        "matched_archive_mean": 0.45258535893915025,
+        "matched_gt_degraded": {
+          "wins": 23,
+          "ties": 0,
+          "n": 25,
+          "win_rate": 0.92,
+          "mean_difference": 0.14382521141320467
+        },
+        "degraded_archive_srcc": 0.32384615384615384
+      },
+      "Picasso": {
+        "n": 17,
+        "matched_content_mean": 0.28773243593819003,
+        "matched_archive_mean": 0.2659998584203692,
+        "matched_gt_degraded": {
+          "wins": 11,
+          "ties": 0,
+          "n": 17,
+          "win_rate": 0.6470588235294118,
+          "mean_difference": 0.05491894330171978
+        },
+        "degraded_archive_srcc": -0.06862745098039216
+      },
+      "Pixel": {
+        "n": 14,
+        "matched_content_mean": 0.5208846713815417,
+        "matched_archive_mean": 0.6974276260983154,
+        "matched_gt_degraded": {
+          "wins": 11,
+          "ties": 0,
+          "n": 14,
+          "win_rate": 0.7857142857142857,
+          "mean_difference": 0.19321674733821834
+        },
+        "degraded_archive_srcc": -0.18681318681318682
+      },
+      "Poly": {
+        "n": 41,
+        "matched_content_mean": 0.7081700708807969,
+        "matched_archive_mean": 0.8154534604819406,
+        "matched_gt_degraded": {
+          "wins": 41,
+          "ties": 0,
+          "n": 41,
+          "win_rate": 1.0,
+          "mean_difference": 0.37467121750843235
+        },
+        "degraded_archive_srcc": 0.04668989547038327
+      },
+      "Pop_Art": {
+        "n": 28,
+        "matched_content_mean": 0.4238706749996969,
+        "matched_archive_mean": 0.5551746612669113,
+        "matched_gt_degraded": {
+          "wins": 24,
+          "ties": 0,
+          "n": 28,
+          "win_rate": 0.8571428571428571,
+          "mean_difference": 0.1886992266767525
+        },
+        "degraded_archive_srcc": -0.1576354679802956
+      },
+      "Rick_Morty": {
+        "n": 16,
+        "matched_content_mean": 0.3606111779808998,
+        "matched_archive_mean": 0.34793395413384676,
+        "matched_gt_degraded": {
+          "wins": 14,
+          "ties": 0,
+          "n": 16,
+          "win_rate": 0.875,
+          "mean_difference": 0.13890414603520185
+        },
+        "degraded_archive_srcc": 0.14411764705882352
+      },
+      "Snoopy": {
+        "n": 18,
+        "matched_content_mean": 0.23110129435857138,
+        "matched_archive_mean": 0.13722046756756032,
+        "matched_gt_degraded": {
+          "wins": 12,
+          "ties": 0,
+          "n": 18,
+          "win_rate": 0.6666666666666666,
+          "mean_difference": 0.02742019523349073
+        },
+        "degraded_archive_srcc": 0.30299961394035857
+      },
+      "Van_Gogh": {
+        "n": 19,
+        "matched_content_mean": 0.48130294994304057,
+        "matched_archive_mean": 0.6529162143660381,
+        "matched_gt_degraded": {
+          "wins": 15,
+          "ties": 0,
+          "n": 19,
+          "win_rate": 0.7894736842105263,
+          "mean_difference": 0.14845626281672403
+        },
+        "degraded_archive_srcc": -0.3491228070175438
+      },
+      "Vector": {
+        "n": 19,
+        "matched_content_mean": 0.5941024869680405,
+        "matched_archive_mean": 0.6834300767595686,
+        "matched_gt_degraded": {
+          "wins": 18,
+          "ties": 0,
+          "n": 19,
+          "win_rate": 0.9473684210526315,
+          "mean_difference": 0.3144886436823167
+        },
+        "degraded_archive_srcc": -0.2859649122807017
+      }
+    },
+    "source_intervals": {
+      "unit": "paired Omni development source group",
+      "n_groups": 267,
+      "samples": 2000,
+      "seed": 20261120,
+      "statistics": {
+        "joint_minus_base_matched_pure_style_macro_srcc": {
+          "point": -0.0019497056247029798,
+          "interval95": [
+            -0.0039071132127552945,
+            -5.5543984113138616e-05
+          ],
+          "valid_draws": 2000
+        },
+        "joint_matched_gt_wrong": {
+          "point": 0.8494172494172494,
+          "interval95": [
+            0.8309319656367556,
+            0.8673337899543379
+          ],
+          "valid_draws": 2000
+        },
+        "joint_minus_base_matched_gt_wrong": {
+          "point": 0.35361305361305356,
+          "interval95": [
+            0.3325896936656283,
+            0.37608246259902905
+          ],
+          "valid_draws": 2000
+        },
+        "content_matched_gt_wrong": {
+          "point": 0.9906759906759907,
+          "interval95": [
+            0.9809964936093203,
+            0.9977730754225947
+          ],
+          "valid_draws": 2000
+        },
+        "content_matched_gt_degraded": {
+          "point": 0.8764568764568764,
+          "interval95": [
+            0.8463356973995272,
+            0.90625
+          ],
+          "valid_draws": 2000
+        },
+        "degraded_archive_srcc": {
+          "point": 0.14128135409906564,
+          "interval95": [
+            0.04422580229011211,
+            0.24367189808437176
+          ],
+          "valid_draws": 2000
+        },
+        "matched_teacher_rmse": {
+          "point": 0.23864736152714086,
+          "interval95": [
+            0.22178112508207845,
+            0.25638991957161866
+          ],
+          "valid_draws": 2000
+        },
+        "joint_matched_gt_degraded": {
+          "point": 0.7263403263403263,
+          "interval95": [
+            0.6997502261549831,
+            0.7512947264793529
+          ],
+          "valid_draws": 2000
+        }
+      }
+    }
+  }
+}

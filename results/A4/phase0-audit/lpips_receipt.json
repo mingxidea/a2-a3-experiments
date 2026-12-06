@@ -1,0 +1,87 @@
+{
+  "controls": {
+    "absolute_tolerance": 1e-05,
+    "all_within_tolerance": false,
+    "count": 40,
+    "maximum_absolute_difference": 0.00027507543563842773,
+    "mean_absolute_difference": 3.9346516132354736e-05,
+    "mean_signed_difference": -2.2380053997039796e-05,
+    "median_absolute_difference": 2.9325485229492188e-05,
+    "rates": 4,
+    "styles": 10,
+    "unique_sources": 24
+  },
+  "controls_csv_sha256": "80dd9db9473433333a59d7b5f04ecc6923004c1ae9195debfeca8bd312e72a8d",
+  "device": "cpu",
+  "historical_protocol": "5c2f1c97cc9b070b22eea89a090d88b8da8fd688c40dbd91e2a13c1f4d3a3d3e",
+  "machine": "arm64",
+  "master_sha256": "2c6b7faf90fb852b8e93400d916e8a1fd4f816c1a10e86f09b4fc12892bd1bbd",
+  "metric": "LPIPS v0.1, AlexNet, lower distance is better",
+  "new_csv_sha256": "30707b266ec377744321c46a6098e28ca4c4b6737ad0f3d33eeb041f6db8b9c7",
+  "new_rows": 960,
+  "new_sources": 24,
+  "packages": {
+    "Pillow": "13.0.0",
+    "lpips": "0.1.4",
+    "numpy": "1.26.4",
+    "torch": "2.8.0",
+    "torchvision": "0.23.0"
+  },
+  "per_rate": {
+    "R015": {
+      "mean_lpips": 0.7885871976613998,
+      "n": 240,
+      "origin": "recomputed_cpu"
+    },
+    "R020": {
+      "mean_lpips": 0.7877346297105153,
+      "n": 240,
+      "origin": "archived"
+    },
+    "R035": {
+      "mean_lpips": 0.7858910543223222,
+      "n": 240,
+      "origin": "recomputed_cpu"
+    },
+    "R055": {
+      "mean_lpips": 0.7805341879526774,
+      "n": 240,
+      "origin": "archived"
+    },
+    "R080": {
+      "mean_lpips": 0.7739761126538117,
+      "n": 240,
+      "origin": "recomputed_cpu"
+    },
+    "R120": {
+      "mean_lpips": 0.7659726145366827,
+      "n": 240,
+      "origin": "archived"
+    },
+    "R160": {
+      "mean_lpips": 0.7636826766033967,
+      "n": 240,
+      "origin": "archived"
+    },
+    "R220": {
+      "mean_lpips": 0.7620609785119693,
+      "n": 240,
+      "origin": "recomputed_cpu"
+    }
+  },
+  "preprocessing": "Original scorer's PIL RGB, native resolution, float32 in [0,1], normalize=True",
+  "python": "3.12.14",
+  "scorer_inputs_sha256": {
+    "experiments/codec_demo/evaluate.py": "16c66d4973e3988b14e5c9b41e55a75237b778a1de44bc41ca1efee1029dbecf",
+    "experiments/codec_demo/fr_supplement.py": "f1bd6da24bd68edad2a0d4eb42ae6c721d62201eebe0e312348bf9abc2eb1474",
+    "results/A3/kodak24-new10/a3_kodak24_points.csv": "194db7a3a3417344729019aa6ad5151642c3a45f432c9fbdcbedf83a10653b1b",
+    "results/A3/kodak24-new10/evaluation/scores/lpips.receipt.json": "8ce87076c9783fa44a15fc1f37d32095a69d2995bf92739d0ac8114c716bcab2",
+    "results/A3/rd-k32768/score.py": "0fefbaaeae26e6d99419f084402c7481ab3212d7c3e877c0b50c910786bc7fa9"
+  },
+  "script_sha256": "c401ea260a250ade96803e8b4323adb80571ac879e3dad521411e7ff869b4c97",
+  "threads": 2,
+  "weights_sha256": {
+    "alex.pth": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+    "alexnet-owt-7be5be79.pth": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02"
+  }
+}

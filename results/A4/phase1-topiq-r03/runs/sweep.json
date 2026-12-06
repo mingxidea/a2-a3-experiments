@@ -1,0 +1,375 @@
+{
+  "bridge_confirmation": {
+    "fr": {
+      "correct_ref_mean": 0.6946386946386947,
+      "diagnostic_replication": true,
+      "mean": {
+        "plcc": 0.8948762751653931,
+        "rmse": 0.10333539158031882,
+        "srcc": 0.8780668015251005
+      },
+      "primary_eligible": false,
+      "runs": [
+        "fr-mid-bridge-l15-q0-plcc-crop-ref05-s20261120",
+        "fr-mid-bridge-l15-q0-plcc-crop-ref05-s20261121",
+        "fr-mid-bridge-l15-q0-plcc-crop-ref05-s20261122"
+      ],
+      "three_seed_gate": true
+    },
+    "nr": {
+      "correct_ref_mean": null,
+      "diagnostic_replication": false,
+      "mean": {
+        "plcc": 0.9020339933521231,
+        "rmse": 0.09934485330351987,
+        "srcc": 0.8883748158327347
+      },
+      "primary_eligible": true,
+      "runs": [
+        "nr-mid-bridge-l50-q0-plcc-s20261120",
+        "nr-mid-bridge-l50-q0-plcc-s20261121",
+        "nr-mid-bridge-l50-q0-plcc-s20261122"
+      ],
+      "three_seed_gate": true
+    }
+  },
+  "gate": {
+    "fr": {
+      "phase1_1": false,
+      "three_seed_mean": {
+        "plcc": 0.8873903187538611,
+        "rmse": 0.10355871799874354,
+        "srcc": 0.8688991869437905
+      }
+    },
+    "nr": {
+      "phase1_1": false,
+      "three_seed_mean": {
+        "plcc": 0.8876785361688811,
+        "rmse": 0.1041079524551559,
+        "srcc": 0.8717640731754753
+      }
+    }
+  },
+  "runs": {
+    "fr-mid-bridge-l15-q0-plcc-crop-ref05-s20261120": {
+      "checkpoint_sha256": "51278aeced3c37befe2b43ee2f023a91d0a5aa99f66261137dbceef472c27866",
+      "correct_ref_win": 0.6920745920745921,
+      "dev": {
+        "plcc": 0.8933502150470007,
+        "rmse": 0.10363964260704298,
+        "srcc": 0.8754679444908502
+      },
+      "epoch": 13,
+      "score": 0.832589258465404,
+      "weights": "ema"
+    },
+    "fr-mid-bridge-l15-q0-plcc-crop-ref05-s20261121": {
+      "checkpoint_sha256": "735a6dbb4bf859e13f64d4399f447d0c8b590b19cc292ecc4d0e938ae7694410",
+      "correct_ref_win": 0.6927738927738928,
+      "dev": {
+        "plcc": 0.8974567705005947,
+        "rmse": 0.10179296721528397,
+        "srcc": 0.8816367212250882
+      },
+      "epoch": 15,
+      "score": 0.8386502622551995,
+      "weights": "ema"
+    },
+    "fr-mid-bridge-l15-q0-plcc-crop-ref05-s20261122": {
+      "checkpoint_sha256": "5ccf43871a18c296065f1ddab83d719c1253700dab8720948943a4d7e158799f",
+      "correct_ref_win": 0.6990675990675991,
+      "dev": {
+        "plcc": 0.8938218399485841,
+        "rmse": 0.10457356491862953,
+        "srcc": 0.8770957388593631
+      },
+      "epoch": 12,
+      "score": 0.8331720069446589,
+      "weights": "ema"
+    },
+    "fr-mid-bridge-l15-q0-plcc-crop-s20261120": {
+      "checkpoint_sha256": "61b1382473e4fa33b69bacb1a7f4f05188ab688205f6535bc57fd53d809b8a12",
+      "correct_ref_win": 0.4897435897435897,
+      "dev": {
+        "plcc": 0.8938798374592078,
+        "rmse": 0.10261212714947479,
+        "srcc": 0.8757404323566395
+      },
+      "epoch": 14,
+      "score": 0.8335040713331862,
+      "weights": "ema"
+    },
+    "fr-mid-bridge-l15-q0-plcc-crop-s20261121": {
+      "checkpoint_sha256": "b977f6ccdd376a6c32496fb736f64d63b2b4b2026c1d18f2238d201aa7b24767",
+      "correct_ref_win": 0.5025641025641026,
+      "dev": {
+        "plcc": 0.8977931380650354,
+        "rmse": 0.10125284812900485,
+        "srcc": 0.881892338454394
+      },
+      "epoch": 15,
+      "score": 0.8392163141952123,
+      "weights": "ema"
+    },
+    "fr-mid-bridge-l15-q0-plcc-crop-s20261122": {
+      "checkpoint_sha256": "bcd87214545d1fd566094f2d71996bf17ae2818d9d9f7ef8f84fd8faebb1bd8c",
+      "correct_ref_win": 0.51002331002331,
+      "dev": {
+        "plcc": 0.8940848077907777,
+        "rmse": 0.10373641840269557,
+        "srcc": 0.8771893312409185
+      },
+      "epoch": 11,
+      "score": 0.8337688603145003,
+      "weights": "ema"
+    },
+    "fr-post-attention-l15-q0-pairwise-s20261120": {
+      "checkpoint_sha256": "d3c89ab4ae4a89adb6e1947b3d6278273e9a1060fab5cfe7d30f8ee8895b837b",
+      "correct_ref_win": 0.5163170163170163,
+      "dev": {
+        "plcc": 0.8839711629192744,
+        "rmse": 0.1034636944410092,
+        "srcc": 0.8666398622241329
+      },
+      "epoch": 19,
+      "score": 0.823573665351199,
+      "weights": "raw"
+    },
+    "fr-post-attention-l15-q0-plcc-crop-s20261120": {
+      "checkpoint_sha256": "dcd0b021d56fccf30ae5399ffa5fceab5e25439a411295ecb4f217583c22a6b7",
+      "correct_ref_win": 0.5188811188811189,
+      "dev": {
+        "plcc": 0.8867346944458611,
+        "rmse": 0.10407434107842854,
+        "srcc": 0.8677134795005434
+      },
+      "epoch": 23,
+      "score": 0.8251869164339879,
+      "weights": "raw"
+    },
+    "fr-post-attention-l15-q0-plcc-crop-s20261121": {
+      "checkpoint_sha256": "903692297c04576cf75556ba8bfc59e4157dbe412b0aa3ded63f8507eb165275",
+      "correct_ref_win": 0.5083916083916084,
+      "dev": {
+        "plcc": 0.8896073740508651,
+        "rmse": 0.10294702354144485,
+        "srcc": 0.8725719749462593
+      },
+      "epoch": 24,
+      "score": 0.8296161627278397,
+      "weights": "raw"
+    },
+    "fr-post-attention-l15-q0-plcc-crop-s20261122": {
+      "checkpoint_sha256": "ec41b295b9c0cde356f75626414201bc9098f78a55fc1198b9cd2bdd3471d0b4",
+      "correct_ref_win": 0.5053613053613054,
+      "dev": {
+        "plcc": 0.885828887764857,
+        "rmse": 0.10365478937635722,
+        "srcc": 0.8664121063845688
+      },
+      "epoch": 23,
+      "score": 0.8242931023865343,
+      "weights": "raw"
+    },
+    "fr-post-attention-l15-q0-plcc-s20261120": {
+      "checkpoint_sha256": "59b7c63cf6605e154315738a6170196fe868dc18bb2ed5f0f87609bfa835e26f",
+      "correct_ref_win": 0.5060606060606061,
+      "dev": {
+        "plcc": 0.8851626192646049,
+        "rmse": 0.10392931456444328,
+        "srcc": 0.8673682217032918
+      },
+      "epoch": 21,
+      "score": 0.8243007632017267,
+      "weights": "ema"
+    },
+    "fr-post-attention-l15-q64-plcc-s20261120": {
+      "checkpoint_sha256": "8c04a653d1bd814d712c5b9cc5ec8952df5fc2482ad1fdf9db8cc04afd8c04a2",
+      "correct_ref_win": 0.5093240093240093,
+      "dev": {
+        "plcc": 0.8846189712634567,
+        "rmse": 0.10376446234354997,
+        "srcc": 0.8663412637873875
+      },
+      "epoch": 23,
+      "score": 0.8235978863536471,
+      "weights": "raw"
+    },
+    "fr-post-attention-l25-q0-plcc-s20261120": {
+      "checkpoint_sha256": "f0b380f9bd3076f92885a7a63950d3434011c09137482bd5dce56623f41694b1",
+      "correct_ref_win": 0.5088578088578088,
+      "dev": {
+        "plcc": 0.8849540175571559,
+        "rmse": 0.10424776865314585,
+        "srcc": 0.8667629567232789
+      },
+      "epoch": 21,
+      "score": 0.8237346028136444,
+      "weights": "ema"
+    },
+    "fr-post-attention-l50-q0-plcc-s20261120": {
+      "checkpoint_sha256": "46554ef39865d8657672a05dea479e94ec4fd43b59f20f43635b9453ad5b4b73",
+      "correct_ref_win": 0.5023310023310024,
+      "dev": {
+        "plcc": 0.8836303478199692,
+        "rmse": 0.10558098336395702,
+        "srcc": 0.8656197984395595
+      },
+      "epoch": 20,
+      "score": 0.8218345814477859,
+      "weights": "ema"
+    },
+    "nr-mid-bridge-l50-q0-plcc-s20261120": {
+      "checkpoint_sha256": "946cd4eabae40b045efbe31dd363c35358fbd688d3c7744b5c4e7a850ce4da71",
+      "correct_ref_win": null,
+      "dev": {
+        "plcc": 0.9012072157411861,
+        "rmse": 0.09965457176477069,
+        "srcc": 0.8878163945237751
+      },
+      "epoch": 13,
+      "score": 0.8446845192500952,
+      "weights": "ema"
+    },
+    "nr-mid-bridge-l50-q0-plcc-s20261121": {
+      "checkpoint_sha256": "82d70126cf6e6df123ddf577f735e49b149eacc0b68a371b2e4e9e580dc6ff4d",
+      "correct_ref_win": null,
+      "dev": {
+        "plcc": 0.9021410936265081,
+        "rmse": 0.09917764842504743,
+        "srcc": 0.8891830987790129
+      },
+      "epoch": 12,
+      "score": 0.8460732719902367,
+      "weights": "ema"
+    },
+    "nr-mid-bridge-l50-q0-plcc-s20261122": {
+      "checkpoint_sha256": "eb5136cd23adfe7a7a82cb8c6c88cf3744dcbc74a9be7f9903320bfbe54f6271",
+      "correct_ref_win": null,
+      "dev": {
+        "plcc": 0.902753670688675,
+        "rmse": 0.09920233972074148,
+        "srcc": 0.8881249541954161
+      },
+      "epoch": 12,
+      "score": 0.8458381425816748,
+      "weights": "ema"
+    },
+    "nr-mid-bridge-layer4-l50-q0-plcc-s20261120": {
+      "checkpoint_sha256": "dd44348e4a10aa3148fdaff5b0a8c16004bc3f7f860eff021f1264e6f008b80a",
+      "correct_ref_win": null,
+      "dev": {
+        "plcc": 0.9010777230328797,
+        "rmse": 0.09970381274283995,
+        "srcc": 0.8877402555577639
+      },
+      "epoch": 1,
+      "score": 0.8445570829239017,
+      "weights": "ema"
+    },
+    "nr-post-attention-l15-q0-plcc-s20261120": {
+      "checkpoint_sha256": "d714445fc8eb77145798f5ef9780ff7f250cccdd152bce23a01b59cdfd9c9e89",
+      "correct_ref_win": null,
+      "dev": {
+        "plcc": 0.8861196429374176,
+        "rmse": 0.10337090136613254,
+        "srcc": 0.8686872649046196
+      },
+      "epoch": 23,
+      "score": 0.8257180032379523,
+      "weights": "raw"
+    },
+    "nr-post-attention-l25-q0-plcc-s20261120": {
+      "checkpoint_sha256": "abdc6e110821e7a29989eb9c355ee65f7ba80682a9ace5dc0d215bf72e93aa2d",
+      "correct_ref_win": null,
+      "dev": {
+        "plcc": 0.8860391853606007,
+        "rmse": 0.10356437185577665,
+        "srcc": 0.8690433130376742
+      },
+      "epoch": 23,
+      "score": 0.8257590632712491,
+      "weights": "raw"
+    },
+    "nr-post-attention-l50-q0-pairwise-s20261120": {
+      "checkpoint_sha256": "1fe5e03368a4bd02838de0e248f4ade2829606750a5e01e53753251ddeccfc1a",
+      "correct_ref_win": null,
+      "dev": {
+        "plcc": 0.8838360086385892,
+        "rmse": 0.1045757101752467,
+        "srcc": 0.8676331418355605
+      },
+      "epoch": 24,
+      "score": 0.8234467201494515,
+      "weights": "raw"
+    },
+    "nr-post-attention-l50-q0-plcc-crop-s20261120": {
+      "checkpoint_sha256": "6b5cf234daeb948efe7c7aff13376a68e8386ee9f2f06a28403d2026feec7e56",
+      "correct_ref_win": null,
+      "dev": {
+        "plcc": 0.87751461978962,
+        "rmse": 0.10848901383577365,
+        "srcc": 0.8587672446724424
+      },
+      "epoch": 21,
+      "score": 0.8138964253131443,
+      "weights": "raw"
+    },
+    "nr-post-attention-l50-q0-plcc-s20261120": {
+      "checkpoint_sha256": "7245ebcfa614cf32ec7b87b4b570bd45b83d1ac24dbbe85c1c468fabe5275441",
+      "correct_ref_win": null,
+      "dev": {
+        "plcc": 0.8878780309295559,
+        "rmse": 0.10364891499232318,
+        "srcc": 0.8719210330841163
+      },
+      "epoch": 21,
+      "score": 0.8280750745106745,
+      "weights": "raw"
+    },
+    "nr-post-attention-l50-q0-plcc-s20261121": {
+      "checkpoint_sha256": "daad56cbca2c4436914669546f14c0ac02ccd36b795fd6015e17f49e5b6b83c0",
+      "correct_ref_win": null,
+      "dev": {
+        "plcc": 0.8875268570151057,
+        "rmse": 0.10437416266853035,
+        "srcc": 0.8720711757606654
+      },
+      "epoch": 23,
+      "score": 0.8276119350536203,
+      "weights": "raw"
+    },
+    "nr-post-attention-l50-q0-plcc-s20261122": {
+      "checkpoint_sha256": "06413fe6b3303f9e9bd69d73184a820ad167532c221d014a78089d623ed71c9e",
+      "correct_ref_win": null,
+      "dev": {
+        "plcc": 0.8876307205619819,
+        "rmse": 0.1043007797046142,
+        "srcc": 0.8713000106816443
+      },
+      "epoch": 22,
+      "score": 0.827314975769506,
+      "weights": "raw"
+    },
+    "nr-post-attention-l50-q64-plcc-s20261120": {
+      "checkpoint_sha256": "c8610cdc5c3d98afc79f4c62f897da54af167a1d21975647051dde4ee7152e84",
+      "correct_ref_win": null,
+      "dev": {
+        "plcc": 0.8857226617642411,
+        "rmse": 0.10352716589626879,
+        "srcc": 0.867994891579429
+      },
+      "epoch": 24,
+      "score": 0.8250951937237005,
+      "weights": "raw"
+    }
+  },
+  "selection": {
+    "nr_bridge_seed20": "nr-mid-bridge-l50-q0-plcc-s20261120",
+    "post_attention": {
+      "fr": "fr-post-attention-l15-q0-plcc-crop-s20261120",
+      "nr": "nr-post-attention-l50-q0-plcc-s20261120"
+    }
+  }
+}

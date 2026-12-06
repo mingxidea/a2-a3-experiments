@@ -1,0 +1,494 @@
+{
+  "cls_agreement_added_rates": {
+    "max_absolute": 1.6093254089355469e-06,
+    "mean_absolute": 3.325840225443244e-07,
+    "mean_signed": -8.612502521524826e-08,
+    "n": 960,
+    "p95_absolute": 8.344650268554688e-07,
+    "pearson": 0.9999999999980783,
+    "rmse": 4.2668198540345615e-07,
+    "spearman": 0.9999999864366171,
+    "within_2e_5": 960
+  },
+  "cls_agreement_archived_rates": {
+    "max_absolute": 1.9669532775878906e-06,
+    "mean_absolute": 3.2726432740067444e-07,
+    "mean_signed": -6.60836424989005e-08,
+    "n": 960,
+    "p95_absolute": 8.344650268554688e-07,
+    "pearson": 0.9999999999980798,
+    "rmse": 4.2504022981043475e-07,
+    "spearman": 0.9999999864366171,
+    "within_2e_5": 960
+  },
+  "cls_agreement_eight_rates": {
+    "max_absolute": 1.9669532775878906e-06,
+    "mean_absolute": 3.299241749724994e-07,
+    "mean_signed": -7.610433385707439e-08,
+    "n": 1920,
+    "p95_absolute": 8.344650268554688e-07,
+    "pearson": 0.9999999999980784,
+    "rmse": 4.2586189875659363e-07,
+    "spearman": 0.9999999949137356,
+    "within_2e_5": 1920
+  },
+  "controls": [
+    {
+      "archived_cls": 0.5115774869918823,
+      "id": "kodim01-R015/Vector",
+      "identity_min": 0.9999997019767761,
+      "original_joint_cls": 0.5115770101547241,
+      "single_group_cls": 0.5115770101547241,
+      "style": "Vector",
+      "tag": "R015"
+    },
+    {
+      "archived_cls": 0.664391815662384,
+      "id": "kodim02-R055/Pop_Art",
+      "identity_min": 0.9999997615814209,
+      "original_joint_cls": 0.664391279220581,
+      "single_group_cls": 0.664391279220581,
+      "style": "Pop_Art",
+      "tag": "R055"
+    },
+    {
+      "archived_cls": 0.5410773754119873,
+      "id": "kodim03-R160/LEGO",
+      "identity_min": 0.9999998807907104,
+      "original_joint_cls": 0.5410773158073425,
+      "single_group_cls": 0.5410773158073425,
+      "style": "LEGO",
+      "tag": "R160"
+    },
+    {
+      "archived_cls": 0.24042312800884247,
+      "id": "kodim04-R020/Poly",
+      "identity_min": 0.9999998807907104,
+      "original_joint_cls": 0.24042290449142456,
+      "single_group_cls": 0.24042290449142456,
+      "style": "Poly",
+      "tag": "R020"
+    },
+    {
+      "archived_cls": 0.5578763484954834,
+      "id": "kodim05-R080/Origami",
+      "identity_min": 0.9999998807907104,
+      "original_joint_cls": 0.5578761100769043,
+      "single_group_cls": 0.5578761100769043,
+      "style": "Origami",
+      "tag": "R080"
+    },
+    {
+      "archived_cls": 0.5116075277328491,
+      "id": "kodim06-R220/Oil_Painting",
+      "identity_min": 0.9999997615814209,
+      "original_joint_cls": 0.5116076469421387,
+      "single_group_cls": 0.5116076469421387,
+      "style": "Oil_Painting",
+      "tag": "R220"
+    },
+    {
+      "archived_cls": 0.1680545210838318,
+      "id": "kodim07-R035/Rick_Morty",
+      "identity_min": 0.9999998807907104,
+      "original_joint_cls": 0.16805440187454224,
+      "single_group_cls": 0.16805440187454224,
+      "style": "Rick_Morty",
+      "tag": "R035"
+    },
+    {
+      "archived_cls": 0.7936347126960754,
+      "id": "kodim08-R120/Ghibli",
+      "identity_min": 0.9999998807907104,
+      "original_joint_cls": 0.7936350107192993,
+      "single_group_cls": 0.7936350107192993,
+      "style": "Ghibli",
+      "tag": "R120"
+    },
+    {
+      "archived_cls": 0.4262951910495758,
+      "id": "kodim09-R015/Pop_Art",
+      "identity_min": 0.9999998807907104,
+      "original_joint_cls": 0.42629504203796387,
+      "single_group_cls": 0.42629504203796387,
+      "style": "Pop_Art",
+      "tag": "R015"
+    },
+    {
+      "archived_cls": 0.28776615858078003,
+      "id": "kodim10-R055/LEGO",
+      "identity_min": 0.9999998807907104,
+      "original_joint_cls": 0.2877660393714905,
+      "single_group_cls": 0.2877660393714905,
+      "style": "LEGO",
+      "tag": "R055"
+    },
+    {
+      "archived_cls": 0.6523274183273315,
+      "id": "kodim11-R160/Line",
+      "identity_min": 0.9999998807907104,
+      "original_joint_cls": 0.6523271799087524,
+      "single_group_cls": 0.6523271799087524,
+      "style": "Line",
+      "tag": "R160"
+    },
+    {
+      "archived_cls": 0.4082537591457367,
+      "id": "kodim12-R020/Origami",
+      "identity_min": 0.9999997615814209,
+      "original_joint_cls": 0.40825361013412476,
+      "single_group_cls": 0.40825361013412476,
+      "style": "Origami",
+      "tag": "R020"
+    },
+    {
+      "archived_cls": 0.7453427314758301,
+      "id": "kodim13-R080/Oil_Painting",
+      "identity_min": 0.9999998807907104,
+      "original_joint_cls": 0.7453422546386719,
+      "single_group_cls": 0.7453422546386719,
+      "style": "Oil_Painting",
+      "tag": "R080"
+    },
+    {
+      "archived_cls": 0.7497107982635498,
+      "id": "kodim14-R220/3D_Chibi",
+      "identity_min": 0.9999998211860657,
+      "original_joint_cls": 0.7497111558914185,
+      "single_group_cls": 0.7497111558914185,
+      "style": "3D_Chibi",
+      "tag": "R220"
+    },
+    {
+      "archived_cls": 0.3225249648094177,
+      "id": "kodim15-R035/Ghibli",
+      "identity_min": 0.9999998807907104,
+      "original_joint_cls": 0.32252541184425354,
+      "single_group_cls": 0.32252541184425354,
+      "style": "Ghibli",
+      "tag": "R035"
+    },
+    {
+      "archived_cls": 0.3138226270675659,
+      "id": "kodim16-R120/Vector",
+      "identity_min": 0.9999998807907104,
+      "original_joint_cls": 0.3138233721256256,
+      "single_group_cls": 0.3138233721256256,
+      "style": "Vector",
+      "tag": "R120"
+    },
+    {
+      "archived_cls": 0.1751127988100052,
+      "id": "kodim17-R015/LEGO",
+      "identity_min": 0.9999998807907104,
+      "original_joint_cls": 0.17511296272277832,
+      "single_group_cls": 0.17511296272277832,
+      "style": "LEGO",
+      "tag": "R015"
+    },
+    {
+      "archived_cls": 0.14867980778217316,
+      "id": "kodim18-R055/Line",
+      "identity_min": 0.9999998807907104,
+      "original_joint_cls": 0.1486792266368866,
+      "single_group_cls": 0.1486792266368866,
+      "style": "Line",
+      "tag": "R055"
+    },
+    {
+      "archived_cls": 0.6752642393112183,
+      "id": "kodim19-R160/Poly",
+      "identity_min": 0.9999997615814209,
+      "original_joint_cls": 0.6752644181251526,
+      "single_group_cls": 0.6752644181251526,
+      "style": "Poly",
+      "tag": "R160"
+    },
+    {
+      "archived_cls": 0.85113924741745,
+      "id": "kodim20-R020/Oil_Painting",
+      "identity_min": 0.9999998807907104,
+      "original_joint_cls": 0.8511393666267395,
+      "single_group_cls": 0.8511393666267395,
+      "style": "Oil_Painting",
+      "tag": "R020"
+    },
+    {
+      "archived_cls": 0.2773782014846802,
+      "id": "kodim21-R080/3D_Chibi",
+      "identity_min": 0.9999998807907104,
+      "original_joint_cls": 0.27737826108932495,
+      "single_group_cls": 0.27737826108932495,
+      "style": "3D_Chibi",
+      "tag": "R080"
+    },
+    {
+      "archived_cls": 0.6251116991043091,
+      "id": "kodim22-R220/Rick_Morty",
+      "identity_min": 0.9999998211860657,
+      "original_joint_cls": 0.6251118183135986,
+      "single_group_cls": 0.6251118183135986,
+      "style": "Rick_Morty",
+      "tag": "R220"
+    },
+    {
+      "archived_cls": 0.6641054153442383,
+      "id": "kodim23-R035/Vector",
+      "identity_min": 0.9999998807907104,
+      "original_joint_cls": 0.6641059517860413,
+      "single_group_cls": 0.6641059517860413,
+      "style": "Vector",
+      "tag": "R035"
+    },
+    {
+      "archived_cls": 0.6975637674331665,
+      "id": "kodim24-R120/Pop_Art",
+      "identity_min": 0.9999998211860657,
+      "original_joint_cls": 0.6975632905960083,
+      "single_group_cls": 0.6975632905960083,
+      "style": "Pop_Art",
+      "tag": "R120"
+    }
+  ],
+  "direct_replay_abs_tolerance": 2e-05,
+  "elapsed_seconds": 114.44115274993237,
+  "max_joint_vs_batched_cls_absolute": 0.0,
+  "minimum_identity_similarity": 0.9999997019767761,
+  "outputs_sha256": {
+    "dino_spatial_eight_rates.csv": "8645288af79b5409ecb48f8335f59b493df9c7b9289303e61cc0b043e5081b51"
+  },
+  "per_rate": {
+    "R015": {
+      "cls_agreement": {
+        "max_absolute": 1.4901161193847656e-06,
+        "mean_absolute": 3.3746473491191866e-07,
+        "mean_signed": -7.396253446737926e-08,
+        "n": 240,
+        "p95_absolute": 8.046627044677734e-07,
+        "pearson": 0.999999999998005,
+        "rmse": 4.2273657365918586e-07,
+        "spearman": 0.9999999999999998,
+        "within_2e_5": 240
+      },
+      "means": {
+        "dino_cls": 0.4586223237138862,
+        "dino_mix": 0.419925631955266,
+        "dino_patch4x4_mean": 0.48182875439524653,
+        "dino_patch_p20": 0.14649605575638514
+      },
+      "n": 240
+    },
+    "R020": {
+      "cls_agreement": {
+        "max_absolute": 1.3113021850585938e-06,
+        "mean_absolute": 3.228507315119108e-07,
+        "mean_signed": -6.569704661766688e-08,
+        "n": 240,
+        "p95_absolute": 7.949769496917707e-07,
+        "pearson": 0.9999999999980538,
+        "rmse": 4.148468881933348e-07,
+        "spearman": 0.9999999999999998,
+        "within_2e_5": 240
+      },
+      "means": {
+        "dino_cls": 0.4608038223426168,
+        "dino_mix": 0.4214909547939897,
+        "dino_patch4x4_mean": 0.4829775979742408,
+        "dino_patch_p20": 0.14697925153498848
+      },
+      "n": 240
+    },
+    "R035": {
+      "cls_agreement": {
+        "max_absolute": 1.4901161193847656e-06,
+        "mean_absolute": 3.534369170665741e-07,
+        "mean_signed": -8.673717578252157e-08,
+        "n": 240,
+        "p95_absolute": 9.298324584960917e-07,
+        "pearson": 0.999999999997666,
+        "rmse": 4.523732319461384e-07,
+        "spearman": 0.9999999999999998,
+        "within_2e_5": 240
+      },
+      "means": {
+        "dino_cls": 0.46840492167975756,
+        "dino_mix": 0.42697577718645335,
+        "dino_patch4x4_mean": 0.4874617508302132,
+        "dino_patch_p20": 0.14774469739447038
+      },
+      "n": 240
+    },
+    "R055": {
+      "cls_agreement": {
+        "max_absolute": 1.9669532775878906e-06,
+        "mean_absolute": 3.354779134194056e-07,
+        "mean_signed": -1.0097088913122813e-07,
+        "n": 240,
+        "p95_absolute": 8.970499038696279e-07,
+        "pearson": 0.9999999999978724,
+        "rmse": 4.433589459052664e-07,
+        "spearman": 0.9999999999999998,
+        "within_2e_5": 240
+      },
+      "means": {
+        "dino_cls": 0.48381360904701676,
+        "dino_mix": 0.43870778400450944,
+        "dino_patch4x4_mean": 0.49743693017711244,
+        "dino_patch_p20": 0.15132036725990475
+      },
+      "n": 240
+    },
+    "R080": {
+      "cls_agreement": {
+        "max_absolute": 1.6093254089355469e-06,
+        "mean_absolute": 3.171619027853012e-07,
+        "mean_signed": -1.0174699127674103e-07,
+        "n": 240,
+        "p95_absolute": 8.344650268554688e-07,
+        "pearson": 0.9999999999982631,
+        "rmse": 4.129090519878977e-07,
+        "spearman": 0.9999999999999998,
+        "within_2e_5": 240
+      },
+      "means": {
+        "dino_cls": 0.5021791838187103,
+        "dino_mix": 0.4532793702557683,
+        "dino_patch4x4_mean": 0.5106631812949975,
+        "dino_patch_p20": 0.15638443646021188
+      },
+      "n": 240
+    },
+    "R120": {
+      "cls_agreement": {
+        "max_absolute": 1.6689300537109375e-06,
+        "mean_absolute": 3.295872981349627e-07,
+        "mean_signed": -6.527795145908992e-08,
+        "n": 240,
+        "p95_absolute": 8.061528205871577e-07,
+        "pearson": 0.9999999999980849,
+        "rmse": 4.2546897024471733e-07,
+        "spearman": 0.9999999999999998,
+        "within_2e_5": 240
+      },
+      "means": {
+        "dino_cls": 0.5238069720488663,
+        "dino_mix": 0.46987035404890776,
+        "dino_patch4x4_mean": 0.5251279380793373,
+        "dino_patch_p20": 0.1611472729127854
+      },
+      "n": 240
+    },
+    "R160": {
+      "cls_agreement": {
+        "max_absolute": 1.3113021850585938e-06,
+        "mean_absolute": 3.211413665364186e-07,
+        "mean_signed": -3.2388682787617045e-08,
+        "n": 240,
+        "p95_absolute": 8.061528205871577e-07,
+        "pearson": 0.9999999999982053,
+        "rmse": 4.1586998885493824e-07,
+        "spearman": 0.9999999999999998,
+        "within_2e_5": 240
+      },
+      "means": {
+        "dino_cls": 0.5235592560221751,
+        "dino_mix": 0.4702398399201532,
+        "dino_patch4x4_mean": 0.5260684867699941,
+        "dino_patch_p20": 0.16224162331782283
+      },
+      "n": 240
+    },
+    "R220": {
+      "cls_agreement": {
+        "max_absolute": 1.3113021850585938e-06,
+        "mean_absolute": 3.2227253541350367e-07,
+        "mean_signed": -8.205339933435123e-08,
+        "n": 240,
+        "p95_absolute": 8.657574653625483e-07,
+        "pearson": 0.9999999999982202,
+        "rmse": 4.1759840728538867e-07,
+        "spearman": 0.9999999999999998,
+        "within_2e_5": 240
+      },
+      "means": {
+        "dino_cls": 0.5281047153946322,
+        "dino_mix": 0.4737436647837361,
+        "dino_patch4x4_mean": 0.5290107864886522,
+        "dino_patch_p20": 0.16358355147143205
+      },
+      "n": 240
+    }
+  },
+  "protocol": {
+    "a3_technical_table_sha256": "194db7a3a3417344729019aa6ad5151642c3a45f432c9fbdcbedf83a10653b1b",
+    "architecture": "frozen DINOv2-Base/14",
+    "eight_rate_archived_cls_sha256": "3e338ab2096f4af69482b8a9a3decf60973a2976501ca904286c906f2c20b9ad",
+    "eight_rate_inventory_sha256": "2c6b7faf90fb852b8e93400d916e8a1fd4f816c1a10e86f09b4fc12892bd1bbd",
+    "historical_a3_worker_sha256": "0fefbaaeae26e6d99419f084402c7481ab3212d7c3e877c0b50c910786bc7fa9",
+    "historical_protocol": "c82d5be82a5f32a3d376affb4c8b1b10a472acebce0fb1483e609f3ca7480514",
+    "historical_receipts_sha256": {
+      "new": "7734c9c964a14ddac5bef9452d3b8c97e2bdfd5599d3e6738a623b9267672c72",
+      "old": "5d1037f39ce4b09895cb17efa64bc289621747989377b73f05bbeecd47684911"
+    },
+    "model_files_sha256": {
+      "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+      "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+      "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+    },
+    "normalized_features": "last_hidden_state; L2 CLS, L2 native patches, area-pool raw patches then L2 for 4x4",
+    "pair_scores": "corresponding cell cosine; patch_p20 is native 16x16 quantile with linear interpolation; mix=.5*CLS+.35*grid4_mean+.15*native_p20; 1-based row and column",
+    "parameters": 86580480,
+    "processor": {
+      "crop_size": {
+        "height": 224,
+        "width": 224
+      },
+      "do_center_crop": true,
+      "do_convert_rgb": true,
+      "do_normalize": true,
+      "do_rescale": true,
+      "do_resize": true,
+      "image_mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "image_processor_type": "BitImageProcessor",
+      "image_std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "resample": 3,
+      "rescale_factor": 0.00392156862745098,
+      "size": {
+        "shortest_edge": 256
+      }
+    },
+    "reference_and_decoded_pngs": "byte-level SHA-256, Pillow RGB, original orientation",
+    "roster_helper_sha256": "f6bcbb764747056c5ae90c8de89c45142a9a86c05397e6e00adf89ccf77bdeb1",
+    "runtime": {
+      "batch_size": 8,
+      "deterministic": true,
+      "device": "cpu",
+      "dtype": "float32",
+      "interop_threads": 1,
+      "packages": {
+        "Pillow": "13.0.0",
+        "numpy": "1.26.4",
+        "safetensors": "0.8.0",
+        "scipy": "1.17.1",
+        "torch": "2.8.0",
+        "torchvision": "0.23.0",
+        "transformers": "4.37.2"
+      },
+      "system": "macOS-27.0-arm64-arm-64bit",
+      "threads": 4
+    },
+    "scorer_sha256": "4c94fd0700d1b8394753a6019e603a5f2b1e8d7d86080033cbc7f107c6da54b1",
+    "teacher_helpers_sha256": "e311c732d41e3871ce94ffa96ee0f3bebeea2c1d3555b9bfebdd82a7d30d4f01"
+  },
+  "protocol_sha256": "1acdb72577e6e5bfe858bc80f559d779515943eeec3ea1ede4136c95bf5fdb86",
+  "verified_outputs": 1920,
+  "verified_references": 24
+}

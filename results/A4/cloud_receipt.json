@@ -1,0 +1,8 @@
+{
+  "manifest_sha256": "a3188640823fea42d09d21251e27ce1596ec9af4cf5d65f1985547c670bb84d8",
+  "transport_sha256": "89e60f5bab0638993f05ec4ebb603f12ccb25b4fb5c21ae18b34a3b72a1c6eac",
+  "storage": "/root/cloud-storage/A4-style-topiq-r03-20261206/results/A4",
+  "records_verified": 351,
+  "checkpoints_rehashed": 32,
+  "all_recorded_experiment_files_verified": true
+}

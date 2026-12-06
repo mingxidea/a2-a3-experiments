@@ -1,0 +1,10 @@
+{
+  "unique_images": 3438,
+  "original_shapes": {
+    "(1024, 1024)": 3438
+  },
+  "pixel_mismatches": 0,
+  "first_mismatches": [],
+  "ordered_source_and_384_rgb_sha256": "048a1915418cc5e85cac40c9ea09702144670730d4345eea3bc1f657afe0cb0f",
+  "compared": "actual square and short-side 384 evaluation tensors before optional shared augmentation"
+}

@@ -1,0 +1,62 @@
+{
+  "nr": {
+    "output": "phase13-nr-384-aux12-narrow",
+    "parent": "nr-mid-bridge-l50-q0-plcc-s20261120",
+    "gradient_smoke_sha256": "f2997b8b87e7744d31636dba4576e4c443d850fbcb5290c7559f0bc0a4accf38",
+    "input_shapes": [
+      [
+        32,
+        3,
+        384,
+        384
+      ]
+    ],
+    "train_profiles": 22,
+    "head": "narrow"
+  },
+  "fr": {
+    "output": "phase13-fr-384-aux12-query",
+    "parent": "fr-mid-bridge-l15-q0-plcc-crop-ref05-s20261120",
+    "gradient_smoke_sha256": "9fc1264bb63562f82703116cd862294204fc773958754b8b2d2dd2babcc810d2",
+    "input_shapes": [
+      [
+        32,
+        3,
+        384,
+        384
+      ],
+      [
+        32,
+        3,
+        384,
+        384
+      ],
+      [
+        8,
+        3,
+        384,
+        384
+      ],
+      [
+        8,
+        3,
+        384,
+        384
+      ],
+      [
+        8,
+        3,
+        384,
+        384
+      ],
+      [
+        8,
+        3,
+        384,
+        384
+      ]
+    ],
+    "train_profiles": 22,
+    "head": "query"
+  }
+}

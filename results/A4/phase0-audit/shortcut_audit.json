@@ -1,0 +1,848 @@
+{
+  "dataset": {
+    "base_commit": "cf686308fca429bbd9e042c56f3af7f981dcfe65",
+    "rows": 1920,
+    "styles": [
+      "Vector",
+      "Pop_Art",
+      "LEGO",
+      "Line",
+      "Poly",
+      "Origami",
+      "Oil_Painting",
+      "3D_Chibi",
+      "Rick_Morty",
+      "Ghibli"
+    ],
+    "rates": [
+      "R015",
+      "R020",
+      "R035",
+      "R055",
+      "R080",
+      "R120",
+      "R160",
+      "R220"
+    ],
+    "sources": [
+      "kodim01",
+      "kodim02",
+      "kodim03",
+      "kodim04",
+      "kodim05",
+      "kodim06",
+      "kodim07",
+      "kodim08",
+      "kodim09",
+      "kodim10",
+      "kodim11",
+      "kodim12",
+      "kodim13",
+      "kodim14",
+      "kodim15",
+      "kodim16",
+      "kodim17",
+      "kodim18",
+      "kodim19",
+      "kodim20",
+      "kodim21",
+      "kodim22",
+      "kodim23",
+      "kodim24"
+    ],
+    "scores_sha256": "2c6b7faf90fb852b8e93400d916e8a1fd4f816c1a10e86f09b4fc12892bd1bbd",
+    "reference_controls_sha256": "f67d0d7d6850734d7a97e431b20811253727964c5bae50bef8abba4013860324",
+    "published_order_sha256": "abf312f961c07ca256874680b0761403c2b96c783108b4d37c27bb0278c8e796",
+    "r03_scores_sha256": null
+  },
+  "bootstrap": {
+    "unit": "Kodak source, paired across all models and all conditions",
+    "samples": 10000,
+    "seed": 20261120,
+    "ci": "2.5% and 97.5% percentile",
+    "estimand": "pooled wins divided by eligible pairs in each source-cluster resample"
+  },
+  "definitions": {
+    "style_varying": "same source/rate, one fixed preference head, requested output versus each other style; ties count 0.5",
+    "rate_varying": "all 28 rate pairs within source/style; direction from DINOv2 against the original source; skip DINO ties, model ties receive zero credit",
+    "conflict": "higher delivered rate has strictly higher matched DINOv2 and strictly lower frozen R01 NR target-style score",
+    "requested_style_only": "metadata-only equality of requested generation style and queried preference style",
+    "bitrate_only": "metadata-only scorer always prefers the variant with more delivered bits",
+    "reference_controls": "old four rates and original tier archive; same outputs and models, original, cyclic wrong source or fixed degraded source; clusters condition on this permutation"
+  },
+  "published_rate_agreement_counts_reproduced": {
+    "nr_r01": 3109,
+    "fr_r02_joint": 3255,
+    "fr_r02_content": 4468
+  },
+  "style_varying": {
+    "pairs": 17280,
+    "eligible": 17280,
+    "sources_with_eligible_pairs": 24,
+    "metrics": {
+      "nr_r01": {
+        "strict_wins": 16420,
+        "score_ties": 0,
+        "estimate": 0.9502314814814815,
+        "ci95": [
+          0.9407407407407408,
+          0.9580439814814815
+        ],
+        "valid_draws": 10000
+      },
+      "fr_r02_joint": {
+        "strict_wins": 16213,
+        "score_ties": 0,
+        "estimate": 0.9382523148148149,
+        "ci95": [
+          0.9275462962962963,
+          0.9475708912037037
+        ],
+        "valid_draws": 10000
+      },
+      "requested_style_only": {
+        "strict_wins": 17280,
+        "score_ties": 0,
+        "estimate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "paired_differences": {
+      "fr_r02_joint_minus_nr_r01": {
+        "estimate": -0.011979166666666667,
+        "ci95": [
+          -0.024654224537037035,
+          5.9317129629608576e-05
+        ],
+        "valid_draws": 10000
+      }
+    }
+  },
+  "rate_varying": {
+    "pairs": 6720,
+    "eligible": 6720,
+    "sources_with_eligible_pairs": 24,
+    "metrics": {
+      "nr_r01": {
+        "strict_wins": 3109,
+        "score_ties": 0,
+        "estimate": 0.46264880952380955,
+        "ci95": [
+          0.428125,
+          0.49508928571428573
+        ],
+        "valid_draws": 10000
+      },
+      "fr_r02_joint": {
+        "strict_wins": 3255,
+        "score_ties": 0,
+        "estimate": 0.484375,
+        "ci95": [
+          0.45208333333333334,
+          0.515625
+        ],
+        "valid_draws": 10000
+      },
+      "fr_r02_content": {
+        "strict_wins": 4468,
+        "score_ties": 0,
+        "estimate": 0.6648809523809524,
+        "ci95": [
+          0.6153273809523809,
+          0.7135416666666666
+        ],
+        "valid_draws": 10000
+      },
+      "bitrate_only": {
+        "strict_wins": 4770,
+        "score_ties": 0,
+        "estimate": 0.7098214285714286,
+        "ci95": [
+          0.6644345238095238,
+          0.7546130952380953
+        ],
+        "valid_draws": 10000
+      },
+      "requested_style_only": {
+        "strict_wins": 0,
+        "score_ties": 6720,
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "paired_differences": {
+      "fr_r02_content_minus_bitrate_only": {
+        "estimate": -0.04494047619047619,
+        "ci95": [
+          -0.07738467261904762,
+          -0.016517857142857143
+        ],
+        "valid_draws": 10000
+      },
+      "fr_r02_content_minus_fr_r02_joint": {
+        "estimate": 0.18050595238095238,
+        "ci95": [
+          0.11829985119047619,
+          0.2450892857142857
+        ],
+        "valid_draws": 10000
+      },
+      "fr_r02_content_minus_nr_r01": {
+        "estimate": 0.20223214285714286,
+        "ci95": [
+          0.13466889880952382,
+          0.2726227678571428
+        ],
+        "valid_draws": 10000
+      },
+      "fr_r02_joint_minus_bitrate_only": {
+        "estimate": -0.22544642857142858,
+        "ci95": [
+          -0.28750372023809523,
+          -0.1663690476190476
+        ],
+        "valid_draws": 10000
+      },
+      "fr_r02_joint_minus_nr_r01": {
+        "estimate": 0.021726190476190475,
+        "ci95": [
+          -0.0013392857142857143,
+          0.045089285714285714
+        ],
+        "valid_draws": 10000
+      },
+      "nr_r01_minus_bitrate_only": {
+        "estimate": -0.24717261904761906,
+        "ci95": [
+          -0.3136904761904762,
+          -0.18466889880952386
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "by_dino_direction_at_higher_rate": {
+      "higher": {
+        "pairs": 6720,
+        "eligible": 4770,
+        "sources_with_eligible_pairs": 24,
+        "metrics": {
+          "nr_r01": {
+            "strict_wins": 2178,
+            "score_ties": 0,
+            "estimate": 0.45660377358490567,
+            "ci95": [
+              0.40899753821272194,
+              0.5040706706051555
+            ],
+            "valid_draws": 10000
+          },
+          "fr_r02_joint": {
+            "strict_wins": 2227,
+            "score_ties": 0,
+            "estimate": 0.4668763102725367,
+            "ci95": [
+              0.4256279091045801,
+              0.5072767634758634
+            ],
+            "valid_draws": 10000
+          },
+          "fr_r02_content": {
+            "strict_wins": 3597,
+            "score_ties": 0,
+            "estimate": 0.7540880503144655,
+            "ci95": [
+              0.6943462429727187,
+              0.8060261399140969
+            ],
+            "valid_draws": 10000
+          },
+          "bitrate_only": {
+            "strict_wins": 4770,
+            "score_ties": 0,
+            "estimate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 10000
+          },
+          "requested_style_only": {
+            "strict_wins": 0,
+            "score_ties": 4770,
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 10000
+          }
+        },
+        "paired_differences": {
+          "fr_r02_content_minus_bitrate_only": {
+            "estimate": -0.2459119496855346,
+            "ci95": [
+              -0.3056537570272813,
+              -0.19397386008590306
+            ],
+            "valid_draws": 10000
+          },
+          "fr_r02_content_minus_fr_r02_joint": {
+            "estimate": 0.28721174004192873,
+            "ci95": [
+              0.20628161635354328,
+              0.3609397050077228
+            ],
+            "valid_draws": 10000
+          },
+          "fr_r02_content_minus_nr_r01": {
+            "estimate": 0.29748427672955974,
+            "ci95": [
+              0.20674574558525236,
+              0.3833001550443761
+            ],
+            "valid_draws": 10000
+          },
+          "fr_r02_joint_minus_bitrate_only": {
+            "estimate": -0.5331236897274633,
+            "ci95": [
+              -0.57437209089542,
+              -0.4927232365241367
+            ],
+            "valid_draws": 10000
+          },
+          "fr_r02_joint_minus_nr_r01": {
+            "estimate": 0.010272536687631027,
+            "ci95": [
+              -0.02445164058979254,
+              0.04467789477612259
+            ],
+            "valid_draws": 10000
+          },
+          "nr_r01_minus_bitrate_only": {
+            "estimate": -0.5433962264150943,
+            "ci95": [
+              -0.591002461787278,
+              -0.49592932939484446
+            ],
+            "valid_draws": 10000
+          }
+        }
+      },
+      "lower": {
+        "pairs": 6720,
+        "eligible": 1950,
+        "sources_with_eligible_pairs": 24,
+        "metrics": {
+          "nr_r01": {
+            "strict_wins": 931,
+            "score_ties": 0,
+            "estimate": 0.4774358974358974,
+            "ci95": [
+              0.44884248114111336,
+              0.5067922822422084
+            ],
+            "valid_draws": 10000
+          },
+          "fr_r02_joint": {
+            "strict_wins": 1028,
+            "score_ties": 0,
+            "estimate": 0.5271794871794871,
+            "ci95": [
+              0.4843745926746611,
+              0.5687899452752516
+            ],
+            "valid_draws": 10000
+          },
+          "fr_r02_content": {
+            "strict_wins": 871,
+            "score_ties": 0,
+            "estimate": 0.44666666666666666,
+            "ci95": [
+              0.3862533739133807,
+              0.5063488113910646
+            ],
+            "valid_draws": 10000
+          },
+          "bitrate_only": {
+            "strict_wins": 0,
+            "score_ties": 0,
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 10000
+          },
+          "requested_style_only": {
+            "strict_wins": 0,
+            "score_ties": 1950,
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 10000
+          }
+        },
+        "paired_differences": {
+          "fr_r02_content_minus_bitrate_only": {
+            "estimate": 0.44666666666666666,
+            "ci95": [
+              0.3862533739133807,
+              0.5063488113910646
+            ],
+            "valid_draws": 10000
+          },
+          "fr_r02_content_minus_fr_r02_joint": {
+            "estimate": -0.08051282051282051,
+            "ci95": [
+              -0.1438057776679694,
+              -0.02009226044749113
+            ],
+            "valid_draws": 10000
+          },
+          "fr_r02_content_minus_nr_r01": {
+            "estimate": -0.03076923076923077,
+            "ci95": [
+              -0.10398353601022174,
+              0.03901148971645981
+            ],
+            "valid_draws": 10000
+          },
+          "fr_r02_joint_minus_bitrate_only": {
+            "estimate": 0.5271794871794871,
+            "ci95": [
+              0.4843745926746611,
+              0.5687899452752516
+            ],
+            "valid_draws": 10000
+          },
+          "fr_r02_joint_minus_nr_r01": {
+            "estimate": 0.04974358974358974,
+            "ci95": [
+              0.0005314784596804678,
+              0.09950760115216348
+            ],
+            "valid_draws": 10000
+          },
+          "nr_r01_minus_bitrate_only": {
+            "estimate": 0.4774358974358974,
+            "ci95": [
+              0.44884248114111336,
+              0.5067922822422084
+            ],
+            "valid_draws": 10000
+          }
+        }
+      }
+    }
+  },
+  "conflict_slice": {
+    "pairs": 6720,
+    "eligible": 2592,
+    "sources_with_eligible_pairs": 24,
+    "metrics": {
+      "nr_r01": {
+        "strict_wins": 0,
+        "score_ties": 0,
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "fr_r02_joint": {
+        "strict_wins": 1020,
+        "score_ties": 0,
+        "estimate": 0.39351851851851855,
+        "ci95": [
+          0.3514124083914675,
+          0.43225358472755165
+        ],
+        "valid_draws": 10000
+      },
+      "fr_r02_content": {
+        "strict_wins": 2019,
+        "score_ties": 0,
+        "estimate": 0.7789351851851852,
+        "ci95": [
+          0.7182115204683382,
+          0.8324963204879879
+        ],
+        "valid_draws": 10000
+      },
+      "bitrate_only": {
+        "strict_wins": 2592,
+        "score_ties": 0,
+        "estimate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "requested_style_only": {
+        "strict_wins": 0,
+        "score_ties": 2592,
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "paired_differences": {
+      "fr_r02_content_minus_bitrate_only": {
+        "estimate": -0.22106481481481483,
+        "ci95": [
+          -0.28178847953166175,
+          -0.167503679512012
+        ],
+        "valid_draws": 10000
+      },
+      "fr_r02_content_minus_fr_r02_joint": {
+        "estimate": 0.3854166666666667,
+        "ci95": [
+          0.30832987981765436,
+          0.4637880019371378
+        ],
+        "valid_draws": 10000
+      },
+      "fr_r02_content_minus_nr_r01": {
+        "estimate": 0.7789351851851852,
+        "ci95": [
+          0.7182115204683382,
+          0.8324963204879879
+        ],
+        "valid_draws": 10000
+      },
+      "fr_r02_joint_minus_bitrate_only": {
+        "estimate": -0.6064814814814815,
+        "ci95": [
+          -0.6485875916085324,
+          -0.5677464152724484
+        ],
+        "valid_draws": 10000
+      },
+      "fr_r02_joint_minus_nr_r01": {
+        "estimate": 0.39351851851851855,
+        "ci95": [
+          0.3514124083914675,
+          0.43225358472755165
+        ],
+        "valid_draws": 10000
+      },
+      "nr_r01_minus_bitrate_only": {
+        "estimate": -1.0,
+        "ci95": [
+          -1.0,
+          -1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "fraction_of_all_pairs": {
+      "estimate": 0.38571428571428573,
+      "ci95": [
+        0.3410714285714286,
+        0.4348214285714286
+      ],
+      "valid_draws": 10000
+    },
+    "fraction_of_dino_improving_pairs": {
+      "estimate": 0.5433962264150943,
+      "ci95": [
+        0.4959293293948444,
+        0.591002461787278
+      ],
+      "valid_draws": 10000
+    },
+    "higher_rate_has_higher_dino": 4770,
+    "by_style": {
+      "Vector": 281,
+      "Pop_Art": 305,
+      "LEGO": 242,
+      "Line": 333,
+      "Poly": 254,
+      "Origami": 185,
+      "Oil_Painting": 209,
+      "3D_Chibi": 209,
+      "Rick_Morty": 347,
+      "Ghibli": 227
+    },
+    "by_rate_pair": {
+      "R015_R020": 65,
+      "R015_R035": 76,
+      "R015_R055": 85,
+      "R015_R080": 102,
+      "R015_R120": 104,
+      "R015_R160": 104,
+      "R015_R220": 108,
+      "R020_R035": 75,
+      "R020_R055": 83,
+      "R020_R080": 99,
+      "R020_R120": 110,
+      "R020_R160": 107,
+      "R020_R220": 111,
+      "R035_R055": 76,
+      "R035_R080": 89,
+      "R035_R120": 101,
+      "R035_R160": 99,
+      "R035_R220": 107,
+      "R055_R080": 86,
+      "R055_R120": 100,
+      "R055_R160": 91,
+      "R055_R220": 110,
+      "R080_R120": 99,
+      "R080_R160": 97,
+      "R080_R220": 92,
+      "R120_R160": 68,
+      "R120_R220": 83,
+      "R160_R220": 65
+    }
+  },
+  "four_rate_reference_controls": {
+    "nominal_rates": [
+      "R020",
+      "R055",
+      "R120",
+      "R160"
+    ],
+    "targets": 960,
+    "same_image_matched_score_exceeds_alternate": {
+      "mismatched": {
+        "pairs": 960,
+        "eligible": 960,
+        "sources_with_eligible_pairs": 24,
+        "metrics": {
+          "fr_r01_style": {
+            "strict_wins": 409,
+            "score_ties": 0,
+            "estimate": 0.42604166666666665,
+            "ci95": [
+              0.3625,
+              0.48541666666666666
+            ],
+            "valid_draws": 10000
+          },
+          "fr_r02_joint": {
+            "strict_wins": 594,
+            "score_ties": 0,
+            "estimate": 0.61875,
+            "ci95": [
+              0.553125,
+              0.684375
+            ],
+            "valid_draws": 10000
+          },
+          "fr_r02_content": {
+            "strict_wins": 921,
+            "score_ties": 0,
+            "estimate": 0.959375,
+            "ci95": [
+              0.9260416666666667,
+              0.984375
+            ],
+            "valid_draws": 10000
+          }
+        },
+        "paired_differences": {}
+      },
+      "degraded": {
+        "pairs": 960,
+        "eligible": 960,
+        "sources_with_eligible_pairs": 24,
+        "metrics": {
+          "fr_r01_style": {
+            "strict_wins": 439,
+            "score_ties": 0,
+            "estimate": 0.45729166666666665,
+            "ci95": [
+              0.40625,
+              0.509375
+            ],
+            "valid_draws": 10000
+          },
+          "fr_r02_joint": {
+            "strict_wins": 478,
+            "score_ties": 0,
+            "estimate": 0.4979166666666667,
+            "ci95": [
+              0.41041666666666665,
+              0.5833333333333334
+            ],
+            "valid_draws": 10000
+          },
+          "fr_r02_content": {
+            "strict_wins": 578,
+            "score_ties": 0,
+            "estimate": 0.6020833333333333,
+            "ci95": [
+              0.46458333333333335,
+              0.7354166666666667
+            ],
+            "valid_draws": 10000
+          }
+        },
+        "paired_differences": {}
+      }
+    },
+    "same_style_rate_order_by_reference": {
+      "pairs": 1440,
+      "eligible": 1440,
+      "sources_with_eligible_pairs": 24,
+      "metrics": {
+        "fr_r01_style_matched": {
+          "strict_wins": 661,
+          "score_ties": 0,
+          "estimate": 0.45902777777777776,
+          "ci95": [
+            0.4201388888888889,
+            0.4951388888888889
+          ],
+          "valid_draws": 10000
+        },
+        "fr_r02_joint_matched": {
+          "strict_wins": 694,
+          "score_ties": 0,
+          "estimate": 0.48194444444444445,
+          "ci95": [
+            0.44583333333333336,
+            0.5166666666666667
+          ],
+          "valid_draws": 10000
+        },
+        "fr_r02_content_matched": {
+          "strict_wins": 976,
+          "score_ties": 0,
+          "estimate": 0.6777777777777778,
+          "ci95": [
+            0.6236111111111111,
+            0.7298611111111111
+          ],
+          "valid_draws": 10000
+        },
+        "fr_r01_style_mismatched": {
+          "strict_wins": 650,
+          "score_ties": 0,
+          "estimate": 0.4513888888888889,
+          "ci95": [
+            0.4152777777777778,
+            0.4888888888888889
+          ],
+          "valid_draws": 10000
+        },
+        "fr_r02_joint_mismatched": {
+          "strict_wins": 648,
+          "score_ties": 0,
+          "estimate": 0.45,
+          "ci95": [
+            0.41180555555555554,
+            0.4888888888888889
+          ],
+          "valid_draws": 10000
+        },
+        "fr_r02_content_mismatched": {
+          "strict_wins": 749,
+          "score_ties": 0,
+          "estimate": 0.5201388888888889,
+          "ci95": [
+            0.47152777777777777,
+            0.5722222222222222
+          ],
+          "valid_draws": 10000
+        },
+        "fr_r01_style_degraded": {
+          "strict_wins": 641,
+          "score_ties": 0,
+          "estimate": 0.44513888888888886,
+          "ci95": [
+            0.4048611111111111,
+            0.4861111111111111
+          ],
+          "valid_draws": 10000
+        },
+        "fr_r02_joint_degraded": {
+          "strict_wins": 666,
+          "score_ties": 0,
+          "estimate": 0.4625,
+          "ci95": [
+            0.425,
+            0.5006944444444444
+          ],
+          "valid_draws": 10000
+        },
+        "fr_r02_content_degraded": {
+          "strict_wins": 929,
+          "score_ties": 0,
+          "estimate": 0.6451388888888889,
+          "ci95": [
+            0.59375,
+            0.6979166666666666
+          ],
+          "valid_draws": 10000
+        }
+      },
+      "paired_differences": {
+        "fr_r01_style_matched_minus_fr_r01_style_mismatched": {
+          "estimate": 0.007638888888888889,
+          "ci95": [
+            -0.0125,
+            0.027083333333333334
+          ],
+          "valid_draws": 10000
+        },
+        "fr_r02_joint_matched_minus_fr_r02_joint_mismatched": {
+          "estimate": 0.03194444444444444,
+          "ci95": [
+            0.006944444444444444,
+            0.058333333333333334
+          ],
+          "valid_draws": 10000
+        },
+        "fr_r02_content_matched_minus_fr_r02_content_mismatched": {
+          "estimate": 0.15763888888888888,
+          "ci95": [
+            0.10555555555555556,
+            0.21319444444444444
+          ],
+          "valid_draws": 10000
+        },
+        "fr_r01_style_matched_minus_fr_r01_style_degraded": {
+          "estimate": 0.013888888888888888,
+          "ci95": [
+            -0.0006944444444444445,
+            0.029166666666666667
+          ],
+          "valid_draws": 10000
+        },
+        "fr_r02_joint_matched_minus_fr_r02_joint_degraded": {
+          "estimate": 0.019444444444444445,
+          "ci95": [
+            0.004861111111111111,
+            0.034722222222222224
+          ],
+          "valid_draws": 10000
+        },
+        "fr_r02_content_matched_minus_fr_r02_content_degraded": {
+          "estimate": 0.03263888888888889,
+          "ci95": [
+            -0.007638888888888889,
+            0.07569444444444444
+          ],
+          "valid_draws": 10000
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "fr": {
+    "baseline": "fr-post-attention-l15-q0-plcc-crop-s20261120",
+    "baseline_metrics": {
+      "plcc": 0.8867346944458611,
+      "rmse": 0.10407434107842854,
+      "srcc": 0.8677134795005434
+    },
+    "legacy_NR_b8_maximum_updates": 4608,
+    "maximum_updates": 4606,
+    "mean": {
+      "plcc": 0.8940020952408466,
+      "rmse": 0.10021278256591426,
+      "srcc": 0.8754346253319061
+    },
+    "primary_pareto_improved": true,
+    "runs": [
+      {
+        "completed_epochs": 46,
+        "dev": {
+          "plcc": 0.8932098942004962,
+          "rmse": 0.10053358121889149,
+          "srcc": 0.8732740717483052
+        },
+        "reference_win": 0.5226107226107226,
+        "run": "fr-post-attention-l15-q0-plcc-crop-e98-s20261120",
+        "selection": 0.832975192364955
+      },
+      {
+        "completed_epochs": 40,
+        "dev": {
+          "plcc": 0.896421912734235,
+          "rmse": 0.09910023998642101,
+          "srcc": 0.8787877805986778
+        },
+        "reference_win": 0.5135198135198136,
+        "run": "fr-post-attention-l15-q0-plcc-crop-e98-s20261121",
+        "selection": 0.8380547266732459
+      },
+      {
+        "completed_epochs": 46,
+        "dev": {
+          "plcc": 0.8923744787878085,
+          "rmse": 0.1010045264924303,
+          "srcc": 0.8742420236487354
+        },
+        "reference_win": 0.5062937062937063,
+        "run": "fr-post-attention-l15-q0-plcc-crop-e98-s20261122",
+        "selection": 0.8328059879720568
+      }
+    ]
+  },
+  "nr": {
+    "baseline": "nr-post-attention-l50-q0-plcc-s20261120",
+    "baseline_metrics": {
+      "plcc": 0.8878780309295559,
+      "rmse": 0.10364891499232318,
+      "srcc": 0.8719210330841163
+    },
+    "legacy_NR_b8_maximum_updates": 4608,
+    "maximum_updates": 4606,
+    "mean": {
+      "plcc": 0.8949499395801745,
+      "rmse": 0.10069573258779284,
+      "srcc": 0.8813798887682076
+    },
+    "primary_pareto_improved": true,
+    "runs": [
+      {
+        "completed_epochs": 45,
+        "dev": {
+          "plcc": 0.8922882055786376,
+          "rmse": 0.10171580017974513,
+          "srcc": 0.8789310573812072
+        },
+        "reference_win": null,
+        "run": "nr-post-attention-l50-q0-plcc-e98-s20261120",
+        "selection": 0.8347517313900499
+      },
+      {
+        "completed_epochs": 42,
+        "dev": {
+          "plcc": 0.8962934989524711,
+          "rmse": 0.10034193391578287,
+          "srcc": 0.8829139017715084
+        },
+        "reference_win": null,
+        "run": "nr-post-attention-l50-q0-plcc-e98-s20261121",
+        "selection": 0.8394327334040983
+      },
+      {
+        "completed_epochs": 44,
+        "dev": {
+          "plcc": 0.896268114209415,
+          "rmse": 0.10002946366785052,
+          "srcc": 0.882294707151907
+        },
+        "reference_win": null,
+        "run": "nr-post-attention-l50-q0-plcc-e98-s20261122",
+        "selection": 0.8392666788467358
+      }
+    ]
+  }
+}

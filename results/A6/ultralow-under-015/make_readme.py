@@ -77,7 +77,7 @@ def report(root):
     refs=read(root/'phase0_reframe_check.csv')
     audit=read(root/'packet_audit_a3r4.csv')
     summary=checked_index(read(root/'summary_12rate_full_spectrum.csv'),lambda r:r['tag'],TAGS)
-    pairs=checked_index(read(root/'paired_gains_ultralow.csv'),lambda r:(r['contrast'],r['metric']))
+    pairs=checked_index(read(root/'paired_gains_ultralow.csv'),lambda r:('-'.join(part.strip() for part in r['contrast'].split('-')),r['metric']))
     expected={(Decimal(b),f) for b in BUDGETS for f in FAMILIES}
     fronts=checked_index(read(root/'benchmark_005_to_220_frontiers.csv'),lambda r:(Decimal(r['budget']),r['codec']),expected)
     points=read(root/'a3_ultralow_points.csv')
@@ -202,7 +202,7 @@ A3R4 保留 R015 内容载荷并更换封装后，安装字节从 {min(old)}–{
 
 ### 同源同风格配对增益
 
-每行采用“左档减右档”，区间由 24 个源配对 bootstrap 10,000 次计算，种子 {seedset.pop()}。DINO 胜平负按逐图配对计，LPIPS 差值为负表示距离降低。
+每行采用“左档减右档”，区间由 24 个源配对 bootstrap 10,000 次计算，种子 {seedset.pop()}。DINO 胜平负按逐图配对计。LPIPS 的均值差和区间保留原始距离单位，负值表示距离降低。配对 CSV 的 LPIPS 胜数按左档距离更低计。
 
 {table(['对照','配对数','Δ DINO [95% CI]','DINO 区间','DINO 胜/平/负','Δ LPIPS [95% CI]','LPIPS 区间'],paired)}
 
@@ -211,6 +211,12 @@ A3R4 保留 R015 内容载荷并更换封装后，安装字节从 {min(old)}–{
 ≤0.005 installed bpp 时，各家族所选设定的 DINO 空间混合均分为 {'；'.join(tiny)}。VTM、MBT2018 与 Cheng2020-anchor 重建原照，A3 输出目标风格图。表中每个家族按选择列取一个设定，可逐指标比较该设定的结果。比较完整 Kodak24 时需满足 24/24 源且实际最大码率不超过预算。
 
 {table(['预算 bpp','家族','设定','覆盖','选择指标','实测均值 bpp','实测最大 bpp','DINO mix ↑','LPIPS ↓','TOPIQ-NR ↑','LIQE ↑'],budget_rows)}
+
+## 接收图
+
+![0.005 bpp 下两张源图的十种风格](fig_r005_ten_styles.jpg)
+
+[960 张接收图的逐图索引](receiver-images.csv) 记录每张图的档位、风格、SHA-256 和存放位置。[两张源图的 80 张独立 PNG](a3-ultralow-images/) 可直接查看，[其余 22 张源图的 880 张 PNG](receiver-archives/) 按源图分包，每包四档十风格，保留逐图接收凭据。[两源与常规编码器并排图](fig_kodim03_kodim23_005_vs_baselines.png) 标出了各方法的实际字节数。
 
 ## 图表与复核
 
@@ -234,3 +240,4 @@ def main():
 
 if __name__=='__main__':
     main()
+

@@ -1,0 +1,39 @@
+{
+  "scope": "24-source final",
+  "rows": 960,
+  "sources": [
+    "kodim01",
+    "kodim02",
+    "kodim03",
+    "kodim04",
+    "kodim05",
+    "kodim06",
+    "kodim07",
+    "kodim08",
+    "kodim09",
+    "kodim10",
+    "kodim11",
+    "kodim12",
+    "kodim13",
+    "kodim14",
+    "kodim15",
+    "kodim16",
+    "kodim17",
+    "kodim18",
+    "kodim19",
+    "kodim20",
+    "kodim21",
+    "kodim22",
+    "kodim23",
+    "kodim24"
+  ],
+  "pids": [
+    53190,
+    53318
+  ],
+  "per_image_raw_score_columns": 17,
+  "points_sha256": "1e53cfaaf3fe4174aeacc85898e5e7370a2be375ea00db10a6b5c675fb3e816e",
+  "raw_inputs_sha256": "6b93ee27894da730535104a7f848647ddf3b2c7a21efa4eedd38d125860b25cb",
+  "raw_scores_sha256": "5137c4ab2ecf09291a84f7780b2cdd28fd22afc696e3272a1f0914c716525475",
+  "summary_new_rate_metrics": 60
+}

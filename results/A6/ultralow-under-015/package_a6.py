@@ -118,8 +118,39 @@ def main():
         if json.loads(nr.read_bytes())["rows"] != 120:
             raise ValueError("Expected a three-source official NR receipt")
         copy(nr, out / "pilot/official_nr_receipt.json")
+    if not args.pilot:
+        raw = WORK / "evaluation"
+        target = out / "audit/backend-scores"
+        def read_rows(path):
+            with path.open(encoding="utf-8-sig", newline="") as stream:
+                return list(csv.DictReader(stream))
+        ordered_ids = [row["id"] for row in read_rows(raw / "points_inputs.csv")]
+        points = {row["id"]: row for row in read_rows(out / "a3_ultralow_points.csv")}
+        lpips = json.loads((raw / "points_lpips.csv").read_bytes())["lpips"]
+        clip_csd = read_rows(raw / "points_clipcsd.csv")
+        if len(set(ordered_ids)) != 960 or set(ordered_ids) != set(points) or len(lpips) != len(ordered_ids):
+            raise ValueError("LPIPS source identity mismatch")
+        if len(clip_csd) != 960 or {r["id"] for r in clip_csd} != set(points):
+            raise ValueError("CLIP/CSD source identity mismatch")
+        for key, value in zip(ordered_ids, lpips):
+            if float(points[key]["lpips_cpu"]) != float(value):
+                raise ValueError(f"LPIPS output mismatch for {key}")
+        for row in clip_csd:
+            for metric in ("clip_i_cpu", "csd_cpu", "target_rank_cpu"):
+                if float(points[row["id"]][metric]) != float(row[metric]):
+                    raise ValueError(f"{metric} output mismatch for {row['id']}")
+        for srcname, dstname in (("points_lpips.csv", "lpips.json"), ("points_clipcsd.csv", "clip_csd.csv"),
+                                 ("points_inputs.csv", "points_inputs.csv")):
+            copy(raw / srcname, target / dstname)
+        receipt = {"comparison": "full per-image score table versus raw inference", "rows": 960,
+                   "matched_metrics": ["lpips_cpu", "clip_i_cpu", "csd_cpu", "target_rank_cpu"],
+                   "sha256": {name: hashlib.sha256((target / name).read_bytes()).hexdigest()
+                              for name in ("lpips.json", "clip_csd.csv", "points_inputs.csv")}}
+        (target / "verification.json").write_text(json.dumps(receipt, indent=2) + "\n")
+
     print(f"Packaged {len(keys)} fitted packets, {len(wires)} wire files and {len(rows)} receipt-verified receiver PNGs.")
 
 if __name__ == "__main__":
     main()
+
 

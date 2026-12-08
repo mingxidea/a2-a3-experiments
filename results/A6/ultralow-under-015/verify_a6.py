@@ -425,12 +425,14 @@ def resolve_packet(ctx, source, tag, raw_path):
         if candidate.is_absolute():
             candidates.append(candidate)
         else:
-            candidates.extend((ctx.delivery / candidate, ctx.repo / candidate if ctx.repo else None,
+            candidates.extend((ctx.delivery / candidate, ctx.delivery / "assets" / candidate,
+                               ctx.repo / candidate if ctx.repo else None,
                                candidate))
     candidates.extend((
         ctx.delivery / "packets" / f"{stem}.a3r4",
         ctx.delivery / "packets" / f"{stem}.bin",
         ctx.delivery / "fit" / stem / "content.bin",
+        ctx.delivery / "assets" / "fit" / stem / "content.bin",
         ctx.delivery / stem / "content.bin",
         ctx.delivery / "packets" / stem / "content.bin",
     ))

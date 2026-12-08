@@ -275,7 +275,7 @@ def main(argv=None):
 
     # ---- figure ----------------------------------------------------------- #
     plt.rcParams.update({
-        "font.size": 8.5, "font.family": "DejaVu Sans", "pdf.fonttype": 42,
+        "font.size": 8.5, "font.family": "DejaVu Sans", "pdf.fonttype": 42, "pdf.compression": 0,
         "axes.titlesize": 10, "axes.labelsize": 8.5, "legend.fontsize": 7.6,
         "xtick.labelsize": 8, "ytick.labelsize": 8,
     })
@@ -421,3 +421,4 @@ def main(argv=None):
 
 if __name__ == "__main__":
     sys.exit(main())
+

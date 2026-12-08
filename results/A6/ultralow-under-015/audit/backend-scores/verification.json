@@ -1,0 +1,15 @@
+{
+  "comparison": "full per-image score table versus raw inference",
+  "rows": 960,
+  "matched_metrics": [
+    "lpips_cpu",
+    "clip_i_cpu",
+    "csd_cpu",
+    "target_rank_cpu"
+  ],
+  "sha256": {
+    "lpips.json": "2a915e7d20f3f75fad62649d1596a37be0edbcb939853c5894924314f2e36ed7",
+    "clip_csd.csv": "c9615ecd3572027db6e4876dd5e6dd1581cd0618d710f9cbe84f373c22d96028",
+    "points_inputs.csv": "6b93ee27894da730535104a7f848647ddf3b2c7a21efa4eedd38d125860b25cb"
+  }
+}

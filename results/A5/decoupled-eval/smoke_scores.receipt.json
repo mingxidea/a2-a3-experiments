@@ -1,0 +1,15 @@
+{
+  "inputs_sha256": "b162190e8ada34c23076f74f28ab1b7894fa6ad66a35a9b1368b0014e018475d",
+  "freeze_sha256": "727c4a9a918f1b50a94b607f90c21d0d43302b8ef02d8289d7bacab77ce3e5a7",
+  "nr_sha256": "ed434f0fe1d28ed260f9eedb78c5a23e0184b2996571430fedb179a98d9e431b",
+  "koniq_sha256": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c",
+  "dino_sha256": {
+    "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+    "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+  },
+  "rows": 8,
+  "device": "cuda",
+  "torch_version": "2.8.0+cu128",
+  "output_sha256": "52f3f75520fb4e36493a0727e90b4b2145b338d4b51088e289b48c460749f2bb"
+}

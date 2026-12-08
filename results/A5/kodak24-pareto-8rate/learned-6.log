@@ -1,0 +1,5 @@
+encode mbt2018 pid 1101
+encode cheng2020-anchor pid 1101
+decode mbt2018 pid 1303
+decode cheng2020-anchor pid 1303
+max_bpp 0.014363606770833334

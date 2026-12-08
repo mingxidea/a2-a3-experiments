@@ -1,0 +1,27 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kodak 图像偏好盲评</title>
+<style>*{box-sizing:border-box}body{margin:0 auto;padding:18px 2vw;max-width:1900px;background:#f8f7f3;color:#1c2828;font:16px system-ui,sans-serif}header,nav,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}h1{margin:0 auto 0 0;font-size:24px}h2{font-size:21px}main{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}figure{margin:0}figure img{display:block;width:100%;height:48vh;object-fit:contain;background:#e6e5e2}figcaption{font-weight:650;margin-bottom:7px}button,select{font:inherit;background:white;border:1px solid #687f7b;border-radius:6px;padding:8px 12px;cursor:pointer}button[aria-pressed=true]{background:#175d56;color:white}nav,footer{margin:16px 0}#progress{font-variant-numeric:tabular-nums}@media(max-width:760px){main{grid-template-columns:1fr 1fr}figure:first-child{grid-column:span 2}figure img{height:31vh}figure:first-child img{height:24vh}}</style>
+<header><h1>Kodak 图像偏好盲评</h1><span id="progress"></span></header>
+<h2 id="style"></h2><main><figure><figcaption>参考原照</figcaption><img id="ref" alt="参考原照"></figure><figure><figcaption>候选 A</figcaption><img id="left" alt="候选 A"></figure><figure><figcaption>候选 B</figcaption><img id="right" alt="候选 B"></figure></main>
+<p>若你想要该风格化的原照传输结果，综合内容保留与风格效果，你更偏爱哪张？</p>
+<nav aria-label="记录选择"><button data-choice="A">← 选 A</button><button data-choice="tie">↓ 差不多</button><button data-choice="B">→ 选 B</button></nav>
+<footer><button id="prev">上一对</button><select id="goto" aria-label="跳至指定题目"></select><button id="next">下一对</button><button id="save">导出答卷 CSV</button></footer>
+<p id="msg" role="status"></p>
+<script>
+const data=__PAYLOAD__,items=data.pairs,byId=id=>document.getElementById(id);
+const storeKey='kodak-viewer-'+data.audit_id;
+let saved={};try{saved=JSON.parse(localStorage.getItem(storeKey)||'{}')}catch(e){}
+const viewer=saved.viewer||('anon-'+Array.from(crypto.getRandomValues(new Uint8Array(12)),n=>n.toString(16).padStart(2,'0')).join(''));
+let idx=Math.min(Math.max(0,Number(saved.idx)||0),items.length-1),votes=saved.votes||{};
+const selector=byId('goto');items.forEach((v,i)=>selector.add(new Option('第 '+(i+1)+' 对',i)));
+function persist(){try{localStorage.setItem(storeKey,JSON.stringify({viewer,idx,votes}))}catch(e){byId('msg').textContent='浏览器无法保存本地进度，请及时导出答卷。'}}
+function render(){const p=items[idx];byId('style').textContent='目标风格 · '+p.style.replaceAll('_',' ');byId('ref').src=p.reference;byId('left').src=p.A;byId('right').src=p.B;byId('progress').textContent='已答 '+Object.keys(votes).length+' / '+items.length;selector.value=idx;byId('prev').disabled=idx===0;byId('next').disabled=idx===items.length-1;
+document.querySelectorAll('[data-choice]').forEach(b=>b.setAttribute('aria-pressed',votes[p.pair_id]===b.dataset.choice));}
+function move(i){idx=i;render();persist();}
+function vote(c){votes[items[idx].pair_id]=c;if(idx<items.length-1)idx++;render();byId('msg').textContent=Object.keys(votes).length===items.length?'已完成，请导出答卷。':'已记录，可返回修改。';persist();}
+document.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>vote(b.dataset.choice));
+byId('prev').onclick=()=>move(Math.max(0,idx-1));byId('next').onclick=()=>move(Math.min(items.length-1,idx+1));selector.onchange=()=>move(Number(selector.value));
+document.onkeydown=e=>{const c={ArrowLeft:'A',ArrowRight:'B',ArrowDown:'tie'}[e.key];if(c&&!e.repeat&&e.target!==selector){e.preventDefault();vote(c)}};
+byId('save').onclick=()=>{let rows=[['audit_id','participant_id','pair_id','choice']];for(const p of items){if(votes[p.pair_id])rows.push([data.audit_id,viewer,p.pair_id,votes[p.pair_id]])}const link=document.createElement('a');const url=URL.createObjectURL(new Blob([rows.map(r=>r.join(',')).join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8'}));link.href=url;link.download='human_rate_audit_responses.csv';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+render();
+</script></html>

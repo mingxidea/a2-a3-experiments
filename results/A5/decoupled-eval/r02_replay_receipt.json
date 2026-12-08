@@ -1,0 +1,13 @@
+{
+  "rows": 7680,
+  "intact_max_abs": {
+    "fr_r02_joint": 0.0,
+    "fr_r02_content": 0.0
+  },
+  "sha256": "721b126683f51d968b5282a118f11d930366b1cf58c5a1a9236169b78a979b3c",
+  "head_sha256": "e4aa58de862734af2d5db75a2f830cfa87743c1a0568cf9a76eccf4572ad6b99",
+  "base_sha256": "9dc200756fa7197bbdccf9af0ed66946bd54f07307d77ff9ac040df5eb716fa9",
+  "cudnn_allow_tf32": true,
+  "matmul_allow_tf32": false,
+  "batch_size": 4
+}

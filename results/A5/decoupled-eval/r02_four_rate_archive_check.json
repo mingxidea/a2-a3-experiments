@@ -1,0 +1,37 @@
+{
+  "crop-paired.csv/intact/fr_r02_joint": {
+    "n": 960,
+    "max_abs": 0.0012984275817871094,
+    "mean_abs": 0.00013179502760370573
+  },
+  "crop-paired.csv/crop80/fr_r02_joint": {
+    "n": 960,
+    "max_abs": 0.001113593578338623,
+    "mean_abs": 0.0001245118211954832
+  },
+  "crop-paired.csv/crop50/fr_r02_joint": {
+    "n": 960,
+    "max_abs": 0.001186668872833252,
+    "mean_abs": 0.00013781534507870675
+  },
+  "kodak-paired.csv/matched/fr_r02_joint": {
+    "n": 960,
+    "max_abs": 0.0012984275817871094,
+    "mean_abs": 0.00013179502760370573
+  },
+  "kodak-paired.csv/matched/fr_r02_content": {
+    "n": 960,
+    "max_abs": 0.000988498330116272,
+    "mean_abs": 0.00015660998518190656
+  },
+  "kodak-paired.csv/mismatched/fr_r02_joint": {
+    "n": 960,
+    "max_abs": 0.0010644197463989258,
+    "mean_abs": 0.00013739167091747124
+  },
+  "kodak-paired.csv/mismatched/fr_r02_content": {
+    "n": 960,
+    "max_abs": 0.0022514574229717255,
+    "mean_abs": 6.56151783914538e-05
+  }
+}

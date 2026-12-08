@@ -1,0 +1,5 @@
+encode mbt2018 pid 652
+encode cheng2020-anchor pid 652
+decode mbt2018 pid 784
+decode cheng2020-anchor pid 784
+max_bpp 0.009236653645833334

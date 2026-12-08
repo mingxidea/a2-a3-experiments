@@ -1,0 +1,1003 @@
+[
+  {
+    "path": "media/4839a0652049625b7d283006.png",
+    "unified": "references/kodim03.png",
+    "archive": "results/reference/kodim03.png",
+    "asset_set": "new",
+    "sha256": "e25ca1ff2f0c0cb5fdfd5f9b0a0bb21ac4c3de3c84a67f35b09a85d3306249db"
+  },
+  {
+    "path": "media/ac79a9349bfbf2bac166a7e6.png",
+    "unified": "targets/kodim03-R015/Oil_Painting.png",
+    "archive": "results/render/out/kodim03-R015/Oil_Painting.png",
+    "asset_set": "new",
+    "sha256": "943f388013f25742c07b4f6c05c53794ca5ec085472842c466cecbf977ee00ed"
+  },
+  {
+    "path": "media/662fe9afee6478c422d90682.png",
+    "unified": "targets/kodim03-R055/Oil_Painting.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim03-R055/Oil_Painting.png",
+    "asset_set": "original",
+    "sha256": "a76f9f8f43f94b96de5b6eb26229148f2c819548f08944830aa0dd30df8bee0e"
+  },
+  {
+    "path": "media/ee6d11b06ada1c5ad26b6fa5.png",
+    "unified": "references/kodim08.png",
+    "archive": "results/reference/kodim08.png",
+    "asset_set": "new",
+    "sha256": "ba23983c76b4832ee0e8af0592664756841a16779acd69f792e268fb6d13d6e7"
+  },
+  {
+    "path": "media/3c05ddad890246e86ff19835.png",
+    "unified": "targets/kodim08-R015/Ghibli.png",
+    "archive": "results/render/out/kodim08-R015/Ghibli.png",
+    "asset_set": "new",
+    "sha256": "4db87c701daec2c5a938b482570301fc9bb6feff23e1fe4eea3cd8150adab20d"
+  },
+  {
+    "path": "media/6309e807c29995f9f8127220.png",
+    "unified": "targets/kodim08-R055/Ghibli.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim08-R055/Ghibli.png",
+    "asset_set": "original",
+    "sha256": "f96a2716d5b5af552a6c1ecb1b3619a2a59374c3ab36b013b637dcd5148bfb37"
+  },
+  {
+    "path": "media/41e13873cf5fd9964f12d634.png",
+    "unified": "references/kodim11.png",
+    "archive": "results/reference/kodim11.png",
+    "asset_set": "new",
+    "sha256": "7936814b58b5387fce2e4e2488b4ec830dadd95fa9520f358ddb30990b50f2b6"
+  },
+  {
+    "path": "media/7424ac23793c56f53d853215.png",
+    "unified": "targets/kodim11-R015/Rick_Morty.png",
+    "archive": "results/render/out/kodim11-R015/Rick_Morty.png",
+    "asset_set": "new",
+    "sha256": "773892ae30ec564909cad42b6c24121e40d9964c64188209e56c107758c3a241"
+  },
+  {
+    "path": "media/d7f24b51d114aec28add16c7.png",
+    "unified": "targets/kodim11-R055/Rick_Morty.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim11-R055/Rick_Morty.png",
+    "asset_set": "original",
+    "sha256": "0f7a26c0e873d3b731d7d85a30f85dca88a1cc12b79370d178291b27fe0e1f21"
+  },
+  {
+    "path": "media/b7c444191feda7f42785bd67.png",
+    "unified": "references/kodim23.png",
+    "archive": "experiments/kodak_style_routes/full24/input/sources/kodim23.png",
+    "asset_set": "original",
+    "sha256": "e3111a2fd4da24af15d6459ef9eacfe54106b38e27b4a21821b75c3f5d2d5baf"
+  },
+  {
+    "path": "media/9ead68d0975c89b2afae0d33.png",
+    "unified": "targets/kodim23-R055/Vector.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim23-R055/Vector.png",
+    "asset_set": "original",
+    "sha256": "f799cbb50674bf9a6f8fc966ebf37cbd843b1bebab1f783c0da9b688f3221f7b"
+  },
+  {
+    "path": "media/5ac71a04e73c708585d3ff9c.png",
+    "unified": "targets/kodim23-R120/Vector.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim23-R120/Vector.png",
+    "asset_set": "original",
+    "sha256": "d2ce718cfb84d3e39a370400f510d7a5941ac768ad017c8c5c597548c37c3709"
+  },
+  {
+    "path": "media/ffd3bdea926b1a2471b4c31e.png",
+    "unified": "references/kodim17.png",
+    "archive": "experiments/kodak_style_routes/full24/input/sources/kodim17.png",
+    "asset_set": "original",
+    "sha256": "37afcc89fbdcb76d9518e04b2fc011027e2f4cd14b3b2f83cefd721641a47c5b"
+  },
+  {
+    "path": "media/0fd7662fdc62bb28874c3be1.png",
+    "unified": "targets/kodim17-R120/Oil_Painting.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim17-R120/Oil_Painting.png",
+    "asset_set": "original",
+    "sha256": "84465d306ff196c5802171af2196643e974b1ddc2831093baa069640d87cb2e1"
+  },
+  {
+    "path": "media/505600d5e7e253c23891b8b1.png",
+    "unified": "targets/kodim17-R220/Oil_Painting.png",
+    "archive": "results/render/out/kodim17-R220/Oil_Painting.png",
+    "asset_set": "new",
+    "sha256": "032c43c27148f9e56cbbf0f05f15a5ae1658b1418d1465601c9bdf5b4ea885d8"
+  },
+  {
+    "path": "media/213e693758eb2c8b24ad757f.png",
+    "unified": "references/kodim01.png",
+    "archive": "experiments/kodak_style_routes/full24/input/sources/kodim01.png",
+    "asset_set": "original",
+    "sha256": "a56e27cbf5f843c048b6af1d6e090760e9c92fadba88b7dee0205918a37523bd"
+  },
+  {
+    "path": "media/c49cb86ef99339f8dc255ecf.png",
+    "unified": "targets/kodim01-R055/Ghibli.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim01-R055/Ghibli.png",
+    "asset_set": "original",
+    "sha256": "2bf01964484431d93bf81683184463677253613fc23bc11b4733b9b8640e773c"
+  },
+  {
+    "path": "media/684e872e3d734de38f9ed367.png",
+    "unified": "targets/kodim01-R015/Ghibli.png",
+    "archive": "results/render/out/kodim01-R015/Ghibli.png",
+    "asset_set": "new",
+    "sha256": "785a886afc0c178ecdb939a28c9d79db15ff2653d5cd73ee9daa9ce819c7eef6"
+  },
+  {
+    "path": "media/9cea99f5c41140637ee840e9.png",
+    "unified": "references/kodim05.png",
+    "archive": "results/reference/kodim05.png",
+    "asset_set": "new",
+    "sha256": "10349e963c5c813d327852f82c1795fa4148d69fedffc4c589bee458e3ac3d53"
+  },
+  {
+    "path": "media/58a0b79ee5d10b0b2b02a91b.png",
+    "unified": "targets/kodim05-R220/3D_Chibi.png",
+    "archive": "results/render/out/kodim05-R220/3D_Chibi.png",
+    "asset_set": "new",
+    "sha256": "5f49c558c8da73dfbfd99a4a46f0fb1b2d99800c4c021614c005c76fd43bfdfd"
+  },
+  {
+    "path": "media/3e8718b3b96251b871b4b947.png",
+    "unified": "targets/kodim05-R120/3D_Chibi.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim05-R120/3D_Chibi.png",
+    "asset_set": "original",
+    "sha256": "9555d01ee8224629d7b6e95b57e7ca5afe3e9b6244197dca17f141612cf38981"
+  },
+  {
+    "path": "media/bd31ed3cfbb0a5fe81c65fa8.png",
+    "unified": "targets/kodim05-R055/Vector.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim05-R055/Vector.png",
+    "asset_set": "original",
+    "sha256": "42cf04f1669b0f8fdc8ae33f800a4d89362c96ba41027901a56e895828fb5e86"
+  },
+  {
+    "path": "media/12db652cc6d81abe1a7f2d88.png",
+    "unified": "targets/kodim05-R120/Vector.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim05-R120/Vector.png",
+    "asset_set": "original",
+    "sha256": "e5e730b9fd31b2b63cc84e94bd30038f9dd812a4a89e66f804c6e16c6e9bad65"
+  },
+  {
+    "path": "media/9d14dc247877e975a9d7b6e6.png",
+    "unified": "targets/kodim17-R055/Pop_Art.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim17-R055/Pop_Art.png",
+    "asset_set": "original",
+    "sha256": "885ee1ccfa1f3bf83a42c8e92ac3f6983928f13fcc1673e7a4d4bf9068089a4c"
+  },
+  {
+    "path": "media/0447a894be8b4dd7a9ded18a.png",
+    "unified": "targets/kodim17-R015/Pop_Art.png",
+    "archive": "results/render/out/kodim17-R015/Pop_Art.png",
+    "asset_set": "new",
+    "sha256": "6b8a02dbfaa807b6c30c765e7e3ccbaecef52fbf7a42cee5a4e6e57d3a838dac"
+  },
+  {
+    "path": "media/13feb6c9b671af3872344762.png",
+    "unified": "targets/kodim11-R120/Poly.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim11-R120/Poly.png",
+    "asset_set": "original",
+    "sha256": "c0ede70de0a0f5838b05c7a0ed07193bbac322fd206d39ea673b392003952808"
+  },
+  {
+    "path": "media/bff684d124196f7e03b75784.png",
+    "unified": "targets/kodim11-R055/Poly.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim11-R055/Poly.png",
+    "asset_set": "original",
+    "sha256": "816416f2a72d9b29b726dd3449cfb75a1b14b8140bbdf8981dfcaf759b44e2cc"
+  },
+  {
+    "path": "media/1ad8572367f24028c710634a.png",
+    "unified": "references/kodim22.png",
+    "archive": "results/reference/kodim22.png",
+    "asset_set": "new",
+    "sha256": "1cee58eb1f2d9c7ebb254d208a03c783ce6cf2c4d8c2cf45e235dd23b4ce1b29"
+  },
+  {
+    "path": "media/459a1825a9a1d48efaba0281.png",
+    "unified": "targets/kodim22-R015/Origami.png",
+    "archive": "results/render/out/kodim22-R015/Origami.png",
+    "asset_set": "new",
+    "sha256": "c2f70172557801aaeb47658150187fc5def36e6da438d41d06476f7ad4d6260f"
+  },
+  {
+    "path": "media/b3e4ecd461cc82ebae802478.png",
+    "unified": "targets/kodim22-R055/Origami.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim22-R055/Origami.png",
+    "asset_set": "original",
+    "sha256": "c5d60071a36fbf24890ab1fa81864aad54ab9c86f82ada185e88b027b2d6635b"
+  },
+  {
+    "path": "media/e8a3c3bdd8eaf13c8b2941cb.png",
+    "unified": "references/kodim07.png",
+    "archive": "results/reference/kodim07.png",
+    "asset_set": "new",
+    "sha256": "b77d3f006f42414bb242222e0482e750c0fb9e5ee8d4bed2f6f11c5605fe54a4"
+  },
+  {
+    "path": "media/2c1ab682a06f44ad24294492.png",
+    "unified": "targets/kodim07-R220/Oil_Painting.png",
+    "archive": "results/render/out/kodim07-R220/Oil_Painting.png",
+    "asset_set": "new",
+    "sha256": "04ef4242f5f7f72e55439f945122810b007c72cf27d787c49454c335801ae6c5"
+  },
+  {
+    "path": "media/d2c1611cd426d188a40f5640.png",
+    "unified": "targets/kodim07-R120/Oil_Painting.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim07-R120/Oil_Painting.png",
+    "asset_set": "original",
+    "sha256": "30658b52bf3059f5a436aca324b4d5ec531dd78119d98b555f8904aeec671df9"
+  },
+  {
+    "path": "media/a09e10e3b1de9972ca66d64e.png",
+    "unified": "references/kodim21.png",
+    "archive": "results/reference/kodim21.png",
+    "asset_set": "new",
+    "sha256": "ac958597c82073f6bb65129c68f72b651db5b9efd82e11547d07350214bc268b"
+  },
+  {
+    "path": "media/4a54e6dd7e324e3d80f2f689.png",
+    "unified": "targets/kodim21-R015/LEGO.png",
+    "archive": "results/render/out/kodim21-R015/LEGO.png",
+    "asset_set": "new",
+    "sha256": "197650d5801eb4ee657c93b0599b9b389fe5dc1c5147fc580f04ce569a8ff979"
+  },
+  {
+    "path": "media/c468739a8876ab05634486a4.png",
+    "unified": "targets/kodim21-R055/LEGO.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim21-R055/LEGO.png",
+    "asset_set": "original",
+    "sha256": "5baabea344ea3f32dd72f8bc86b72a3dadee1bf9c38bcdc3f3ec06fec7d8b3f9"
+  },
+  {
+    "path": "media/6f7017e7aa7971d990d6d630.png",
+    "unified": "references/kodim09.png",
+    "archive": "experiments/kodak_style_routes/full24/input/sources/kodim09.png",
+    "asset_set": "original",
+    "sha256": "6a4361c2fc194feb4edaa9f9a4a0620fb9943e460ac7fdf037fb0f6dd6607a7d"
+  },
+  {
+    "path": "media/b62b56c56ec2c6dd96854c43.png",
+    "unified": "targets/kodim09-R120/LEGO.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim09-R120/LEGO.png",
+    "asset_set": "original",
+    "sha256": "8831c5f4134498aabc32a91d079b27e3c8cb13da977431e7bdee9acf4461b817"
+  },
+  {
+    "path": "media/a413153127ba78d6e7c03cda.png",
+    "unified": "targets/kodim09-R220/LEGO.png",
+    "archive": "results/render/out/kodim09-R220/LEGO.png",
+    "asset_set": "new",
+    "sha256": "85d0cc878025de27e435cf54065a5560a023187955347197dd9d8dda8ba40a29"
+  },
+  {
+    "path": "media/06821a82651ae70f7f00f165.png",
+    "unified": "references/kodim12.png",
+    "archive": "experiments/kodak_style_routes/full24/input/sources/kodim12.png",
+    "asset_set": "original",
+    "sha256": "d78c37c2f04f23761ed2367dd77e2db584ddd4c3950833fecf89f199a8126980"
+  },
+  {
+    "path": "media/c352886993faa43b7da752a3.png",
+    "unified": "targets/kodim12-R055/Ghibli.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim12-R055/Ghibli.png",
+    "asset_set": "original",
+    "sha256": "393ff0fb6f671242959aaf6da84b86eeb77fc58c4a5256e85bde06fcc62fdf40"
+  },
+  {
+    "path": "media/84c0923c179a46585ab18ad1.png",
+    "unified": "targets/kodim12-R120/Ghibli.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim12-R120/Ghibli.png",
+    "asset_set": "original",
+    "sha256": "b9f0c1cd27c696e5ca7612fb138d014c527d86596d6d3c04b3e7fda976d0280f"
+  },
+  {
+    "path": "media/cb491e673d64cce2929226b4.png",
+    "unified": "targets/kodim03-R055/Vector.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim03-R055/Vector.png",
+    "asset_set": "original",
+    "sha256": "ac7b8355055f8ff85b9cf7861eb4b41c2b22c36603826fd0e7e24759a5ed19c4"
+  },
+  {
+    "path": "media/7f3404eb8ec803743c53a32f.png",
+    "unified": "targets/kodim03-R015/Vector.png",
+    "archive": "results/render/out/kodim03-R015/Vector.png",
+    "asset_set": "new",
+    "sha256": "798871790909d9d37a43d54535ad5db40b66b3d6a1ca09d497c22bb0a4219843"
+  },
+  {
+    "path": "media/c2f461150d5ecaded5ea9017.png",
+    "unified": "references/kodim18.png",
+    "archive": "results/reference/kodim18.png",
+    "asset_set": "new",
+    "sha256": "1a9258c365988961d87a0598725b609139c303ad48a5aad6c503c3b1a87849aa"
+  },
+  {
+    "path": "media/a279913dd23c781ea0867f58.png",
+    "unified": "targets/kodim18-R015/Poly.png",
+    "archive": "results/render/out/kodim18-R015/Poly.png",
+    "asset_set": "new",
+    "sha256": "3e29444e4f9f379f8de41fbb62ce0ad0ee41a1abb537f49346b5a073082bdf9a"
+  },
+  {
+    "path": "media/b160b62328b6cd2eaa7eca1b.png",
+    "unified": "targets/kodim18-R055/Poly.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim18-R055/Poly.png",
+    "asset_set": "original",
+    "sha256": "1b8960942319758b3f984b5af1aae2cf84ea8ae1a3d9f2884cbb6c97d2224681"
+  },
+  {
+    "path": "media/506f940074cba9a930caf9f4.png",
+    "unified": "targets/kodim07-R055/Vector.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim07-R055/Vector.png",
+    "asset_set": "original",
+    "sha256": "a9f75d8f8f6c2365ef778b0761a9ff61d4b9ce963d484e22f594c335dd08cb39"
+  },
+  {
+    "path": "media/f87d566c724e64d68ef97654.png",
+    "unified": "targets/kodim07-R015/Vector.png",
+    "archive": "results/render/out/kodim07-R015/Vector.png",
+    "asset_set": "new",
+    "sha256": "9569d7e47913aaab07b95de58d61059fc9862fde4f6ee71142cb0f7796ca3368"
+  },
+  {
+    "path": "media/fdd938df0ab29dad75c29a8d.png",
+    "unified": "references/kodim20.png",
+    "archive": "experiments/kodak_style_routes/full24/input/sources/kodim20.png",
+    "asset_set": "original",
+    "sha256": "3b46c71e3b92a563820ba32936be8330c586c41f938efd94be938386aae4328a"
+  },
+  {
+    "path": "media/c64076322f5318d5f39b2861.png",
+    "unified": "targets/kodim20-R055/Origami.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim20-R055/Origami.png",
+    "asset_set": "original",
+    "sha256": "b9bf10e9c3685eb09c4909decaf9d704af47158398db3e259cb30c8a55e9a6bf"
+  },
+  {
+    "path": "media/a67eb74b6ba16474e3d92b62.png",
+    "unified": "targets/kodim20-R120/Origami.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim20-R120/Origami.png",
+    "asset_set": "original",
+    "sha256": "e9ccd74e2f6d7e0a2ce4173a84376a9b380b9a240b93543effb198b55dc6f310"
+  },
+  {
+    "path": "media/cd821e14f76eff1a282e4138.png",
+    "unified": "references/kodim04.png",
+    "archive": "results/reference/kodim04.png",
+    "asset_set": "new",
+    "sha256": "e3b946107c5d3441c022f678d0c3caf1e224d81b1604ba840a4f88e562de61aa"
+  },
+  {
+    "path": "media/5f314e31f64482b00042d863.png",
+    "unified": "targets/kodim04-R220/Origami.png",
+    "archive": "results/render/out/kodim04-R220/Origami.png",
+    "asset_set": "new",
+    "sha256": "68f868d7d5fd623f233f3b2f9f87754413099c8c74687e3bbea06f530a991c53"
+  },
+  {
+    "path": "media/9fda1342eaa2e6e21d847b67.png",
+    "unified": "targets/kodim04-R120/Origami.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim04-R120/Origami.png",
+    "asset_set": "original",
+    "sha256": "c1788a3c30d493937c677d3dab30705179c6304d9ecb235fbdfeb5601502c633"
+  },
+  {
+    "path": "media/ba457353ecada9da01983ca4.png",
+    "unified": "targets/kodim20-R055/Oil_Painting.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim20-R055/Oil_Painting.png",
+    "asset_set": "original",
+    "sha256": "c4d53b8fdd9b651d7bd68754577aaa049c79550861295eb13eac9b72ff014a0f"
+  },
+  {
+    "path": "media/c9d60a1b08ff602a97c6b65c.png",
+    "unified": "targets/kodim20-R015/Oil_Painting.png",
+    "archive": "results/render/out/kodim20-R015/Oil_Painting.png",
+    "asset_set": "new",
+    "sha256": "b13c8c980faf2e08fb5a2780c1d4ff60ef495acc4adde281951e1dfc3f3e6069"
+  },
+  {
+    "path": "media/28906634c94b0b2a6e2c9233.png",
+    "unified": "targets/kodim03-R220/Rick_Morty.png",
+    "archive": "results/render/out/kodim03-R220/Rick_Morty.png",
+    "asset_set": "new",
+    "sha256": "a6bdcd6bedfd8215b27a689778e9b29660770877c41e85e22768453ab9eaa4a2"
+  },
+  {
+    "path": "media/25371e9bfab9c409570096cc.png",
+    "unified": "targets/kodim03-R120/Rick_Morty.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim03-R120/Rick_Morty.png",
+    "asset_set": "original",
+    "sha256": "22c12b6db1efc97b1d49f5700f10a0b2e96153bb8199cfb86a6c5fe10d13d4db"
+  },
+  {
+    "path": "media/e302bafe50575bf0d7f4d10a.png",
+    "unified": "references/kodim06.png",
+    "archive": "results/reference/kodim06.png",
+    "asset_set": "new",
+    "sha256": "363510303b715d4cbc384e1ce227e466b613a09e1b71ae985882bf8e7fbd9b18"
+  },
+  {
+    "path": "media/a7272e86362f4be8811cd88e.png",
+    "unified": "targets/kodim06-R220/Origami.png",
+    "archive": "results/render/out/kodim06-R220/Origami.png",
+    "asset_set": "new",
+    "sha256": "15d4b48ffd5905ea987dcf13b0c58a8bf43993f8be478fa910c4a71d221e4ce0"
+  },
+  {
+    "path": "media/b4c9593f6f3a4ae75a8d7fad.png",
+    "unified": "targets/kodim06-R120/Origami.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim06-R120/Origami.png",
+    "asset_set": "original",
+    "sha256": "7298c74ccbc44f3c986280f4033d4a0741754e292cb57bb06363f9e112fd6bb0"
+  },
+  {
+    "path": "media/a52d8e2880e388f4ceceb545.png",
+    "unified": "targets/kodim03-R055/3D_Chibi.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim03-R055/3D_Chibi.png",
+    "asset_set": "original",
+    "sha256": "bfa8812930f53432ea821c97afd2260defa85d909438f46551f3b9a3712b0bd6"
+  },
+  {
+    "path": "media/5cb653d1f0f233fd28eb701f.png",
+    "unified": "targets/kodim03-R120/3D_Chibi.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim03-R120/3D_Chibi.png",
+    "asset_set": "original",
+    "sha256": "6c7018023794af02bf24f4ec2468c13f19d39571eae783127e723794d8e752b4"
+  },
+  {
+    "path": "media/4d00462f587a9cc77911910a.png",
+    "unified": "references/kodim10.png",
+    "archive": "results/reference/kodim10.png",
+    "asset_set": "new",
+    "sha256": "9dfb70f5867c29ff9ed6313683f19b3d867849e40fbc0c4c54a4a89df341cf23"
+  },
+  {
+    "path": "media/e79bc38a2f1774820685c49f.png",
+    "unified": "targets/kodim10-R220/Poly.png",
+    "archive": "results/render/out/kodim10-R220/Poly.png",
+    "asset_set": "new",
+    "sha256": "a1fead10838c2673834ab75c1d18aa17c4e8705b92c2670a1ff8e90b3b0f52ee"
+  },
+  {
+    "path": "media/0aa9d04fcece9aa63d129927.png",
+    "unified": "targets/kodim10-R120/Poly.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim10-R120/Poly.png",
+    "asset_set": "original",
+    "sha256": "c8a3a8f826a5d0c91e0db245b1c501d4a98265f9f7c99ab3575905be3869cf43"
+  },
+  {
+    "path": "media/51323836126594d785043c33.png",
+    "unified": "targets/kodim18-R015/Rick_Morty.png",
+    "archive": "results/render/out/kodim18-R015/Rick_Morty.png",
+    "asset_set": "new",
+    "sha256": "2e3a9e8121f80ac79c1eeb4a4637133d0fc7bdfd1fd006e0cb84d2956084c2d2"
+  },
+  {
+    "path": "media/ba2c552163b29c2fc1bbcc46.png",
+    "unified": "targets/kodim18-R055/Rick_Morty.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim18-R055/Rick_Morty.png",
+    "asset_set": "original",
+    "sha256": "df98299581ec1bdc2a0f5154b1764e40eef2031249587fe238e6dd25cd3f9afe"
+  },
+  {
+    "path": "media/cca9eee1c7dac0ba1e441e56.png",
+    "unified": "targets/kodim09-R055/Oil_Painting.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim09-R055/Oil_Painting.png",
+    "asset_set": "original",
+    "sha256": "ea624dfdfc227db27e28f1858c83afa46d90debb2c3b4f0b53169d4a62e0bee4"
+  },
+  {
+    "path": "media/3086fb5535b238e347ee6fce.png",
+    "unified": "targets/kodim09-R120/Oil_Painting.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim09-R120/Oil_Painting.png",
+    "asset_set": "original",
+    "sha256": "e4190722e56d61a0c85f3cc1273bd571cec17e406a85ad55754e1bb1dc1f8f25"
+  },
+  {
+    "path": "media/91f0e05821285d1bded127c2.png",
+    "unified": "references/kodim24.png",
+    "archive": "experiments/kodak_style_routes/full24/input/sources/kodim24.png",
+    "asset_set": "original",
+    "sha256": "1071c68372cc5a01435c2c225a5cf7d4bb803846ec08bb6b3d6721b156d7cb96"
+  },
+  {
+    "path": "media/9369a47dddb7e8f462ff5040.png",
+    "unified": "targets/kodim24-R120/Pop_Art.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim24-R120/Pop_Art.png",
+    "asset_set": "original",
+    "sha256": "7add090aa87b95d5f896acf61e8d88a991c95381afe7b3f103d298695c347c5e"
+  },
+  {
+    "path": "media/e11a8d68c62dcd6471f80093.png",
+    "unified": "targets/kodim24-R055/Pop_Art.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim24-R055/Pop_Art.png",
+    "asset_set": "original",
+    "sha256": "b454284ec94747f6693cca19e5a3e6e869b99a9da371e281e397c3b64de3f708"
+  },
+  {
+    "path": "media/1abecbe5611225bdf87d269a.png",
+    "unified": "targets/kodim22-R220/Pop_Art.png",
+    "archive": "results/render/out/kodim22-R220/Pop_Art.png",
+    "asset_set": "new",
+    "sha256": "4f481afcbed6ab6fcccd1ca257166921077ad2e1be962e8ad0a5620f6c387082"
+  },
+  {
+    "path": "media/dd257c0e55bab77487e8052a.png",
+    "unified": "targets/kodim22-R120/Pop_Art.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim22-R120/Pop_Art.png",
+    "asset_set": "original",
+    "sha256": "1e364e2812a7c242642fa8a3df63631121b63a9dec02fa7e89ef212a3911fd23"
+  },
+  {
+    "path": "media/7ff4f6cf4690e092be59ae41.png",
+    "unified": "targets/kodim03-R120/Ghibli.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim03-R120/Ghibli.png",
+    "asset_set": "original",
+    "sha256": "f232e538d38c9305210e72a7add0315ca4d0dd3466ee06d2b426383dc8a6e8f8"
+  },
+  {
+    "path": "media/7eb2f8d37f9525b78a56eb99.png",
+    "unified": "targets/kodim03-R055/Ghibli.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim03-R055/Ghibli.png",
+    "asset_set": "original",
+    "sha256": "1156a9b304d0c898b3785e0f2ad6497386ff39382c22d61b2ad232871fa18937"
+  },
+  {
+    "path": "media/e6b603992e300a3ed5c87206.png",
+    "unified": "targets/kodim23-R120/Ghibli.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim23-R120/Ghibli.png",
+    "asset_set": "original",
+    "sha256": "15dd903742dde23209c01a25d1d1997ed22a840a0a09662056c2504e5d49b372"
+  },
+  {
+    "path": "media/d7a54c2e9499f3f2a610e454.png",
+    "unified": "targets/kodim23-R220/Ghibli.png",
+    "archive": "results/render/out/kodim23-R220/Ghibli.png",
+    "asset_set": "new",
+    "sha256": "37f1273ab68a3a04abaf596264173984b103636ee9986e931445e3a54ba4ded3"
+  },
+  {
+    "path": "media/162cbe7c19c40f876dda769c.png",
+    "unified": "targets/kodim01-R055/Line.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim01-R055/Line.png",
+    "asset_set": "original",
+    "sha256": "fce412baa290b218aa1f11512e61d945bd3bdc3d01e31d0bac148d884967ec9c"
+  },
+  {
+    "path": "media/1ab56157e8fc2e8e383ffc47.png",
+    "unified": "targets/kodim01-R015/Line.png",
+    "archive": "results/render/out/kodim01-R015/Line.png",
+    "asset_set": "new",
+    "sha256": "15dc7574f52c88f686798e89ccd119b71f32585360836f055b6230d8224e91b8"
+  },
+  {
+    "path": "media/827e905f4a5c59cf082383e5.png",
+    "unified": "targets/kodim07-R015/Line.png",
+    "archive": "results/render/out/kodim07-R015/Line.png",
+    "asset_set": "new",
+    "sha256": "de1f71634555b6a141c3037b177b0f301c6a100896f84ca02d51d9b875c3914b"
+  },
+  {
+    "path": "media/1717e6b095a21278d3ba2949.png",
+    "unified": "targets/kodim07-R055/Line.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim07-R055/Line.png",
+    "asset_set": "original",
+    "sha256": "a6fc923b1fd6e79f9a180f914c379adc0e00d058c9f58dc1bed0238cdc0ac21d"
+  },
+  {
+    "path": "media/913c76a1f1be32c531667204.png",
+    "unified": "targets/kodim03-R015/Poly.png",
+    "archive": "results/render/out/kodim03-R015/Poly.png",
+    "asset_set": "new",
+    "sha256": "7d72fbdcccdc6d83b6c6422199d55b5844c2b38a29bcc198ac825e5a8a402b9b"
+  },
+  {
+    "path": "media/9715cd21313c2175a0bcf5f4.png",
+    "unified": "targets/kodim03-R055/Poly.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim03-R055/Poly.png",
+    "asset_set": "original",
+    "sha256": "bd1540f7b2b755ea5c1e962171c0a668e60f44f10480df13a7d63800fe4377de"
+  },
+  {
+    "path": "media/d26250445acae19919682ef3.png",
+    "unified": "references/kodim13.png",
+    "archive": "experiments/kodak_style_routes/full24/input/sources/kodim13.png",
+    "asset_set": "original",
+    "sha256": "bc34a3ce58dea09dce1704c997171602de90cb34d0c8503a988b77f473d39b08"
+  },
+  {
+    "path": "media/75b5db7ed542d77472c4cc62.png",
+    "unified": "targets/kodim13-R120/Line.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim13-R120/Line.png",
+    "asset_set": "original",
+    "sha256": "18a3e2569eee371ea3c01bf2541160a2c4bd59d8f32ae372d2c8e67996813aa8"
+  },
+  {
+    "path": "media/0ac0eecec968c4467ac3a477.png",
+    "unified": "targets/kodim13-R055/Line.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim13-R055/Line.png",
+    "asset_set": "original",
+    "sha256": "1e91b1a899759db4989b816db8ae73592068fb9ec0151187cf969cdd43e9b462"
+  },
+  {
+    "path": "media/431efde3f7572acd43cddafa.png",
+    "unified": "targets/kodim24-R055/LEGO.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim24-R055/LEGO.png",
+    "asset_set": "original",
+    "sha256": "9f1ac093e9fc00f71d18fc5f0609a5fabb066dac41e1dd305aa67bc4fc589da3"
+  },
+  {
+    "path": "media/1734e909222ef0207134d5f8.png",
+    "unified": "targets/kodim24-R015/LEGO.png",
+    "archive": "results/render/out/kodim24-R015/LEGO.png",
+    "asset_set": "new",
+    "sha256": "806a08a9017bb305498d0d00203b3719d98036959c85a8f5e54f062908fd473e"
+  },
+  {
+    "path": "media/cd4532e9ed37e80edfd7a83b.png",
+    "unified": "targets/kodim09-R055/3D_Chibi.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim09-R055/3D_Chibi.png",
+    "asset_set": "original",
+    "sha256": "88df742a05c9af707a479a28242c163a4e18b4414ffbb4945f45c3e0c8938fc7"
+  },
+  {
+    "path": "media/0efec8dfae3dded274341dc9.png",
+    "unified": "targets/kodim09-R015/3D_Chibi.png",
+    "archive": "results/render/out/kodim09-R015/3D_Chibi.png",
+    "asset_set": "new",
+    "sha256": "cd53eb067b3a8680122bc11ea6b6c11760b6dc23bfda9d61e1320ea25e66fe25"
+  },
+  {
+    "path": "media/7b50191055a0747c6db0dc2a.png",
+    "unified": "references/kodim16.png",
+    "archive": "results/reference/kodim16.png",
+    "asset_set": "new",
+    "sha256": "a89c7268ccd4718ba424a99fc4643c572cf692ca6eae887185ceb4e9f11d2e54"
+  },
+  {
+    "path": "media/2d8e710a828d20a951911acd.png",
+    "unified": "targets/kodim16-R015/Pop_Art.png",
+    "archive": "results/render/out/kodim16-R015/Pop_Art.png",
+    "asset_set": "new",
+    "sha256": "8c913614ff088373c1030c9044ee0915ec064c318f1a2b9e574aa91f86e7000d"
+  },
+  {
+    "path": "media/e42cad7950b26e5c2cb821b6.png",
+    "unified": "targets/kodim16-R055/Pop_Art.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim16-R055/Pop_Art.png",
+    "asset_set": "original",
+    "sha256": "7798cb494358483ec514463ea737fde11620067a1bd1fc41993f90c4e3e38395"
+  },
+  {
+    "path": "media/8a98638f186fef6b88e105ec.png",
+    "unified": "targets/kodim09-R055/Pop_Art.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim09-R055/Pop_Art.png",
+    "asset_set": "original",
+    "sha256": "a484d4121ca9f8cdde997e00e8fdec7605f09ee5ebf19c72805309c4e44c0a8c"
+  },
+  {
+    "path": "media/639813294985e41fe0ff0000.png",
+    "unified": "targets/kodim09-R120/Pop_Art.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim09-R120/Pop_Art.png",
+    "asset_set": "original",
+    "sha256": "b20f0e976810704a069fe0e581106f2984a8426639a4d80e923b754a570c8e8c"
+  },
+  {
+    "path": "media/f857c4a1f50a4001e65abfbe.png",
+    "unified": "targets/kodim24-R015/3D_Chibi.png",
+    "archive": "results/render/out/kodim24-R015/3D_Chibi.png",
+    "asset_set": "new",
+    "sha256": "caa4892bc18f39c9c4f929855de27f3db309a9343269c49dcebb26eb00c816e7"
+  },
+  {
+    "path": "media/eb8ffb4e09be2efc03c68f26.png",
+    "unified": "targets/kodim24-R055/3D_Chibi.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim24-R055/3D_Chibi.png",
+    "asset_set": "original",
+    "sha256": "045ea348404130f2fbbf1391bd4e885facf9ce4336ad0e750e326ad9c2b6cadb"
+  },
+  {
+    "path": "media/ff59cca5b91ef4dcf9b1a394.png",
+    "unified": "targets/kodim08-R220/Poly.png",
+    "archive": "results/render/out/kodim08-R220/Poly.png",
+    "asset_set": "new",
+    "sha256": "46f3caf9268401fc23ea92e890792bd00a39c48c608c65e1cb2675051c5710db"
+  },
+  {
+    "path": "media/d4050e924bd930fefd070b3f.png",
+    "unified": "targets/kodim08-R120/Poly.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim08-R120/Poly.png",
+    "asset_set": "original",
+    "sha256": "2c1754ad9acb25943ce1026fed9bcabb35cd4f34a48f93e26790fe90fbae2bae"
+  },
+  {
+    "path": "media/d59b452a267ecf28fecea34b.png",
+    "unified": "targets/kodim06-R055/Rick_Morty.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim06-R055/Rick_Morty.png",
+    "asset_set": "original",
+    "sha256": "816487a1df4bbbf69deb10e63e2af6a27559c63507f37dc09731cb8b0ed32688"
+  },
+  {
+    "path": "media/82f6906db94bbdd63e72003d.png",
+    "unified": "targets/kodim06-R120/Rick_Morty.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim06-R120/Rick_Morty.png",
+    "asset_set": "original",
+    "sha256": "7e7deffa55a498b3e2d2f9211ac1e9a8488b2259df6c18a80f644a788a4c695b"
+  },
+  {
+    "path": "media/0dc1796ca032a7a195163220.png",
+    "unified": "references/kodim19.png",
+    "archive": "experiments/kodak_style_routes/full24/input/sources/kodim19.png",
+    "asset_set": "original",
+    "sha256": "b7450b264b1b0a411390d8931b112c27905a992520fc90569dc4b920aa32bbdc"
+  },
+  {
+    "path": "media/f0403566512e32604272a46d.png",
+    "unified": "targets/kodim19-R120/3D_Chibi.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim19-R120/3D_Chibi.png",
+    "asset_set": "original",
+    "sha256": "ec57f55d94564a214bcb8c27c2eff733fc5a74cd4a1ff1002a17eddcd7b8492c"
+  },
+  {
+    "path": "media/44aed49627d86903e6e744a8.png",
+    "unified": "targets/kodim19-R055/3D_Chibi.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim19-R055/3D_Chibi.png",
+    "asset_set": "original",
+    "sha256": "3d8e063db1b42df0b2aabc1b897c56ca5815f1144ed64971757fb796c83bdde3"
+  },
+  {
+    "path": "media/6b18ad5f41d2749a36d4ed02.png",
+    "unified": "targets/kodim12-R220/Vector.png",
+    "archive": "results/render/out/kodim12-R220/Vector.png",
+    "asset_set": "new",
+    "sha256": "0ce9667fead7f33ed8afb0d2ba5d8029736299adf5c95e4f5cea7b5345f6214a"
+  },
+  {
+    "path": "media/d448f97558ab919554642fc5.png",
+    "unified": "targets/kodim12-R120/Vector.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim12-R120/Vector.png",
+    "asset_set": "original",
+    "sha256": "6d45ad6fb8f22a2b803bc311934dcc97134d9f3d454766de8b82f170ea4607a0"
+  },
+  {
+    "path": "media/4acf8505fbcfd6ee5d488965.png",
+    "unified": "targets/kodim07-R120/Origami.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim07-R120/Origami.png",
+    "asset_set": "original",
+    "sha256": "8c0f7e7dd6a259347030b93cbf6e2915aeff37b379566234b9a299423a536533"
+  },
+  {
+    "path": "media/a625f09097966377a3c2af0f.png",
+    "unified": "targets/kodim07-R055/Origami.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim07-R055/Origami.png",
+    "asset_set": "original",
+    "sha256": "2a0a324dfeb0c313d3b14df3ba9bd2cc2b8d6c5b129fc680eebf87a11db8c6b2"
+  },
+  {
+    "path": "media/87827be06e6df24a647632f6.png",
+    "unified": "targets/kodim08-R220/Pop_Art.png",
+    "archive": "results/render/out/kodim08-R220/Pop_Art.png",
+    "asset_set": "new",
+    "sha256": "473cdaab3aee8c7f29c8fb68414e93bad173bdaa199211fb677685cd3a053d67"
+  },
+  {
+    "path": "media/ce9b58331983927008d680b9.png",
+    "unified": "targets/kodim08-R120/Pop_Art.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim08-R120/Pop_Art.png",
+    "asset_set": "original",
+    "sha256": "69f6baa5bee3cdaca4654a00cca6d403164c810dcc0faef8da4e0778aacadb2d"
+  },
+  {
+    "path": "media/dcf7aee242fc49ca5d744f2b.png",
+    "unified": "targets/kodim05-R120/Line.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim05-R120/Line.png",
+    "asset_set": "original",
+    "sha256": "ae20fa8bdb2d3141bf8b2eb4faebc51d49fb9742914393da59a6c88c35b16b4b"
+  },
+  {
+    "path": "media/9bedbebce47acf8023a496ea.png",
+    "unified": "targets/kodim05-R055/Line.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim05-R055/Line.png",
+    "asset_set": "original",
+    "sha256": "ee5cb3b1036dbba8006390827cad19e1210bfe7027b90cab32afb5b9d750c9b9"
+  },
+  {
+    "path": "media/f11d2327446b366b67dd8ea5.png",
+    "unified": "targets/kodim20-R220/Line.png",
+    "archive": "results/render/out/kodim20-R220/Line.png",
+    "asset_set": "new",
+    "sha256": "6a2ccaa28fac74339033b822298e03b87d7d1a8e48a5c0cc8b9ffeafc307c253"
+  },
+  {
+    "path": "media/352100abb1357207b137c1f8.png",
+    "unified": "targets/kodim20-R120/Line.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim20-R120/Line.png",
+    "asset_set": "original",
+    "sha256": "4639d1f49837c317d269a92218789187dbece83af7f386b5a928138bbe6aee72"
+  },
+  {
+    "path": "media/91d47619ff21582d1e6a7980.png",
+    "unified": "references/kodim02.png",
+    "archive": "experiments/kodak_style_routes/full24/input/sources/kodim02.png",
+    "asset_set": "original",
+    "sha256": "4f4b74a79237e311d72cad958237b5f7088d8bce1c82305ebefe1a70e3022dfd"
+  },
+  {
+    "path": "media/14e264c7b68efed90e3393d7.png",
+    "unified": "targets/kodim02-R055/Poly.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim02-R055/Poly.png",
+    "asset_set": "original",
+    "sha256": "f8c1b0cae2bd9acfdf3ef8e3fb843cdb4d9d17b5eefa7132a320abcc5eae6a1b"
+  },
+  {
+    "path": "media/3be73695f0b9faf153752b55.png",
+    "unified": "targets/kodim02-R120/Poly.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim02-R120/Poly.png",
+    "asset_set": "original",
+    "sha256": "5d4b288adf9b409734eba073e6a282c0fe7caf3cdbff17648a082c65277c4c9d"
+  },
+  {
+    "path": "media/855b89b84a20f55395bdd67f.png",
+    "unified": "targets/kodim04-R120/Rick_Morty.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim04-R120/Rick_Morty.png",
+    "asset_set": "original",
+    "sha256": "be7ca19899e14e1ff5142f2a7e4c6ce82bb77ad2bbca1bf74a7456faf9a8def1"
+  },
+  {
+    "path": "media/73da8d325b29a7a4775bf65a.png",
+    "unified": "targets/kodim04-R055/Rick_Morty.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim04-R055/Rick_Morty.png",
+    "asset_set": "original",
+    "sha256": "4b6f09a2d1a6d478bd5c8743d9044b28493e0cb9c1a136bf9775d705f1a63c4f"
+  },
+  {
+    "path": "media/7dcdd9267a6beb36a1130fe5.png",
+    "unified": "targets/kodim16-R220/Ghibli.png",
+    "archive": "results/render/out/kodim16-R220/Ghibli.png",
+    "asset_set": "new",
+    "sha256": "e01d97e91f5f4d54831ee8469434ae4887b52b5a80f1ff73b6bac6f0d9a98291"
+  },
+  {
+    "path": "media/ebba0b3553642e3d2a3ee35d.png",
+    "unified": "targets/kodim16-R120/Ghibli.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim16-R120/Ghibli.png",
+    "asset_set": "original",
+    "sha256": "5bd147ade4e1cd6f059cf72378e9ec68e2f34f23701d1540e46778aae18c24b3"
+  },
+  {
+    "path": "media/03a36ae985127600600ec896.png",
+    "unified": "references/kodim15.png",
+    "archive": "experiments/kodak_style_routes/full24/input/sources/kodim15.png",
+    "asset_set": "original",
+    "sha256": "7538cbb80cb9103606c48b806eae57d56c885c7f90b9b3be70a41160f9cbb683"
+  },
+  {
+    "path": "media/3a47fb3290b36aa02f5209a9.png",
+    "unified": "targets/kodim15-R120/LEGO.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim15-R120/LEGO.png",
+    "asset_set": "original",
+    "sha256": "14d0981dba4c70efdcfeb6f3f11b47824889a64d3579cb78312282193e3709ca"
+  },
+  {
+    "path": "media/7f49f72929563e48d0d5619f.png",
+    "unified": "targets/kodim15-R055/LEGO.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim15-R055/LEGO.png",
+    "asset_set": "original",
+    "sha256": "c03f5641d218bba7c2fed6e2692dec25d6a62cc2c21dd443720ba4fb1918adfb"
+  },
+  {
+    "path": "media/3d550361967989c9da1e5fd5.png",
+    "unified": "targets/kodim24-R120/Line.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim24-R120/Line.png",
+    "asset_set": "original",
+    "sha256": "debaee961ded50375835926c1fee6578ebe1763c7a17323886f0111ce6653d7d"
+  },
+  {
+    "path": "media/4dc9af7dee641e3d0f4f3c03.png",
+    "unified": "targets/kodim24-R220/Line.png",
+    "archive": "results/render/out/kodim24-R220/Line.png",
+    "asset_set": "new",
+    "sha256": "1086d876a511a32a3bb4beb851255e88d74dde65fb5410d4647c7cdb4bd6594f"
+  },
+  {
+    "path": "media/9dcd91afe362800ae29ab7c1.png",
+    "unified": "targets/kodim21-R120/Rick_Morty.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim21-R120/Rick_Morty.png",
+    "asset_set": "original",
+    "sha256": "3fc3797572caf6d90c157408fc3ba254bc682c397381940af8a62f7e3529e919"
+  },
+  {
+    "path": "media/c0882ca0a9f2a26f35565fd6.png",
+    "unified": "targets/kodim21-R220/Rick_Morty.png",
+    "archive": "results/render/out/kodim21-R220/Rick_Morty.png",
+    "asset_set": "new",
+    "sha256": "eeee192d6baf4f162c9a66888eb5ebb568e513f82efb0050b37bc53071af0388"
+  },
+  {
+    "path": "media/d2e3c84d2e1151f2374336a8.png",
+    "unified": "targets/kodim24-R055/Oil_Painting.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim24-R055/Oil_Painting.png",
+    "asset_set": "original",
+    "sha256": "90566517dd6e26b588bf7f3147f62a97a3d2670937a6540336b8626ab3d0c5cd"
+  },
+  {
+    "path": "media/b4b7b73a04e2e1b3171cc418.png",
+    "unified": "targets/kodim24-R120/Oil_Painting.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim24-R120/Oil_Painting.png",
+    "asset_set": "original",
+    "sha256": "562f5f753703f6b95753d90a86dc461042e2f5044410f2568e6cd95782c77a8d"
+  },
+  {
+    "path": "media/d2865fdcb4124bebf0c119c7.png",
+    "unified": "targets/kodim16-R120/3D_Chibi.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim16-R120/3D_Chibi.png",
+    "asset_set": "original",
+    "sha256": "5b8c39132d0dfdac2cfeb0c4ab5c080e5539a9164ec182a48a79d12d112d5b8f"
+  },
+  {
+    "path": "media/70dd34eb80c2fbc39126fc40.png",
+    "unified": "targets/kodim16-R220/3D_Chibi.png",
+    "archive": "results/render/out/kodim16-R220/3D_Chibi.png",
+    "asset_set": "new",
+    "sha256": "e8f0eb91fc19737b839094ccbe1f49e3cfed7f3da44077b18840a1a6748f6885"
+  },
+  {
+    "path": "media/26d8abe207380ef44b191bd0.png",
+    "unified": "targets/kodim11-R055/LEGO.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim11-R055/LEGO.png",
+    "asset_set": "original",
+    "sha256": "ad529ba7552aa64be9060ff19179477f2baf609e5a58866af9efd644396c4132"
+  },
+  {
+    "path": "media/9d7f88d1c039d3c58cfeb347.png",
+    "unified": "targets/kodim11-R120/LEGO.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim11-R120/LEGO.png",
+    "asset_set": "original",
+    "sha256": "f4b265ac7fd63cc4ef21bb708f6c2d7317627f8cd92e4a53f2783d9c3477190c"
+  },
+  {
+    "path": "media/dc6b7eff9db65e59cb19c5a6.png",
+    "unified": "targets/kodim12-R055/Origami.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim12-R055/Origami.png",
+    "asset_set": "original",
+    "sha256": "1cf061bc130141657857627dcdd96b50a3acd6360f3de1221414e9f27a0d8bd5"
+  },
+  {
+    "path": "media/479038692f1cfe283fa39f32.png",
+    "unified": "targets/kodim12-R015/Origami.png",
+    "archive": "results/render/out/kodim12-R015/Origami.png",
+    "asset_set": "new",
+    "sha256": "b2f7d4a3ce61387eb55746de55ffb7b1b2c4aa2f4ac4811da33eeb63ed947b3b"
+  },
+  {
+    "path": "media/a82db97d5c9fa0349ad75039.png",
+    "unified": "targets/kodim16-R120/Vector.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim16-R120/Vector.png",
+    "asset_set": "original",
+    "sha256": "80d789707ec13623d53b5392d9e7debe56e48879d8586af72a0a89c57d5fc972"
+  },
+  {
+    "path": "media/9937ae9be9d3af0095170f11.png",
+    "unified": "targets/kodim16-R220/Vector.png",
+    "archive": "results/render/out/kodim16-R220/Vector.png",
+    "asset_set": "new",
+    "sha256": "7a70dc0a272d8fd04b8cd83dc064e904f85a22552da8ed44d5be3b3103037e1a"
+  },
+  {
+    "path": "media/a2e5ec2020753b19afecfa29.png",
+    "unified": "targets/kodim07-R120/LEGO.png",
+    "archive": "results/A3/kodak24-new10/assets/stage-1a/out/kodim07-R120/LEGO.png",
+    "asset_set": "original",
+    "sha256": "f69655e3c29df8e74c980d0261ca979017abffaf4940ec78016c5b17d0d4bd8e"
+  },
+  {
+    "path": "media/276b61ba924e6e0f2fa5356c.png",
+    "unified": "targets/kodim07-R220/LEGO.png",
+    "archive": "results/render/out/kodim07-R220/LEGO.png",
+    "asset_set": "new",
+    "sha256": "10b434f59016294fbf90a9769eef088e2d743d9815b02951201f539e27a3f6f4"
+  }
+]

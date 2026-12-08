@@ -1,0 +1,12 @@
+{
+  "base": "/root/cloud-storage/A4-style-topiq-r03-20261206/results/A4",
+  "final": "/root/cloud-storage/A4-style-topiq-r03-20261206/followup/r03-727c4a9a918f1b50/results/A4",
+  "model_repo": "/root/cloud-storage/A3-kodak24-lowrate-20261205/scoring-inputs/a2-a3-experiments",
+  "nr": "/root/cloud-storage/A4-style-topiq-r03-20261206/followup/r03-727c4a9a918f1b50/results/A4/phase1-topiq-r03/phase13/runs/nr-256-main10-narrow-s20261120/best.pt",
+  "teacher": "/root/cloud-storage/A3-kodak24-lowrate-20261205/scoring-inputs/a2-a3-experiments/work/models/sc/dinov2-base",
+  "koniq": "/root/cloud-storage/A3-kodak24-lowrate-20261205/scoring-inputs/a2-a3-experiments/work/topiq/weights/cfanet_nr_koniq_res50-9a73138b.pth",
+  "crop": "/root/cloud-storage/A5-20261208/results/A5/decoupled-eval/frozen-helpers/fr_target_crop.py",
+  "new": "/root/cloud-storage/A3-kodak24-lowrate-20261205",
+  "old": "/root/cloud-storage/A3-kodak24-new10-20261203",
+  "liqe_weights": "/root/cloud-storage/A5-20261208/quality-weights"
+}

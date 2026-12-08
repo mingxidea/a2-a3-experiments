@@ -1,0 +1,66 @@
+{
+  "new_rows": 264,
+  "historical_rows": 809,
+  "total_rows": 1073,
+  "model_inference": "RTX 4060 Laptop GPU; CUDA FP32, TF32 disabled for newly scored baselines",
+  "archived_worker_receipts": {
+    "lpips": {
+      "metric": "lpips",
+      "pid": 15884,
+      "protocol": "5c2f1c97cc9b070b22eea89a090d88b8da8fd688c40dbd91e2a13c1f4d3a3d3e",
+      "inventory_sha256": "f8ec97637622b07cb0ff8d65dace0b5044ca5bd7ed37adae379b7a10d6630556",
+      "weights_sha256": {
+        "M:\\风格建模备份-20261119-1639\\work\\a2-codec-deps\\torch\\hub\\checkpoints\\alexnet-owt-7be5be79.pth": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+        "C:\\Users\\ROG\\AppData\\Local\\Temp\\a3-score-packages\\lpips\\weights\\v0.1\\alex.pth": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0"
+      },
+      "applicable": 264,
+      "scored": 264,
+      "cache_hits": 240,
+      "inferences": 24,
+      "missing": 0
+    },
+    "topiq_nr": {
+      "metric": "topiq_nr",
+      "pid": 45320,
+      "protocol": "e43cc01764c344973fd73b16eea74400125b86323812a8c752c43bf8f8754f9b",
+      "inventory_sha256": "f8ec97637622b07cb0ff8d65dace0b5044ca5bd7ed37adae379b7a10d6630556",
+      "weights_sha256": {
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\topiq\\weights\\cfanet_nr_koniq_res50-9a73138b.pth": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"
+      },
+      "applicable": 264,
+      "scored": 264,
+      "cache_hits": 240,
+      "inferences": 24,
+      "missing": 0
+    },
+    "liqe": {
+      "metric": "liqe",
+      "pid": 43560,
+      "protocol": "0a8f58a56d87ce95a7ead8776e4755772b17c995a200c3247dffdb6503e72203",
+      "inventory_sha256": "f8ec97637622b07cb0ff8d65dace0b5044ca5bd7ed37adae379b7a10d6630556",
+      "weights_sha256": {
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\liqe\\weights\\liqe_koniq.pt": "404c1a20ccfa75658b01f6a36ae0cc004b0a0ca8f950f5335b9e9f6d9bf186a3",
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\liqe\\torch\\hub\\clip\\ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+      },
+      "applicable": 264,
+      "scored": 264,
+      "cache_hits": 240,
+      "inferences": 24,
+      "missing": 0
+    }
+  },
+  "cpu_gpu_overlap": {
+    "lpips": {
+      "matched": 54,
+      "max_abs_diff": 1.7881393432617188e-07
+    },
+    "topiq_nr": {
+      "matched": 12,
+      "max_abs_diff": 2.086162567138672e-07
+    }
+  },
+  "transfer_archives_sha256": {
+    "extension-transfer.tgz": "9baaf6f04ec02db4a9a9690ad346acdd45e02bedc606f611a73dad5b10e05a11",
+    "extension-midscales-transfer.tgz": "7d9ade57fade6bd5aba93aabd83952683e710404d2901ee0f3226555de8606b5"
+  }
+}

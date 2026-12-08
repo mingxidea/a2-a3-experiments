@@ -1,0 +1,49 @@
+{
+  "inputs": [
+    {
+      "manifest": "measurements_native_kodak24_under_024.csv",
+      "rows": 209,
+      "sha256": "15960c91d7898158b3469e4d434f93f4d77d6a17b36bc12985efc95006795161"
+    },
+    {
+      "manifest": "measurements_resampled_kodak24.csv",
+      "rows": 600,
+      "sha256": "55fcf3655b965c8640f64e9563223a4fcc6ef54a3e8e6cc444d22901faae67db"
+    },
+    {
+      "manifest": "extension_vtm.csv",
+      "rows": 48,
+      "sha256": "6998fc8a89c617b56930e06fb64e4d5607950b8417adb100210ba21a23e43fae"
+    },
+    {
+      "manifest": "extension_learned_8.csv",
+      "rows": 48,
+      "sha256": "b6bfb3673ad887366a75d964dca0bbd0cac4e258a4af6542086de61354772898"
+    },
+    {
+      "manifest": "extension_vtm_intermediate.csv",
+      "rows": 48,
+      "sha256": "a2d80157a4d8047eb947d786a7d85b08123743670e42c465fed6bf4fd6d16089"
+    },
+    {
+      "manifest": "extension_learned_5.csv",
+      "rows": 48,
+      "sha256": "3af0f7df2f7b22f008a59612a4bb9067a4f7e069b86ccb1b45b63960103247f6"
+    },
+    {
+      "manifest": "extension_learned_6.csv",
+      "rows": 48,
+      "sha256": "98b491762bbd9f587c4c3b0c526cf9a2708e14e2317cf7db5fbb7dac3431ce6f"
+    },
+    {
+      "manifest": "extension_vtm_qp46.csv",
+      "rows": 24,
+      "sha256": "f4ee97d42b3d12200b8c843bc08f054cf1f02498f49097072200002de183dea6"
+    }
+  ],
+  "files_sha256_verified": 2194,
+  "rows": 1073,
+  "original_pixels": 393216,
+  "byte_count": "complete stream on disk",
+  "resolution": "decoded PNG size equals source size"
+}

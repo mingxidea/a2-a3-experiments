@@ -1,0 +1,18 @@
+{
+  "rows": 809,
+  "references": 24,
+  "unique_pairs": 809,
+  "model_sha256": {
+    "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+    "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+  },
+  "inputs": {
+    "measurements_resampled_kodak24.csv": "55fcf3655b965c8640f64e9563223a4fcc6ef54a3e8e6cc444d22901faae67db",
+    "measurements_native_kodak24_under_024.csv": "15960c91d7898158b3469e4d434f93f4d77d6a17b36bc12985efc95006795161"
+  },
+  "output_sha256": "6d88913eb8f3e008badbfe0fa11f2016df8920d49748f8db5f142072a1b67311",
+  "device": "cuda",
+  "historical_cls_checks": 809,
+  "max_absolute_error": 1.1324882507324219e-06
+}

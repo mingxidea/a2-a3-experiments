@@ -1,0 +1,17 @@
+{
+  "rows": 24,
+  "references": 24,
+  "unique_pairs": 24,
+  "model_sha256": {
+    "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+    "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+  },
+  "inputs": {
+    "extension_vtm_qp46.csv": "f4ee97d42b3d12200b8c843bc08f054cf1f02498f49097072200002de183dea6"
+  },
+  "output_sha256": "f7edc3669d2c525992ebcb80d1c1743bc43247c30aa5b560582e2a17b9b570ee",
+  "device": "cuda",
+  "historical_cls_checks": 0,
+  "max_absolute_error": null
+}

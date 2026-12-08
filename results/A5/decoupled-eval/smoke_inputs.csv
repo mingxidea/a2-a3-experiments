@@ -1,0 +1,9 @@
+id,image,reference,style
+kodim01-R015/Vector,A3-kodak24-lowrate-20261205/results/render/out/kodim01-R015/Vector.png,A3-kodak24-lowrate-20261205/results/reference/kodim01.png,Vector
+kodim02-R020/Pop_Art,A3-kodak24-new10-20261203/stage-1a/out/kodim02-R020/Pop_Art.png,A3-kodak24-lowrate-20261205/results/reference/kodim02.png,Pop_Art
+kodim03-R035/LEGO,A3-kodak24-lowrate-20261205/results/render/out/kodim03-R035/LEGO.png,A3-kodak24-lowrate-20261205/results/reference/kodim03.png,LEGO
+kodim04-R055/Line,A3-kodak24-new10-20261203/stage-1a/out/kodim04-R055/Line.png,A3-kodak24-lowrate-20261205/results/reference/kodim04.png,Line
+kodim05-R080/Poly,A3-kodak24-lowrate-20261205/results/render/out/kodim05-R080/Poly.png,A3-kodak24-lowrate-20261205/results/reference/kodim05.png,Poly
+kodim06-R120/Origami,A3-kodak24-new10-20261203/stage-1a/out/kodim06-R120/Origami.png,A3-kodak24-lowrate-20261205/results/reference/kodim06.png,Origami
+kodim07-R160/Oil_Painting,A3-kodak24-new10-20261203/stage-1b/out/kodim07-R160/Oil_Painting.png,A3-kodak24-lowrate-20261205/results/reference/kodim07.png,Oil_Painting
+kodim08-R220/3D_Chibi,A3-kodak24-lowrate-20261205/results/render/out/kodim08-R220/3D_Chibi.png,A3-kodak24-lowrate-20261205/results/reference/kodim08.png,3D_Chibi

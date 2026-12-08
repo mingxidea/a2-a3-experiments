@@ -1,0 +1,14 @@
+{
+  "checked_public_media_sha256": true,
+  "blind_ui_tokens_absent": true,
+  "unique_pairs": 60,
+  "styles": 10,
+  "transitions": 3,
+  "confirmed_higher_on_left": 30,
+  "conflict_pairs": 38,
+  "browser_bundles_passed": 2,
+  "keyboard_and_reload": true,
+  "export_checked": true,
+  "analysis_gold_fixture_passed": true,
+  "human_votes_collected": 0
+}

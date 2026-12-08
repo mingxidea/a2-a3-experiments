@@ -1,0 +1,15 @@
+{
+  "browser": "158.0.4370.45",
+  "offline": true,
+  "public_comparisons": 60,
+  "image_slots_loaded": 180,
+  "synthetic_actions": 3,
+  "reload_persists": true,
+  "export_choices": [
+    "A",
+    "B",
+    "tie"
+  ],
+  "page_errors": [],
+  "real_human_responses": 0
+}

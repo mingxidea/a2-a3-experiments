@@ -1,0 +1,21 @@
+{
+  "rows": 7680,
+  "intact_max_abs": {
+    "dino_cls": 1.7881393432617188e-06,
+    "dino_patch4x4_mean": 3.159046173095703e-06,
+    "dino_patch_p20": 2.378225326538086e-05,
+    "dino_mix": 3.248453140258789e-06
+  },
+  "reference_count": 24,
+  "sha256": "1b20083ff2c1dbd9e52a02ea96c1907ab99953476479ae650c02480c9ae94f06",
+  "dtype": "float32",
+  "device": "cuda",
+  "batch_size": 12,
+  "dino_files": {
+    "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+    "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+  },
+  "crop_sha256": "fe95c6c28a44b1b782c2449b04ca8e5b0732bee0442eb8bfd0f9acf7d2be5568",
+  "torch_version": "2.8.0+cu128"
+}

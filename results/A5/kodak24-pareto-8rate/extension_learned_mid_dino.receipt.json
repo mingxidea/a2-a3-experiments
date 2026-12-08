@@ -1,0 +1,18 @@
+{
+  "rows": 96,
+  "references": 24,
+  "unique_pairs": 96,
+  "model_sha256": {
+    "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+    "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+  },
+  "inputs": {
+    "extension_learned_5.csv": "3af0f7df2f7b22f008a59612a4bb9067a4f7e069b86ccb1b45b63960103247f6",
+    "extension_learned_6.csv": "98b491762bbd9f587c4c3b0c526cf9a2708e14e2317cf7db5fbb7dac3431ce6f"
+  },
+  "output_sha256": "314b1ec49ce703dd1a668c37d28d867cd431391f4cbf54dc7ca5684bdcfedd75",
+  "device": "cuda",
+  "historical_cls_checks": 0,
+  "max_absolute_error": null
+}

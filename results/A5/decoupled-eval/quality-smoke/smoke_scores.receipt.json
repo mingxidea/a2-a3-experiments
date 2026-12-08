@@ -1,0 +1,51 @@
+{
+  "inputs_sha256": "b162190e8ada34c23076f74f28ab1b7894fa6ad66a35a9b1368b0014e018475d",
+  "freeze_sha256": "727c4a9a918f1b50a94b607f90c21d0d43302b8ef02d8289d7bacab77ce3e5a7",
+  "nr_sha256": "ed434f0fe1d28ed260f9eedb78c5a23e0184b2996571430fedb179a98d9e431b",
+  "koniq_sha256": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c",
+  "dino_sha256": {
+    "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+    "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+  },
+  "rows": 8,
+  "device": "cuda",
+  "torch_version": "2.8.0+cu128",
+  "official_workers": {
+    "topiq_nr": {
+      "metric": "topiq_nr",
+      "pid": 4715,
+      "protocol": "e43cc01764c344973fd73b16eea74400125b86323812a8c752c43bf8f8754f9b",
+      "inventory_sha256": "847783c58953635daa311c466275c3b0313dca8afb56c90622adf706255da678",
+      "weights_sha256": {
+        "/root/cloud-storage/A3-kodak24-lowrate-20261205/scoring-inputs/a2-a3-experiments/work/topiq/weights/cfanet_nr_koniq_res50-9a73138b.pth": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"
+      },
+      "applicable": 8,
+      "scored": 8,
+      "cache_hits": 0,
+      "inferences": 8,
+      "missing": 0,
+      "current_scores_sha256": "a878c83087507825bb695989f7832576c8234182c2671c46ea306f96b5e94937",
+      "cache_sha256": "629c0919ae2cc22e7f8f5f7f3fdc0ea3c70c786dc4d294eba50f2465517c9077"
+    },
+    "liqe": {
+      "metric": "liqe",
+      "pid": 4723,
+      "protocol": "0a8f58a56d87ce95a7ead8776e4755772b17c995a200c3247dffdb6503e72203",
+      "inventory_sha256": "847783c58953635daa311c466275c3b0313dca8afb56c90622adf706255da678",
+      "weights_sha256": {
+        "/root/cloud-storage/A5-20261208/quality-weights/liqe_koniq.pt": "404c1a20ccfa75658b01f6a36ae0cc004b0a0ca8f950f5335b9e9f6d9bf186a3",
+        "/root/cloud-storage/A5-20261208/quality-weights/ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+      },
+      "applicable": 8,
+      "scored": 8,
+      "cache_hits": 0,
+      "inferences": 8,
+      "missing": 0,
+      "current_scores_sha256": "af1a3418e445efa4e8498715fbb5a34531ed49ebe489419e1ac36431dfbcaeab",
+      "cache_sha256": "8960b77380ba96a7f604aeac557c7b67927f5929bdcd82347a3e6edd875cdccb",
+      "text_cache_sha256": "03d39f7e8a572cc1530116d3a7a61f22e2dce5f4ecbf12703b37a446e9278200"
+    }
+  },
+  "output_sha256": "e5c6276a7855549ab4bda1fffd406fbf1f2838c700fb549ed222a93ac7f8d5c0"
+}

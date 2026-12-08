@@ -1,0 +1,115 @@
+{
+  "content_packets": 96,
+  "installed_streams": 960,
+  "first_use_streams": 960,
+  "physical_stream_files": 1920,
+  "crc_pass": 96,
+  "bit_exact_reference_vectors": 96,
+  "nontext_rans_byte_identical": 72,
+  "prepared_offset_mismatches": 720,
+  "mismatches_by_tag": {
+    "R005": 240,
+    "R0075": 240,
+    "R010": 240
+  },
+  "prepared_sha256": "0cbc30d34ac70478975642fb61f35967753896e415f06b44446618f53375f3dc",
+  "codec_sha256": "0b9ba4b98a8650afcf3eadcf73d145d627a754732d27b6777ab203ead8c390ed",
+  "wire_schema_sha256": "e1e99442d5644d1c871b0916f71a29f8344fb849b74eb26a3585d076fd341c90",
+  "registry_sha256": "8ec982b71dacc52dbec307c26047d4f9c6831ed275d4d9b115ed038e850efa24",
+  "verifier_sha256": "c390d0df349a66b95f8170b4a14f15ae615148e525b991c41ed77cc7ccb5c5e8",
+  "per_tag": {
+    "R_text": {
+      "installed_bytes": [
+        102,
+        139
+      ],
+      "first_use_bytes": [
+        4556,
+        4594
+      ],
+      "installed_bpp": [
+        0.0020751953125,
+        0.0028279622395833335
+      ],
+      "first_use_bpp": [
+        0.09269205729166667,
+        0.09346516927083333
+      ],
+      "nonzero": [
+        0,
+        0
+      ]
+    },
+    "R005": {
+      "installed_bytes": [
+        242,
+        245
+      ],
+      "first_use_bytes": [
+        4696,
+        4700
+      ],
+      "installed_bpp": [
+        0.004923502604166667,
+        0.004984537760416667
+      ],
+      "first_use_bpp": [
+        0.09554036458333333,
+        0.09562174479166667
+      ],
+      "nonzero": [
+        67,
+        97
+      ]
+    },
+    "R0075": {
+      "installed_bytes": [
+        365,
+        368
+      ],
+      "first_use_bytes": [
+        4819,
+        4823
+      ],
+      "installed_bpp": [
+        0.007425944010416667,
+        0.007486979166666667
+      ],
+      "first_use_bpp": [
+        0.09804280598958333,
+        0.09812418619791667
+      ],
+      "nonzero": [
+        159,
+        203
+      ]
+    },
+    "R010": {
+      "installed_bytes": [
+        488,
+        491
+      ],
+      "first_use_bytes": [
+        4942,
+        4946
+      ],
+      "installed_bpp": [
+        0.009928385416666666,
+        0.009989420572916666
+      ],
+      "first_use_bpp": [
+        0.10054524739583333,
+        0.10062662760416667
+      ],
+      "nonzero": [
+        275,
+        327
+      ]
+    }
+  },
+  "result_hashes": {
+    "content_packets_96.csv": "1f0d0364542addb81086a0044b852e043dae6db00ef5ac8f140fef8e44740981",
+    "wire_stream_pairs_960.csv": "7f4d34c8553cde8ea913fb9c4b7fb7e6ddfc62478f194465ac0401b6a4a42297",
+    "prepared_offset_corrections.csv": "eb9688e2e97458261f8e49a2b095baa47d6ec3ddc7e2151eba3cc555c4a0398c"
+  }
+}

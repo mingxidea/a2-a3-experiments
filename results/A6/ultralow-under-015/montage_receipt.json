@@ -1,0 +1,242 @@
+{
+  "generated_utc": "2026-12-08T12:53:37+00:00",
+  "output_png": {
+    "path": "/root/a6/figures/fig_kodim03_kodim23_005_vs_baselines.png",
+    "bytes": 1879122,
+    "width": 3338,
+    "height": 1079,
+    "mode": "RGB",
+    "dpi": 300,
+    "sha256": "5eed46be60574350f00d158a85dc7843b1b4b71c4142aac03e61d9a86e022139"
+  },
+  "versions": {
+    "python": "3.12.12",
+    "python_executable": "/root/a6/tables/venv/bin/python",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.2",
+    "pillow": "12.1.1",
+    "platform": "Linux-6.8.0-71-generic-x86_64-with-glibc2.35"
+  },
+  "style_axis": "Vector",
+  "layout": "2 rows (kodim03, kodim23) x 8 columns, 300 dpi",
+  "groups": {
+    "original": [
+      1
+    ],
+    "a3_style_transfer": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "conventional_reconstruction": [
+      6,
+      7,
+      8
+    ]
+  },
+  "subtitle": "A3 delivers a target-style transfer of the photograph; the conventional codecs reconstruct the photograph itself, at a comparable budget",
+  "panels": [
+    {
+      "column": 1,
+      "source": "kodim03",
+      "method_label": "Original",
+      "group": "none",
+      "path": "/root/a6/work/reference/kodim03.png",
+      "sha256": "e25ca1ff2f0c0cb5fdfd5f9b0a0bb21ac4c3de3c84a67f35b09a85d3306249db",
+      "caption_line2": "source \u00b7 768\u00d7512 px",
+      "bpp": null,
+      "bytes": null,
+      "provenance": "kodim03.png (source image, figure column 1)"
+    },
+    {
+      "column": 2,
+      "source": "kodim03",
+      "method_label": "A3R4 \u00b7 R_text",
+      "group": "a3",
+      "path": "/root/a6/work/ultralow/out/kodim03-R_text/Vector.png",
+      "sha256": "de73b93ce61bd957d1b52795ff2a72ea200d4330e772f86c716b835788e6213c",
+      "caption_line2": "0.00232 bpp / 114 B",
+      "bpp": 0.0023193359375,
+      "bytes": 114,
+      "provenance": "rows.json -> row(source=kodim03, style=Vector, tag=R_text) -> columns installed_bpp / installed_bytes"
+    },
+    {
+      "column": 3,
+      "source": "kodim03",
+      "method_label": "A3R4 \u00b7 R005",
+      "group": "a3",
+      "path": "/root/a6/work/ultralow/out/kodim03-R005/Vector.png",
+      "sha256": "5fe395c60ff60bb80ccb5680d3c88e39bdb4c48b0d69e0e910de6b0a7edc74c1",
+      "caption_line2": "0.00496 bpp / 244 B",
+      "bpp": 0.004964192708333333,
+      "bytes": 244,
+      "provenance": "rows.json -> row(source=kodim03, style=Vector, tag=R005) -> columns installed_bpp / installed_bytes"
+    },
+    {
+      "column": 4,
+      "source": "kodim03",
+      "method_label": "A3R4 \u00b7 R010",
+      "group": "a3",
+      "path": "/root/a6/work/ultralow/out/kodim03-R010/Vector.png",
+      "sha256": "a64d7b539e5ca37bf8539ed4d0098a344ce0fb7b6c37e8d17256b24ab39146ff",
+      "caption_line2": "0.00993 bpp / 488 B",
+      "bpp": 0.009928385416666666,
+      "bytes": 488,
+      "provenance": "rows.json -> row(source=kodim03, style=Vector, tag=R010) -> columns installed_bpp / installed_bytes"
+    },
+    {
+      "column": 5,
+      "source": "kodim03",
+      "method_label": "A3R3 \u00b7 R015",
+      "group": "a3",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/render/out/kodim03-R015/Vector.png",
+      "sha256": "798871790909d9d37a43d54535ad5db40b66b3d6a1ca09d497c22bb0a4219843",
+      "caption_line2": "0.01499 bpp / 737 B",
+      "bpp": 0.014994303385416666,
+      "bytes": 737,
+      "provenance": "computed 8*(len(content.bin)+11)/(768*512) from results/fit/kodim03-R015/content.bin (726 B) -> 737 B installed"
+    },
+    {
+      "column": 6,
+      "source": "kodim03",
+      "method_label": "VTM 4:4:4",
+      "group": "conv",
+      "path": "/root/a6/baselines/vtm/assets/u64_qp42/kodim03.png",
+      "sha256": "b7720efdf807cd874cb826515a6a9a8a0614c824920d7614483e6a2ea07d175f",
+      "caption_line2": "0.00423 bpp / 208 B",
+      "bpp": 0.004231770833333333,
+      "bytes": 208,
+      "provenance": "baselines_vtm_ultralow.csv -> row(source=kodim03, setting=u64_qp42) -> columns bpp / bitstream_bytes"
+    },
+    {
+      "column": 7,
+      "source": "kodim03",
+      "method_label": "MBT2018",
+      "group": "conv",
+      "path": "/root/a6/baselines/learned/assets/mbt2018/u64_q1/kodim03.png",
+      "sha256": "1df4aacedf9f369b6ef098cf1f0fdd17da1b3a92615f5818957a951b74a35f25",
+      "caption_line2": "0.00305 bpp / 150 B",
+      "bpp": 0.0030517578125,
+      "bytes": 150,
+      "provenance": "baselines_learned_ultralow.csv -> row(source=kodim03, base_codec=mbt2018, setting=u64_q1) -> columns bpp / bitstream_bytes"
+    },
+    {
+      "column": 8,
+      "source": "kodim03",
+      "method_label": "Cheng2020-anchor",
+      "group": "conv",
+      "path": "/root/a6/baselines/learned/assets/cheng2020-anchor/u64_q1/kodim03.png",
+      "sha256": "156291dcae09c47b96653c07b1c214d5d5925006487525c63cba4dd37bf3f955",
+      "caption_line2": "0.00330 bpp / 162 B",
+      "bpp": 0.0032958984375,
+      "bytes": 162,
+      "provenance": "baselines_learned_ultralow.csv -> row(source=kodim03, base_codec=cheng2020-anchor, setting=u64_q1) -> columns bpp / bitstream_bytes"
+    },
+    {
+      "column": 1,
+      "source": "kodim23",
+      "method_label": "Original",
+      "group": "none",
+      "path": "/root/a6/work/reference/kodim23.png",
+      "sha256": "e3111a2fd4da24af15d6459ef9eacfe54106b38e27b4a21821b75c3f5d2d5baf",
+      "caption_line2": "source \u00b7 768\u00d7512 px",
+      "bpp": null,
+      "bytes": null,
+      "provenance": "kodim23.png (source image, figure column 1)"
+    },
+    {
+      "column": 2,
+      "source": "kodim23",
+      "method_label": "A3R4 \u00b7 R_text",
+      "group": "a3",
+      "path": "/root/a6/work/ultralow/out/kodim23-R_text/Vector.png",
+      "sha256": "0b7d91c080cbd89a9d264100d66c20cf23b7dcb5c4154d020d1febe0e14a4245",
+      "caption_line2": "0.00283 bpp / 139 B",
+      "bpp": 0.0028279622395833335,
+      "bytes": 139,
+      "provenance": "rows.json -> row(source=kodim23, style=Vector, tag=R_text) -> columns installed_bpp / installed_bytes"
+    },
+    {
+      "column": 3,
+      "source": "kodim23",
+      "method_label": "A3R4 \u00b7 R005",
+      "group": "a3",
+      "path": "/root/a6/work/ultralow/out/kodim23-R005/Vector.png",
+      "sha256": "1087a69c3c7485bd0eaa48f0167391440fec846321eb678493e394a6d7502b82",
+      "caption_line2": "0.00498 bpp / 245 B",
+      "bpp": 0.004984537760416667,
+      "bytes": 245,
+      "provenance": "rows.json -> row(source=kodim23, style=Vector, tag=R005) -> columns installed_bpp / installed_bytes"
+    },
+    {
+      "column": 4,
+      "source": "kodim23",
+      "method_label": "A3R4 \u00b7 R010",
+      "group": "a3",
+      "path": "/root/a6/work/ultralow/out/kodim23-R010/Vector.png",
+      "sha256": "d6cca9b98199c182af172ebb2a82630ed44a5b628b846cf18cfe07ef4ffc7c05",
+      "caption_line2": "0.00995 bpp / 489 B",
+      "bpp": 0.00994873046875,
+      "bytes": 489,
+      "provenance": "rows.json -> row(source=kodim23, style=Vector, tag=R010) -> columns installed_bpp / installed_bytes"
+    },
+    {
+      "column": 5,
+      "source": "kodim23",
+      "method_label": "A3R3 \u00b7 R015",
+      "group": "a3",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/render/out/kodim23-R015/Vector.png",
+      "sha256": "4ecdcb40096f699470fffb781263cf9f93c89f71028cce8c19a18f76eb286c2d",
+      "caption_line2": "0.01499 bpp / 737 B",
+      "bpp": 0.014994303385416666,
+      "bytes": 737,
+      "provenance": "computed 8*(len(content.bin)+11)/(768*512) from results/fit/kodim23-R015/content.bin (726 B) -> 737 B installed"
+    },
+    {
+      "column": 6,
+      "source": "kodim23",
+      "method_label": "VTM 4:4:4",
+      "group": "conv",
+      "path": "/root/a6/baselines/vtm/assets/u64_qp42/kodim23.png",
+      "sha256": "8ef9b84aba5083f94c3911b07982c4b37e7f39763e6c23582b3ad4f94cda1328",
+      "caption_line2": "0.00486 bpp / 239 B",
+      "bpp": 0.004862467447916667,
+      "bytes": 239,
+      "provenance": "baselines_vtm_ultralow.csv -> row(source=kodim23, setting=u64_qp42) -> columns bpp / bitstream_bytes"
+    },
+    {
+      "column": 7,
+      "source": "kodim23",
+      "method_label": "MBT2018",
+      "group": "conv",
+      "path": "/root/a6/baselines/learned/assets/mbt2018/u64_q1/kodim23.png",
+      "sha256": "e3a8330459e4627d0d6ddc0c093f9998824fc4d496626505ec47805b7e1e9459",
+      "caption_line2": "0.00354 bpp / 174 B",
+      "bpp": 0.0035400390625,
+      "bytes": 174,
+      "provenance": "baselines_learned_ultralow.csv -> row(source=kodim23, base_codec=mbt2018, setting=u64_q1) -> columns bpp / bitstream_bytes"
+    },
+    {
+      "column": 8,
+      "source": "kodim23",
+      "method_label": "Cheng2020-anchor",
+      "group": "conv",
+      "path": "/root/a6/baselines/learned/assets/cheng2020-anchor/u64_q1/kodim23.png",
+      "sha256": "7faf239ca5342ed91ffaa54658a3505ce9370e6b60e268efd770c65d3058de66",
+      "caption_line2": "0.00403 bpp / 198 B",
+      "bpp": 0.0040283203125,
+      "bytes": 198,
+      "provenance": "baselines_learned_ultralow.csv -> row(source=kodim23, base_codec=cheng2020-anchor, setting=u64_q1) -> columns bpp / bitstream_bytes"
+    }
+  ],
+  "substitutions": [],
+  "qa_issues": [],
+  "notes": [
+    "Every caption number is read at run time from rows.json / the CSVs / content.bin; none are hard-coded.",
+    "R015 belongs to the previous A3R3 container and is not present in rows.json, so its installed size is content.bin bytes + 11 B header and bpp = 8*installed/(768*512).",
+    "bpp is bits per pixel over the 768x512 source raster, i.e. 393216 pixels.",
+    "A3 panels perform a target-style transfer (Vector style), not reconstruction; see the figure subtitle.",
+    "Column 1 is the untinted reference with a thin border; A3 columns (2-5) and conventional-codec columns (6-8) carry separate light tints, a group header and a top rule."
+  ]
+}

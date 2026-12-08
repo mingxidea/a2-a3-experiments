@@ -1,0 +1,20 @@
+{
+  "source": "kodim03",
+  "tag": "R_text",
+  "k": 32768,
+  "target": null,
+  "lambda_rate": 0.0,
+  "steps": 0,
+  "selected_step": 0,
+  "measured_bpp": 0.0023193359375,
+  "installed_bytes": 114,
+  "cap_bytes": 145,
+  "nonzero_coefficients": 0,
+  "min_nonzero": 0,
+  "offset": 0,
+  "scale": 0.0,
+  "caption_bytes": 95,
+  "initial_packet": "/root/cloud-storage/A2-kodak24/received/content/kodim03.vup",
+  "initial_theta_sha256": "01d35bd53cb2bf8496e619e80787b60c85cd8b4f37c47c861fc894ca77338ea8",
+  "note": "Zero content vector; the caption alone drives the frozen style receiver."
+}

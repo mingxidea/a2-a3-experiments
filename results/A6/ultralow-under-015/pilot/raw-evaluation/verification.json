@@ -1,0 +1,18 @@
+{
+  "scope": "three-source pilot",
+  "rows": 120,
+  "sources": [
+    "kodim03",
+    "kodim13",
+    "kodim23"
+  ],
+  "pids": [
+    39673,
+    39681
+  ],
+  "per_image_raw_score_columns": 17,
+  "points_sha256": "8f03cc8a81d5fd38c6546cf151b0fd5aab34fa0bcd4ba5432c3233d7b8bea516",
+  "raw_inputs_sha256": "efc7cc54c70b8fc079ecc1898976a2cedf13c27f875da057bf3255ac9a99bbb0",
+  "raw_scores_sha256": "b859d8a167313d1c199c272cb18734682961536c6e9752602f633d7765af1e7c",
+  "summary_new_rate_metrics": 0
+}

@@ -1,0 +1,51 @@
+{
+  "inputs_sha256": "efc7cc54c70b8fc079ecc1898976a2cedf13c27f875da057bf3255ac9a99bbb0",
+  "freeze_sha256": "727c4a9a918f1b50a94b607f90c21d0d43302b8ef02d8289d7bacab77ce3e5a7",
+  "nr_sha256": "ed434f0fe1d28ed260f9eedb78c5a23e0184b2996571430fedb179a98d9e431b",
+  "koniq_sha256": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c",
+  "dino_sha256": {
+    "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+    "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+  },
+  "rows": 120,
+  "device": "cpu",
+  "torch_version": "2.8.0+cu128",
+  "official_workers": {
+    "topiq_nr": {
+      "metric": "topiq_nr",
+      "pid": 39673,
+      "protocol": "e43cc01764c344973fd73b16eea74400125b86323812a8c752c43bf8f8754f9b",
+      "inventory_sha256": "4ccf1994d6f6126897ea7e11c24c0379841ac673096c2cc494d085dd5968ab18",
+      "weights_sha256": {
+        "/root/cloud-storage/A3-kodak24-lowrate-20261205/scoring-inputs/a2-a3-experiments/work/topiq/weights/cfanet_nr_koniq_res50-9a73138b.pth": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"
+      },
+      "applicable": 120,
+      "scored": 120,
+      "cache_hits": 0,
+      "inferences": 120,
+      "missing": 0,
+      "current_scores_sha256": "0eff29edf40ca9990a0f912f0a96ea0d1e217210836f8885d873069bede7e260",
+      "cache_sha256": "901c4f813ca3692fcc34b4be5ce9c948233a24f23129ef652db8e690fe360af2"
+    },
+    "liqe": {
+      "metric": "liqe",
+      "pid": 39681,
+      "protocol": "0a8f58a56d87ce95a7ead8776e4755772b17c995a200c3247dffdb6503e72203",
+      "inventory_sha256": "4ccf1994d6f6126897ea7e11c24c0379841ac673096c2cc494d085dd5968ab18",
+      "weights_sha256": {
+        "/root/cloud-storage/A5-20261208/quality-weights/liqe_koniq.pt": "404c1a20ccfa75658b01f6a36ae0cc004b0a0ca8f950f5335b9e9f6d9bf186a3",
+        "/root/cloud-storage/A5-20261208/quality-weights/ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+      },
+      "applicable": 120,
+      "scored": 120,
+      "cache_hits": 0,
+      "inferences": 120,
+      "missing": 0,
+      "current_scores_sha256": "193d1d3d2b046919cffdc8c9fca01a1b2039bc1646f168985205051a9d513bf1",
+      "cache_sha256": "161a24426c0ccbd0c7eb27902ed98d3defd234ea82dfea1f86a1fe2efffc1dce",
+      "text_cache_sha256": "03d39f7e8a572cc1530116d3a7a61f22e2dce5f4ecbf12703b37a446e9278200"
+    }
+  },
+  "output_sha256": "b859d8a167313d1c199c272cb18734682961536c6e9752602f633d7765af1e7c"
+}

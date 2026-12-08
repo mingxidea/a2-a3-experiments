@@ -1,0 +1,629 @@
+{
+  "phase": "A6",
+  "variant": "a6_ultralow",
+  "host": "ccb72caf7310",
+  "generated_utc": "2026-12-08T12:01:53.243732+00:00",
+  "device": "cpu",
+  "cuda_visible_devices": "None",
+  "python": "3.12.12",
+  "python_executable": "/root/cloud-storage/a2-style-compressai-demo/denv/bin/python",
+  "compressai_version": "1.2.8",
+  "torch_version": "2.8.0+cu128",
+  "numpy_version": "1.26.4",
+  "pillow_version": "12.1.1",
+  "entropy_coder": "ans",
+  "torch_num_threads": 2,
+  "torch_deterministic": true,
+  "gate0": {
+    "gate0_status": "PASS",
+    "archived_csv": "/root/repo/results/A5/kodak24-pareto-8rate/extension_learned_8.csv",
+    "compressai_version": "1.2.8",
+    "torch_version": "2.8.0+cu128",
+    "cases": [
+      {
+        "codec": "mbt2018",
+        "setting": "s1of8_q1",
+        "source": "kodim01",
+        "quality": 1,
+        "divisor": 8,
+        "original_wh": [
+          768,
+          512
+        ],
+        "coded_wh": [
+          96,
+          64
+        ],
+        "padded_wh": [
+          128,
+          64
+        ],
+        "stream_sha256_mine": "f6bf183c8273f5bae05306d34cb3e2b8d43cff2d853d35cfaac25910249c8d93",
+        "stream_sha256_archived": "f6bf183c8273f5bae05306d34cb3e2b8d43cff2d853d35cfaac25910249c8d93",
+        "stream_match": true,
+        "stream_bytes_mine": 226,
+        "stream_bytes_archived": 226,
+        "archived_stream_on_disk_sha256": "f6bf183c8273f5bae05306d34cb3e2b8d43cff2d853d35cfaac25910249c8d93",
+        "png_sha256_mine": "bea4d6d097d84c3f9390cd7f4b93ad1412e21a42aead8320849d243ffd6146a8",
+        "png_sha256_archived": "bea4d6d097d84c3f9390cd7f4b93ad1412e21a42aead8320849d243ffd6146a8",
+        "png_match": true,
+        "bpp_mine": 0.004597981770833333,
+        "bpp_archived": 0.004597981770833333,
+        "bpp_delta": 0.0,
+        "max_abs_pixel_diff_vs_archived_png": 0,
+        "archived_png": "/root/repo/results/A5/kodak24-pareto-8rate/extension-assets/learned/mbt2018/s1of8_q1/kodim01.png",
+        "checkpoint_sha256": "3f36cd7707f1367140dd9945797451c9b189e8c1a6a4aa04a8989e21425d08b0",
+        "checkpoint_file": "mbt2018-1-3f36cd77.pth.tar",
+        "checkpoint_sha256_archived": "3f36cd7707f1367140dd9945797451c9b189e8c1a6a4aa04a8989e21425d08b0",
+        "checkpoint_match_archived": true,
+        "reference_sha256": "a56e27cbf5f843c048b6af1d6e090760e9c92fadba88b7dee0205918a37523bd",
+        "reference_sha256_archived": "a56e27cbf5f843c048b6af1d6e090760e9c92fadba88b7dee0205918a37523bd",
+        "pass": true
+      },
+      {
+        "codec": "cheng2020-anchor",
+        "setting": "s1of8_q1",
+        "source": "kodim01",
+        "quality": 1,
+        "divisor": 8,
+        "original_wh": [
+          768,
+          512
+        ],
+        "coded_wh": [
+          96,
+          64
+        ],
+        "padded_wh": [
+          128,
+          64
+        ],
+        "stream_sha256_mine": "ef2efc25acb9b4768356de26bbbc760145c305ddbdfed053c895728134e9e327",
+        "stream_sha256_archived": "ef2efc25acb9b4768356de26bbbc760145c305ddbdfed053c895728134e9e327",
+        "stream_match": true,
+        "stream_bytes_mine": 250,
+        "stream_bytes_archived": 250,
+        "archived_stream_on_disk_sha256": "ef2efc25acb9b4768356de26bbbc760145c305ddbdfed053c895728134e9e327",
+        "png_sha256_mine": "a0cc1cc74da864a9657f7829e7bbaa63c967bd1015718372c7d30b75fde485fc",
+        "png_sha256_archived": "a0cc1cc74da864a9657f7829e7bbaa63c967bd1015718372c7d30b75fde485fc",
+        "png_match": true,
+        "bpp_mine": 0.005086263020833333,
+        "bpp_archived": 0.005086263020833333,
+        "bpp_delta": 0.0,
+        "max_abs_pixel_diff_vs_archived_png": 0,
+        "archived_png": "/root/repo/results/A5/kodak24-pareto-8rate/extension-assets/learned/cheng2020-anchor/s1of8_q1/kodim01.png",
+        "checkpoint_sha256": "dad2ebff44e86ae986d464d286d4c3531bd0f8c038233601bb8f3ad6dc7754e7",
+        "checkpoint_file": "cheng2020-anchor-1-dad2ebff.pth.tar",
+        "checkpoint_sha256_archived": "dad2ebff44e86ae986d464d286d4c3531bd0f8c038233601bb8f3ad6dc7754e7",
+        "checkpoint_match_archived": true,
+        "reference_sha256": "a56e27cbf5f843c048b6af1d6e090760e9c92fadba88b7dee0205918a37523bd",
+        "reference_sha256_archived": "a56e27cbf5f843c048b6af1d6e090760e9c92fadba88b7dee0205918a37523bd",
+        "pass": true
+      }
+    ]
+  },
+  "checkpoints": {
+    "mbt2018": {
+      "1": "3f36cd7707f1367140dd9945797451c9b189e8c1a6a4aa04a8989e21425d08b0",
+      "2": "43b70cddea10ee308fdcfae7d7c29376d866ceb97fd4ed90cff3743c2d3002b2"
+    },
+    "cheng2020-anchor": {
+      "1": "dad2ebff44e86ae986d464d286d4c3531bd0f8c038233601bb8f3ad6dc7754e7",
+      "2": "a29008ebd59082e7d90a0535d12b50f10f769cb2c13bc851c823340cc201535a"
+    }
+  },
+  "reference_dir": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference",
+  "reference_mapping": "CSV column `reference` holds KODAK24_REFERENCE/<source>.png; it maps to /root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/<source>.png (absolute path recorded here)",
+  "sources": [
+    {
+      "source": "kodim01",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim01.png",
+      "sha256": "a56e27cbf5f843c048b6af1d6e090760e9c92fadba88b7dee0205918a37523bd",
+      "pinned_sha256": "a56e27cbf5f843c048b6af1d6e090760e9c92fadba88b7dee0205918a37523bd",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim02",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim02.png",
+      "sha256": "4f4b74a79237e311d72cad958237b5f7088d8bce1c82305ebefe1a70e3022dfd",
+      "pinned_sha256": "4f4b74a79237e311d72cad958237b5f7088d8bce1c82305ebefe1a70e3022dfd",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim03",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim03.png",
+      "sha256": "e25ca1ff2f0c0cb5fdfd5f9b0a0bb21ac4c3de3c84a67f35b09a85d3306249db",
+      "pinned_sha256": "e25ca1ff2f0c0cb5fdfd5f9b0a0bb21ac4c3de3c84a67f35b09a85d3306249db",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim04",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim04.png",
+      "sha256": "e3b946107c5d3441c022f678d0c3caf1e224d81b1604ba840a4f88e562de61aa",
+      "pinned_sha256": "e3b946107c5d3441c022f678d0c3caf1e224d81b1604ba840a4f88e562de61aa",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim05",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim05.png",
+      "sha256": "10349e963c5c813d327852f82c1795fa4148d69fedffc4c589bee458e3ac3d53",
+      "pinned_sha256": "10349e963c5c813d327852f82c1795fa4148d69fedffc4c589bee458e3ac3d53",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim06",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim06.png",
+      "sha256": "363510303b715d4cbc384e1ce227e466b613a09e1b71ae985882bf8e7fbd9b18",
+      "pinned_sha256": "363510303b715d4cbc384e1ce227e466b613a09e1b71ae985882bf8e7fbd9b18",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim07",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim07.png",
+      "sha256": "b77d3f006f42414bb242222e0482e750c0fb9e5ee8d4bed2f6f11c5605fe54a4",
+      "pinned_sha256": "b77d3f006f42414bb242222e0482e750c0fb9e5ee8d4bed2f6f11c5605fe54a4",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim08",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim08.png",
+      "sha256": "ba23983c76b4832ee0e8af0592664756841a16779acd69f792e268fb6d13d6e7",
+      "pinned_sha256": "ba23983c76b4832ee0e8af0592664756841a16779acd69f792e268fb6d13d6e7",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim09",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim09.png",
+      "sha256": "6a4361c2fc194feb4edaa9f9a4a0620fb9943e460ac7fdf037fb0f6dd6607a7d",
+      "pinned_sha256": "6a4361c2fc194feb4edaa9f9a4a0620fb9943e460ac7fdf037fb0f6dd6607a7d",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim10",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim10.png",
+      "sha256": "9dfb70f5867c29ff9ed6313683f19b3d867849e40fbc0c4c54a4a89df341cf23",
+      "pinned_sha256": "9dfb70f5867c29ff9ed6313683f19b3d867849e40fbc0c4c54a4a89df341cf23",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim11",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim11.png",
+      "sha256": "7936814b58b5387fce2e4e2488b4ec830dadd95fa9520f358ddb30990b50f2b6",
+      "pinned_sha256": "7936814b58b5387fce2e4e2488b4ec830dadd95fa9520f358ddb30990b50f2b6",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim12",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim12.png",
+      "sha256": "d78c37c2f04f23761ed2367dd77e2db584ddd4c3950833fecf89f199a8126980",
+      "pinned_sha256": "d78c37c2f04f23761ed2367dd77e2db584ddd4c3950833fecf89f199a8126980",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim13",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim13.png",
+      "sha256": "bc34a3ce58dea09dce1704c997171602de90cb34d0c8503a988b77f473d39b08",
+      "pinned_sha256": "bc34a3ce58dea09dce1704c997171602de90cb34d0c8503a988b77f473d39b08",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim14",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim14.png",
+      "sha256": "55a94550ff18f3246c4074fd32b77b0c74447c26b6ad274d564d999c0450ba6e",
+      "pinned_sha256": "55a94550ff18f3246c4074fd32b77b0c74447c26b6ad274d564d999c0450ba6e",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim15",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim15.png",
+      "sha256": "7538cbb80cb9103606c48b806eae57d56c885c7f90b9b3be70a41160f9cbb683",
+      "pinned_sha256": "7538cbb80cb9103606c48b806eae57d56c885c7f90b9b3be70a41160f9cbb683",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim16",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim16.png",
+      "sha256": "a89c7268ccd4718ba424a99fc4643c572cf692ca6eae887185ceb4e9f11d2e54",
+      "pinned_sha256": "a89c7268ccd4718ba424a99fc4643c572cf692ca6eae887185ceb4e9f11d2e54",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim17",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim17.png",
+      "sha256": "37afcc89fbdcb76d9518e04b2fc011027e2f4cd14b3b2f83cefd721641a47c5b",
+      "pinned_sha256": "37afcc89fbdcb76d9518e04b2fc011027e2f4cd14b3b2f83cefd721641a47c5b",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim18",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim18.png",
+      "sha256": "1a9258c365988961d87a0598725b609139c303ad48a5aad6c503c3b1a87849aa",
+      "pinned_sha256": "1a9258c365988961d87a0598725b609139c303ad48a5aad6c503c3b1a87849aa",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim19",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim19.png",
+      "sha256": "b7450b264b1b0a411390d8931b112c27905a992520fc90569dc4b920aa32bbdc",
+      "pinned_sha256": "b7450b264b1b0a411390d8931b112c27905a992520fc90569dc4b920aa32bbdc",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim20",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim20.png",
+      "sha256": "3b46c71e3b92a563820ba32936be8330c586c41f938efd94be938386aae4328a",
+      "pinned_sha256": "3b46c71e3b92a563820ba32936be8330c586c41f938efd94be938386aae4328a",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim21",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim21.png",
+      "sha256": "ac958597c82073f6bb65129c68f72b651db5b9efd82e11547d07350214bc268b",
+      "pinned_sha256": "ac958597c82073f6bb65129c68f72b651db5b9efd82e11547d07350214bc268b",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim22",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim22.png",
+      "sha256": "1cee58eb1f2d9c7ebb254d208a03c783ce6cf2c4d8c2cf45e235dd23b4ce1b29",
+      "pinned_sha256": "1cee58eb1f2d9c7ebb254d208a03c783ce6cf2c4d8c2cf45e235dd23b4ce1b29",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim23",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim23.png",
+      "sha256": "e3111a2fd4da24af15d6459ef9eacfe54106b38e27b4a21821b75c3f5d2d5baf",
+      "pinned_sha256": "e3111a2fd4da24af15d6459ef9eacfe54106b38e27b4a21821b75c3f5d2d5baf",
+      "pin_ok": true
+    },
+    {
+      "source": "kodim24",
+      "path": "/root/cloud-storage/A3-kodak24-lowrate-20261205/results/reference/kodim24.png",
+      "sha256": "1071c68372cc5a01435c2c225a5cf7d4bb803846ec08bb6b3d6721b156d7cb96",
+      "pinned_sha256": "1071c68372cc5a01435c2c225a5cf7d4bb803846ec08bb6b3d6721b156d7cb96",
+      "pin_ok": true
+    }
+  ],
+  "all_source_pins_ok": true,
+  "u96_q1_crosscheck_vs_a5_s1of8_q1": {
+    "setting": "u96_q1",
+    "compared_against": "extension_learned_8.csv s1of8_q1 rows",
+    "n": 48,
+    "n_stream_sha256_match": 48,
+    "n_png_sha256_match": 48,
+    "n_bitstream_bytes_match": 48,
+    "max_abs_pixel_diff": 0
+  },
+  "settings": {
+    "u96": {
+      "content_landscape_768x512": [
+        96,
+        64
+      ],
+      "content_portrait_512x768": [
+        64,
+        96
+      ],
+      "padded_landscape": [
+        128,
+        64
+      ],
+      "padded_portrait": [
+        64,
+        128
+      ],
+      "qualities": [
+        1,
+        2
+      ]
+    },
+    "u64": {
+      "content_landscape_768x512": [
+        64,
+        64
+      ],
+      "content_portrait_512x768": [
+        64,
+        64
+      ],
+      "padded_landscape": [
+        64,
+        64
+      ],
+      "padded_portrait": [
+        64,
+        64
+      ],
+      "qualities": [
+        1,
+        2
+      ]
+    },
+    "u48": {
+      "content_landscape_768x512": [
+        48,
+        48
+      ],
+      "content_portrait_512x768": [
+        48,
+        48
+      ],
+      "padded_landscape": [
+        64,
+        64
+      ],
+      "padded_portrait": [
+        64,
+        64
+      ],
+      "qualities": [
+        1
+      ]
+    }
+  },
+  "coverage": [
+    {
+      "setting": "u96_q1",
+      "model": "mbt2018",
+      "quality": 1,
+      "family": "u96",
+      "n": 24,
+      "bytes_min": 126,
+      "bytes_max": 374,
+      "bpp_min": 0.002563477,
+      "bpp_max": 0.007609049,
+      "bpp_mean": 0.004401313,
+      "n_at_005": 20,
+      "n_at_0075": 23,
+      "n_at_010": 24,
+      "n_at_015": 24
+    },
+    {
+      "setting": "u96_q2",
+      "model": "mbt2018",
+      "quality": 2,
+      "family": "u96",
+      "n": 24,
+      "bytes_min": 178,
+      "bytes_max": 570,
+      "bpp_min": 0.003621419,
+      "bpp_max": 0.01159668,
+      "bpp_mean": 0.00648329,
+      "n_at_005": 4,
+      "n_at_0075": 19,
+      "n_at_010": 22,
+      "n_at_015": 24
+    },
+    {
+      "setting": "u64_q1",
+      "model": "mbt2018",
+      "quality": 1,
+      "family": "u64",
+      "n": 24,
+      "bytes_min": 94,
+      "bytes_max": 250,
+      "bpp_min": 0.001912435,
+      "bpp_max": 0.005086263,
+      "bpp_mean": 0.003146701,
+      "n_at_005": 23,
+      "n_at_0075": 24,
+      "n_at_010": 24,
+      "n_at_015": 24
+    },
+    {
+      "setting": "u64_q2",
+      "model": "mbt2018",
+      "quality": 2,
+      "family": "u64",
+      "n": 24,
+      "bytes_min": 138,
+      "bytes_max": 370,
+      "bpp_min": 0.002807617,
+      "bpp_max": 0.007527669,
+      "bpp_mean": 0.004547119,
+      "n_at_005": 18,
+      "n_at_0075": 22,
+      "n_at_010": 24,
+      "n_at_015": 24
+    },
+    {
+      "setting": "u48_q1",
+      "model": "mbt2018",
+      "quality": 1,
+      "family": "u48",
+      "n": 24,
+      "bytes_min": 82,
+      "bytes_max": 210,
+      "bpp_min": 0.001668294,
+      "bpp_max": 0.004272461,
+      "bpp_mean": 0.002733019,
+      "n_at_005": 24,
+      "n_at_0075": 24,
+      "n_at_010": 24,
+      "n_at_015": 24
+    },
+    {
+      "setting": "u96_q1",
+      "model": "cheng2020-anchor",
+      "quality": 1,
+      "family": "u96",
+      "n": 24,
+      "bytes_min": 134,
+      "bytes_max": 454,
+      "bpp_min": 0.002726237,
+      "bpp_max": 0.009236654,
+      "bpp_mean": 0.004852295,
+      "n_at_005": 16,
+      "n_at_0075": 22,
+      "n_at_010": 24,
+      "n_at_015": 24
+    },
+    {
+      "setting": "u96_q2",
+      "model": "cheng2020-anchor",
+      "quality": 2,
+      "family": "u96",
+      "n": 24,
+      "bytes_min": 194,
+      "bytes_max": 634,
+      "bpp_min": 0.00394694,
+      "bpp_max": 0.012898763,
+      "bpp_mean": 0.006717258,
+      "n_at_005": 4,
+      "n_at_0075": 18,
+      "n_at_010": 22,
+      "n_at_015": 24
+    },
+    {
+      "setting": "u64_q1",
+      "model": "cheng2020-anchor",
+      "quality": 1,
+      "family": "u64",
+      "n": 24,
+      "bytes_min": 98,
+      "bytes_max": 306,
+      "bpp_min": 0.001993815,
+      "bpp_max": 0.006225586,
+      "bpp_mean": 0.003489176,
+      "n_at_005": 22,
+      "n_at_0075": 24,
+      "n_at_010": 24,
+      "n_at_015": 24
+    },
+    {
+      "setting": "u64_q2",
+      "model": "cheng2020-anchor",
+      "quality": 2,
+      "family": "u64",
+      "n": 24,
+      "bytes_min": 130,
+      "bytes_max": 450,
+      "bpp_min": 0.002644857,
+      "bpp_max": 0.009155273,
+      "bpp_mean": 0.004737006,
+      "n_at_005": 16,
+      "n_at_0075": 22,
+      "n_at_010": 24,
+      "n_at_015": 24
+    },
+    {
+      "setting": "u48_q1",
+      "model": "cheng2020-anchor",
+      "quality": 1,
+      "family": "u48",
+      "n": 24,
+      "bytes_min": 86,
+      "bytes_max": 234,
+      "bpp_min": 0.001749674,
+      "bpp_max": 0.004760742,
+      "bpp_mean": 0.002956814,
+      "n_at_005": 24,
+      "n_at_0075": 24,
+      "n_at_010": 24,
+      "n_at_015": 24
+    }
+  ],
+  "union_coverage": [
+    {
+      "model": "mbt2018",
+      "budget_bpp": 0.005,
+      "n_sources": 24,
+      "n_at_005": 24
+    },
+    {
+      "model": "mbt2018",
+      "budget_bpp": 0.0075,
+      "n_sources": 24,
+      "n_at_0075": 24
+    },
+    {
+      "model": "mbt2018",
+      "budget_bpp": 0.01,
+      "n_sources": 24,
+      "n_at_010": 24
+    },
+    {
+      "model": "mbt2018",
+      "budget_bpp": 0.015,
+      "n_sources": 24,
+      "n_at_015": 24
+    },
+    {
+      "model": "cheng2020-anchor",
+      "budget_bpp": 0.005,
+      "n_sources": 24,
+      "n_at_005": 24
+    },
+    {
+      "model": "cheng2020-anchor",
+      "budget_bpp": 0.0075,
+      "n_sources": 24,
+      "n_at_0075": 24
+    },
+    {
+      "model": "cheng2020-anchor",
+      "budget_bpp": 0.01,
+      "n_sources": 24,
+      "n_at_010": 24
+    },
+    {
+      "model": "cheng2020-anchor",
+      "budget_bpp": 0.015,
+      "n_sources": 24,
+      "n_at_015": 24
+    }
+  ],
+  "coverage_goals": {
+    "models_with_all24_at_or_below_0.005": [
+      "cheng2020-anchor",
+      "mbt2018"
+    ],
+    "settings_with_all24_at_or_below_0.005": [
+      "u48_q1"
+    ],
+    "settings_with_all24_at_or_below_0.0075": [
+      "u48_q1",
+      "u64_q1"
+    ]
+  },
+  "totals": {
+    "rows": 240,
+    "settings": [
+      "u96_q1",
+      "u96_q2",
+      "u64_q1",
+      "u64_q2",
+      "u48_q1"
+    ],
+    "sources": 24,
+    "decode_pids": [
+      35222
+    ],
+    "assets_bin": 240,
+    "assets_png": 240
+  },
+  "commands": [
+    "ssh a6-ultralow \"cd /root/a6 && CUDA_VISIBLE_DEVICES= <PY> -B scripts/a6_learned_ultralow.py --phase gate0\"",
+    "ssh a6-ultralow \"bash /root/a6/scripts/run.sh encode encode\"   # nohup <PY> -B scripts/a6_learned_ultralow.py --phase encode",
+    "ssh a6-ultralow \"bash /root/a6/scripts/run.sh decode decode\"   # nohup <PY> -B scripts/a6_learned_ultralow.py --phase decode",
+    "ssh a6-ultralow \"cd /root/a6 && CUDA_VISIBLE_DEVICES= <PY> -B scripts/a6_report.py\""
+  ],
+  "python_command_prefix": "/root/cloud-storage/a2-style-compressai-demo/denv/bin/python",
+  "log_files": [
+    "/root/a6/logs/gate0.log",
+    "/root/a6/logs/encode.log",
+    "/root/a6/logs/decode.log",
+    "/root/a6/logs/fetch.log"
+  ],
+  "repo_untouched": true,
+  "notes": [
+    "Content geometry u96 is identical to A5 s1of8 (96x64 / 64x96 content), so the whole u96_q1 grid is a bit-exact re-derivation of the archived A5 s1of8_q1 rows.",
+    "scale column holds the family label (u96/u64/u48) because coded_width/original_width is not a single ratio across the two source orientations.",
+    "CompressAI's quality index grows with rate: q2 is a *higher* rate point than q1. q3 was therefore not used to reach the ultra-low budgets; a smaller content family (u48) was added instead.",
+    "All 24 sources are 512x768 or 768x512 = 393216 pixels, so bpp <= 0.005 is exactly bitstream_bytes <= 245."
+  ],
+  "deviations": [
+    "u48 was added at q1 only, as instructed by the lead, for both models (48 extra encodes; 240 rows total).",
+    "The first pass (u96/u64, q1+q2, 192 rows) reached only 23/24 and 22/24 sources at or below 0.005 bpp, so u48 was required to close the 0.005 bpp budget."
+  ]
+}

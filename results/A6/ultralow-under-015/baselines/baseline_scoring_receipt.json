@@ -1,0 +1,45 @@
+{
+  "rows": 528,
+  "manifests": [
+    "/root/a6/baselines/vtm/baselines_vtm_ultralow.csv",
+    "/root/a6/baselines/learned/baselines_learned_ultralow.csv"
+  ],
+  "a5": {
+    "topiq_nr": {
+      "metric": "topiq_nr",
+      "pid": 38195,
+      "protocol": "e43cc01764c344973fd73b16eea74400125b86323812a8c752c43bf8f8754f9b",
+      "inventory_sha256": "49cded32227336fa36517faf5f41c7d9a9d02778f58ae6af92ec38d244d84e98",
+      "weights_sha256": {
+        "/root/cloud-storage/A3-kodak24-lowrate-20261205/scoring-inputs/a2-a3-experiments/work/topiq/weights/cfanet_nr_koniq_res50-9a73138b.pth": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"
+      },
+      "applicable": 528,
+      "scored": 528,
+      "cache_hits": 0,
+      "inferences": 528,
+      "missing": 0,
+      "current_scores_sha256": "3471f3e947cff6eceac24d40de8d81696da215d7a999c6680f6626ec7d58d3a5",
+      "cache_sha256": "4ab88bae5e7edf930474aaa586f3fcaaa73b1679075a32ff10bd9ba80c830835"
+    },
+    "liqe": {
+      "metric": "liqe",
+      "pid": 38227,
+      "protocol": "0a8f58a56d87ce95a7ead8776e4755772b17c995a200c3247dffdb6503e72203",
+      "inventory_sha256": "49cded32227336fa36517faf5f41c7d9a9d02778f58ae6af92ec38d244d84e98",
+      "weights_sha256": {
+        "/root/cloud-storage/A5-20261208/quality-weights/liqe_koniq.pt": "404c1a20ccfa75658b01f6a36ae0cc004b0a0ca8f950f5335b9e9f6d9bf186a3",
+        "/root/cloud-storage/A5-20261208/quality-weights/ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+      },
+      "applicable": 528,
+      "scored": 528,
+      "cache_hits": 0,
+      "inferences": 528,
+      "missing": 0,
+      "current_scores_sha256": "44a8418f10d0631901a8a23ccbb59a07b715720df55a603d30d00831c0a08ac7",
+      "cache_sha256": "7b99a67aad86f234240059724320820b20bacffc824c6b4bf492ce42c99004ef",
+      "text_cache_sha256": "03d39f7e8a572cc1530116d3a7a61f22e2dce5f4ecbf12703b37a446e9278200"
+    }
+  },
+  "output": "/root/a6/baselines/baselines_ultralow_scored.csv",
+  "device": "cuda"
+}

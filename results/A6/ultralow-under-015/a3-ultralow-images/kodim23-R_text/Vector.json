@@ -1,0 +1,46 @@
+{
+  "width": 768,
+  "height": 512,
+  "seed": 42,
+  "denoise_steps": 30,
+  "sigma": 1,
+  "cfg": 4.0,
+  "native_cfg": true,
+  "source_id": "kodim23-R_text",
+  "style_id": "Vector",
+  "arm": "both",
+  "caption": "Two colorful parrots perch side by side in front of softly blurred green foliage. One parrot has blue and yellow feathers and the other has red feathers.",
+  "positive_prompt": "Rendered as a modern flat vector illustration, mathematically smooth contours, large clean fills and restrained graphic shadows. Two colorful parrots perch side by side in front of softly blurred green foliage. One parrot has blue and yellow feathers and the other has red feathers.",
+  "negative_prompt": "",
+  "runtime": {
+    "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+    "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8"
+  },
+  "content_gain": 1.0,
+  "style_gain": 1.0,
+  "content_profile": [
+    1,
+    32768,
+    0
+  ],
+  "style_profile": [
+    4,
+    4096,
+    0
+  ],
+  "layers": 240,
+  "content_sha256": "312e73ce6c6a4b2bfc139db04d92a2f9c75d4f66a6ea3706978de813b919b207",
+  "style_sha256": "f5f559b5cffe043164ac7b8799c5821a5d7b16ca632a64e9fddf48b6ac66df61",
+  "anchor_sha256": null,
+  "sampler": "Kodak24 Qwen shared-base CFG scheduler",
+  "merge": "per layer: base + g_content B_content A_content + g_style B_style A_style",
+  "code_sha256": "fe9940561561c887b5f48fc8a10bd010b6be10afe17437cfb42a59e0193f730b",
+  "output_sha256": "0b7d91c080cbd89a9d264100d66c20cf23b7dcb5c4154d020d1febe0e14a4245",
+  "output_size": [
+    768,
+    512
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "phase": "A6",
+  "producer": "work/a6/baselines/vtm/scripts/run_ultralow.py",
+  "what": "VTM 24.0 4:4:4 BT.709 resampled ultra-low-rate points for Kodak24: 3 content-size families x 4 QPs x 24 sources = 288 encodes",
+  "toolchain": {
+    "encoder": {
+      "path": "M:\\\u98ce\u683c\u5efa\u6a21\u5907\u4efd-20261119-1639\\work\\a2-codec-deps\\VVCSoftware_VTM-VTM-24.0\\bin\\ninja\\msvc-19.50\\x86_64\\release\\EncoderApp.exe",
+      "sha256": "a70407cf07010d06169f10e5976bbfc06feb39cfd07f2e8fd1423f5d271196c0"
+    },
+    "decoder": {
+      "path": "M:\\\u98ce\u683c\u5efa\u6a21\u5907\u4efd-20261119-1639\\work\\a2-codec-deps\\VVCSoftware_VTM-VTM-24.0\\bin\\ninja\\msvc-19.50\\x86_64\\release\\DecoderApp.exe",
+      "sha256": "ede6e81e4fb55fba1c6dfb097406e0621f95463ed601aba93782038a61eac11e"
+    },
+    "config": {
+      "path": "M:\\\u98ce\u683c\u5efa\u6a21\u5907\u4efd-20261119-1639\\work\\a2-codec-deps\\VVCSoftware_VTM-VTM-24.0\\cfg\\encoder_intra_vtm.cfg",
+      "sha256": "5647353c1d7a5a64c4180afee1f7f5f902ada9198c08839baa972395a3dc1e34"
+    },
+    "ffmpeg": {
+      "path": "M:\\\u98ce\u683c\u5efa\u6a21\u5907\u4efd-20261119-1639\\work\\a2-codec-deps\\imageio-ffmpeg-0.6.0\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v7.1.exe",
+      "sha256": "2ce797a0f88d7f067180338fb227f7b1928ea727bd9a4d7a1d022f7c52af71a3"
+    },
+    "verified_against": "vvc_vtm_a_yuv444.e522834990c2.json",
+    "all_hashes_match": true
+  },
+  "versions": {
+    "python": "3.11.5",
+    "python_full": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+    "pillow": "11.2.1",
+    "platform": "Windows-10-10.0.26300-SP0"
+  },
+  "encoder_options": [
+    "--InputBitDepth=8",
+    "--InternalBitDepth=8",
+    "--InputChromaFormat=444",
+    "--ChromaFormatIDC=444",
+    "--TemporalSubsampleRatio=1",
+    "-fr",
+    "1",
+    "-f",
+    "1",
+    "--VuiParametersPresent=1",
+    "--ColourDescriptionPresent=1",
+    "--ColourPrimaries=1",
+    "--MatrixCoefficients=1",
+    "--VideoFullRange=0"
+  ],
+  "decoder_options": [
+    "--OutputBitDepth=8"
+  ],
+  "rgb_to_yuv": "scale=out_color_matrix=bt709:in_range=full:out_range=limited",
+  "yuv_to_rgb": "scale=in_color_matrix=bt709:in_range=limited:out_range=full",
+  "commands": {
+    "rgb24_to_yuv444p": "\"M:\\\u98ce\u683c\u5efa\u6a21\u5907\u4efd-20261119-1639\\work\\a2-codec-deps\\imageio-ffmpeg-0.6.0\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v7.1.exe\" -hide_banner -loglevel error -filter_threads 1 -f rawvideo -video_size <content_w>x<content_h> -pixel_format rgb24 -i pipe:0 -frames:v 1 -vf \"scale=out_color_matrix=bt709:in_range=full:out_range=limited\" -pix_fmt yuv444p -threads 1 -f rawvideo pipe:1",
+    "encode": "\"M:\\\u98ce\u683c\u5efa\u6a21\u5907\u4efd-20261119-1639\\work\\a2-codec-deps\\VVCSoftware_VTM-VTM-24.0\\bin\\ninja\\msvc-19.50\\x86_64\\release\\EncoderApp.exe\" -c encoder.cfg -i input.yuv -b raw.bin -wdt <content_w> -hgt <content_h> -q <qp> --InputBitDepth=8 --InternalBitDepth=8 --InputChromaFormat=444 --ChromaFormatIDC=444 --TemporalSubsampleRatio=1 -fr 1 -f 1 --VuiParametersPresent=1 --ColourDescriptionPresent=1 --ColourPrimaries=1 --MatrixCoefficients=1 --VideoFullRange=0   (cwd = per-job scratch dir, config copied to encoder.cfg)",
+    "decode": "\"M:\\\u98ce\u683c\u5efa\u6a21\u5907\u4efd-20261119-1639\\work\\a2-codec-deps\\VVCSoftware_VTM-VTM-24.0\\bin\\ninja\\msvc-19.50\\x86_64\\release\\DecoderApp.exe\" -b receiver.bin -o decoded.yuv --OutputBitDepth=8   (receiver.bin = container[4:])",
+    "yuv444p_to_rgb24_png": "\"M:\\\u98ce\u683c\u5efa\u6a21\u5907\u4efd-20261119-1639\\work\\a2-codec-deps\\imageio-ffmpeg-0.6.0\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v7.1.exe\" -hide_banner -loglevel error -filter_threads 1 -f rawvideo -video_size <content_w>x<content_h> -pixel_format yuv444p -i pipe:0 -frames:v 1 -vf \"scale=in_color_matrix=bt709:in_range=limited:out_range=full\" -pix_fmt rgb24 -threads 1 -c:v png -f image2pipe pipe:1",
+    "persist_container": "struct.pack('<HH', orig_w, orig_h) + Annex-B payload",
+    "driver": "python work/a6/baselines/vtm/scripts/run_ultralow.py --jobs 8",
+    "gate0": "python work/a6/baselines/vtm/scripts/gate0.py",
+    "aggregate": "python work/a6/baselines/vtm/scripts/finalize.py"
+  },
+  "resampling": {
+    "library": "Pillow 11.2.1 Image.Resampling.BICUBIC",
+    "downsample": "original RGB -> content size (BICUBIC)",
+    "upsample": "decoded RGB (content size) -> original size (BICUBIC)"
+  },
+  "families": {
+    "u128": {
+      "landscape": "128x64",
+      "portrait": "64x128"
+    },
+    "u96": {
+      "landscape": "96x64",
+      "portrait": "64x96"
+    },
+    "u64": {
+      "landscape": "64x64",
+      "portrait": "64x64"
+    }
+  },
+  "qps": [
+    37,
+    42,
+    47,
+    51
+  ],
+  "gate0": {
+    "setting": "s0.25_qp46",
+    "content_size_landscape": "192x128",
+    "ground_truth": "work/a6/ref/extension_vtm_qp46.csv",
+    "checks": [
+      {
+        "source": "kodim01",
+        "setting": "s0.25_qp46",
+        "content_size": [
+          192,
+          128
+        ],
+        "expected_bitstream_sha256": "1554433059240ce88f1832c65783839491dbc03200b8f2d8d7965ba3e9f79e6b",
+        "actual_bitstream_sha256": "1554433059240ce88f1832c65783839491dbc03200b8f2d8d7965ba3e9f79e6b",
+        "expected_image_sha256": "41f5d35e26733daa22177e3c41dd591ae4b3990936d3396bb63311d6de9544e6",
+        "actual_image_sha256": "41f5d35e26733daa22177e3c41dd591ae4b3990936d3396bb63311d6de9544e6",
+        "expected_bitstream_bytes": 334,
+        "actual_bitstream_bytes": 334,
+        "bitstream_bytes_match": "True",
+        "bitstream_sha256_match": "True",
+        "image_sha256_match": "True",
+        "local_archive_bin_sha256": "1554433059240ce88f1832c65783839491dbc03200b8f2d8d7965ba3e9f79e6b",
+        "local_archive_bin_match": "True",
+        "local_archive_png_sha256": "41f5d35e26733daa22177e3c41dd591ae4b3990936d3396bb63311d6de9544e6",
+        "local_archive_png_match": "True",
+        "PASS": "True",
+        "bpp": 0.006795247395833333
+      },
+      {
+        "source": "kodim13",
+        "setting": "s0.25_qp46",
+        "content_size": [
+          192,
+          128
+        ],
+        "expected_bitstream_sha256": "4dce0a20bdb9f379ed3fd1a720156d16b4f79b21d5e016c736f60f5674686979",
+        "actual_bitstream_sha256": "4dce0a20bdb9f379ed3fd1a720156d16b4f79b21d5e016c736f60f5674686979",
+        "expected_image_sha256": "ac9937da93f2215fa1d1ca9162037b8a38fe9ab837ead5ffaccd9177a517bac2",
+        "actual_image_sha256": "ac9937da93f2215fa1d1ca9162037b8a38fe9ab837ead5ffaccd9177a517bac2",
+        "expected_bitstream_bytes": 336,
+        "actual_bitstream_bytes": 336,
+        "bitstream_bytes_match": "True",
+        "bitstream_sha256_match": "True",
+        "image_sha256_match": "True",
+        "local_archive_bin_sha256": "4dce0a20bdb9f379ed3fd1a720156d16b4f79b21d5e016c736f60f5674686979",
+        "local_archive_bin_match": "True",
+        "local_archive_png_sha256": "ac9937da93f2215fa1d1ca9162037b8a38fe9ab837ead5ffaccd9177a517bac2",
+        "local_archive_png_match": "True",
+        "PASS": "True",
+        "bpp": 0.0068359375
+      },
+      {
+        "source": "kodim24",
+        "setting": "s0.25_qp46",
+        "content_size": [
+          192,
+          128
+        ],
+        "expected_bitstream_sha256": "26b90f3a36c878ba4e885d481fa5a065e5b918c2fe91f248efe0488bc08d5e58",
+        "actual_bitstream_sha256": "26b90f3a36c878ba4e885d481fa5a065e5b918c2fe91f248efe0488bc08d5e58",
+        "expected_image_sha256": "45472f832cdc7b7a67872aafe169acc96bf86e53edc7c8cd00c920bf373f4abc",
+        "actual_image_sha256": "45472f832cdc7b7a67872aafe169acc96bf86e53edc7c8cd00c920bf373f4abc",
+        "expected_bitstream_bytes": 355,
+        "actual_bitstream_bytes": 355,
+        "bitstream_bytes_match": "True",
+        "bitstream_sha256_match": "True",
+        "image_sha256_match": "True",
+        "local_archive_bin_sha256": "26b90f3a36c878ba4e885d481fa5a065e5b918c2fe91f248efe0488bc08d5e58",
+        "local_archive_bin_match": "True",
+        "local_archive_png_sha256": "45472f832cdc7b7a67872aafe169acc96bf86e53edc7c8cd00c920bf373f4abc",
+        "local_archive_png_match": "True",
+        "PASS": "True",
+        "bpp": 0.007222493489583333
+      }
+    ],
+    "result": "PASS"
+  },
+  "outputs": {
+    "rows": 288,
+    "settings": [
+      "u128_qp37",
+      "u128_qp42",
+      "u128_qp47",
+      "u128_qp51",
+      "u96_qp37",
+      "u96_qp42",
+      "u96_qp47",
+      "u96_qp51",
+      "u64_qp37",
+      "u64_qp42",
+      "u64_qp47",
+      "u64_qp51"
+    ],
+    "assets": {
+      "streams": 288,
+      "pngs": 288
+    },
+    "csv": "E:\\SJTU\\2026.9-2027.1\\\u98ce\u683c\u5efa\u6a21\\work\\a6\\baselines\\vtm\\baselines_vtm_ultralow.csv",
+    "coverage": "E:\\SJTU\\2026.9-2027.1\\\u98ce\u683c\u5efa\u6a21\\work\\a6\\baselines\\vtm\\baselines_vtm_ultralow_coverage.csv"
+  },
+  "coverage": [
+    {
+      "setting": "u128_qp37",
+      "qp": 37,
+      "encoded_width": 128,
+      "encoded_height": 64,
+      "n": 24,
+      "bytes_min": 274,
+      "bytes_max": 996,
+      "bpp_min": "0.005574544270833333",
+      "bpp_max": "0.020263671875",
+      "bpp_mean": "0.010223388671874998",
+      "n_at_005": 0,
+      "n_at_0075": 4,
+      "n_at_010": 14,
+      "n_at_015": 22
+    },
+    {
+      "setting": "u128_qp42",
+      "qp": 42,
+      "encoded_width": 128,
+      "encoded_height": 64,
+      "n": 24,
+      "bytes_min": 184,
+      "bytes_max": 492,
+      "bpp_min": "0.0037434895833333335",
+      "bpp_max": "0.010009765625",
+      "bpp_mean": "0.005873786078559029",
+      "n_at_005": 6,
+      "n_at_0075": 22,
+      "n_at_010": 23,
+      "n_at_015": 24
+    },
+    {
+      "setting": "u128_qp47",
+      "qp": 47,
+      "encoded_width": 128,
+      "encoded_height": 64,
+      "n": 24,
+      "bytes_min": 123,
+      "bytes_max": 263,
+      "bpp_min": "0.00250244140625",
+      "bpp_max": "0.005350748697916667",
+      "bpp_mean": "0.0036349826388888886",
+      "n_at_005": 23,
+      "n_at_0075": 24,
+      "n_at_010": 24,
+      "n_at_015": 24
+    },
+    {
+      "setting": "u128_qp51",
+      "qp": 51,
+      "encoded_width": 128,
+      "encoded_height": 64,
+      "n": 24,
+      "bytes_min": 111,
+      "bytes_max": 162,
+      "bpp_min": "0.00225830078125",
+      "bpp_max": "0.0032958984375",
+      "bpp_mean": "0.0027279324001736106",
+      "n_at_005": 24,
+      "n_at_0075": 24,
+      "n_at_010": 24,
+      "n_at_015": 24
+    },
+    {
+      "setting": "u96_qp37",
+      "qp": 37,
+      "encoded_width": 96,
+      "encoded_height": 64,
+      "n": 24,
+      "bytes_min": 239,
+      "bytes_max": 824,
+      "bpp_min": "0.004862467447916667",
+      "bpp_max": "0.016764322916666668",
+      "bpp_mean": "0.008554246690538196",
+      "n_at_005": 1,
+      "n_at_0075": 8,
+      "n_at_010": 21,
+      "n_at_015": 23
+    },
+    {
+      "setting": "u96_qp42",
+      "qp": 42,
+      "encoded_width": 96,
+      "encoded_height": 64,
+      "n": 24,
+      "bytes_min": 162,
+      "bytes_max": 407,
+      "bpp_min": "0.0032958984375",
+      "bpp_max": "0.008280436197916666",
+      "bpp_mean": "0.005037943522135417",
+      "n_at_005": 12,
+      "n_at_0075": 22,
+      "n_at_010": 24,
+      "n_at_015": 24
+    },
+    {
+      "setting": "u96_qp47",
+      "qp": 47,
+      "encoded_width": 96,
+      "encoded_height": 64,
+      "n": 24,
+      "bytes_min": 123,
+      "bytes_max": 225,
+      "bpp_min": "0.00250244140625",
+      "bpp_max": "0.00457763671875",
+      "bpp_mean": "0.0032441880967881954",
+      "n_at_005": 24,
+      "n_at_0075": 24,
+      "n_at_010": 24,
+      "n_at_015": 24
+    },
+    {
+      "setting": "u96_qp51",
+      "qp": 51,
+      "encoded_width": 96,
+      "encoded_height": 64,
+      "n": 24,
+      "bytes_min": 108,
+      "bytes_max": 151,
+      "bpp_min": "0.002197265625",
+      "bpp_max": "0.0030721028645833335",
+      "bpp_mean": "0.0025202433268229165",
+      "n_at_005": 24,
+      "n_at_0075": 24,
+      "n_at_010": 24,
+      "n_at_015": 24
+    },
+    {
+      "setting": "u64_qp37",
+      "qp": 37,
+      "encoded_width": 64,
+      "encoded_height": 64,
+      "n": 24,
+      "bytes_min": 195,
+      "bytes_max": 590,
+      "bpp_min": "0.00396728515625",
+      "bpp_max": "0.012003580729166666",
+      "bpp_mean": "0.006701151529947917",
+      "n_at_005": 4,
+      "n_at_0075": 19,
+      "n_at_010": 22,
+      "n_at_015": 24
+    },
+    {
+      "setting": "u64_qp42",
+      "qp": 42,
+      "encoded_width": 64,
+      "encoded_height": 64,
+      "n": 24,
+      "bytes_min": 141,
+      "bytes_max": 304,
+      "bpp_min": "0.00286865234375",
+      "bpp_max": "0.006184895833333333",
+      "bpp_mean": "0.004187689887152778",
+      "n_at_005": 22,
+      "n_at_0075": 24,
+      "n_at_010": 24,
+      "n_at_015": 24
+    },
+    {
+      "setting": "u64_qp47",
+      "qp": 47,
+      "encoded_width": 64,
+      "encoded_height": 64,
+      "n": 24,
+      "bytes_min": 113,
+      "bytes_max": 176,
+      "bpp_min": "0.0022989908854166665",
+      "bpp_max": "0.0035807291666666665",
+      "bpp_mean": "0.0028516981336805555",
+      "n_at_005": 24,
+      "n_at_0075": 24,
+      "n_at_010": 24,
+      "n_at_015": 24
+    },
+    {
+      "setting": "u64_qp51",
+      "qp": 51,
+      "encoded_width": 64,
+      "encoded_height": 64,
+      "n": 24,
+      "bytes_min": 103,
+      "bytes_max": 130,
+      "bpp_min": "0.0020955403645833335",
+      "bpp_max": "0.0026448567708333335",
+      "bpp_mean": "0.0023312038845486106",
+      "n_at_005": 24,
+      "n_at_0075": 24,
+      "n_at_010": 24,
+      "n_at_015": 24
+    }
+  ],
+  "validation": {
+    "rows_checked": 288,
+    "problems": [],
+    "checks": [
+      "bitstream_bytes",
+      "container math 4+payload",
+      "bitstream_sha256",
+      "png sha256",
+      "Annex-B start code",
+      "bpp == bytes*8/(w*h)",
+      "png dimensions",
+      "orientation-matched content size"
+    ]
+  },
+  "deviations": [
+    "content 96 px wide is not a multiple of 64; the reference script's divisible-by-64 guard is therefore not applicable (it is only used for its own percent-scale settings) - nothing else changed"
+  ]
+}

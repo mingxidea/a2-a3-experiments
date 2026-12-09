@@ -1,0 +1,60 @@
+{
+  "stage": "Stage 0 and frozen scorer smoke",
+  "a6_archive_sha256": "105d8aea69394340fc74bede5f38319c8f52fa9c4eff5f266fed6a74ca4ca507",
+  "image_reference_hash_pairs_verified": 2880,
+  "installed_first_use_pairs_verified": 2880,
+  "packets_per_tag": {
+    "R015": 240,
+    "R035": 240,
+    "R080": 240,
+    "R220": 240,
+    "R020": 240,
+    "R055": 240,
+    "R120": 240,
+    "R160": 240,
+    "R005": 240,
+    "R0075": 240,
+    "R010": 240,
+    "R_text": 240
+  },
+  "max_abs_error": 0,
+  "rate_formula": "total_bytes * 8 / 393216",
+  "legacy_rows": 960,
+  "legacy_max_abs_error": {
+    "psnr_db": 3.552713678800501e-15,
+    "ssim": 6.106226635438361e-16,
+    "ms_ssim": 3.858870404577219e-06,
+    "dists": 2.187490463256836e-05
+  },
+  "torch_hub_files": {
+    "DISTS_weights-f5e65c96.pth": "f5e65c96230b7f6ca995691647d482237e4cab8a50c5c4a5784f219ef0748218",
+    "vgg16-397923af.pth": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0"
+  },
+  "frozen_backend_smoke": {
+    "python": "3.12.12",
+    "versions": {
+      "transformers": "4.37.2",
+      "numpy": "2.2.6",
+      "Pillow": "12.1.1",
+      "pyiqa": "0.1.13",
+      "timm": "1.0.31"
+    },
+    "backends": [
+      {
+        "script": "/root/cloud-storage/A5-20261208/results/A5/decoupled-eval/predict_decoupled_a5.py",
+        "pid": 2545,
+        "python": "/tmp/a5-nr-env/bin/python"
+      },
+      {
+        "script": "/root/a7/inputs/reproduce/lpips/lpips_a6.py",
+        "pid": 2582,
+        "python": "/tmp/a5-nr-env/bin/python"
+      },
+      {
+        "script": "/root/a7/inputs/reproduce/clipcsd/clip_csd_a6.py",
+        "pid": 2590,
+        "python": "/tmp/a5-nr-env/bin/python"
+      }
+    ]
+  }
+}

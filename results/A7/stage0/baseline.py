@@ -12,6 +12,7 @@ import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import nullcontext
 from functools import lru_cache
+from importlib.metadata import version
 from pathlib import Path
 
 import numpy as np
@@ -78,7 +79,7 @@ def pixels(a, b):
 
 
 class FullReference:
-    def __init__(self, device="cpu", torch_hub=None):
+    def __init__(self, device="cpu", torch_hub=None, include_rgb_ms=False):
         import torch
         import pyiqa
         if torch_hub:
@@ -92,6 +93,7 @@ class FullReference:
                 raise ValueError(f"Checkpoint hash mismatch: {path}")
             self.weights[path.name] = sha
         self.ms = pyiqa.create_metric("ms_ssim", device=device)
+        self.ms_rgb = pyiqa.create_metric("ms_ssim", device=device, test_y_channel=False) if include_rgb_ms else None
         self.dists = pyiqa.create_metric("dists", pretrained_model_path=str(dists_path), device=device)
         self.device = device
 
@@ -103,6 +105,8 @@ class FullReference:
             x, y = [torch.from_numpy(arr.copy()).permute(2, 0, 1)[None].to(self.device).float()/255
                     for arr in (a, b)]
             result.update(ms_ssim=self.ms(x, y).item(), dists=self.dists(x, y).item())
+            if self.ms_rgb is not None:
+                result["ms_ssim_rgb"] = self.ms_rgb(x, y).item()
         if not all(math.isfinite(v) for v in result.values()):
             raise ValueError(f"Non-finite score for {image}")
         return result
@@ -135,11 +139,13 @@ def audit(rows, metrics):
         summary[metric] = out = {"by_tag": {}, "paired": {}, "spearman_by_source_style": {}}
         for j, t in enumerate(TAGS):
             out["by_tag"][t] = interval(a[..., j])
-        pairs = set(zip(TAGS, TAGS[1:])) | {("R_text", "R220"), ("R015", "R220")}
-        for lo, hi in sorted(pairs):
+        pair_wins = []
+        for lo, hi in itertools.combinations(TAGS, 2):
             diff = a[..., TAGS.index(hi)] - a[..., TAGS.index(lo)]
             wins = (diff < 0) if metric == "dists" else (diff > 0)
+            pair_wins.append(wins)
             out["paired"][f"{lo}_to_{hi}"] = {"delta": interval(diff), "win_rate": interval(wins)}
+        out["all_pairs_win_rate"] = interval(np.mean(pair_wins, axis=0))
         adj = np.diff(a, axis=-1)
         out["all_adjacent_win_rate"] = interval(((adj < 0) if metric == "dists" else (adj > 0)).mean(axis=-1))
         for i, s in enumerate(SOURCES):
@@ -159,7 +165,7 @@ def run(args):
     validate_grid(legacy_rows, LEGACY_TAGS)
     legacy = {tuple(r[k] for k in KEY): r for r in legacy_rows}
     metrics = METRICS[:2] if args.pixels_only else METRICS
-    model = None if args.pixels_only else FullReference(args.device, args.torch_hub)
+    model = None if args.pixels_only else FullReference(args.device, args.torch_hub, include_rgb_ms=True)
     limits = {"psnr_db": 1e-6, "ssim": 1e-6, "ms_ssim": 1e-5, "dists": 1e-4}
     errors = dict.fromkeys(metrics, 0.)
     @lru_cache(maxsize=128)
@@ -191,8 +197,8 @@ def run(args):
                 old = legacy[key]
                 if any(old[f] != row[f] for f in ("reference_sha256", "image_sha256")):
                     raise ValueError(f"Legacy source or render mismatch: {key}")
-                for metric, v in scores.items():
-                    error = abs(v - float(old[metric]))
+                for metric in metrics:
+                    error = abs(scores[metric] - float(old[metric]))
                     errors[metric] = max(errors[metric], error)
                     if error > limits[metric]:
                         raise ValueError(f"Legacy {metric} error at {key}: {error} > {limits[metric]}")
@@ -209,12 +215,18 @@ def run(args):
             if len(results) % 100 == 0:
                 print(f"scored {len(results)}/{len(rows)}", flush=True)
     name = "baseline_12rate_pixels" if args.pixels_only else "baseline_12rate_fr_full"
-    summary = audit(results, metrics)
+    summary = audit(results, metrics if args.pixels_only else (*metrics, "ms_ssim_rgb"))
     passed = all(errors[k] <= limits[k] for k in metrics)
     summary.update(legacy_rows=len(legacy), legacy_max_abs_error=errors, legacy_tolerance=limits,
                    legacy_passed=passed, manifest_sha256=digest(args.manifest),
                    legacy_sha256=digest(args.legacy), weights_sha256=model.weights if model else {},
                    python=sys.version, device=args.device if model else "cpu")
+    packages = ["numpy", "scipy", "Pillow"]
+    if model:
+        packages.extend(["torch", "pyiqa", "transformers", "timm"])
+        summary["ms_ssim"] = "pyiqa ms_ssim, test_y_channel=True (historical YIQ luminance)"
+        summary["ms_ssim_rgb"] = "pyiqa ms_ssim, test_y_channel=False (RGB)"
+    summary["versions"] = {k: version(k) for k in packages}
     out = args.output_dir
     audit_name = "baseline_12rate_pixels_audit.json" if args.pixels_only else "baseline_12rate_audit.json"
     atomic(out / audit_name, json.dumps(summary, indent=2, allow_nan=False) + "\n")

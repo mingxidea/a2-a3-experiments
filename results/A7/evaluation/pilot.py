@@ -87,9 +87,15 @@ def equivalence(args):
             raise ValueError(f"stale S0 image: {key}")
     archives = {k: panel(read(p), (k,), archive=True) for k, p in
                 [("psnr_db", args.archive_fr), ("dino_mix", args.archive_frozen)]}
+    fr_archive = archives["psnr_db"]
+    same_bytes = 0
+    for key, row in frozen.items():
+        if row["reference_sha256"] != fr_archive[key]["reference_sha256"]:
+            raise ValueError(f"comparison uses a different reference: {key}")
+        same_bytes += row["image_sha256"] == fr_archive[key]["image_sha256"]
     delta = {m: [number(frozen[k], m) - number(a[k], m) for k in KEYS] for m, a in archives.items()}
     means = {m: fmean(v) for m, v in delta.items()}
-    report = dict(rows=len(KEYS), mean_difference=means,
+    report = dict(rows=len(KEYS), byte_identical_pngs=same_bytes, mean_difference=means,
                   max_absolute_difference={m: max(map(abs, v)) for m,v in delta.items()},
                   passed=abs(means["psnr_db"]) < 0.15 and abs(means["dino_mix"]) < 0.005,
                   input_sha256=sha(args.scores), manifest_sha256=sha(args.manifest),
@@ -146,6 +152,14 @@ def compare(arm, base):
                 checks=gates, passed=all(gates.values()))
 
 
+def backup_schedule(results):
+    # Predeclared selection for the conditional training experiment.
+    return max(SCHEMES[1:], key=lambda name: (
+        sum(results[name]["checks"][m] for m in LIMITS),
+        sum(results[name]["improved_metric_counts"][t] for t in ("R_text", "R015")),
+        results[name]["gains"]["R015"]["psnr_db"]))
+
+
 def gate(args):
     receipt = json.loads(args.equivalence.read_text())
     panels, raw = {}, []
@@ -179,7 +193,8 @@ def gate(args):
     atomic(args.output.parent / "pilot_all_metrics.csv", raw)
     atomic(args.output, dict(rows=len(raw), schemes=result, baseline=profiles[SCHEMES[0]][0],
                              baseline_style_conflict=profiles[SCHEMES[0]][1], selected=winner,
-                             next_stage=3 if winner else 2, input_sha256={p.name+":"+read(p)[0]["scheme"]:sha(p) for p in args.scores},
+                             next_stage=3 if winner else 2, stage2_schedule=None if winner else backup_schedule(result),
+                             input_sha256={p.name+":"+read(p)[0]["scheme"]:sha(p) for p in args.scores},
                              ci_method="exact empirical 3-source cluster bootstrap; pilot screening only"))
     return True
 

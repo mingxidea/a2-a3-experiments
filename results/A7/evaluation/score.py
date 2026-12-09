@@ -93,10 +93,22 @@ def main():
     rows = assets(a.manifest, a.image_root, a.reference_root)
     a.output.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(prefix=".a7-score-",dir=a.output.parent) as tmp:
-        scores,receipt = run_frozen(a.evaluator,rows,Path(tmp),a.device)
+        run_dir = Path(tmp)
+        scores,receipt = run_frozen(a.evaluator,rows,run_dir,a.device)
+        # Preserve the exact bytes bound by the A6 receipt after its scratch directory closes.
+        archive = a.output.parent / (a.output.stem + "_frozen")
+        archive.mkdir(exist_ok=True)
+        backend_dir = run_dir / "work" / "evaluation"
+        archived = [run_dir / "points.csv", run_dir / "official_nr_receipt.json",
+                    backend_dir / "free_inputs.csv", backend_dir / "free_a5.csv",
+                    backend_dir / "free_a5.receipt.json", backend_dir / "free_lpips.csv",
+                    backend_dir / "free_clipcsd.csv"]
+        receipt["frozen_files_sha256"] = {file.name: sha(file) for file in archived}
+        for file in archived:
+            file.replace(archive / file.name)
     sys.path.insert(0,str(Path(__file__).resolve().parents[1] / "stage0"))
     from baseline import FullReference
-    scorer = FullReference(device=a.device, torch_hub=os.environ.get("A6_LPIPS_HUB"))
+    scorer = FullReference(device=a.device, torch_hub=os.environ.get("A6_LPIPS_HUB"), include_rgb_ms=True)
     table = panel(scores)
     inputs = {r["id"]:r for r in rows}
     for (src,style,tag),row in table.items():

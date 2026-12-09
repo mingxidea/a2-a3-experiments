@@ -104,3 +104,18 @@ PSNR 门禁同时要求 R015→R220 相对 S0 的增益差区间下界大于零�
 在 kodim03 的 R220 Vector 图中，S4 恢复了帽子沿斜线排列、左大右小的构图，但画出的帽子变少，矢量风格的平涂也变弱。对应的 PSNR 从 S0 的 8.22 dB 升至 14.20 dB，目标风格 R03 从 0.904 降至 0.475。[kodim03 原图与六种方案](stage1_pilot/visual_check_kodim03.jpg)
 
 在 kodim23 的同档 Vector 图中，S4 更接近原图两只鹦鹉一低一高的布局，鸟头比例仍偏大。R03 从 S0 的 0.862 降至 0.348。这两张固定案例说明了构图和风格评分可能沿不同方向变化，出现频率应结合上表的配对计数判断。[kodim23 原图与六种方案](stage1_pilot/visual_check_kodim23.jpg)
+
+
+## Stage 2 高噪训练先导
+
+共计 240 个有效观测。
+
+|配置|R015 → R220 平均 PSNR 增益 (dB)|三源配对增益差 95% 区间 (dB)|未通过项|
+|---|---:|---|---|
+|T1_beta25_80s__S0_baseline|0.999|[-0.048, 0.026]|endpoints、psnr、csd_top1|
+|T1_beta25_80s__S1_early_content_ramp|1.930|[0.133, 2.251]|csd_top1|
+|T2_beta25_relaxed__S0_baseline|1.098|[0.044, 0.137]|psnr、csd_top1|
+|T2_beta25_relaxed__S1_early_content_ramp|2.901|[0.265, 4.286]|nr_r03_target_style_score、csd_top1|
+
+两组条件训练均未产生通过门禁的配置，实验止于先导。
+[全部门禁与护栏差值](stage2/stage2_gate_comparison.json)

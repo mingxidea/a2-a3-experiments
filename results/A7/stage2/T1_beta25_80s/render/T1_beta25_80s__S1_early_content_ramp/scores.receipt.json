@@ -1,0 +1,137 @@
+{
+  "python": "/tmp/a5-nr-env/bin/python",
+  "python_version": "3.12.12",
+  "versions": {
+    "transformers": "4.37.2",
+    "numpy": "2.2.6",
+    "Pillow": "12.1.1",
+    "pyiqa": "0.1.13",
+    "timm": "1.0.31"
+  },
+  "backends": [
+    {
+      "script": "/root/cloud-storage/A5-20261208/results/A5/decoupled-eval/predict_decoupled_a5.py",
+      "pid": 6059,
+      "python": "/tmp/a5-nr-env/bin/python"
+    },
+    {
+      "script": "/root/a7/inputs/reproduce/lpips/lpips_a6.py",
+      "pid": 6094,
+      "python": "/tmp/a5-nr-env/bin/python"
+    },
+    {
+      "script": "/root/a7/inputs/reproduce/clipcsd/clip_csd_a6.py",
+      "pid": 6102,
+      "python": "/tmp/a5-nr-env/bin/python"
+    }
+  ],
+  "evaluator_sha256": "c7d6897ceafd807f6b063518bb064b4095b263517cbf103e12e85dbee0a0489b",
+  "official": {
+    "frozen": true,
+    "distinct_pids": true,
+    "frozen_reason": "both official NR metrics were scored on CPU in their own child process with SHA-256 pinned weights and a hash-bound score file",
+    "rows": 60,
+    "device": "cuda",
+    "evalbundle": {
+      "freeze_sha256": "727c4a9a918f1b50a94b607f90c21d0d43302b8ef02d8289d7bacab77ce3e5a7",
+      "nr_r03_sha256": "ed434f0fe1d28ed260f9eedb78c5a23e0184b2996571430fedb179a98d9e431b",
+      "koniq_sha256": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c",
+      "dino_sha256": {
+        "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+        "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+        "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+      }
+    },
+    "inputs_sha256": "5b7b94baeddb683808e6fb77d3e7def7607ce866cff3b08c566e347bf79efe2e",
+    "output_sha256": "9c59931cf5b5115c76bb644433fd39013b18e453144ff1d179dc4b6749234b34",
+    "workers": {
+      "topiq_nr": {
+        "metric": "topiq_nr",
+        "pid": 6071,
+        "protocol": "e43cc01764c344973fd73b16eea74400125b86323812a8c752c43bf8f8754f9b",
+        "inventory_sha256": "19fd9187785e985db8539ff72698f5fc8e4373de243b7092dc3f68673d8fdcd0",
+        "weights_sha256": {
+          "/root/cloud-storage/A3-kodak24-lowrate-20261205/scoring-inputs/a2-a3-experiments/work/topiq/weights/cfanet_nr_koniq_res50-9a73138b.pth": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"
+        },
+        "applicable": 60,
+        "scored": 60,
+        "cache_hits": 0,
+        "inferences": 60,
+        "missing": 0
+      },
+      "liqe": {
+        "metric": "liqe",
+        "pid": 6080,
+        "protocol": "0a8f58a56d87ce95a7ead8776e4755772b17c995a200c3247dffdb6503e72203",
+        "inventory_sha256": "19fd9187785e985db8539ff72698f5fc8e4373de243b7092dc3f68673d8fdcd0",
+        "weights_sha256": {
+          "/root/cloud-storage/A5-20261208/quality-weights/liqe_koniq.pt": "404c1a20ccfa75658b01f6a36ae0cc004b0a0ca8f950f5335b9e9f6d9bf186a3",
+          "/root/cloud-storage/A5-20261208/quality-weights/ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+        },
+        "applicable": 60,
+        "scored": 60,
+        "cache_hits": 0,
+        "inferences": 60,
+        "missing": 0
+      }
+    },
+    "pids": [
+      6071,
+      6080
+    ],
+    "points": "/root/a7/stage2/T1_beta25_80s/render/T1_beta25_80s__S1_early_content_ramp/.a7-score-77wzkm5t/points.csv",
+    "points_sha256": "2e29b3c1e01f19f9aedd4bae04c76bb12e6428126c132341b4ec583d20bdd7cf",
+    "columns": 47
+  },
+  "lpips_worker": {
+    "metric": "lpips",
+    "pid": 6095,
+    "protocol": "5c2f1c97cc9b070b22eea89a090d88b8da8fd688c40dbd91e2a13c1f4d3a3d3e",
+    "inventory_sha256": "8d5c7cd902f6b645b027cd499db77a7265ca4efcba51b690ac3f790b8ac64686",
+    "weights_sha256": {
+      "/root/a7/models/hub/checkpoints/alexnet-owt-7be5be79.pth": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+      "/tmp/a5-nr-env/lib/python3.12/site-packages/lpips/weights/v0.1/alex.pth": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0"
+    },
+    "applicable": 60,
+    "scored": 60,
+    "cache_hits": 0,
+    "inferences": 60,
+    "missing": 0,
+    "driver_pid": 6094,
+    "runs": 1,
+    "elapsed_s": 14.368,
+    "workspace": "/root/a7/stage2/T1_beta25_80s/render/T1_beta25_80s__S1_early_content_ramp/.a7-score-77wzkm5t/work/evaluation/lpips-workspace",
+    "manifest": "/root/a7/stage2/T1_beta25_80s/render/T1_beta25_80s__S1_early_content_ramp/.a7-score-77wzkm5t/work/evaluation/lpips-workspace/inputs.lpips.json",
+    "command": [
+      "/tmp/a5-nr-env/bin/python",
+      "-B",
+      "/root/repo/results/A3/rd-k32768/score.py",
+      "--worker",
+      "lpips",
+      "--input",
+      "/root/a7/stage2/T1_beta25_80s/render/T1_beta25_80s__S1_early_content_ramp/.a7-score-77wzkm5t/work/evaluation/lpips-workspace/inputs.lpips.json",
+      "--workspace",
+      "/root/a7/stage2/T1_beta25_80s/render/T1_beta25_80s__S1_early_content_ramp/.a7-score-77wzkm5t/work/evaluation/lpips-workspace",
+      "--torch-hub",
+      "/root/a7/models/hub"
+    ],
+    "lpips_cache_entries": 60
+  },
+  "clip_csd_weights": {
+    "results/codec-demo/centers.npz": "fd6dac4136f4348b75b0d95b7e230519a5820b172ff369a266c5418576dc8082",
+    "work/models/preferences/csd-vit-l/pytorch_model.bin": "40e92fad63a361b8136100cd234c42d401ef9b34ff1748234318929ebcc7e7a1",
+    "work/models/preferences/clip-vit-base-patch32/pytorch_model.bin": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f"
+  },
+  "frozen_files_sha256": {
+    "points.csv": "2e29b3c1e01f19f9aedd4bae04c76bb12e6428126c132341b4ec583d20bdd7cf",
+    "official_nr_receipt.json": "1a80fddb37f6c058d8b3320a4610db69cb6b2bc810238f8469ed2e413b16e5b0",
+    "free_inputs.csv": "5b7b94baeddb683808e6fb77d3e7def7607ce866cff3b08c566e347bf79efe2e",
+    "free_a5.csv": "9c59931cf5b5115c76bb644433fd39013b18e453144ff1d179dc4b6749234b34",
+    "free_a5.receipt.json": "f23abc117afe98fbc5253dd61096613e5b48ae5414645af45c79087acee3af1d",
+    "free_lpips.csv": "649ef60c56d4a36de5a6f2c372a892c95a8b214c0df3ad9848213d7a130ce99d",
+    "free_clipcsd.csv": "2c3dc309c6f75a0bbb56a181a481c644382a4e7941cb5b47d8b9d636c8010d1d"
+  },
+  "manifest_sha256": "24af8e1581458ad2a251bd67f7d5355324b1edf970b38f6edbf43636de5950c2",
+  "scores_sha256": "87748bcf5747fb09b9154f7ff17f557ca23839a1cbe671d12b8c2c35c4b2dbd6",
+  "nr_r03_selectivity": "A6 ten-style estimand unavailable for four-style pilot"
+}

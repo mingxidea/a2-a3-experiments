@@ -1,0 +1,51 @@
+{
+  "inputs_sha256": "5b7b94baeddb683808e6fb77d3e7def7607ce866cff3b08c566e347bf79efe2e",
+  "freeze_sha256": "727c4a9a918f1b50a94b607f90c21d0d43302b8ef02d8289d7bacab77ce3e5a7",
+  "nr_sha256": "ed434f0fe1d28ed260f9eedb78c5a23e0184b2996571430fedb179a98d9e431b",
+  "koniq_sha256": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c",
+  "dino_sha256": {
+    "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+    "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+  },
+  "rows": 60,
+  "device": "cuda",
+  "torch_version": "2.8.0+cu128",
+  "official_workers": {
+    "topiq_nr": {
+      "metric": "topiq_nr",
+      "pid": 6071,
+      "protocol": "e43cc01764c344973fd73b16eea74400125b86323812a8c752c43bf8f8754f9b",
+      "inventory_sha256": "19fd9187785e985db8539ff72698f5fc8e4373de243b7092dc3f68673d8fdcd0",
+      "weights_sha256": {
+        "/root/cloud-storage/A3-kodak24-lowrate-20261205/scoring-inputs/a2-a3-experiments/work/topiq/weights/cfanet_nr_koniq_res50-9a73138b.pth": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"
+      },
+      "applicable": 60,
+      "scored": 60,
+      "cache_hits": 0,
+      "inferences": 60,
+      "missing": 0,
+      "current_scores_sha256": "781873e306f9e941521e4994550bf77341a165f581129b55f481457572345dd9",
+      "cache_sha256": "c01a6554a07db812b2b616cd23d40ea41896a52ce0b86abd92067527138d9308"
+    },
+    "liqe": {
+      "metric": "liqe",
+      "pid": 6080,
+      "protocol": "0a8f58a56d87ce95a7ead8776e4755772b17c995a200c3247dffdb6503e72203",
+      "inventory_sha256": "19fd9187785e985db8539ff72698f5fc8e4373de243b7092dc3f68673d8fdcd0",
+      "weights_sha256": {
+        "/root/cloud-storage/A5-20261208/quality-weights/liqe_koniq.pt": "404c1a20ccfa75658b01f6a36ae0cc004b0a0ca8f950f5335b9e9f6d9bf186a3",
+        "/root/cloud-storage/A5-20261208/quality-weights/ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+      },
+      "applicable": 60,
+      "scored": 60,
+      "cache_hits": 0,
+      "inferences": 60,
+      "missing": 0,
+      "current_scores_sha256": "99321e1008b2861d17a364d509faf62e15902b5994f0a57ecb23181ce41c88ed",
+      "cache_sha256": "0376dc1680fe52f007c577c481244fd8430b8f012a63a50526df0880a1fe0dd1",
+      "text_cache_sha256": "03d39f7e8a572cc1530116d3a7a61f22e2dce5f4ecbf12703b37a446e9278200"
+    }
+  },
+  "output_sha256": "9c59931cf5b5115c76bb644433fd39013b18e453144ff1d179dc4b6749234b34"
+}

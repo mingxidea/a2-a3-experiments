@@ -1,5 +1,5 @@
 {
-  "stage": "Stage 0, S0 equivalence and Stage 1 candidate verification",
+  "stage": "Final: Stage 0, 1 and 2 verified; negative pilot gate",
   "a6_archive_sha256": "105d8aea69394340fc74bede5f38319c8f52fa9c4eff5f266fed6a74ca4ca507",
   "image_reference_hash_pairs_verified": 2880,
   "installed_first_use_pairs_verified": 2880,
@@ -251,5 +251,16 @@
     "packet_binding": "Render receipt matches independent pilot wire audit for both packet SHA-256 values, decoded theta, style, content-frame SHA-256, zero error and byte-derived bpp.",
     "backend_score_binding": "Frozen points and each of the three backend outputs were matched to the corresponding published score cells. LPIPS uses the recorded free_inputs.csv order.",
     "render_receipt_map": "SHA-256 of canonical JSON {receipt path relative to scheme directory: receipt SHA-256}, sorted keys, ASCII, comma/colon separators."
+  },
+  "stage2": {
+    "receipt": "stage2/verification.json",
+    "sha256": "814e5b4b9c6ca2c502630612eb45c4effbb857566aa43d8cf3f37e6408629416",
+    "gate_sha256": "de45c26197feaa5149073f0612b522e624adfd948d46c9c1bcd8ec914eeec242",
+    "rows": 240,
+    "independently_verified_stream_pairs": 96,
+    "training_points_verified": 24,
+    "max_abs_error": 0,
+    "passed": false,
+    "next_stage": null
   }
 }

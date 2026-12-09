@@ -1,0 +1,23 @@
+{
+  "arm": "T2_beta25_relaxed",
+  "steps": 120,
+  "theta_lr": 0.0025,
+  "runtime": {
+    "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+    "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8"
+  },
+  "onestep_z0_diagnostic": {
+    "t": 1.0,
+    "noise_seed": 1073,
+    "mse": 0.0689292773604393,
+    "cosine_similarity": 0.8437362909317017
+  },
+  "max_abs_error": 0,
+  "installed_bytes": 2702,
+  "cap_bytes": 2703,
+  "content_sha256": "d6f8840d44d8c0d4d4518eb29283bfe9192664c9890f53ec6a1671a952f42cc0",
+  "source_fit_sha256": "e92da59a5f5e38419c8cdb66aea9610616f8444439bd8ceb788bc2c0c2c8276a"
+}

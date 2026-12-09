@@ -6,9 +6,11 @@
 
 12 档、2,880 个条件的 Stage 0 基线与码流审计已完成，S0 的 60 张 PNG 已逐字节复现。两者直接用作对照。12 月 10 日 00:05 的云端快照显示，S1、S2、S3、S4 均有 60 张图和正式评分，S4b 已生成 57/60 张，当时六方案汇总尚未落盘。该时点 GitHub 实验分支的提交为 `03016ec`。后续实际状态以阶段回执为准。[基线报告](report.md) · [S0 复现凭证](stage1_pilot/s0_equivalence.json)
 
-## 第一优先级 · 完成 Stage 1 审阅包
+## Stage 1 审阅包
 
-| 待办 | 验收依据 |
+六方案已完成 360/360 个观测。门禁记录为 selected=null、next_stage=2、stage2_schedule=S1_early_content_ramp。两张抽检图、六方案定量表、冻结评测材料和核验记录归入本阶段交付。[门禁](stage1_pilot/stage1_gate_comparison.json) · [定量比较与视觉抽检](report.md) · [核验记录](verification.log)
+
+| 已完成工作 | 验收依据 |
 |---|---|
 | 收齐 S4b 并核对五个候选的冻结评分 | 每组恰有 60 个唯一的源图、风格、码率组合。核对 manifest、评分、渲染与评分回执之间的 SHA-256。 |
 | 汇总六方案并记录判定 | `pilot_all_metrics.csv` 恰有 360 个观测。原样记录 `stage1_gate_comparison.json` 的 selected、next_stage、stage2_schedule 和各项通过情况。保持预注册调度与门槛。 |
@@ -17,7 +19,9 @@
 | 制作两张视觉抽检图 | 交付拼图脚本及 `visual_check_kodim03.jpg`、`visual_check_kodim23.jpg`，每张小于 3 MB。行取油画、Vector、Origami、Rick_Morty 各自的 R015/R220，列为原图和六方案。生成图标注 PSNR、DINO_mix、R03，配对检查构图、风格和伪影。 |
 | 补录证据并发布 | 核对五组各自的三个冻结后端 PID、版本、权重哈希和必需数值列的有限性。四风格面板无法计算的十风格选择性须标记口径。将每组 manifest、scores、评分回执及完整 `scores_frozen/`、汇总、门禁、两张图与脚本纳入实验分支；更新 report.md、verification.log、SHA256SUMS，复核远端文件与提交号。原始 PNG 保存在实验实例。 |
 
-统计门禁落盘与审阅包齐备分别核验。现有回收任务会发布结果表，视觉拼图、冻结中间表、完整并排表和核验日志需要逐件检查。
+## 当前执行点
+
+北京时间 12 月 10 日 01:28，Stage 2 的 T1 已完成 12 个拟合点与两组各 60 张评分，T2 正在拟合。下一决策点是两组训练配置共 240 个观测的门禁。其余计算和发布工作按下列路线执行。
 
 ## 门禁后的计算路线
 

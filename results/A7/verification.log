@@ -1,5 +1,5 @@
 {
-  "stage": "Stage 0 and S0 equivalence",
+  "stage": "Stage 0, S0 equivalence and Stage 1 candidate verification",
   "a6_archive_sha256": "105d8aea69394340fc74bede5f38319c8f52fa9c4eff5f266fed6a74ca4ca507",
   "image_reference_hash_pairs_verified": 2880,
   "installed_first_use_pairs_verified": 2880,
@@ -75,5 +75,181 @@
       "psnr_db": "e0328735a9426b50764b3e546f3f747a9bbcea915871360e92548a4145e7a470",
       "dino_mix": "5d09e8eafaeb5746551888478b5015cf90d4895d4fdc2d4c6ce8f51dd3a0799b"
     }
+  },
+  "stage1_candidate_verification": {
+    "checked_candidates": {
+      "S1_early_content_ramp": {
+        "unique_cells": 60,
+        "rendered_pngs": 60,
+        "matching_render_receipts": 60,
+        "reference_sha256": {
+          "kodim03": "e25ca1ff2f0c0cb5fdfd5f9b0a0bb21ac4c3de3c84a67f35b09a85d3306249db",
+          "kodim13": "bc34a3ce58dea09dce1704c997171602de90cb34d0c8503a988b77f473d39b08",
+          "kodim23": "e3111a2fd4da24af15d6459ef9eacfe54106b38e27b4a21821b75c3f5d2d5baf"
+        },
+        "sorted_render_receipt_map_sha256": "ba3714040a0f4037af2466c020998e7a85615954d9c5ebe3a6d2845c8fae8d09",
+        "manifest_sha256": "88ae6108e2188924a67cb779f53fb7e614d0a728c48009c4a142cf512e47590b",
+        "scores_sha256": "9d19f8fe2be45dd3821231c462d37ddaed99014dffad703e362ded2233b77470",
+        "scores_receipt_sha256": "659aa0ed969daddebc091b474efd4bb11e619b69e959a8a6cf3def7f7f41cf8a",
+        "frozen_files_verified": 7,
+        "backend_pids": {
+          "predict_decoupled_a5.py": 4708,
+          "lpips_a6.py": 4745,
+          "clip_csd_a6.py": 4753
+        },
+        "child_worker_pids": {
+          "topiq_nr": 4719,
+          "liqe": 4733,
+          "lpips_worker": 4746
+        },
+        "finite_numeric_columns": 42
+      },
+      "S2_early_neutral_prompt": {
+        "unique_cells": 60,
+        "rendered_pngs": 60,
+        "matching_render_receipts": 60,
+        "reference_sha256": {
+          "kodim03": "e25ca1ff2f0c0cb5fdfd5f9b0a0bb21ac4c3de3c84a67f35b09a85d3306249db",
+          "kodim13": "bc34a3ce58dea09dce1704c997171602de90cb34d0c8503a988b77f473d39b08",
+          "kodim23": "e3111a2fd4da24af15d6459ef9eacfe54106b38e27b4a21821b75c3f5d2d5baf"
+        },
+        "sorted_render_receipt_map_sha256": "39282b62b7a3792dc3f7aade2f45c57127d693ef9c7a66903616e83c090a0171",
+        "manifest_sha256": "8dbd3e09d703a18c19d116278a362286a6f1aafe5df33940ace9dce652b39f27",
+        "scores_sha256": "d248124736940a6ad131d0709665e1c8a8cfae3035f4036e60a110dcf2b466d8",
+        "scores_receipt_sha256": "0dd9580a57019b90e33d1294ada62ad8a5a2e2884b6a0ddb6eed2d90d61d92e3",
+        "frozen_files_verified": 7,
+        "backend_pids": {
+          "predict_decoupled_a5.py": 4913,
+          "lpips_a6.py": 4954,
+          "clip_csd_a6.py": 4964
+        },
+        "child_worker_pids": {
+          "topiq_nr": 4926,
+          "liqe": 4937,
+          "lpips_worker": 4955
+        },
+        "finite_numeric_columns": 42
+      },
+      "S3_heavy_early_anchor": {
+        "unique_cells": 60,
+        "rendered_pngs": 60,
+        "matching_render_receipts": 60,
+        "reference_sha256": {
+          "kodim03": "e25ca1ff2f0c0cb5fdfd5f9b0a0bb21ac4c3de3c84a67f35b09a85d3306249db",
+          "kodim13": "bc34a3ce58dea09dce1704c997171602de90cb34d0c8503a988b77f473d39b08",
+          "kodim23": "e3111a2fd4da24af15d6459ef9eacfe54106b38e27b4a21821b75c3f5d2d5baf"
+        },
+        "sorted_render_receipt_map_sha256": "48618a6cbee6822d8ccdfb26644f40d15dd89361ddc3a1d6a808b9a232491f57",
+        "manifest_sha256": "2543f386580c9d12e5c88c6123985dce1afe728a1e02b3f63c640ce11a229b7c",
+        "scores_sha256": "ddf8f476c8b5fdc3ae3f51c906f1a30e0ba0c957692a33dd90396f1dd6b4b6b4",
+        "scores_receipt_sha256": "daafacdddb71ee63fe3f2808a3402fb9d5bdb8b2c68add433a31cf7d59a29881",
+        "frozen_files_verified": 7,
+        "backend_pids": {
+          "predict_decoupled_a5.py": 5117,
+          "lpips_a6.py": 5154,
+          "clip_csd_a6.py": 5163
+        },
+        "child_worker_pids": {
+          "topiq_nr": 5130,
+          "liqe": 5141,
+          "lpips_worker": 5155
+        },
+        "finite_numeric_columns": 42
+      },
+      "S4_front_loaded_sigmas": {
+        "unique_cells": 60,
+        "rendered_pngs": 60,
+        "matching_render_receipts": 60,
+        "reference_sha256": {
+          "kodim03": "e25ca1ff2f0c0cb5fdfd5f9b0a0bb21ac4c3de3c84a67f35b09a85d3306249db",
+          "kodim13": "bc34a3ce58dea09dce1704c997171602de90cb34d0c8503a988b77f473d39b08",
+          "kodim23": "e3111a2fd4da24af15d6459ef9eacfe54106b38e27b4a21821b75c3f5d2d5baf"
+        },
+        "sorted_render_receipt_map_sha256": "d805d23d8473a7fb117c539ae1740db73619d6696c433af37fd16a40d871cdfe",
+        "manifest_sha256": "5e986ed07fcede708618f22713c9815bb858f0f56653139011ec7724a1e6f88d",
+        "scores_sha256": "961f6913bdf97f65788f8229dc4bca37bfc70c882a1bd097280fcffa253dc7e0",
+        "scores_receipt_sha256": "333dca55a9b01083cfe411a84d0cc6d828c3c7c0595eea9b9725f3c9f70fa1ee",
+        "frozen_files_verified": 7,
+        "backend_pids": {
+          "predict_decoupled_a5.py": 5319,
+          "lpips_a6.py": 5354,
+          "clip_csd_a6.py": 5363
+        },
+        "child_worker_pids": {
+          "topiq_nr": 5332,
+          "liqe": 5343,
+          "lpips_worker": 5355
+        },
+        "finite_numeric_columns": 42
+      },
+      "S4b_dense_early_sigmas": {
+        "unique_cells": 60,
+        "rendered_pngs": 60,
+        "matching_render_receipts": 60,
+        "reference_sha256": {
+          "kodim03": "e25ca1ff2f0c0cb5fdfd5f9b0a0bb21ac4c3de3c84a67f35b09a85d3306249db",
+          "kodim13": "bc34a3ce58dea09dce1704c997171602de90cb34d0c8503a988b77f473d39b08",
+          "kodim23": "e3111a2fd4da24af15d6459ef9eacfe54106b38e27b4a21821b75c3f5d2d5baf"
+        },
+        "sorted_render_receipt_map_sha256": "a0f6eb59196fe75943276fdeeae79c8e78fdc0c8975e1e2a4e4500380f3739b8",
+        "manifest_sha256": "9987bc94f6ff34d940261fbabe6c7fa57e9b24cc997c6502d9ab402d4c052b84",
+        "scores_sha256": "55b4e097aa9be60b8288451f772059f5926538afaf00d721c0a5e3042040f021",
+        "scores_receipt_sha256": "4b3fb5b24d40cd2091eecd0dbecad2eb168ae9cdb9255990da38c5f2b13671fb",
+        "frozen_files_verified": 7,
+        "backend_pids": {
+          "predict_decoupled_a5.py": 5592,
+          "lpips_a6.py": 5628,
+          "clip_csd_a6.py": 5636
+        },
+        "child_worker_pids": {
+          "topiq_nr": 5603,
+          "liqe": 5614,
+          "lpips_worker": 5629
+        },
+        "finite_numeric_columns": 42
+      }
+    },
+    "required_numeric_nonfinite": 0,
+    "out_of_bounds_paths": 0,
+    "physical_weights_sha256": {
+      "/root/cloud-storage/A4-style-topiq-r03-20261206/followup/r03-727c4a9a918f1b50/results/A4/phase1-topiq-r03/phase13/runs/nr-256-main10-narrow-s20261120/best.pt": "ed434f0fe1d28ed260f9eedb78c5a23e0184b2996571430fedb179a98d9e431b",
+      "/root/cloud-storage/A3-kodak24-lowrate-20261205/scoring-inputs/a2-a3-experiments/work/topiq/weights/cfanet_nr_koniq_res50-9a73138b.pth": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c",
+      "/root/cloud-storage/A3-kodak24-lowrate-20261205/scoring-inputs/a2-a3-experiments/work/models/sc/dinov2-base/config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+      "/root/cloud-storage/A3-kodak24-lowrate-20261205/scoring-inputs/a2-a3-experiments/work/models/sc/dinov2-base/model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+      "/root/cloud-storage/A3-kodak24-lowrate-20261205/scoring-inputs/a2-a3-experiments/work/models/sc/dinov2-base/preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828",
+      "/root/a7/clipcsd/root/results/codec-demo/centers.npz": "fd6dac4136f4348b75b0d95b7e230519a5820b172ff369a266c5418576dc8082",
+      "/root/a7/clipcsd/root/work/models/preferences/csd-vit-l/pytorch_model.bin": "40e92fad63a361b8136100cd234c42d401ef9b34ff1748234318929ebcc7e7a1",
+      "/root/a7/clipcsd/root/work/models/preferences/clip-vit-base-patch32/pytorch_model.bin": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+      "/root/cloud-storage/A5-20261208/quality-weights/liqe_koniq.pt": "404c1a20ccfa75658b01f6a36ae0cc004b0a0ca8f950f5335b9e9f6d9bf186a3",
+      "/root/cloud-storage/A5-20261208/quality-weights/ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+      "/root/a7/models/hub/checkpoints/alexnet-owt-7be5be79.pth": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+      "/tmp/a5-nr-env/lib/python3.12/site-packages/lpips/weights/v0.1/alex.pth": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+      "/root/a7/models/hub/checkpoints/DISTS_weights-f5e65c96.pth": "f5e65c96230b7f6ca995691647d482237e4cab8a50c5c4a5784f219ef0748218",
+      "/root/a7/models/hub/checkpoints/vgg16-397923af.pth": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0"
+    },
+    "r03_selectivity": "Ten-style column is intentionally empty. Pilot4 selectivity was independently reproduced within each source/rate over three other rendered styles.",
+    "python": "/tmp/a5-nr-env/bin/python",
+    "python_version": "3.12.12",
+    "versions": {
+      "transformers": "4.37.2",
+      "numpy": "2.2.6",
+      "Pillow": "12.1.1",
+      "pyiqa": "0.1.13",
+      "timm": "1.0.31"
+    },
+    "pooled_rows": 360,
+    "all_metrics_sha256": "8effd11a4f5674f9be65d3af85fa9b5d48216e70f4228082d596cd7da891b9e0",
+    "gate_sha256": "b54b8f0a20ac7b62da2ed41bda21a8c3941060d9dad225e6531d9e47937a5057",
+    "evaluator_sha256": "c7d6897ceafd807f6b063518bb064b4095b263517cbf103e12e85dbee0a0489b",
+    "freeze_sha256": "727c4a9a918f1b50a94b607f90c21d0d43302b8ef02d8289d7bacab77ce3e5a7",
+    "selected": null,
+    "next_stage": 2,
+    "stage2_schedule": "S1_early_content_ramp",
+    "frozen_candidate_files_retrieved": 35,
+    "candidate_png_receipt_reference_checks": 300,
+    "reference_binding": "SHA-256 of cloud reference PNG equals Stage 0 paired row and frozen A5 worker input for each cell.",
+    "packet_binding": "Render receipt matches independent pilot wire audit for both packet SHA-256 values, decoded theta, style, content-frame SHA-256, zero error and byte-derived bpp.",
+    "backend_score_binding": "Frozen points and each of the three backend outputs were matched to the corresponding published score cells. LPIPS uses the recorded free_inputs.csv order.",
+    "render_receipt_map": "SHA-256 of canonical JSON {receipt path relative to scheme directory: receipt SHA-256}, sorted keys, ASCII, comma/colon separators."
   }
 }

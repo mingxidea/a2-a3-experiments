@@ -1,0 +1,211 @@
+{
+  "status": "PASS",
+  "tolerance": 1e-05,
+  "nr": {
+    "source": "kodim03",
+    "images": 40,
+    "scalars": 400,
+    "max_abs_diff": 6.854534149169922e-07
+  },
+  "fr": {
+    "images": 24,
+    "scalars": 504,
+    "max_abs_diff": 5.960464477539062e-07,
+    "status": "checked",
+    "anchors": [
+      {
+        "id": "kodim01-R015/Vector",
+        "image_sha256": "183b6a46ea4789f71fcc9ceb6cd2431c49ef62d67cde667ea8fd4875cf53bf6b",
+        "image_path": "results/render/out/kodim01-R015/Vector.png",
+        "style_max": 5.364418029785156e-07,
+        "joint_max": 5.662441253662109e-07,
+        "content": 2.5331974029541016e-07
+      },
+      {
+        "id": "kodim02-R015/Pop_Art",
+        "image_sha256": "ba54343435d23f9d394ea83ab37fa7744a3f15d9653ef8e879bbc4506be3a37b",
+        "image_path": "results/render/out/kodim02-R015/Pop_Art.png",
+        "style_max": 2.086162567138672e-07,
+        "joint_max": 2.086162567138672e-07,
+        "content": 2.9802322387695312e-08
+      },
+      {
+        "id": "kodim03-R015/LEGO",
+        "image_sha256": "dc051f81deda3e5ba96b0b64c0c376288e9ae97e2f4d0872adb8988cfcc8f9b9",
+        "image_path": "results/render/out/kodim03-R015/LEGO.png",
+        "style_max": 2.384185791015625e-07,
+        "joint_max": 2.384185791015625e-07,
+        "content": 2.682209014892578e-07
+      },
+      {
+        "id": "kodim04-R015/Line",
+        "image_sha256": "288245e463e12d340dae134e5acaca727551d9e8898f55d963b20911626edb76",
+        "image_path": "results/render/out/kodim04-R015/Line.png",
+        "style_max": 2.384185791015625e-07,
+        "joint_max": 2.384185791015625e-07,
+        "content": 5.960464477539063e-08
+      },
+      {
+        "id": "kodim05-R015/Poly",
+        "image_sha256": "8ba5cd4c660eedde149da4abf878ec1f6427814a716d3d08e3206f8e23079f64",
+        "image_path": "results/render/out/kodim05-R015/Poly.png",
+        "style_max": 4.470348358154297e-07,
+        "joint_max": 4.76837158203125e-07,
+        "content": 3.8743019104003906e-07
+      },
+      {
+        "id": "kodim06-R015/Origami",
+        "image_sha256": "0103e2643f33638912b0ad453d08a7b22415c3cce3091168dffae5e2b92ad14a",
+        "image_path": "results/render/out/kodim06-R015/Origami.png",
+        "style_max": 2.384185791015625e-07,
+        "joint_max": 2.384185791015625e-07,
+        "content": 1.7881393432617188e-07
+      },
+      {
+        "id": "kodim07-R015/Oil_Painting",
+        "image_sha256": "6520fa2b014c2691d95955ab962bd406ac5494f94aafa0dddf18e6375a594d08",
+        "image_path": "results/render/out/kodim07-R015/Oil_Painting.png",
+        "style_max": 2.384185791015625e-07,
+        "joint_max": 2.980232238769531e-07,
+        "content": 5.066394805908203e-07
+      },
+      {
+        "id": "kodim08-R015/3D_Chibi",
+        "image_sha256": "a93d7cf0bd225752a2eab81b3bba488390e7e234c0bdd91bc13b1c56d8985476",
+        "image_path": "results/render/out/kodim08-R015/3D_Chibi.png",
+        "style_max": 1.7881393432617188e-07,
+        "joint_max": 2.384185791015625e-07,
+        "content": 5.960464477539062e-07
+      },
+      {
+        "id": "kodim09-R015/Rick_Morty",
+        "image_sha256": "671bcf35d02bd9e9c6434c91ed99fac7e2255cbb7caa18f3ee69c5d6d46983be",
+        "image_path": "results/render/out/kodim09-R015/Rick_Morty.png",
+        "style_max": 2.384185791015625e-07,
+        "joint_max": 2.086162567138672e-07,
+        "content": 1.1920928955078125e-07
+      },
+      {
+        "id": "kodim10-R015/Ghibli",
+        "image_sha256": "da76016757ced27dc391307fbeb330246d0efdd4d26f9584ccd63cf0c64c4f4b",
+        "image_path": "results/render/out/kodim10-R015/Ghibli.png",
+        "style_max": 2.682209014892578e-07,
+        "joint_max": 2.682209014892578e-07,
+        "content": 4.172325134277344e-07
+      },
+      {
+        "id": "kodim11-R015/Vector",
+        "image_sha256": "69246fc0cadae9a1a45068dbff94c0d3b5203fb22dc5f28e3d7dbe789e3467b7",
+        "image_path": "results/render/out/kodim11-R015/Vector.png",
+        "style_max": 3.2782554626464844e-07,
+        "joint_max": 3.2782554626464844e-07,
+        "content": 1.4901161193847656e-08
+      },
+      {
+        "id": "kodim12-R015/Pop_Art",
+        "image_sha256": "eaf6ef2ffa697a0f106a9cc66cb350008db8ff8c9c612e663c53aca8797f757d",
+        "image_path": "results/render/out/kodim12-R015/Pop_Art.png",
+        "style_max": 2.384185791015625e-07,
+        "joint_max": 2.384185791015625e-07,
+        "content": 1.4901161193847656e-07
+      },
+      {
+        "id": "kodim13-R015/LEGO",
+        "image_sha256": "6326b09f9dbd9d4756288361142c04da5e28f5e5915f8d6c77f7eb25f0114e99",
+        "image_path": "results/render/out/kodim13-R015/LEGO.png",
+        "style_max": 2.384185791015625e-07,
+        "joint_max": 2.980232238769531e-07,
+        "content": 5.662441253662109e-07
+      },
+      {
+        "id": "kodim14-R015/Line",
+        "image_sha256": "c108b004f83ecbe1aefe834694455685dc03e7637f5c8285504cdea4a2fb6f0e",
+        "image_path": "results/render/out/kodim14-R015/Line.png",
+        "style_max": 1.4901161193847656e-07,
+        "joint_max": 1.4901161193847656e-07,
+        "content": 0.0
+      },
+      {
+        "id": "kodim15-R015/Poly",
+        "image_sha256": "6f148f13fd3240581729988d26011fb7133246a77f511d28e7ce59731382e555",
+        "image_path": "results/render/out/kodim15-R015/Poly.png",
+        "style_max": 3.5762786865234375e-07,
+        "joint_max": 3.5762786865234375e-07,
+        "content": 0.0
+      },
+      {
+        "id": "kodim16-R015/Origami",
+        "image_sha256": "92af639e29cd6bb036cbc612c6596a756a6f4b922c7dd55721761fcfde7664ac",
+        "image_path": "results/render/out/kodim16-R015/Origami.png",
+        "style_max": 4.172325134277344e-07,
+        "joint_max": 4.172325134277344e-07,
+        "content": 1.1920928955078125e-07
+      },
+      {
+        "id": "kodim17-R015/Oil_Painting",
+        "image_sha256": "ca8e62316a99e95daba4150b7327fa150c74e4602223cb89ce3ed3230a7945d8",
+        "image_path": "results/render/out/kodim17-R015/Oil_Painting.png",
+        "style_max": 4.172325134277344e-07,
+        "joint_max": 4.172325134277344e-07,
+        "content": 0.0
+      },
+      {
+        "id": "kodim18-R015/3D_Chibi",
+        "image_sha256": "75271fb76b94a0d8133ec4ee52407944797ae706219f3c5fe8f03164df895c04",
+        "image_path": "results/render/out/kodim18-R015/3D_Chibi.png",
+        "style_max": 2.384185791015625e-07,
+        "joint_max": 2.980232238769531e-07,
+        "content": 2.384185791015625e-07
+      },
+      {
+        "id": "kodim19-R015/Rick_Morty",
+        "image_sha256": "d3aab1dadac315c6cc95cd567151a34f0cee5dbadcb53b82ca4ecb4c97904d1e",
+        "image_path": "results/render/out/kodim19-R015/Rick_Morty.png",
+        "style_max": 2.980232238769531e-07,
+        "joint_max": 2.980232238769531e-07,
+        "content": 5.960464477539063e-08
+      },
+      {
+        "id": "kodim20-R015/Ghibli",
+        "image_sha256": "17140a48e98b5153998f09ecca172f9adf92ea901aa310fa661efdf4224ceffd",
+        "image_path": "results/render/out/kodim20-R015/Ghibli.png",
+        "style_max": 2.980232238769531e-07,
+        "joint_max": 2.980232238769531e-07,
+        "content": 5.960464477539063e-08
+      },
+      {
+        "id": "kodim21-R015/Vector",
+        "image_sha256": "4b5667dc546d266fb7d3ea7d6af8bba3a6406051fb52d837e7f4f823ca14441d",
+        "image_path": "results/render/out/kodim21-R015/Vector.png",
+        "style_max": 2.980232238769531e-07,
+        "joint_max": 2.980232238769531e-07,
+        "content": 1.1920928955078125e-07
+      },
+      {
+        "id": "kodim22-R015/Pop_Art",
+        "image_sha256": "63d72a42c38492eb233f33b8f8c54934c1b458839a9a2b3058b0bbeff139f33a",
+        "image_path": "results/render/out/kodim22-R015/Pop_Art.png",
+        "style_max": 1.1920928955078125e-07,
+        "joint_max": 1.7881393432617188e-07,
+        "content": 1.4901161193847656e-07
+      },
+      {
+        "id": "kodim23-R015/LEGO",
+        "image_sha256": "52cf2cf0acc05d7189fbec44ea23428aeb1fc300fffcba13d0b7914523fdc990",
+        "image_path": "results/render/out/kodim23-R015/LEGO.png",
+        "style_max": 2.384185791015625e-07,
+        "joint_max": 2.384185791015625e-07,
+        "content": 2.980232238769531e-07
+      },
+      {
+        "id": "kodim24-R015/Line",
+        "image_sha256": "364f5eb6175407f0ecd65f73cf228e3fd63a1970c67faeef9db6f23525afc35c",
+        "image_path": "results/render/out/kodim24-R015/Line.png",
+        "style_max": 2.384185791015625e-07,
+        "joint_max": 2.384185791015625e-07,
+        "content": 5.960464477539063e-08
+      }
+    ],
+    "note": "R015 archived PNGs"
+  }
+}

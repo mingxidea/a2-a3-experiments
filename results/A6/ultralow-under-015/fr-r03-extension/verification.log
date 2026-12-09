@@ -1,0 +1,9 @@
+[PASS] FROZEN_ASSETS_SHA256  6 pinned files, 3 calibration hashes, A4 Git blob, 960 receiver PNGs and 24 Kodak originals
+[PASS] PHASE0_REGRESSION  NR 400 values max=6.85453415e-07, FR 504 values max=5.960464477539062e-07
+[PASS] ROW_COUNTS_AND_KEYS  960 new rows, 2880 full rows, 12 summaries, complete finite keyed grids
+[PASS] SCORE_BOUNDS_AND_HINGE  31 bounded scores per image, target and all 10 joint inequalities, 25920 cross-style pairs per head
+[PASS] SUMMARY_12RATE_ALIGNMENT  maximum absolute errors {'installed_bpp_mean': 0.0, 'nr_r03_target_style_score_mean': 0.0, 'dino_mix_mean': 0.0}; source-paired tables verified; baseline scored
+[PASS] FIGURES_COMPLETE  5 x 300-dpi PNG and vector PDF, 4 README tables match CSVs
+[PASS] NON_DESTRUCTIVE_GUARD  git status and diff against 5eb01733d2b1 preserve all protected paths
+[PASS] REPRODUCIBLE_RECEIPT  FP32 NVIDIA GeForce RTX 4060 Laptop GPU, complete file manifests, intact-only scope, NR replay 1.01e-06
+8/8 PASS

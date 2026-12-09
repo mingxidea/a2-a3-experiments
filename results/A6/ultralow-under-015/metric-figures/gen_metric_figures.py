@@ -18,16 +18,15 @@ SOURCES = [f"kodim{i:02}" for i in range(1, 25)]
 STYLES = {"Vector","Pop_Art","LEGO","Line","Poly","Origami","Oil_Painting","3D_Chibi","Rick_Morty","Ghibli"}
 ARCHIVE_METRICS = ("psnr_db", "ssim", "dists", "qualiclip", "qrealign", "fr_r03_target_style_score")
 A6_METRICS = ("dino_mix","lpips_cpu","clip_i_cpu","official_topiq_nr_cpu","liqe_cpu","nr_r03_target_style_score","csd_top1")
-BLUE = "#205477"
-PAPER = "#ffffff"
-TEXT = "#172d38"
-MUTED = "#506674"
-GRID = "#e1e8ea"
+A3_COLOR = "#D55E00"
+SECONDARY = "#0072B2"
+PAPER = "white"
+MUTED = "0.32"
 CODECS = {
-    "A3": ("A3 风格建模", "#ab451f", "o", "-"),
-    "vtm_yuv444": ("VTM 4:4:4", "#176e9a", "s", "--"),
-    "mbt2018": ("MBT2018", "#21806b", "^", "-."),
-    "cheng2020-anchor": ("Cheng2020 Anchor", "#69528b", "D", ":"),
+    "A3": ("A3 风格建模", A3_COLOR, "o"),
+    "vtm_yuv444": ("VTM 4:4:4", "#56B4E9", "s"),
+    "mbt2018": ("MBT2018", "#009E73", "^"),
+    "cheng2020-anchor": ("Cheng2020 Anchor", "#7F7F7F", "D"),
 }
 
 
@@ -80,9 +79,9 @@ def style():
     family = next((f for f in ("Microsoft YaHei","Noto Sans CJK SC","Source Han Sans CN","SimHei") if f in installed), None)
     if not family:
         raise RuntimeError("Install a Simplified Chinese font, e.g. Noto Sans CJK SC")
-    plt.rcParams.update({"font.family":[family,"DejaVu Sans"], "font.size":9, "pdf.fonttype":42,
-                         "ps.fonttype":42,"axes.unicode_minus":False,"text.color":TEXT,
-                         "axes.labelcolor":MUTED,"xtick.color":MUTED,"ytick.color":MUTED,
+    plt.rcParams.update({"font.family":["DejaVu Sans",family], "font.size":8.5, "pdf.fonttype":42,
+                         "ps.fonttype":42,"axes.unicode_minus":False,"text.color":"black",
+                         "axes.labelcolor":"black","xtick.color":"black","ytick.color":"black",
                          "axes.spines.top":False,"axes.spines.right":False})
 
 
@@ -90,25 +89,38 @@ def structure(title, sub, rows, cols, cross=False):
     height = {1:4.5,2:7.0}[rows]
     fig, axes = plt.subplots(rows,cols,figsize=(12 if cols==3 else 10.4,height),squeeze=False)
     fig.patch.set_facecolor(PAPER)
-    fig.subplots_adjust(left=.078,right=.978,top=.70 if rows==1 else (.76 if cross else .81),
-                        bottom=.26 if rows==1 else .165,hspace=.61 if cross else .58,wspace=.32)
-    fig.text(.062,.955,title,fontsize=18,weight="bold",va="top")
-    fig.text(.064,.855 if rows==1 else .891,sub,fontsize=9.2,color=MUTED,va="top")
+    fig.subplots_adjust(left=.078,right=.978,top=.70 if rows==1 else .81,
+                        bottom=.26 if rows==1 else (.19 if cross else .165),hspace=.61 if cross else .58,wspace=.32)
+    fig.text(.062,.955,title,fontsize=14,weight="bold",va="top")
+    fig.text(.064,.855 if rows==1 else .891,sub,fontsize=8.5,color=MUTED,va="top")
     return fig, axes.ravel()
 
 
-def base_axis(ax, title, ticks, lower, upper):
-    ax.set_title(title,loc="left",fontsize=11,weight="bold",pad=9)
+def base_axis(ax, title, lower=.002):
+    ax.set_title(title, loc="left", fontsize=10, weight="bold", pad=7)
     ax.set_xscale("log")
-    ax.set_xlim(lower,upper)
+    ax.set_xlim(lower, .24)
+    ticks = [.005, .015, .035, .080, .120, .220]
     ax.set_xticks(ticks, [f"{x:g}" for x in ticks])
-    ax.xaxis.set_minor_locator(ticker.NullLocator())
+    ax.minorticks_off()
+    ax.tick_params(labelsize=8)
+    ax.tick_params(axis="x", labelsize=7.3)
     ax.yaxis.set_major_locator(ticker.MaxNLocator(nbins=4))
-    ax.grid(axis="y", color=GRID,linewidth=.75)
+    ax.grid(axis="y", color="0.85", lw=.6, alpha=.8)
     ax.set_axisbelow(True)
-    ax.spines["left"].set_visible(False)
-    ax.spines["bottom"].set_color("#9aa9af")
-    ax.tick_params(length=0,pad=4,labelsize=8)
+    for guide in (.005, .015, .120):
+        ax.axvline(guide, color="0.55", lw=.8, ls=(0, (1, 2.2)), zorder=0)
+
+
+def rate_curve(ax, x, mid, lo, hi, tags, color=A3_COLOR):
+    mask = np.asarray(tags) != "R_text"
+    ax.fill_between(x[mask], lo[mask], hi[mask], color=color, alpha=.15, lw=0)
+    ax.plot(x[mask], mid[mask], color=color, lw=2.2, marker="o", ms=4.6,
+            mec="white", mew=.6, zorder=4)
+    if not mask.all():
+        ax.errorbar(x[~mask], mid[~mask], yerr=[mid[~mask]-lo[~mask], hi[~mask]-mid[~mask]],
+                    fmt="D", ms=6, mfc="white", mec=color, mew=1.3, ecolor=color,
+                    elinewidth=.8, capsize=2, zorder=5)
 
 
 def save(fig, dest, name):
@@ -120,24 +132,21 @@ def save(fig, dest, name):
 def metric_fig(data, rates, dest, name, title, sub, panels, cols):
     rows = len(panels)//cols
     fig, axes = structure(title, sub, rows, cols)
-    for ax,(key,label) in zip(axes,panels):
+    for index, (ax, (key, label)) in enumerate(zip(axes, panels)):
         tags = [t for t in TAGS if t in data[key]]
         x = np.array([rates[t] for t in tags])
         factor = 100 if key=="csd_top1" else 1
         mid, lo, hi = np.array([data[key][t] for t in tags]).T*factor
-        base_axis(ax,label,[.003,.01,.03,.1,.22],.00196,.255)
-        ax.axvspan(.00196,.015,color="#eef5f6",zorder=-2)
-        # Independent point estimates for the sparse, four-rate historical metrics.
-        if len(tags)==4:
-            ax.errorbar(x,mid,yerr=[mid-lo,hi-mid],fmt="o",color=BLUE,capsize=3,ms=4)
+        base_axis(ax, f"({chr(97 + index)}) {label}")
+        color = SECONDARY if key in ("csd_top1", "liqe_cpu") else A3_COLOR
+        if len(tags) == 4:
+            ax.errorbar(x, mid, yerr=[mid-lo,hi-mid], fmt="o", color=color, capsize=3,
+                        ms=4.6, mec="white", mew=.6)
         else:
-            ax.fill_between(x,lo,hi,color="#bad2de",alpha=.55,lw=0)
-            ax.plot(x,mid,color=BLUE,lw=1.7,marker="o",ms=3.6)
-        if "R_text" in tags:
-            ax.plot(x[0],mid[0],marker="D",ms=6,mfc="white",mec=BLUE,mew=1.45)
+            rate_curve(ax, x, mid, lo, hi, tags, color)
         ax.margins(y=.17)
     fig.text(.51,.153 if rows==1 else .095,"平均实际码率（风格已安装，bpp，对数刻度）",ha="center",fontsize=9.3)
-    fig.text(.064,.045,"浅色背景为低于 0.015 bpp 区间。空心菱形为纯文本档。误差带或误差棒为按 24 张源图重采样的 95% 置信区间。",fontsize=8.2,color=MUTED)
+    fig.text(.064,.045,"竖虚线标示 0.005、0.015、0.120 bpp。空心菱形为纯文本档。误差带或误差棒为按 24 张源图重采样的 95% 置信区间。",fontsize=8.2,color=MUTED)
     save(fig,dest,name)
 
 
@@ -149,17 +158,17 @@ def comparison(a6, dest):
                           "A3 生成目标风格图；VVC 与 CompressAI 重建原照。每个设置均须让全部 24 张源图通过预算上限。",2,2,True)
     metrics = (("dino_mix_mean","DINOv2 空间内容相似度 ↑"),("lpips_mean","LPIPS 感知距离 ↓"),
                ("official_topiq_nr_mean","官方 TOPIQ-NR 技术画质 ↑"),("liqe_mean","LIQE 技术画质 ↑"))
-    for ax,(metric,label) in zip(axes,metrics):
-        base_axis(ax,label,[.005,.01,.02,.055,.12,.22],.0044,.25)
-        for codec,(human,color,marker,ls) in CODECS.items():
+    for index, (ax, (metric, label)) in enumerate(zip(axes, metrics)):
+        base_axis(ax, f"({chr(97 + index)}) {label}", lower=.0044)
+        for codec,(human,color,marker) in CODECS.items():
             part=sorted((r for r in records if r["codec"]==codec),key=lambda r:float(r["budget"]))
             assert [float(r["budget"]) for r in part]==budgets
             assert all(int(r["coverage_sources"])==24 and float(r["actual_bpp_max"])<=float(r["budget"])+1e-12 and r["selected_by"]=="dino_mix" for r in part)
             ax.plot(budgets,[float(r[metric]) for r in part],label=human,color=color,
-                    marker=marker,linestyle=ls,lw=1.9,ms=3.7)
-    fig.legend(*axes[0].get_legend_handles_labels(),loc="upper left",bbox_to_anchor=(.059,.862),
+                    marker=marker, lw=2.2 if codec=="A3" else 1.0, ms=4.6 if codec=="A3" else 3.1)
+    fig.legend(*axes[0].get_legend_handles_labels(),loc="lower center",bbox_to_anchor=(.51,.050),
                ncol=4,frameon=False,fontsize=9)
-    fig.text(.51,.094,"逐图码率上限（bpp，对数刻度）",ha="center")
+    fig.text(.51,.116,"逐图码率上限（bpp，对数刻度）",ha="center")
     fig.text(.064,.044,"每种方法在各预算内按平均 DINO 分选定一个设置，四个面板沿用同一设置。实际平均码率可以低于横轴标注的上限。",fontsize=8.2,color=MUTED)
     save(fig,dest,"04_codec_budgets")
 

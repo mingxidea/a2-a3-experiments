@@ -47,3 +47,19 @@ A6 容器的 SHA-256 为 `105d8aea69394340fc74bede5f38319c8f52fa9c4eff5f266fed6a
 S0 已完成全部 60 张渲染，60 张 PNG 均与原归档逐字节相同。冻结环境独立重算后，PSNR 逐图差为零；DINO_mix 平均差为 8.69×10⁻⁹，最大绝对差为 7.75×10⁻⁷。原包、显式 30 步循环和评测链通过先导复现门禁。[复现凭证](stage1_pilot/s0_equivalence.json) · [冻结评分](stage1_pilot/S0_baseline/scores.csv)
 
 这 60 个条件下，历史 R015 → R220 平均 PSNR 增益已为 1.009 dB，R120 → R220 已为 0.214 dB。比较候选调度时需用该子集的同包 S0 作对照。五组候选按预定参数顺序运行，门禁结论待取得全部 360 个观测后更新。
+
+
+## Stage 1 六方案先导
+
+共计 360 个有效观测。
+
+|配置|R015 → R220 平均 PSNR 增益 (dB)|三源配对增益差 95% 区间 (dB)|未通过项|
+|---|---:|---|---|
+|S1_early_content_ramp|1.928|[0.148, 2.226]|csd_top1|
+|S2_early_neutral_prompt|2.336|[0.296, 3.033]|nr_r03_target_style_score、csd_top1|
+|S3_heavy_early_anchor|2.332|[-0.118, 3.231]|psnr、nr_r03_target_style_score、csd_top1|
+|S4_front_loaded_sigmas|2.373|[-0.084, 3.353]|psnr、nr_r03_target_style_score、csd_top1|
+|S4b_dense_early_sigmas|2.516|[0.277, 3.813]|nr_r03_target_style_score、csd_top1|
+
+各候选均未过门禁，进入条件训练。
+[全部门禁与护栏差值](stage1_pilot/stage1_gate_comparison.json)

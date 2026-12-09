@@ -1,0 +1,1 @@
+{"layers": 240, "dtype": "bfloat16", "device": "cpu", "seed": 42, "rank_content": 1, "rank_style": 4, "s0_max_abs_error": 0.0, "base_view_max_abs_error": 0.0, "hook_cleanup": true}

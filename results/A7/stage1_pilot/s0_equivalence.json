@@ -1,0 +1,19 @@
+{
+  "rows": 60,
+  "byte_identical_pngs": 60,
+  "mean_difference": {
+    "psnr_db": 0.0,
+    "dino_mix": 8.692344029744467e-09
+  },
+  "max_absolute_difference": {
+    "psnr_db": 0.0,
+    "dino_mix": 7.748603820800781e-07
+  },
+  "passed": true,
+  "input_sha256": "767b492d93db2bc80ef6f46373ad8ee30a170c8bb5faeee920eaaccc24a70449",
+  "manifest_sha256": "2f76b84008e44eeb544f6ae613c9d73404be7990e669a1a239ebf3887bd7a5a8",
+  "archive_sha256": {
+    "psnr_db": "e0328735a9426b50764b3e546f3f747a9bbcea915871360e92548a4145e7a470",
+    "dino_mix": "5d09e8eafaeb5746551888478b5015cf90d4895d4fdc2d4c6ce8f51dd3a0799b"
+  }
+}

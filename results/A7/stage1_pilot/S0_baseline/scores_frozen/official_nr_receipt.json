@@ -1,0 +1,57 @@
+{
+  "frozen": true,
+  "distinct_pids": true,
+  "frozen_reason": "both official NR metrics were scored on CPU in their own child process with SHA-256 pinned weights and a hash-bound score file",
+  "rows": 60,
+  "device": "cuda",
+  "evalbundle": {
+    "freeze_sha256": "727c4a9a918f1b50a94b607f90c21d0d43302b8ef02d8289d7bacab77ce3e5a7",
+    "nr_r03_sha256": "ed434f0fe1d28ed260f9eedb78c5a23e0184b2996571430fedb179a98d9e431b",
+    "koniq_sha256": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c",
+    "dino_sha256": {
+      "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+      "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+      "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+    }
+  },
+  "inputs_sha256": "c2cd9176c24bb7b2fedc95e24cf5e7e311cbef3edad4f1af24e550fe6b426e8f",
+  "output_sha256": "03cdce1f28663abeae0f4195225a041e47e1c453c3ab22c754104ccae3d6994f",
+  "workers": {
+    "topiq_nr": {
+      "metric": "topiq_nr",
+      "pid": 4245,
+      "protocol": "e43cc01764c344973fd73b16eea74400125b86323812a8c752c43bf8f8754f9b",
+      "inventory_sha256": "2d8841ddcb03174a47e2bf4c2685e20222c429d038561deb781be8b8a810b18f",
+      "weights_sha256": {
+        "/root/cloud-storage/A3-kodak24-lowrate-20261205/scoring-inputs/a2-a3-experiments/work/topiq/weights/cfanet_nr_koniq_res50-9a73138b.pth": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"
+      },
+      "applicable": 60,
+      "scored": 60,
+      "cache_hits": 0,
+      "inferences": 60,
+      "missing": 0
+    },
+    "liqe": {
+      "metric": "liqe",
+      "pid": 4406,
+      "protocol": "0a8f58a56d87ce95a7ead8776e4755772b17c995a200c3247dffdb6503e72203",
+      "inventory_sha256": "2d8841ddcb03174a47e2bf4c2685e20222c429d038561deb781be8b8a810b18f",
+      "weights_sha256": {
+        "/root/cloud-storage/A5-20261208/quality-weights/liqe_koniq.pt": "404c1a20ccfa75658b01f6a36ae0cc004b0a0ca8f950f5335b9e9f6d9bf186a3",
+        "/root/cloud-storage/A5-20261208/quality-weights/ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+      },
+      "applicable": 60,
+      "scored": 60,
+      "cache_hits": 0,
+      "inferences": 60,
+      "missing": 0
+    }
+  },
+  "pids": [
+    4245,
+    4406
+  ],
+  "points": "/root/a7/stage1_pilot/S0_baseline/.a7-score-2yfjxmx6/points.csv",
+  "points_sha256": "ce82796ddf7fa818081b25829848b37f7bec8635547b4ae590a2ad40fc2929f2",
+  "columns": 47
+}

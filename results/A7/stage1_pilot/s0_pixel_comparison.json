@@ -1,0 +1,547 @@
+{
+  "rows": 60,
+  "equal_png": 60,
+  "equal_rgb": 60,
+  "comparisons": [
+    {
+      "source": "kodim03",
+      "tag": "R015",
+      "style": "Oil_Painting",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim03",
+      "tag": "R015",
+      "style": "Origami",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim03",
+      "tag": "R015",
+      "style": "Rick_Morty",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim03",
+      "tag": "R015",
+      "style": "Vector",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim03",
+      "tag": "R055",
+      "style": "Oil_Painting",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim03",
+      "tag": "R055",
+      "style": "Origami",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim03",
+      "tag": "R055",
+      "style": "Rick_Morty",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim03",
+      "tag": "R055",
+      "style": "Vector",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim03",
+      "tag": "R120",
+      "style": "Oil_Painting",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim03",
+      "tag": "R120",
+      "style": "Origami",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim03",
+      "tag": "R120",
+      "style": "Rick_Morty",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim03",
+      "tag": "R120",
+      "style": "Vector",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim03",
+      "tag": "R220",
+      "style": "Oil_Painting",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim03",
+      "tag": "R220",
+      "style": "Origami",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim03",
+      "tag": "R220",
+      "style": "Rick_Morty",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim03",
+      "tag": "R220",
+      "style": "Vector",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim03",
+      "tag": "R_text",
+      "style": "Oil_Painting",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim03",
+      "tag": "R_text",
+      "style": "Origami",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim03",
+      "tag": "R_text",
+      "style": "Rick_Morty",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim03",
+      "tag": "R_text",
+      "style": "Vector",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R015",
+      "style": "Oil_Painting",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R015",
+      "style": "Origami",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R015",
+      "style": "Rick_Morty",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R015",
+      "style": "Vector",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R055",
+      "style": "Oil_Painting",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R055",
+      "style": "Origami",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R055",
+      "style": "Rick_Morty",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R055",
+      "style": "Vector",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R120",
+      "style": "Oil_Painting",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R120",
+      "style": "Origami",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R120",
+      "style": "Rick_Morty",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R120",
+      "style": "Vector",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R220",
+      "style": "Oil_Painting",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R220",
+      "style": "Origami",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R220",
+      "style": "Rick_Morty",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R220",
+      "style": "Vector",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R_text",
+      "style": "Oil_Painting",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R_text",
+      "style": "Origami",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R_text",
+      "style": "Rick_Morty",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim13",
+      "tag": "R_text",
+      "style": "Vector",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R015",
+      "style": "Oil_Painting",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R015",
+      "style": "Origami",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R015",
+      "style": "Rick_Morty",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R015",
+      "style": "Vector",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R055",
+      "style": "Oil_Painting",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R055",
+      "style": "Origami",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R055",
+      "style": "Rick_Morty",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R055",
+      "style": "Vector",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R120",
+      "style": "Oil_Painting",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R120",
+      "style": "Origami",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R120",
+      "style": "Rick_Morty",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R120",
+      "style": "Vector",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R220",
+      "style": "Oil_Painting",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R220",
+      "style": "Origami",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R220",
+      "style": "Rick_Morty",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R220",
+      "style": "Vector",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R_text",
+      "style": "Oil_Painting",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R_text",
+      "style": "Origami",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R_text",
+      "style": "Rick_Morty",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    },
+    {
+      "source": "kodim23",
+      "tag": "R_text",
+      "style": "Vector",
+      "equal_png": true,
+      "equal_rgb": true,
+      "mean_abs_rgb_error": 0.0,
+      "max_abs_rgb_error": 0
+    }
+  ]
+}

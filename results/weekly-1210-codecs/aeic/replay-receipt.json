@@ -1,0 +1,12 @@
+{
+  "setting": "ft8",
+  "cli_sha256": "e9d1fdb9f6a733878a1e29d040f6edf640a7c5fdeab9c8dda557c379cd13428c",
+  "checkpoint_sha256": "e0e81d41f33d30ecbc119efa8a0353113fdf2af7e917b4778dc83b81a5c69885",
+  "bitstream_matches": 24,
+  "png_matches": 24,
+  "source_count": 24,
+  "migrated_cli_diagnostic": {
+    "identical_pngs": 0,
+    "mean_absolute_rgb_difference_8bit": 25.167456167715567
+  }
+}

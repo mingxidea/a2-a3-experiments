@@ -1,0 +1,37 @@
+{
+  "ft2": {
+    "encode": "5092a1b579dd796f0c69da9ddc7fcff1cf19ef31faf6ba5e52448f1813131442",
+    "decode": "ffcd92b8eddaab97067ce6f2294ffccb163a21ea3dee709b79fb264457b7b824",
+    "spec": "ea9999d4d175a8d57b23c5bd5d2acbbd8dcaf5b6a8abb15f16cdb68f35f628f8",
+    "checkpoint_sha256": "519a0f935dc19fa7f8c5d4dd24df32c3d1c017f29834dd6a7bf68587b47a16a1",
+    "upstream": "7222c2c85e8db7ea0b829a139313ab7f4fdea88c"
+  },
+  "ft4": {
+    "encode": "75a3eba4bcb1ace7613747c7ddb7a6d9225aa9046982e9b526c6dee57c6fe04a",
+    "decode": "bcb55ea487ab3f633daa88b0ada738917bd9087125008587eccdddfaecaaea66",
+    "spec": "1d0a958e6f28eb2b1fb75dc5024c9f2f42070b3d21c8c21f251492a4462d00ac",
+    "checkpoint_sha256": "bf310c9f76e15ff347ce404680df7438c660039687af4e7cb78d40a3a176043f",
+    "upstream": "7222c2c85e8db7ea0b829a139313ab7f4fdea88c"
+  },
+  "ft8": {
+    "encode": "f75cf45224d2875fce00209b0796c4f35f9b280be04194bdecfef9d5d2e15470",
+    "decode": "9814aa007963e8bf5f3490d170f671daef9a4221e4974d5e38f1e053400034ef",
+    "spec": "1b07e708e9079ba4ad0e5e0442d9a441108eabecc14c63cca68364b2bac536ef",
+    "checkpoint_sha256": "e0e81d41f33d30ecbc119efa8a0353113fdf2af7e917b4778dc83b81a5c69885",
+    "upstream": "7222c2c85e8db7ea0b829a139313ab7f4fdea88c"
+  },
+  "ft16": {
+    "encode": "f247572f377e0046e133762a41b6861fb182978236204251a9782aa7306b0006",
+    "decode": "e84409b2371a6de700145922568a8d55d81cd53fcc0851bae4be548cd3718149",
+    "spec": "0c9f83528420484c20f536e2beeddf25bb4ef787b7721810e748da76ec2aced7",
+    "checkpoint_sha256": "a60fdcc0c3935dbd086c8ee8b4d73958db53cd57d6607809f28a108baab58fd1",
+    "upstream": "7222c2c85e8db7ea0b829a139313ab7f4fdea88c"
+  },
+  "ft32": {
+    "encode": "2fb86ca90bb322ad30b282320af99da0cdf441898ee1e354d68f56bd0ca35c59",
+    "decode": "bf6bf5848056cee84bc305706f7e5aedcc86831d5c4c0c723d6c7d0053e14378",
+    "spec": "56ab58d84f6032443562fe9e9b32368bc6eec5d6472737c568f180bcf70eaccb",
+    "checkpoint_sha256": "3b62fb0fea66363296c8779120d201ccff2bc5f9b0a0715e535364730b1eb3cb",
+    "upstream": "7222c2c85e8db7ea0b829a139313ab7f4fdea88c"
+  }
+}

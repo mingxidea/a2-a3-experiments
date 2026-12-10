@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/luke1453lh/MRT",
+  "official_branch": "master",
+  "repository_tree": "0c4505cd9460dd0f418c89f4e9634c0d989adea6",
+  "tracked_model_files": [],
+  "github_release_count": 0,
+  "real_entropy_cli": "eval_mrt.py",
+  "required_checkpoint": "trained MRT Stage-2 final.pt",
+  "official_readme_sha256": "50f57eab3a8d1935e1552e50a14435851e1c6b0d6c609b89deb7858236e5744c",
+  "local_run": false
+}

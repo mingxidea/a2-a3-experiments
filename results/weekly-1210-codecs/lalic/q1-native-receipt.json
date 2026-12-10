@@ -1,0 +1,16 @@
+{
+  "images": 24,
+  "source_pixels": 9437184,
+  "stream_bytes": 137952,
+  "macro_bpp": 0.116943359375,
+  "macro_payload_bpp": 0.11484781901041667,
+  "macro_psnr_float": 29.25630440406087,
+  "macro_psnr_rgb8": 29.251191387099727,
+  "source_commit": "d2808464be304a956ff94687b1b0f2c1e68fe8dc",
+  "checkpoint_sha256": "7ee052024ae70dec61f14f1b480706797e7855952818170aa560e20536f20584",
+  "biwkv_cpu_source_sha256": "64f673b9362e89272cfd7960cade0553c5c523eeb49cc7864aea3e78a47fcf6f",
+  "table_sha256": "300215f82029ba1fd8ee40f7a6b2677855efe9c03cc7cfcda36ddfd03c91bed0",
+  "dense_fp32_max_error": 2.46458617758627e-06,
+  "torch": "2.7.1+cu118",
+  "timing_threads": 3
+}

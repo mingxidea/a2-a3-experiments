@@ -1,0 +1,20 @@
+{
+  "source_count": 24,
+  "settings": 21,
+  "scored_images": 504,
+  "per_family": {
+    "aeic": 120,
+    "lalic": 144,
+    "msillm": 72,
+    "rdeic": 48,
+    "tcm": 120
+  },
+  "verified_rate_control_packets": 240,
+  "verified_source_paired_rows": 1440,
+  "budget_rows": 110,
+  "figures": {
+    "kodak01-reconstructions.png": "de13285986225f5004e2622b20d555d90051b0a30049618c648c0b4b49b6b098",
+    "kodak24-rate-quality.png": "c608a2e95827d75f99532ff07c7f3c750ea8f5c8faefbcdb6d14525937606211",
+    "kodak24-rate-quality.pdf": "ad8bdb08e9d22329b4a6e625e9b83029d736b14a9158cbd7d34ab70e97a93ade"
+  }
+}

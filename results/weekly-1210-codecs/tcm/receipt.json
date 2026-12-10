@@ -1,0 +1,28 @@
+{
+  "rows": 120,
+  "settings": [
+    "0.0025",
+    "0.0035",
+    "0.0025_s1-5",
+    "0.0025_s1-6",
+    "0.0025_s1-8"
+  ],
+  "official_revision": "6c6d7a364817a4c372bd210dbbcb175f9172caa0",
+  "model_source_sha256": "766e1d08299cdb0aac20caeed77a2527c282bf89acb677ec72ab6fffe11a61ee",
+  "checkpoint_sha256": {
+    "0.0025": "9a3602a7fe9c904a11d206891cbd3a49be139293b015f91c1d7a064506f63f0d",
+    "0.0035": "2bdb3abf37ae9c656d8e5cb4704f3c604221b748437272b63a98a2a9a8ce220d"
+  },
+  "packet_header_bytes": {
+    "TCM1": 63,
+    "TCM2": 71
+  },
+  "entropy_streams": [
+    "y",
+    "z"
+  ],
+  "torch": "2.7.1+cu118",
+  "compressai": "1.2.8",
+  "per_image_sha256": "5ab99f43a0b146c004134093bef76578538393e96289563a82896901da18f30b",
+  "summary_sha256": "f4d28c5ec26a807f9c7069e8e6a33c35cbe29fb9127eb7c2c46563d985df4d84"
+}

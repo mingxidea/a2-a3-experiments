@@ -1,0 +1,32 @@
+{
+  "official_commit": "341ba4bf1e3886123de771fdd6ffd7d5ed8b3301",
+  "checkpoints": {
+    "sd21.ckpt": "88ecb782561455673c4b78d05093494b9c539fc6bfc08f3a9a4a0dd7b0b10f36",
+    "rdeic_0.1_step2.ckpt": "e5ea03606ac7fdbfa1efe535e48437f6e39aeb5e486ca2b2a0cc29c2b26bb356"
+  },
+  "missing_buffers": [
+    "logvar",
+    "preprocess_model.gaussian_conditional._offset",
+    "preprocess_model.gaussian_conditional._quantized_cdf",
+    "preprocess_model.gaussian_conditional._cdf_length",
+    "preprocess_model.gaussian_conditional.scale_table"
+  ],
+  "extraneous_keys": [
+    "model_ema.decay",
+    "model_ema.num_updates"
+  ],
+  "torch": "2.7.1+cu118",
+  "device": "split-cpu-cuda-fp32",
+  "wrapper_sha256": "0a1d0c8bfd83ca275893a22778b383b4d849dd9e0437abd65befb4e527571964",
+  "ans_sha256": "fd542bddff111667717a84e3458996fc5b19e554839d7a8af2f4016eff2d068e",
+  "torchac_sha256": "faa46352f6450d8a4030fb7c272d34b78d5836f30dab043c49be5938fc8c9480",
+  "entropy_cdf_count": 64,
+  "entropy_device": "cpu",
+  "attention_query_chunk": 512,
+  "decode_adapter_sha256": "2d65908365acd4424ed20abf429671f6bd2d97db077062f61fef8defb8bcba9b",
+  "cuda_gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "pid": 25288,
+  "rows": 24,
+  "table_sha256": "4aeaed4bb2db1d1ebf4608c1c638d5f78bd52dd1dc5445fdba779dfe9c7536b6",
+  "seed_per_image": 231
+}

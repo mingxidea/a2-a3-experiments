@@ -1,0 +1,14 @@
+name, driver_version, memory.total [MiB]
+NVIDIA GeForce RTX 4090, 590.48.01, 49140 MiB
+Python 3.12.12
+Name: torch
+Version: 2.8.0
+Name: diffusers
+Version: 0.36.0
+Name: transformers
+Version: 5.2.0
+fe9940561561c887b5f48fc8a10bd010b6be10afe17437cfb42a59e0193f730b  receiver.py
+05031091cc8927bd46473450700601ec2c840d10c3afc65efbe874c4604ac87f  receiver_extension.py
+face394e3b88ae948f4e9dd1f7a09588ffe6cae2e61e4950997a1f0f598e4c25  weekly_gpu.sh
+b5e8dba285b27148defd820dcbc9e7be951147378f46cf9a89c06b9255109886  short_step.py
+069f27554bc5155c1d60672e606dc072bc8b65f9afdd17f3be3b38c38c07c25a  scheduler_config.json

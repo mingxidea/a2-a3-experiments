@@ -1,0 +1,36 @@
+{
+  "matched_sources": [
+    "kodim02",
+    "kodim05",
+    "kodim06",
+    "kodim07",
+    "kodim08",
+    "kodim10"
+  ],
+  "checks": {
+    "exact_bytes_all_six": true,
+    "psnr_mean": false,
+    "psnr_lower_bound": false,
+    "lpips": false,
+    "dino": false,
+    "r03": true,
+    "csd": true
+  },
+  "passed": false,
+  "psnr_ci95": [
+    -0.033806118120632576,
+    0.008203098358157987
+  ],
+  "mean_effect": {
+    "psnr_db": -0.012763033864749604,
+    "ssim": 0.00045046483069660696,
+    "ms_ssim": 0.002648395207348078,
+    "dists": 0.00016944855451583862,
+    "lpips_cpu": 0.0002863729993502299,
+    "dino_mix": -0.001687615488966306,
+    "nr_r03_target_style_score": -0.0019475581745306652,
+    "csd_top1": 0.041666666666666664
+  },
+  "repaired": 2,
+  "new_regressions": 11
+}

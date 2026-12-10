@@ -1,5 +1,7 @@
 # 周计划第一项复核与下一项实验设计
 
+本文保留六源对照的原始设计。R010→R015 等字节热启现已完成，六源全部同字节，热启的 PSNR 升档胜数由 Q8 的 19/24 降到 10/24。向量审计及同面板追加的零位置补全检验分别见[六源实测](warmstart/report.md)和[探索协议](warmstart/support-fill/protocol.md)。下文的 17 源扩样仍为条件性设计。
+
 逐项复核同档绝对保真、低到高档的端点增益及 11 个相邻码率区间的严格改善频率。[A7 固定实验基线](https://github.com/mingxidea/a2-a3-experiments/tree/791298958551dbdbf9d0395a5005775a0954ecba/results/A7) · [GitHub 冻结 A7 报告（7912989）](https://github.com/mingxidea/a2-a3-experiments/blob/791298958551dbdbf9d0395a5005775a0954ecba/results/A7/report.md) · [本轮协议](protocol.md)
 
 ## 1A 接收端分步调度

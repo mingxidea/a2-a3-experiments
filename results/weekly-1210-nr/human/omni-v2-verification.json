@@ -1,0 +1,12 @@
+{
+  "audit_id": "50ddfaa91c5ddad49254181e",
+  "identical_pairs": 50,
+  "byte_identical_pngs": 76,
+  "offline_browser_loaded": true,
+  "independent_axes_and_reload": true,
+  "exact_blob_and_text_export": true,
+  "fixture_only": true,
+  "dual_axis_analyzer_validated": true,
+  "fixture_rejected_by_human_import": true,
+  "human_responses_created": 0
+}

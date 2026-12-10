@@ -1,0 +1,10 @@
+model,label,n,expected,status,origin,source_sha256
+official_nr,Official TOPIQ-NR,333,333,complete,SHA-bound test archive,4df33df183eea31c011da8ae9c703423c1fb24918e6b5224638a3414ba22141f
+official_fr,Official TOPIQ-FR,333,333,complete,SHA-bound test archive,4df33df183eea31c011da8ae9c703423c1fb24918e6b5224638a3414ba22141f
+a3_style_nr,A3 Style-TOPIQ-NR,333,333,complete,SHA-bound test archive,4df33df183eea31c011da8ae9c703423c1fb24918e6b5224638a3414ba22141f
+a3_style_fr,A3 Style-TOPIQ-FR,333,333,complete,SHA-bound test archive,4df33df183eea31c011da8ae9c703423c1fb24918e6b5224638a3414ba22141f
+r03,R03 Style-TOPIQ-NR,333,333,complete,actual local inference,23dd7cce220201211c499356baf92f0d55902d4b55715f8c1cedcd54a5f4a524
+tech,Tech-TOPIQ-NR,333,333,complete,actual local inference,d2610e3e8b5e58c5217b39d999a1dd1e3202f4e5daac362f2ac097bb483d182d
+liqe,LIQE,333,333,complete,actual local inference,bc4086f6a7021c71a38124f6ca30e6daa593668e066abc4dcd357947e5f7d8fd
+qualiclip,QualiCLIP,333,333,complete,actual local inference,effdfe0e25f4ada63514fb689e723f421fbea8826821134fc3af4079dca55171
+qrealign,Q-ReAlign,333,333,complete,actual local inference,3cb338b0b372878bc7638483d2680fcc972cc3239955a83a0fd4cf561ffcb943

@@ -1,0 +1,40 @@
+{
+  "omni_primary_pairs": 40,
+  "omni_hidden_repeats": 10,
+  "kodak_pairs": 60,
+  "browser_offline_passed": true,
+  "browser_generated_blob_checked": true,
+  "omni_text_export_checked": true,
+  "browser_disk_download_verified": false,
+  "human_responses_created": 0,
+  "test_csvs_temporary_and_removed": true,
+  "fixture_guard_passed": true,
+  "duplicate_import_idempotent": true,
+  "actual_kodak_prediction_rows_joined": 480,
+  "historical_omni_legacy_correlations": {
+    "topiq": {
+      "SRCC": 0.2203906244493013,
+      "PLCC": 0.2091951696886435,
+      "KRCC": 0.18056510334036838,
+      "n": 79
+    },
+    "original_simulated_score": {
+      "SRCC": 0.2463854600789586,
+      "PLCC": 0.27859441257620693,
+      "KRCC": 0.2149355011828829,
+      "n": 79
+    },
+    "frozen_train_median": {
+      "SRCC": -0.08224476060965227,
+      "PLCC": -0.07567172334458738,
+      "KRCC": -0.07605181216727012,
+      "n": 79
+    },
+    "frozen_author_median": {
+      "SRCC": 0.3153527649864715,
+      "PLCC": 0.36328863449344817,
+      "KRCC": 0.2763083795864213,
+      "n": 79
+    }
+  }
+}

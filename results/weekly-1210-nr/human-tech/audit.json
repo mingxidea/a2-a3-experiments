@@ -1,0 +1,18 @@
+{
+  "images": 132,
+  "sources": 18,
+  "styles": 22,
+  "raters": 2,
+  "retests_per_rater": 24,
+  "retest_quadratic_kappa": {
+    "rater-02": 0.41104294478527614,
+    "rater-01": 0.5160142348754448
+  },
+  "between_quadratic_kappa": 0.28333817547937246,
+  "between_srcc": 0.3958675544412165,
+  "between_exact": 0.2196969696969697,
+  "source_bootstrap_draws": 3000,
+  "active_analysis_id": "05ec1836ae5b622e",
+  "omni333_exact_image_overlap": 0,
+  "kodak1920_exact_image_overlap": 0
+}

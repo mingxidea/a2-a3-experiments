@@ -1,0 +1,21 @@
+{
+  "audit_id": "50ddfaa91c5ddad49254181e",
+  "primary_pairs": 40,
+  "hidden_repeats": 10,
+  "images": 76,
+  "source_groups": 75,
+  "sealed_test_images": 333,
+  "original_png_bytes": true,
+  "models_sha256": "36469200cf45f12c236674c3167a6c3e593695b9d2664c2e6a452297f0d3218f",
+  "private_key_sha256": "4b3b1322dff2d01b72d91cd08b212950685b9c74edff8638ce6ca6d558d50315",
+  "prediction_source_sha256": "4df33df183eea31c011da8ae9c703423c1fb24918e6b5224638a3414ba22141f",
+  "parent_audit_id": "3169826331c7f3345af93a22",
+  "version": "personal_preference_v2",
+  "axes": [
+    "personal_liking",
+    "target_style_matching"
+  ],
+  "template_sha256": "ac222e55f394955f586e927630d701b95989fd74cf0d57196509f0e4a811fcbb",
+  "pair_layout_sha256": "f10b7fd6462fe82b5816f56a246d1de102a2e3abeef441d58d6e2ff34c0f5542",
+  "public_zip_sha256": "db116881052e8f3ff1c10fcd7f4191eb2d2214eb51fe7cb52824eae38c8da958"
+}

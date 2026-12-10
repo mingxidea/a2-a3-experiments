@@ -1,0 +1,27 @@
+{
+  "pairs": 40,
+  "unique_image_personas": 80,
+  "invalid_persona_results": 0,
+  "human_ratings_used": 0,
+  "outcomes": {
+    "qwen_joint": {
+      "predictor_tie": 10,
+      "disagree": 5,
+      "agree": 21,
+      "teacher_tie": 4
+    },
+    "qwen_persona": {
+      "predictor_tie": 32,
+      "agree": 3,
+      "teacher_tie": 4,
+      "disagree": 1
+    },
+    "r03": {
+      "disagree": 4,
+      "agree": 32,
+      "teacher_tie": 4
+    }
+  },
+  "panel_sha256": "d60f85ec46961ffeb015e8902c6f7d046a2367530894136b7793767762334e19",
+  "persona_responses_sha256": "03a8d2855ba3611a7e05ce6a20dc2976e33afd7f01e9617188797ef83d227981"
+}

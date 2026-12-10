@@ -1,0 +1,9 @@
+task,style,human,model,predicted,lower_rated_peers,beats,ties
+L104,Rick_Morty,3.0,r03,0.7261927127838135,7,6,0
+L104,Rick_Morty,3.0,teacher,7.0,7,5,1
+L104,Rick_Morty,3.0,legacy_topiq,7.033990383148193,7,5,0
+L104,Rick_Morty,3.0,qwen,7.0,7,0,7
+L117,LEGO,10.0,r03,0.7153030633926392,7,6,0
+L117,LEGO,10.0,teacher,8.0,7,7,0
+L117,LEGO,10.0,legacy_topiq,5.879511833190918,7,6,0
+L117,LEGO,10.0,qwen,7.0,7,0,7

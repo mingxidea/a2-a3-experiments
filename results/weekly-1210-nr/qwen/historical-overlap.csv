@@ -1,0 +1,8 @@
+target,target_unique_images,qwen_overlap
+Omni train,1529,0
+Omni dev,429,0
+Omni selection,314,0
+Omni test,333,0
+Legacy ten-style NR shared images,360,339
+Active two-human technical quality panel,132,62
+GPT-6.1 independent technical-quality review,73,0

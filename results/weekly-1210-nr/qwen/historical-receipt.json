@@ -1,0 +1,68 @@
+{
+  "historical_rows": 2096,
+  "qwen_verified_answers": 694,
+  "qwen_unique_hashes": 1454,
+  "main_r03_styles": [
+    "3D_Chibi",
+    "Ghibli",
+    "LEGO",
+    "Line",
+    "Oil_Painting",
+    "Origami",
+    "Poly",
+    "Pop_Art",
+    "Rick_Morty",
+    "Vector"
+  ],
+  "historical_ten_panel_styles": [
+    "Fabric",
+    "Jojo",
+    "Line",
+    "Oil_Painting",
+    "Picasso",
+    "Poly",
+    "Pop_Art",
+    "Rick_Morty",
+    "Snoopy",
+    "Van_Gogh"
+  ],
+  "historical_ten_panel_main_overlap": [
+    "Line",
+    "Oil_Painting",
+    "Poly",
+    "Pop_Art",
+    "Rick_Morty"
+  ],
+  "historical_cohorts": {
+    "four_batches": 1620,
+    "locked12": 324,
+    "snoopy12": 36,
+    "native_precision": 56,
+    "ten_panel": 60
+  },
+  "independently_rejudged_gpt_rows": 56,
+  "true_human_same_style_rows": 54,
+  "inputs_sha256": {
+    "results\\week-20261124\\T1-\u8de8\u6a21\u578b\u590d\u8bc4\\\u9010\u56fe\u4e09\u8bc4\u8005.csv": "f3c4d1ad1ceca2b136ea7c5a4bde75066725f87faa0dc254568ebfb5e65272bb",
+    "results\\style-modeling-data\\dataset\\omni\\image-index.csv": "4c475a0d09d64f9cb3a01d0f9c7752d9ef406f35f703e25c31be39f1f307a514",
+    "results\\omni22\\nr-rigor-v3\\human\\analyses\\05ec1836ae5b622e\\first-human-scores.csv": "f3d5d8b01b6ae88e6b91cdafd75b5837c626529dce07363ff75406cec5d83abf",
+    "results\\omni22\\new-ten-20261121\\nr\\shared-image-predictions.csv": "db4183ceb05edbd5819944b00b577d639eded890e8e1c202ecb89572c84953c1",
+    "results\\week-20261124\\T1-\u8de8\u6a21\u578b\u590d\u8bc4\\qwen\\ratings.csv": "7cc3a1aefef2edfe8678843177468745e9bde84f6b24fe8b3d675f1d1fdf3387"
+  },
+  "backup_verification": {
+    "shared-image-predictions.csv": {
+      "workspace_sha256": "db4183ceb05edbd5819944b00b577d639eded890e8e1c202ecb89572c84953c1",
+      "backup_sha256": "db4183ceb05edbd5819944b00b577d639eded890e8e1c202ecb89572c84953c1"
+    },
+    "quality-ratings-gpt61.csv": {
+      "workspace_sha256": "d6f27f7d8e1628c95eb91bfcdde1d21ad8468643621818ffcee6f266cfafef90",
+      "backup_sha256": "d6f27f7d8e1628c95eb91bfcdde1d21ad8468643621818ffcee6f266cfafef90"
+    }
+  },
+  "gpt_technical_archive": {
+    "reviewer": "gpt-6.1-sol-root-20261120",
+    "reviewer_type": "simulated",
+    "unique_images": 73,
+    "omni_test_overlap": 0
+  }
+}

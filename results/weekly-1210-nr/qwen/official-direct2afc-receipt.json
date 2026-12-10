@@ -1,0 +1,57 @@
+{
+  "results": [
+    {
+      "dataset": "Kodak",
+      "pairs": 60,
+      "valid_calls": 120,
+      "first_slot_count": 114,
+      "first_slot_fraction": 0.95,
+      "both_valid_pairs": 60,
+      "stable_pairs": 6,
+      "stable_fraction": 0.1,
+      "original_valid": 60,
+      "original_first": 58,
+      "swapped_valid": 60,
+      "swapped_first": 56,
+      "r03_agreement_count": 2,
+      "r03_eligible_stable_pairs": 6,
+      "higher_bpp_agreement_count": 3,
+      "higher_bpp_eligible_stable_pairs": 6,
+      "gpt_agreement_count": 0,
+      "gpt_eligible_stable_pairs": 0
+    },
+    {
+      "dataset": "Omni",
+      "pairs": 40,
+      "valid_calls": 80,
+      "first_slot_count": 51,
+      "first_slot_fraction": 0.6375,
+      "both_valid_pairs": 40,
+      "stable_pairs": 23,
+      "stable_fraction": 0.575,
+      "original_valid": 40,
+      "original_first": 22,
+      "swapped_valid": 40,
+      "swapped_first": 29,
+      "r03_agreement_count": 19,
+      "r03_eligible_stable_pairs": 23,
+      "higher_bpp_agreement_count": 0,
+      "higher_bpp_eligible_stable_pairs": 0,
+      "gpt_agreement_count": 18,
+      "gpt_eligible_stable_pairs": 21
+    }
+  ],
+  "human_ratings_used": 0,
+  "raw_sha256": "e9e28b93b3450ceef16657c9be8b53c78fdeb1f08bf6255664421056b875cda9",
+  "omni_pairs_sha256": "d60f85ec46961ffeb015e8902c6f7d046a2367530894136b7793767762334e19",
+  "kodak_pairs_sha256": "ca7fe715425b29c0de42803ea67669d7a1c976d701728a027acc7c125303fc03",
+  "runtime": {
+    "model": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "weights_sha256": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0",
+    "dtype": "bfloat16",
+    "device": "cuda",
+    "transformers": "5.2.0",
+    "torch": "2.7.1+cu118"
+  }
+}

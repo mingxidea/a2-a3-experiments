@@ -1,0 +1,12 @@
+{
+  "audit_id": "3169826331c7f3345af93a22",
+  "primary_pairs": 40,
+  "hidden_repeats": 10,
+  "images": 76,
+  "source_groups": 75,
+  "sealed_test_images": 333,
+  "original_png_bytes": true,
+  "models_sha256": "36469200cf45f12c236674c3167a6c3e593695b9d2664c2e6a452297f0d3218f",
+  "private_key_sha256": "d60f85ec46961ffeb015e8902c6f7d046a2367530894136b7793767762334e19",
+  "prediction_source_sha256": "4df33df183eea31c011da8ae9c703423c1fb24918e6b5224638a3414ba22141f"
+}

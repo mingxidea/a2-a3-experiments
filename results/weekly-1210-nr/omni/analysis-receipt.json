@@ -1,0 +1,41 @@
+{
+  "bootstrap_replicates": 2000,
+  "seed": 1210,
+  "n": 333,
+  "source_groups": 256,
+  "all_models_same_exact_test_panel": [
+    "official_nr",
+    "official_fr",
+    "a3_style_nr",
+    "a3_style_fr",
+    "r03",
+    "tech",
+    "liqe",
+    "qualiclip",
+    "qrealign"
+  ],
+  "raw_labels": "unmodified 1-10",
+  "r03_overlap_check": {
+    "checkpoint_training_manifest_sha256_matches": true,
+    "local_training_manifest_sha256": "a055b77732363a302dd59942ffc46dc33814d4228dc80cf56487f1e60e9f4403",
+    "checkpoint_training_manifest_sha256": "a055b77732363a302dd59942ffc46dc33814d4228dc80cf56487f1e60e9f4403",
+    "training_manifest_fold_counts": {
+      "dev": 429,
+      "train": 1529
+    },
+    "overlaps": {
+      "ids": 0,
+      "source_groups": 0,
+      "image_and_reference_hashes": 0
+    },
+    "checkpoint_sha256": "ed434f0fe1d28ed260f9eedb78c5a23e0184b2996571430fedb179a98d9e431b"
+  },
+  "output_sha256": {
+    "per-image-predictions.csv": "ddde1a880fbb9660d8af4a6dc418ab24a1948c9d7fb3d228c5ce52fef894425c",
+    "per-persona.csv": "caaccff04ed5722a415253b192ca06991705113220d41603728196d02a6abd04",
+    "macro-correlations.csv": "44feba7a38eb1cec27557babc481b66b90ce885e85e16c4fcfac8e64f94ca1a2",
+    "paired-macro-differences.csv": "41d6dfbb63122cb21bd7f5e62c29ac0595b9cee63317f8cf313c084142244b5d",
+    "paired-per-persona-differences.csv": "343b80aea0ee6e6d318777085bfab342b459f1c589d77bfb302aa85022867f9d",
+    "coverage.csv": "4bb57fd59d567a50a09b7a4e10057b10be348ef48e56b14bbed2ce72b4b104b8"
+  }
+}

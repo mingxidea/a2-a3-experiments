@@ -1,5 +1,6 @@
 """Paired changes in the ten frozen Kodak preference heads across the eight original rates."""
 import csv
+import gzip
 from pathlib import Path
 
 import numpy as np
@@ -14,7 +15,7 @@ FIELDS = ["nr_r03_prediction_" + s for s in STYLES]
 
 
 def index(path):
-    with path.open(encoding="utf-8-sig", newline="") as f:
+    with (gzip.open(path, "rt", encoding="utf-8-sig", newline="") if path.suffix == ".gz" else path.open(encoding="utf-8-sig", newline="")) as f:
         records = list(csv.DictReader(f))
     rows = {(r["source"], r["style"], r["tag"]): r for r in records}
     assert len(rows) == len(records)
@@ -27,7 +28,7 @@ def centered_ranks(blocks):
 
 
 def main():
-    frozen = index(ROOT / "results/A7/metrics-and-complexity/kodak24_12rate_complete_all_metrics.csv")
+    frozen = index(ROOT / "results/weekly-1210-fr/inputs/kodak24-static-12rate.csv.gz")
     plan = index(ROOT / "results/weekly-1210-style-correlations/kodak-r03-input.csv")
     assert len(plan) == 1920
     gains = []

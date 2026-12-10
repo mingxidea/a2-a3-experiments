@@ -1,18 +1,19 @@
 """Paired actual-rate audit of the twelve frozen operating points."""
 import csv
+import gzip
 from pathlib import Path
 
 import numpy as np
 
 
 ROOT = Path(__file__).resolve().parents[2]
-INPUT = ROOT / "results/A7/metrics-and-complexity/kodak24_12rate_complete_all_metrics.csv"
+INPUT = ROOT / "results/weekly-1210-fr/inputs/kodak24-static-12rate.csv.gz"
 OUT = ROOT / "results/weekly-1210-fr/baseline_adjacent_pairs.csv"
 METRICS = {"psnr_db": 1, "ssim": 1, "ms_ssim": 1, "dists": -1,
            "dino_mix": 1, "lpips_cpu": -1, "nr_r03_target_style_score": 1}
 
 def main():
-    with INPUT.open(encoding="utf-8-sig", newline="") as file:
+    with gzip.open(INPUT, "rt", encoding="utf-8-sig", newline="") as file:
         records = list(csv.DictReader(file))
     data = {(r["source"],r["style"],r["tag"]):r for r in records}
     sources = sorted({k[0] for k in data})

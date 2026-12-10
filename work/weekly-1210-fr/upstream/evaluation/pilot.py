@@ -1,6 +1,7 @@
 """A7 pilot gates. All decisions use the complete, balanced, paired pilot."""
 import argparse
 import csv
+import gzip
 import hashlib
 import itertools
 import json
@@ -23,7 +24,7 @@ FROZEN = ("clip_i_cpu", "csd_cpu", "ms_ssim", "dists")
 
 
 def read(path):
-    with open(path, encoding="utf-8-sig", newline="") as f:
+    with (gzip.open(path, "rt", encoding="utf-8-sig", newline="") if str(path).endswith(".gz") else open(path, encoding="utf-8-sig", newline="")) as f:
         return list(csv.DictReader(f))
 
 

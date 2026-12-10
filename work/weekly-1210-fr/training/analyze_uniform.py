@@ -148,7 +148,7 @@ def score_provenance(beta, uniform, path):
     smoke_receipt = load(smoke_root / "full.receipt.json")
     check(sha(smoke_root / "full.csv") == smoke_receipt["scores_sha256"] and
           smoke_receipt["driver_sha256"] == uniform["driver_sha256"], "Historical regression provenance")
-    frozen = read(repo / "results/A7/metrics-and-complexity/kodak24_12rate_complete_all_metrics.csv")
+    frozen = read(repo / "results/weekly-1210-fr/inputs/kodak24-static-12rate.csv.gz")
     originals = {(row["source"], row["tag"], row["style"]): row for row in frozen}
     maxima = dict.fromkeys(metrics, 0.0)
     for row in smoke:

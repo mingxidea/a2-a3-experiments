@@ -15,7 +15,7 @@ from score_queue import already_scored, ready
 HERE = Path(__file__).resolve().parent
 WORK = HERE.parent
 REPO = WORK.parents[1]
-ARCHIVE = REPO / "results/A7/metrics-and-complexity/kodak24_12rate_complete_all_metrics.csv"
+ARCHIVE = REPO / "results/weekly-1210-fr/inputs/kodak24-static-12rate.csv.gz"
 PILOT_SCORES = WORK / "upstream/stage1_pilot/S0_baseline/scores.csv"
 PILOT_BACKEND = WORK / "scores/Early_content_only/scores.receipt.json"
 DATA = WORK / "download/confirmation"

@@ -44,7 +44,7 @@ def pinned_s0_extra(archive, wire, root):
 
 
 def bind_rgb_replay(archive):
-    path = c.WORK / "upstream/stage0/baseline_12rate_fr_full.csv"
+    path = c.REPO / "results/weekly-1210-fr/inputs/kodak24-rgb-replay-heldout.csv"
     replay = c.pilot.panel(c.pilot.read(path), archive=True)
     differences = {m: [] for m in ("psnr_db", "ssim", "ms_ssim", "dists")}
     for key in c.KEYS:

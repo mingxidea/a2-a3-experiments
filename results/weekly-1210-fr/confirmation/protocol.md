@@ -6,6 +6,6 @@
 
 每个候选评两种固定做法。单方案直接采用全 60 张候选图。接收端回退仅比较同场景两个实际输出的目标 R03 分数，当候选匹配分低于 S0 超过 0.02 时输出 S0，否则输出候选。原先导门槛原样判定。回退直接用 R03 做选择，同一 R03 门槛是规则内约束。CSD、通用 NR 与全参考指标用于检查其他方面的迁移，真人偏好不在本次实验范围。回退需要两次接收端解码与评分，码包以单次传输计。
 
-[冻结评分队列与原门槛复用](../../../work/weekly-1210-fr/receiver/score_confirmation.py) · [先导门槛](../../../work/weekly-1210-fr/upstream/evaluation/pilot.py) · [冻结十二档原表](https://github.com/mingxidea/a2-a3-experiments/blob/791298958551dbdbf9d0395a5005775a0954ecba/results/A7/metrics-and-complexity/kodak24_12rate_complete_all_metrics.csv)
+[冻结评分队列与原门槛复用](../../../work/weekly-1210-fr/receiver/score_confirmation.py) · [先导门槛](../../../work/weekly-1210-fr/upstream/evaluation/pilot.py) · [冻结十二档分析输入（gzip）](../inputs/kodak24-static-12rate.csv.gz)
 
 

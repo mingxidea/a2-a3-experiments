@@ -1,0 +1,105 @@
+:root {
+  --ink:#1d2b3d; --sub:#566476; --line:#dce1e7; --blue:#165cc2; --amber:#aa460e;
+  --win:#176952; --bg:#f3f5f8; --hot:#fbecde; --cool:#e3f3ea;
+  font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg); color:var(--ink); font-variant-numeric:tabular-nums;
+}
+* { box-sizing:border-box }
+[hidden] { display:none!important }
+body,h1,p,h2,h3 { margin:0 }
+button,select,a { font:inherit; color:inherit; cursor:pointer; touch-action:manipulation }
+button,select { border:1px solid var(--line); border-radius:8px; padding:6px 10px; background:white; font-weight:550 }
+button:hover,select:hover { color:var(--blue); border-color:#92aee0 }
+:focus-visible { outline:3px solid #497dce; outline-offset:2px }
+.wrap { width:min(96%,1620px); margin:auto }
+header { background:#142839; color:white }
+.intro,.controls,.pager,.legend,.card-title,footer,#rates,#limits { display:flex; align-items:center; gap:10px }
+.intro { padding:18px 0; gap:20px }
+h1 { font-size:clamp(17px,1.55vw,24px); line-height:1.4; letter-spacing:.05px }
+.intro p { margin-top:5px; color:#d4dee8; font-size:13px }
+.stamp { padding-right:20px; border-right:1px solid #446073; white-space:nowrap; text-align:center }
+.stamp strong { font-size:29px; display:block; color:#ffbd7c; line-height:1.1; letter-spacing:1px }
+.stamp span,.badge { color:#cfdeec; font-size:12px }
+.badge { text-align:right; margin-left:auto; white-space:nowrap }
+main { padding:20px 0 }
+#app { display:grid; grid-template-columns:220px minmax(0,1fr); gap:20px; align-items:start }
+details,article,.controls { border:1px solid var(--line); background:white; border-radius:12px }
+details { padding:14px }
+summary { font-weight:650; cursor:pointer; font-size:15px }
+summary span { float:right; font-size:12px; color:var(--sub); margin-top:2px }
+h2 { font-size:14px; margin:16px 0 4px; padding-top:11px; border-top:1px solid var(--line) }
+h2.loss { color:var(--amber) }
+h2.gain { color:var(--win) }
+h3 { font-size:13px; margin:8px 0 4px; font-weight:550 }
+.links { display:flex; gap:6px; flex-wrap:wrap }
+.links button { padding:4px 9px; font-size:12px; color:var(--amber); border:1px solid transparent; background:var(--hot) }
+.gain + div button { color:var(--win); background:var(--cool) }
+.links button[aria-pressed=true] { border-color:currentColor; box-shadow:inset 0 0 0 1px currentColor }
+.key { color:var(--sub); font-size:12px; margin-top:14px }
+.controls { padding:11px 14px; flex-wrap:wrap; gap:12px 18px }
+.controls label { display:flex; gap:7px; align-items:center; color:var(--sub); font-size:13px }
+select { height:36px; color:var(--ink); font-size:14px }
+#rates { border-radius:8px; background:#edf0f5; gap:2px; padding:3px }
+#rates button { border:none; background:none; font-size:13px; border-radius:6px; padding:5px 12px }
+#rates button[aria-pressed=true] { background:#24486b; color:white }
+.pager { margin-left:auto }
+.pager button { font-size:18px; line-height:22px }
+#count { color:var(--sub); font-size:13px; min-width:45px; text-align:center }
+.legend,.card-title,footer { justify-content:space-between; flex-wrap:wrap }
+.legend { margin:16px 0 11px }
+.legend strong { font-size:17px }
+.legend span,footer { color:var(--sub); font-size:12px }
+i { display:inline-block; width:9px; height:9px; background:var(--blue); border-radius:3px; margin-right:4px }
+i.other { background:var(--amber) }
+#cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px }
+article { overflow:hidden }
+.card-title { padding:10px 13px }
+.card-title strong { font-size:16px }
+.card-title span { padding:3px 8px; font-size:12px; font-weight:600; background:var(--cool); color:var(--win); border-radius:5px }
+.card-title span.miss { background:var(--hot); color:var(--amber) }
+.margin { margin:11px 13px 9px; font-size:13px; color:var(--sub) }
+.margin b { display:block; font-size:18px; color:var(--win); font-weight:650 }
+.margin b.miss { color:var(--amber) }
+.ranks { border-top:1px solid var(--line); padding:9px 13px 12px }
+.row { display:grid; grid-template-columns:17px 1fr auto; font-size:13px; align-items:center; padding:4px 0; column-gap:5px; color:var(--sub) }
+.row.target { color:var(--blue); font-weight:650 }
+.row.rival { color:var(--amber); font-weight:600 }
+.row.extra { border-top:1px dashed var(--line); margin-top:4px }
+#delta { margin:14px 0; background:#e5ecf4; color:#234563; border-radius:9px; padding:12px 14px; font-size:13px }
+@media (max-width:1120px) {
+  #app { grid-template-columns:minmax(0,1fr); gap:12px }
+  details { padding:10px 14px }
+  #links { display:grid; grid-template-columns:1fr 1fr; gap:8px }
+  .badge { display:none }
+}
+@media (max-width:760px) {
+  #cards { grid-template-columns:1fr }
+  .stamp { display:none }
+  .wrap { width:94% }
+  .controls { padding:10px; gap:9px }
+  .controls label { flex-direction:column; align-items:stretch; flex:1; gap:4px }
+  #rates button { padding-inline:8px }
+  .pager { gap:3px }
+  .pager button { padding-inline:7px }
+  .intro { padding:14px 0 }
+  .legend { gap:6px }
+  main { padding:12px 0 }
+
+}
+
+.metric-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px; border-block:1px solid var(--line); background:var(--line) }
+.metric-grid div { padding:8px 12px; color:var(--sub); font-size:12px; background:#f8fafc }
+.metric-grid strong { color:var(--ink); font-size:16px; display:block }
+.legend.compact { gap:6px; margin-top:10px }
+#delta { margin:0; padding:10px 14px }
+#limits { display:flex; gap:3px; padding:3px; background:#e0e6ef; border-radius:9px }
+#limits button { border:none; font-size:13px; padding:5px 10px; border-radius:6px; background:transparent }
+#limits button[aria-pressed=true] { background:#24486b; color:white }
+#cards { align-items:start }
+.row { padding:5px 0; font-size:13px }
+.row svg { grid-column:2/-1; display:block; width:100%; height:9px; margin-top:3px }
+footer { margin-top:14px }
+@media (max-width:850px) {
+  #cards { grid-template-columns:1fr }
+  .legend { gap:8px }
+}

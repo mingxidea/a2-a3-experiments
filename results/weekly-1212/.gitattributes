@@ -1,0 +1,3 @@
+# Preserve the exact bytes listed in SHA256SUMS across platforms.
+* -text
+*.png binary

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+  <title>风格识别复核 · 六源高档</title>
+  <link rel="stylesheet" href="viewer.css">
+  <script src="panel.js" defer></script>
+  <script src="viewer.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap intro">
+      <div class="stamp"><strong>6 / 7</strong><span>丢失命中</span></div>
+      <div><h1>7 次丢失中，6 次由 American_Cartoon 排在首位</h1>
+        <p>与 S0 相比，E3 在三个高档丢失 7 格、新增 8 格。其中 6 次丢失集中于 kodim15 的 Vector 和 Rick_Morty。</p></div>
+      <div class="badge">CSD 风格识别复核<br>6 源 × 4 风格 × 3 档</div>
+    </div>
+  </header>
+  <main class="wrap">
+    <p id="loading" role="status">正在读取本地分数，请确认 panel.js 在同一文件夹内。</p>
+    <div id="app" hidden>
+      <details id="changes" open>
+        <summary>全部命中翻转 <span>15 格</span></summary>
+        <div id="links"></div>
+        <p class="key">以 S0 为对照，按 E3 的目标风格是否升至或跌出首位统计。</p>
+      </details>
+      <section class="content" aria-label="三方案风格识别对照">
+        <div class="controls">
+          <label>图源<select id="source"></select></label>
+          <label>目标风格<select id="style"></select></label>
+          <div id="rates" role="group" aria-label="同图同风格切换档位"></div>
+          <div class="pager"><button id="prev" aria-label="上一格">←</button><span id="count"></span><button id="next" aria-label="下一格">→</button></div>
+        </div>
+        <div class="legend">
+          <strong id="current" aria-live="polite"></strong>
+          <div id="limits" role="group" aria-label="展示排名"></div>
+        </div>
+        <p id="delta"></p>
+        <div class="legend compact">
+          <span><i></i>目标风格　<i class="other"></i>最强对手　·　余弦相似度从 −1 到 +1，中线为 0</span>
+          <span>目标风格始终显示 · ← → 切换场景</span>
+        </div>
+        <div id="cards"></div>
+        <footer>
+          <span>分差 = 目标相似度 − 其余 21 个中心的最高相似度。分差只反映模型排序，不代表置信度。</span>
+          <span>R03 为模拟画像预测分，非真人评价。↑ 越高越好，↓ 越低越好。</span>
+        </footer>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

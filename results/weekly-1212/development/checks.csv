@@ -1,0 +1,17 @@
+section,criterion,value,op,limit,passed
+main,两档 R03 对 E3,0.0006243723134199778,>,0,True
+main,两档 CSD 净命中数对 E3,0,>=,0,True
+main,R120 PSNR 对 Early,0.26509057507747585,>,0,True
+main,R220 PSNR 对 Early,0.44352645905342786,>,0,True
+main,R220 PSNR 对 Early 为正的源数,3,>=,2,True
+main,R220 去掉 03 后 PSNR 对 Early,0.08260095440034543,>,0,True
+main,R220 去掉 13 后 PSNR 对 Early,0.6211303965454604,>,0,True
+main,R220 去掉 23 后 PSNR 对 Early,0.6268480262144778,>,0,True
+per_rate,R120 R03 对 S0,-0.02897154539823532,>=,-0.02,False
+per_rate,R120 CSD 对 S0,0.0,>=,-0.03,True
+per_rate,R220 R03 对 S0,-0.003234604994455973,>=,-0.02,True
+per_rate,R220 CSD 对 S0,0.0,>=,-0.03,True
+mean,两档 R03 对 S0,-0.016103075196345646,>=,-0.02,True
+mean,两档 CSD 对 S0,0.0,>=,-0.03,True
+mean,两档 TOPIQ 对 S0,0.01579476147890091,>=,-0.02,True
+mean,两档 LIQE 对 S0,-0.00713115930557251,>=,-0.15,True

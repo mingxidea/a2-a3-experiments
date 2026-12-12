@@ -1,0 +1,18 @@
+{
+  "distinct_images": 120,
+  "pairs": 60,
+  "qwen_outcomes": {
+    "tie": 50,
+    "A": 6,
+    "B": 4
+  },
+  "rate_preference": {
+    "tie": 50,
+    "lower_rate_wins": 4,
+    "higher_rate_wins": 6
+  },
+  "full_agreement_with_r03": 3,
+  "human_ballots_used": 0,
+  "pair_key_sha256": "ca7fe715425b29c0de42803ea67669d7a1c976d701728a027acc7c125303fc03",
+  "qwen_sha256": "cff2a6129940a8d03b6ef74692b8bf8d9caa44fe7cda4bac49c0c7ec2166f695"
+}

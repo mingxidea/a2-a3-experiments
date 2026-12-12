@@ -1,0 +1,2 @@
+codec,setting,images,stream_bytes,bpp,psnr_db,ssim,encode_seconds,decode_seconds
+RDEIC,0.1-step2-half-bicubic,24,363.0,0.00738525390625,20.7048333076891,0.5157678321826965,2.011039525000342,0.7914613250001518

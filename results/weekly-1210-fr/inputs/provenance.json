@@ -1,0 +1,8 @@
+{
+  "original_sha256": "25a6ba149291a009c88356a85b02a25b7abdde7a8c98e3f67524e7c39ab52ec8",
+  "original_replay_sha256": "d09ed875cd434f30ebcd7d1713418aeac74bc38033246f6d9dae2a970e7ddc53",
+  "portable_sha256": {
+    "results\\weekly-1210-fr\\inputs\\kodak24-static-12rate.csv.gz": "5859fc5bbac90a4a7950a460d152e4387b70da231ec5350bc24bc6819cda69d7",
+    "results\\weekly-1210-fr\\inputs\\kodak24-rgb-replay-heldout.csv": "5b969b80b563bdd33d5c99db08caae81230d20035b1803966b17684772d3e37b"
+  }
+}

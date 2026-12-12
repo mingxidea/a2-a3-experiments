@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "rows": 60,
+  "manifest_sha256": "499e171f168dfdb9263fad1aefc77d54ba31a57e6326afe755bf9e21fd3b6ef3",
+  "byte_identical_pngs": 60,
+  "panel": [
+    "kodim04",
+    "kodim09",
+    "kodim18"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "manifest_sha256": "acec806e4c76bd2905a0863741f371f970a86ad9598292cdf11d8325106ff51b",
+  "output_sha256": "ae6818e5ba96134a2139cc945dc497100022c5bdfae597575426fe624989f237",
+  "metrics": {
+    "fr": {
+      "metric": "fr",
+      "cpu": true,
+      "torch": "2.7.1+cu118",
+      "scorer_sha256": "0fefbaaeae26e6d99419f084402c7481ab3212d7c3e877c0b50c910786bc7fa9",
+      "weights": {},
+      "rows": 144,
+      "current_keys": 144,
+      "serial_fallback": true
+    },
+    "dino": {
+      "metric": "dino",
+      "cpu": true,
+      "torch": "2.7.1+cu118",
+      "scorer_sha256": "0fefbaaeae26e6d99419f084402c7481ab3212d7c3e877c0b50c910786bc7fa9",
+      "weights": {
+        "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+        "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+        "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828",
+        "REVISION": "41584b74f6dc492e92b9a230064ea79846b890aa8e748e2c0bcc6a281d3d4321"
+      },
+      "rows": 120,
+      "current_keys": 120,
+      "serial_fallback": true
+    },
+    "ms_ssim": {
+      "metric": "ms_ssim",
+      "cpu": true,
+      "torch": "2.7.1+cu118",
+      "scorer_sha256": "0fefbaaeae26e6d99419f084402c7481ab3212d7c3e877c0b50c910786bc7fa9",
+      "weights": {},
+      "rows": 144,
+      "current_keys": 144,
+      "serial_fallback": true
+    },
+    "lpips": {
+      "metric": "lpips",
+      "cpu": true,
+      "torch": "2.7.1+cu118",
+      "scorer_sha256": "0fefbaaeae26e6d99419f084402c7481ab3212d7c3e877c0b50c910786bc7fa9",
+      "weights": {
+        "alexnet-owt-7be5be79.pth": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+        "alex.pth": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0"
+      },
+      "rows": 144,
+      "current_keys": 144,
+      "serial_fallback": true
+    }
+  },
+  "dino_cache_merge": {
+    "extension_receipt": {
+      "metric": "dino",
+      "cpu": true,
+      "torch": "2.7.1+cu118",
+      "scorer_sha256": "0fefbaaeae26e6d99419f084402c7481ab3212d7c3e877c0b50c910786bc7fa9",
+      "weights": {
+        "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+        "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+        "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828",
+        "REVISION": "41584b74f6dc492e92b9a230064ea79846b890aa8e748e2c0bcc6a281d3d4321"
+      },
+      "rows": 24,
+      "current_keys": 24,
+      "serial_fallback": true
+    },
+    "extension_manifest_sha256": "05427f2a87502db087c88e3c7c518f4ba9d9e2638613c95be1253c95fcc4e846",
+    "extension_setting": "q2-native",
+    "verified_keys": 144
+  },
+  "ms_ssim_frozen_function_crosscheck": {
+    "metric": "ms_ssim",
+    "cpu": true,
+    "torch": "2.7.1+cu118",
+    "scorer_sha256": "0fefbaaeae26e6d99419f084402c7481ab3212d7c3e877c0b50c910786bc7fa9",
+    "weights": {},
+    "rows": 144,
+    "current_keys": 144,
+    "serial_fallback": true,
+    "isolated_frozen_pyiqa_functions": true,
+    "paired_backend_checks": 8,
+    "max_absolute_difference": 0.0,
+    "vendor_sha256": {
+      "utils/color_util.py": "0135950633f81ab6f12531c6bed00537fd0071b655215a58ffc19d4e8573e078",
+      "matlab_utils/functions.py": "bf4f0ad6239fdfc9b321ca513e090ad961d4b5e4c8c42a6df484e923b83472c0",
+      "archs/func_util.py": "d69ab2b7f054f034dd73f9390c4bc6c56279a9f319f0ac8b75c9638856a1feb0",
+      "archs/ssim_arch.py": "3303f613d1076f7e0425b894e39d1759e551e01047fcf5c5ce5dfc3adf63a1ac",
+      "archs/../default_model_configs.py": "1d9e52b6efb790d2571ae7b25e3a3b7a06386cf4e6dd3d97a1d4de138484ce85"
+    }
+  }
+}

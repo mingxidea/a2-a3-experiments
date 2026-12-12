@@ -1,0 +1,16 @@
+{
+  "official_commit": "3f122808255a2278eea049119367eb3abc434862",
+  "weights_sha256": "3b9cf0dc7bd4c62601fee83355ce6dd5e91fb48f42422835b7d89d4c2e036d52",
+  "weights_bytes": 725978160,
+  "torch": "2.7.1+cu118",
+  "cpu_threads": 4,
+  "device": "cpu",
+  "model_load_s": 4.303609200003848,
+  "checkpoint": "E:\\SJTU\\2026.9-2027.1\\\u98ce\u683c\u5efa\u6a21\\work\\weekly-1210-codecs\\msillm\\msillm_target_0.00438bpp.ckpt",
+  "ans_sha256": "fd542bddff111667717a84e3458996fc5b19e554839d7a8af2f4016eff2d068e",
+  "pid": 40888,
+  "rows": 24,
+  "table_sha256": "bf4358aed68f0e67e7a57bad5c92ccf457e38e0ab9fa13d00b3e8babc27a4152",
+  "container": "local MSI1, official latent and hyperlatent rANS",
+  "wrapper_sha256": "9abfa8d5f871ac9c09ea1d651bfc3a1715cab0ed8b3806425a1e19934c5a0901"
+}

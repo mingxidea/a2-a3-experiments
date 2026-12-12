@@ -1,0 +1,2 @@
+codec,setting,source,width,height,stream_bytes,bpp,stream,stream_sha256,seconds,image,image_sha256
+RDEIC,0.1-step2,kodim01,768,512,1361,0.027689615885416668,results/weekly-1210-codecs/rdeic/streams/kodim01.bin,86237d1000c5b87c8fe3cdd9000194727aa7856692fab4404ce8bf1b033f2895,83.10827079999581,results/weekly-1210-codecs/rdeic/images/kodim01.png,e679182cf98aa051cb353e284a14a9335353f7abe49fdd736d3a61943d032c40

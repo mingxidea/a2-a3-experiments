@@ -1,0 +1,3 @@
+dataset,pairs,valid_calls,first_slot_count,first_slot_fraction,both_valid_pairs,stable_pairs,stable_fraction,original_valid,original_first,swapped_valid,swapped_first,r03_agreement_count,r03_eligible_stable_pairs,higher_bpp_agreement_count,higher_bpp_eligible_stable_pairs,gpt_agreement_count,gpt_eligible_stable_pairs
+Kodak,60,120,114,0.95,60,6,0.1,60,58,60,56,2,6,3,6,0,0
+Omni,40,80,51,0.6375,40,23,0.575,40,22,40,29,19,23,0,0,18,21

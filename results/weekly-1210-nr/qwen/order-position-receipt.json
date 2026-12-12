@@ -1,0 +1,13 @@
+{
+  "images": 24,
+  "source_groups": 23,
+  "bootstrap_reps": 5000,
+  "early_minus_late": -0.18750000000000003,
+  "ci95": [
+    -0.525048076923077,
+    0.1875951086956508
+  ],
+  "images_with_positive_early_minus_late": 8,
+  "mean_absolute_change_same_style": 2.7125,
+  "mean_absolute_change_same_list_position": 3.095833333333333
+}

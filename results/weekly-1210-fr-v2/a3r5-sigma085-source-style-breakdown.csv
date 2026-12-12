@@ -1,0 +1,15 @@
+baseline,group_by,group,rows,r03_delta,baseline_csd_top1_hits,candidate_csd_top1_hits
+S0_baseline,source,kodim03,16,-0.10296295210719109,9,2
+S0_baseline,source,kodim13,16,-0.04741106554865837,16,5
+S0_baseline,source,kodim23,16,-0.0996397566050291,14,11
+S0_baseline,style,Oil_Painting,12,-0.14162527769804,10,0
+S0_baseline,style,Origami,12,0.0006188203891118368,8,3
+S0_baseline,style,Rick_Morty,12,-0.07081121951341629,9,5
+S0_baseline,style,Vector,12,-0.1215340221921603,12,10
+Early_content_only,source,kodim03,16,-0.08228438161313534,8,2
+Early_content_only,source,kodim13,16,-0.048239823430776596,16,5
+Early_content_only,source,kodim23,16,-0.08655822463333607,13,11
+Early_content_only,style,Oil_Painting,12,-0.13837437083323798,9,0
+Early_content_only,style,Origami,12,-0.004185035824775696,8,3
+Early_content_only,style,Rick_Morty,12,-0.06429214775562286,8,5
+Early_content_only,style,Vector,12,-0.08259168515602748,12,10

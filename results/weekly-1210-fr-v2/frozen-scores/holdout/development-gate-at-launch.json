@@ -1,0 +1,275 @@
+{
+  "population": "development",
+  "winner": "E3_style_preserving_boost",
+  "qualified": [
+    "E3_style_preserving_boost"
+  ],
+  "rows_per_scheme": 60,
+  "policy": "Four mean guardrails vs S0; strict endpoint improvements vs Early in PSNR, DINO, LPIPS. Ties among qualified schedules resolved by PSNR, DINO, LPIPS gain, then name.",
+  "missing_optional_t2": [
+    "T2__E3_style_preserving",
+    "T2__Early_content_only"
+  ],
+  "panels": {
+    "S0_baseline": {
+      "mean": {
+        "psnr_db": 9.311569749577888,
+        "dino_mix": 0.4637143964568774,
+        "lpips_cpu": 0.7980546047290166,
+        "ssim": 0.3258105763981689,
+        "ms_ssim": 0.23766466649845652,
+        "ms_ssim_rgb": 0.23623494807438175,
+        "dists": 0.37582675615946454,
+        "nr_r03_target_style_score": 0.794000328083833,
+        "csd_top1": 0.8333333333333334,
+        "official_topiq_nr_cpu": 0.673018217086792,
+        "liqe_cpu": 4.5590925216674805
+      },
+      "favorable_endpoint_gain": {
+        "psnr_db": 1.00883069389294,
+        "dino_mix": 0.08919291322429974,
+        "lpips_cpu": 0.044233083724975586,
+        "ssim": 0.021956919521877644,
+        "ms_ssim": 0.02126696978006888,
+        "ms_ssim_rgb": 0.020177640250014596,
+        "dists": 0.032030314207077026
+      },
+      "adjacent_win_rate": {
+        "psnr_db": 0.9444444444444444,
+        "dino_mix": 0.8611111111111112,
+        "lpips_cpu": 0.75,
+        "ssim": 0.6388888888888888,
+        "ms_ssim": 0.6111111111111112,
+        "ms_ssim_rgb": 0.6111111111111112,
+        "dists": 0.8611111111111112
+      },
+      "guardrail_delta_vs_s0": {
+        "nr_r03_target_style_score": 0.0,
+        "csd_top1": 0.0,
+        "official_topiq_nr_cpu": 0.0,
+        "liqe_cpu": 0.0
+      },
+      "guardrail_pass": {
+        "nr_r03_target_style_score": true,
+        "csd_top1": true,
+        "official_topiq_nr_cpu": true,
+        "liqe_cpu": true
+      },
+      "endpoint_delta_vs_early": {
+        "psnr_db": -0.4233662839346626,
+        "dino_mix": -0.009876941641171783,
+        "lpips_cpu": -0.026062940557797745
+      }
+    },
+    "Early_content_only": {
+      "mean": {
+        "psnr_db": 9.482706806454367,
+        "dino_mix": 0.4701728381216526,
+        "lpips_cpu": 0.789833378791809,
+        "ssim": 0.32872296880927593,
+        "ms_ssim": 0.24334351784875055,
+        "ms_ssim_rgb": 0.24128889130936917,
+        "dists": 0.3698900649944941,
+        "nr_r03_target_style_score": 0.7852186371882757,
+        "csd_top1": 0.8,
+        "official_topiq_nr_cpu": 0.67389843861262,
+        "liqe_cpu": 4.54015664656957
+      },
+      "favorable_endpoint_gain": {
+        "psnr_db": 1.4321969778276025,
+        "dino_mix": 0.09906985486547153,
+        "lpips_cpu": 0.07029602428277333,
+        "ssim": 0.02867860355392167,
+        "ms_ssim": 0.03479323865646786,
+        "ms_ssim_rgb": 0.033325279558667195,
+        "dists": 0.04761773347854614
+      },
+      "adjacent_win_rate": {
+        "psnr_db": 0.9444444444444444,
+        "dino_mix": 0.9166666666666666,
+        "lpips_cpu": 1.0,
+        "ssim": 0.6666666666666666,
+        "ms_ssim": 0.6111111111111112,
+        "ms_ssim_rgb": 0.6388888888888888,
+        "dists": 0.8611111111111112
+      },
+      "guardrail_delta_vs_s0": {
+        "nr_r03_target_style_score": -0.008781690895557404,
+        "csd_top1": -0.03333333333333333,
+        "official_topiq_nr_cpu": 0.0008802215258280436,
+        "liqe_cpu": -0.018935875097910563
+      },
+      "guardrail_pass": {
+        "nr_r03_target_style_score": true,
+        "csd_top1": false,
+        "official_topiq_nr_cpu": true,
+        "liqe_cpu": true
+      },
+      "endpoint_delta_vs_early": {
+        "psnr_db": 0.0,
+        "dino_mix": 0.0,
+        "lpips_cpu": 0.0
+      }
+    },
+    "E1_mild_comp": {
+      "mean": {
+        "psnr_db": 9.590349007230868,
+        "dino_mix": 0.47490487272540727,
+        "lpips_cpu": 0.7832745105028153,
+        "ssim": 0.3310093859098581,
+        "ms_ssim": 0.24626424555961604,
+        "ms_ssim_rgb": 0.24454969693153322,
+        "dists": 0.3679293264945348,
+        "nr_r03_target_style_score": 0.7946770325303077,
+        "csd_top1": 0.7833333333333333,
+        "official_topiq_nr_cpu": 0.6803745329380035,
+        "liqe_cpu": 4.536688915888468
+      },
+      "favorable_endpoint_gain": {
+        "psnr_db": 1.7539642364519485,
+        "dino_mix": 0.12350356082121532,
+        "lpips_cpu": 0.08684659004211426,
+        "ssim": 0.036540128030364626,
+        "ms_ssim": 0.04374861564774122,
+        "ms_ssim_rgb": 0.041521497335913045,
+        "dists": 0.05108857651551565
+      },
+      "adjacent_win_rate": {
+        "psnr_db": 0.9166666666666666,
+        "dino_mix": 0.7777777777777778,
+        "lpips_cpu": 0.9722222222222222,
+        "ssim": 0.6666666666666666,
+        "ms_ssim": 0.6666666666666666,
+        "ms_ssim_rgb": 0.5833333333333334,
+        "dists": 0.8611111111111112
+      },
+      "guardrail_delta_vs_s0": {
+        "nr_r03_target_style_score": 0.0006767044464747111,
+        "csd_top1": -0.05,
+        "official_topiq_nr_cpu": 0.007356315851211548,
+        "liqe_cpu": -0.022403605779012046
+      },
+      "guardrail_pass": {
+        "nr_r03_target_style_score": true,
+        "csd_top1": false,
+        "official_topiq_nr_cpu": true,
+        "liqe_cpu": true
+      },
+      "endpoint_delta_vs_early": {
+        "psnr_db": 0.3217672586243461,
+        "dino_mix": 0.02443370595574379,
+        "lpips_cpu": 0.016550565759340927
+      },
+      "minimum_gate_pass": false
+    },
+    "E2_2step_neutral_comp": {
+      "mean": {
+        "psnr_db": 9.781253962257777,
+        "dino_mix": 0.5047143215934435,
+        "lpips_cpu": 0.763011043270429,
+        "ssim": 0.3265646739515197,
+        "ms_ssim": 0.24273320495541054,
+        "ms_ssim_rgb": 0.2450198657175378,
+        "dists": 0.3605903834104538,
+        "nr_r03_target_style_score": 0.7597122997045517,
+        "csd_top1": 0.6833333333333333,
+        "official_topiq_nr_cpu": 0.7037622253100078,
+        "liqe_cpu": 4.612964717547099
+      },
+      "favorable_endpoint_gain": {
+        "psnr_db": 1.8828148410743086,
+        "dino_mix": 0.15795887634158134,
+        "lpips_cpu": 0.0873364508152008,
+        "ssim": 0.029667947771225764,
+        "ms_ssim": 0.023819253454596668,
+        "ms_ssim_rgb": 0.020792046427507357,
+        "dists": 0.05363301932811737
+      },
+      "adjacent_win_rate": {
+        "psnr_db": 0.9444444444444444,
+        "dino_mix": 0.8333333333333334,
+        "lpips_cpu": 0.9444444444444444,
+        "ssim": 0.6944444444444444,
+        "ms_ssim": 0.6111111111111112,
+        "ms_ssim_rgb": 0.5555555555555556,
+        "dists": 0.8611111111111112
+      },
+      "guardrail_delta_vs_s0": {
+        "nr_r03_target_style_score": -0.03428802837928136,
+        "csd_top1": -0.15,
+        "official_topiq_nr_cpu": 0.030744008223215737,
+        "liqe_cpu": 0.05387219587961833
+      },
+      "guardrail_pass": {
+        "nr_r03_target_style_score": false,
+        "csd_top1": false,
+        "official_topiq_nr_cpu": true,
+        "liqe_cpu": true
+      },
+      "endpoint_delta_vs_early": {
+        "psnr_db": 0.45061786324670616,
+        "dino_mix": 0.05888902147610982,
+        "lpips_cpu": 0.017040426532427475
+      },
+      "minimum_gate_pass": false
+    },
+    "E3_style_preserving_boost": {
+      "mean": {
+        "psnr_db": 9.590989132238349,
+        "dino_mix": 0.4810287962357203,
+        "lpips_cpu": 0.7816749741633733,
+        "ssim": 0.33022891311090885,
+        "ms_ssim": 0.2469368475894464,
+        "ms_ssim_rgb": 0.2453124703309574,
+        "dists": 0.3675538261731466,
+        "nr_r03_target_style_score": 0.791646649936835,
+        "csd_top1": 0.8333333333333334,
+        "official_topiq_nr_cpu": 0.6828831871350606,
+        "liqe_cpu": 4.551173488299052
+      },
+      "favorable_endpoint_gain": {
+        "psnr_db": 1.8788470911915696,
+        "dino_mix": 0.12971106295784315,
+        "lpips_cpu": 0.09903253118197124,
+        "ssim": 0.03666360195168893,
+        "ms_ssim": 0.04948418918470582,
+        "ms_ssim_rgb": 0.04662581918956744,
+        "dists": 0.05658958355585734
+      },
+      "adjacent_win_rate": {
+        "psnr_db": 0.8611111111111112,
+        "dino_mix": 0.8888888888888888,
+        "lpips_cpu": 1.0,
+        "ssim": 0.6111111111111112,
+        "ms_ssim": 0.6111111111111112,
+        "ms_ssim_rgb": 0.6111111111111112,
+        "dists": 0.8333333333333334
+      },
+      "guardrail_delta_vs_s0": {
+        "nr_r03_target_style_score": -0.0023536781469980874,
+        "csd_top1": 0.0,
+        "official_topiq_nr_cpu": 0.009864970048268636,
+        "liqe_cpu": -0.007919033368428549
+      },
+      "guardrail_pass": {
+        "nr_r03_target_style_score": true,
+        "csd_top1": true,
+        "official_topiq_nr_cpu": true,
+        "liqe_cpu": true
+      },
+      "endpoint_delta_vs_early": {
+        "psnr_db": 0.4466501133639671,
+        "dino_mix": 0.030641208092371627,
+        "lpips_cpu": 0.028736506899197906
+      },
+      "minimum_gate_pass": true
+    }
+  },
+  "score_sha256": {
+    "S0_baseline": "767b492d93db2bc80ef6f46373ad8ee30a170c8bb5faeee920eaaccc24a70449",
+    "Early_content_only": "17c2c94c9ecd0229f65a622a9507b265a74e51b52edb604fc9dc526b0043d132",
+    "E1_mild_comp": "ef4425d5b9abdc83b126543aa3c812c2ead23c9f70437b61312d1f671be72a49",
+    "E2_2step_neutral_comp": "2cd5ee0b2324f6da3da7c608be0a7a608a914c5dce394ae54e61cfc19922f36e",
+    "E3_style_preserving_boost": "4ccc9701fd2160fd97fdbdd47e51cb0b05a77d1ed8a981236904d3f98e03e90c"
+  }
+}

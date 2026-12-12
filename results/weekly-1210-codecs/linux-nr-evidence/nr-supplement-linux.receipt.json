@@ -1,0 +1,51 @@
+{
+  "rows": 504,
+  "separate_cpu_pids": true,
+  "packages": {
+    "transformers": "4.37.2",
+    "numpy": "2.2.6",
+    "Pillow": "12.1.1",
+    "pyiqa": "0.1.13",
+    "timm": "1.0.31"
+  },
+  "torch": "2.8.0",
+  "inputs_sha256": "93dc28178db422ed9e228a84bbae3b23461c3827453b3d59b055f7a27002e183",
+  "config_sha256": "dd9c2b221fad6fcc9804422ba647d886f176e8c8c8d40115b2a806fcf44bd30d",
+  "output_sha256": "70db20137e8f3c924ac86ef191c00c2159e0a6a21d68d0fbfd2bc353c6a84dc0",
+  "workers": {
+    "topiq_nr": {
+      "metric": "topiq_nr",
+      "pid": 3686,
+      "protocol": "e43cc01764c344973fd73b16eea74400125b86323812a8c752c43bf8f8754f9b",
+      "inventory_sha256": "661986d4443d749311926fe1997a3cbd38a63054f1185a80619fbaefadd5dd98",
+      "weights_sha256": {
+        "/root/cloud-storage/A3-kodak24-lowrate-20261205/scoring-inputs/a2-a3-experiments/work/topiq/weights/cfanet_nr_koniq_res50-9a73138b.pth": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"
+      },
+      "applicable": 504,
+      "scored": 504,
+      "cache_hits": 0,
+      "inferences": 504,
+      "missing": 0,
+      "current_scores_sha256": "30d1692e35180df43d8c3813bea294597ae65144b08670deff1ea59e927c5394",
+      "cache_sha256": "ccf2f58cf655a1c69c193d619edf17bc6f48629a02f6abb437477350ed1ab36a"
+    },
+    "liqe": {
+      "metric": "liqe",
+      "pid": 5053,
+      "protocol": "0a8f58a56d87ce95a7ead8776e4755772b17c995a200c3247dffdb6503e72203",
+      "inventory_sha256": "661986d4443d749311926fe1997a3cbd38a63054f1185a80619fbaefadd5dd98",
+      "weights_sha256": {
+        "/root/cloud-storage/A5-20261208/quality-weights/liqe_koniq.pt": "404c1a20ccfa75658b01f6a36ae0cc004b0a0ca8f950f5335b9e9f6d9bf186a3",
+        "/root/cloud-storage/A5-20261208/quality-weights/ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+      },
+      "applicable": 504,
+      "scored": 504,
+      "cache_hits": 0,
+      "inferences": 504,
+      "missing": 0,
+      "current_scores_sha256": "5e0d145800b2179d814762456016492992ac532a23f85bcc979fcebce43b9eed",
+      "cache_sha256": "05b49ffa198b5d3e242f3ac26ac44da8a4e45e9e9f4e719ac50f5a859a2c6a9e",
+      "text_cache_sha256": "03d39f7e8a572cc1530116d3a7a61f22e2dce5f4ecbf12703b37a446e9278200"
+    }
+  }
+}

@@ -1,0 +1,470 @@
+{
+  "scheme": "Early_content_only",
+  "distinct_sources": [
+    "kodim04",
+    "kodim09",
+    "kodim18"
+  ],
+  "rows": 60,
+  "fallback_r03_tolerance": 0.02,
+  "baseline_archive_sha256": "25a6ba149291a009c88356a85b02a25b7abdde7a8c98e3f67524e7c39ab52ec8",
+  "baseline_manifest_sha256": "499e171f168dfdb9263fad1aefc77d54ba31a57e6326afe755bf9e21fd3b6ef3",
+  "candidate_manifest_sha256": "81ff2d23aaefe510ff701fabd67a89e88fedcafaaa000d72e57ba27dd2996e8d",
+  "candidate_scores_sha256": "6440a6c7032493acf43fe8978de360eee94419fe0b747a86b916d56f28615863",
+  "evaluation_bundle": {
+    "freeze_sha256": "727c4a9a918f1b50a94b607f90c21d0d43302b8ef02d8289d7bacab77ce3e5a7",
+    "nr_r03_sha256": "ed434f0fe1d28ed260f9eedb78c5a23e0184b2996571430fedb179a98d9e431b",
+    "koniq_sha256": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c",
+    "dino_sha256": {
+      "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+      "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+      "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828",
+      "REVISION": "41584b74f6dc492e92b9a230064ea79846b890aa8e748e2c0bcc6a281d3d4321"
+    }
+  },
+  "pilot_archive_scale_check": {
+    "anchors": 60,
+    "source_ids": [
+      "kodim03",
+      "kodim13",
+      "kodim23"
+    ],
+    "max_absolute_difference": {
+      "psnr_db": 1.7763568394002505e-15,
+      "ssim": 4.996003610813204e-16,
+      "lpips_cpu": 1.1920928955078125e-07,
+      "dino_mix": 7.748603820800781e-07,
+      "nr_r03_target_style_score": 2.980232238769531e-07,
+      "csd_top1": 0.0,
+      "official_topiq_nr_cpu": 2.384185791015625e-07,
+      "liqe_cpu": 4.76837158203125e-06
+    },
+    "pilot_s0_scores_sha256": "767b492d93db2bc80ef6f46373ad8ee30a170c8bb5faeee920eaaccc24a70449"
+  },
+  "baseline": {
+    "gains": {
+      "R_text": {
+        "psnr_db": 1.3611348125177234,
+        "ssim": 0.016017659520970787,
+        "lpips_cpu": 0.02580005427201589,
+        "dino_mix": 0.08181168387333553
+      },
+      "R015": {
+        "psnr_db": 1.3419951231045768,
+        "ssim": 0.016454016027345312,
+        "lpips_cpu": 0.025525410970052082,
+        "dino_mix": 0.07770418251554172
+      },
+      "R120": {
+        "psnr_db": 0.2625207857975753,
+        "ssim": 0.0014978837335078755,
+        "lpips_cpu": 0.00621853768825531,
+        "dino_mix": 0.0022430929044882455
+      }
+    },
+    "improved_metric_counts": {
+      "R_text": 0,
+      "R015": 0,
+      "R120": 0
+    },
+    "guardrail_differences": {
+      "nr_r03_target_style_score": 0.0,
+      "csd_top1": 0.0,
+      "official_topiq_nr_cpu": 0.0,
+      "liqe_cpu": 0.0
+    },
+    "adjacent_psnr_win_fraction": 0.9583333333333334,
+    "paired_psnr_gain_ci95": [
+      0.0,
+      0.0
+    ],
+    "paired_adjacent_win_difference_ci95": [
+      0.0,
+      0.0
+    ],
+    "checks": {
+      "endpoints": false,
+      "psnr": false,
+      "high_rate": true,
+      "nr_r03_target_style_score": true,
+      "csd_top1": true,
+      "official_topiq_nr_cpu": true,
+      "liqe_cpu": true
+    },
+    "passed": false,
+    "source_profiles": {
+      "kodim04": {
+        "R_text": {
+          "psnr_db": 1.775558538417312,
+          "ssim": 0.03238375304600925,
+          "lpips_cpu": 0.04181228578090668,
+          "dino_mix": 0.14785710722208023
+        },
+        "R015": {
+          "psnr_db": 1.7598585343383768,
+          "ssim": 0.03239366472691173,
+          "lpips_cpu": 0.041065290570259094,
+          "dino_mix": 0.14639250189065933
+        },
+        "R120": {
+          "psnr_db": 0.3319394245936311,
+          "ssim": 0.0022858875182919375,
+          "lpips_cpu": 0.008030161261558533,
+          "dino_mix": 0.009915158152580261
+        },
+        "adjacent_psnr_win": 1.0,
+        "guardrails": {
+          "nr_r03_target_style_score": 0.7906808227300643,
+          "csd_top1": 0.7,
+          "official_topiq_nr_cpu": 0.6479371070861817,
+          "liqe_cpu": 4.552646899223328
+        }
+      },
+      "kodim09": {
+        "R_text": {
+          "psnr_db": 1.1814877568203057,
+          "ssim": 0.010089673532936827,
+          "lpips_cpu": 0.014137789607048035,
+          "dino_mix": 0.06867238879203796
+        },
+        "R015": {
+          "psnr_db": 1.1326113820712096,
+          "ssim": 0.011029702563205027,
+          "lpips_cpu": 0.01409757137298584,
+          "dino_mix": 0.06367076933383942
+        },
+        "R120": {
+          "psnr_db": 0.22407264958269213,
+          "ssim": 0.005383850558104683,
+          "lpips_cpu": 0.006412610411643982,
+          "dino_mix": -0.0014883875846862793
+        },
+        "adjacent_psnr_win": 1.0,
+        "guardrails": {
+          "nr_r03_target_style_score": 0.8391818583011628,
+          "csd_top1": 0.35,
+          "official_topiq_nr_cpu": 0.624230346083641,
+          "liqe_cpu": 4.052351236343384
+        }
+      },
+      "kodim18": {
+        "R_text": {
+          "psnr_db": 1.1263581423155526,
+          "ssim": 0.0055795519839662855,
+          "lpips_cpu": 0.021450087428092957,
+          "dino_mix": 0.028905555605888367
+        },
+        "R015": {
+          "psnr_db": 1.1335154529041442,
+          "ssim": 0.005938680791919178,
+          "lpips_cpu": 0.021413370966911316,
+          "dino_mix": 0.02304927632212639
+        },
+        "R120": {
+          "psnr_db": 0.2315502832164027,
+          "ssim": -0.0031760868758729938,
+          "lpips_cpu": 0.0042128413915634155,
+          "dino_mix": -0.001697491854429245
+        },
+        "adjacent_psnr_win": 0.875,
+        "guardrails": {
+          "nr_r03_target_style_score": 0.8680651187896729,
+          "csd_top1": 0.75,
+          "official_topiq_nr_cpu": 0.6277770221233367,
+          "liqe_cpu": 4.004482769966126
+        }
+      }
+    },
+    "conflict": {
+      "pairs": 96,
+      "conflicts": 42,
+      "fraction": 0.4375
+    }
+  },
+  "candidate_only": {
+    "gains": {
+      "R_text": {
+        "psnr_db": 2.0552775884623444,
+        "ssim": 0.021781399076421248,
+        "lpips_cpu": 0.04320542017618815,
+        "dino_mix": 0.12865005061030388
+      },
+      "R015": {
+        "psnr_db": 2.0338660966582225,
+        "ssim": 0.022130789725603908,
+        "lpips_cpu": 0.04292145371437073,
+        "dino_mix": 0.12431242192784946
+      },
+      "R120": {
+        "psnr_db": 0.4201088660456544,
+        "ssim": 0.001864520016173002,
+        "lpips_cpu": 0.008149420221646627,
+        "dino_mix": 0.017814995100100834
+      }
+    },
+    "improved_metric_counts": {
+      "R_text": 4,
+      "R015": 4,
+      "R120": 4
+    },
+    "guardrail_differences": {
+      "nr_r03_target_style_score": -0.00033870538075764234,
+      "csd_top1": -0.016666666666666646,
+      "official_topiq_nr_cpu": 0.003107713659604383,
+      "liqe_cpu": -0.01379900773366316
+    },
+    "adjacent_psnr_win_fraction": 0.8958333333333334,
+    "paired_psnr_gain_ci95": [
+      0.2903157247583954,
+      1.3471776579786352
+    ],
+    "paired_adjacent_win_difference_ci95": [
+      -0.125,
+      0.0
+    ],
+    "checks": {
+      "endpoints": true,
+      "psnr": true,
+      "high_rate": true,
+      "nr_r03_target_style_score": true,
+      "csd_top1": true,
+      "official_topiq_nr_cpu": true,
+      "liqe_cpu": true
+    },
+    "passed": true,
+    "source_profiles": {
+      "kodim04": {
+        "R_text": {
+          "psnr_db": 3.107024081481044,
+          "ssim": 0.03860586055895633,
+          "lpips_cpu": 0.07630990445613861,
+          "dino_mix": 0.24262439459562302
+        },
+        "R015": {
+          "psnr_db": 3.107036192317012,
+          "ssim": 0.03907707464159779,
+          "lpips_cpu": 0.07634001970291138,
+          "dino_mix": 0.24380529671907425
+        },
+        "R120": {
+          "psnr_db": 0.7934132953153648,
+          "ssim": 0.0037875260001744987,
+          "lpips_cpu": 0.015849187970161438,
+          "dino_mix": 0.03264772891998291
+        },
+        "adjacent_psnr_win": 0.875,
+        "guardrails": {
+          "nr_r03_target_style_score": 0.787823835015297,
+          "csd_top1": 0.6,
+          "official_topiq_nr_cpu": 0.6499304234981537,
+          "liqe_cpu": 4.544684827327728
+        }
+      },
+      "kodim09": {
+        "R_text": {
+          "psnr_db": 1.4799436667368657,
+          "ssim": 0.01613707645908065,
+          "lpips_cpu": 0.022355899214744568,
+          "dino_mix": 0.08385589718818665
+        },
+        "R015": {
+          "psnr_db": 1.422927106829605,
+          "ssim": 0.01709649484469071,
+          "lpips_cpu": 0.021647363901138306,
+          "dino_mix": 0.07396933436393738
+        },
+        "R120": {
+          "psnr_db": 0.28625008423330334,
+          "ssim": 0.004549816613291499,
+          "lpips_cpu": 0.003494739532470703,
+          "dino_mix": 0.0041352808475494385
+        },
+        "adjacent_psnr_win": 1.0,
+        "guardrails": {
+          "nr_r03_target_style_score": 0.8411211669445038,
+          "csd_top1": 0.4,
+          "official_topiq_nr_cpu": 0.6257983535528183,
+          "liqe_cpu": 4.033583950996399
+        }
+      },
+      "kodim18": {
+        "R_text": {
+          "psnr_db": 1.5788650171691234,
+          "ssim": 0.010601260211226766,
+          "lpips_cpu": 0.030950456857681274,
+          "dino_mix": 0.059469860047101974
+        },
+        "R015": {
+          "psnr_db": 1.57163499082805,
+          "ssim": 0.010218799690523223,
+          "lpips_cpu": 0.0307769775390625,
+          "dino_mix": 0.05516263470053673
+        },
+        "R120": {
+          "psnr_db": 0.18066321858829504,
+          "ssim": -0.002743782564946992,
+          "lpips_cpu": 0.005104333162307739,
+          "dino_mix": 0.016661975532770157
+        },
+        "adjacent_psnr_win": 0.8125,
+        "guardrails": {
+          "nr_r03_target_style_score": 0.8679666817188263,
+          "csd_top1": 0.75,
+          "official_topiq_nr_cpu": 0.6335388392210006,
+          "liqe_cpu": 3.9898151040077208
+        }
+      }
+    },
+    "conflict": {
+      "pairs": 106,
+      "conflicts": 40,
+      "fraction": 0.37735849056603776
+    }
+  },
+  "receiver_fallback": {
+    "gains": {
+      "R_text": {
+        "psnr_db": 1.7772838670680908,
+        "ssim": 0.02116408859473891,
+        "lpips_cpu": 0.03482403854529063,
+        "dino_mix": 0.10139700149496396
+      },
+      "R015": {
+        "psnr_db": 1.7546631303871167,
+        "ssim": 0.02156855914679907,
+        "lpips_cpu": 0.03425789872805277,
+        "dino_mix": 0.09712320193648338
+      },
+      "R120": {
+        "psnr_db": 0.3324562590147791,
+        "ssim": 0.0019143377441359518,
+        "lpips_cpu": 0.005216871698697408,
+        "dino_mix": 0.0058642638226350146
+      }
+    },
+    "improved_metric_counts": {
+      "R_text": 4,
+      "R015": 4,
+      "R120": 3
+    },
+    "guardrail_differences": {
+      "nr_r03_target_style_score": 0.00803711613019309,
+      "csd_top1": 3.700743415417188e-17,
+      "official_topiq_nr_cpu": 0.0020986735820770117,
+      "liqe_cpu": -0.016057713826497604
+    },
+    "adjacent_psnr_win_fraction": 0.8958333333333334,
+    "paired_psnr_gain_ci95": [
+      0.2903157247583954,
+      0.5454140360720776
+    ],
+    "paired_adjacent_win_difference_ci95": [
+      -0.125,
+      0.0
+    ],
+    "checks": {
+      "endpoints": true,
+      "psnr": true,
+      "high_rate": true,
+      "nr_r03_target_style_score": true,
+      "csd_top1": true,
+      "official_topiq_nr_cpu": true,
+      "liqe_cpu": true
+    },
+    "passed": true,
+    "source_profiles": {
+      "kodim04": {
+        "R_text": {
+          "psnr_db": 2.3088881942050428,
+          "ssim": 0.03670109826902712,
+          "lpips_cpu": 0.05273747444152832,
+          "dino_mix": 0.16891475766897202
+        },
+        "R015": {
+          "psnr_db": 2.3052725704104544,
+          "ssim": 0.03733755206030108,
+          "lpips_cpu": 0.051921069622039795,
+          "dino_mix": 0.1702871471643448
+        },
+        "R120": {
+          "psnr_db": 0.5663007511294982,
+          "ssim": 0.0038841483391811593,
+          "lpips_cpu": 0.008623257279396057,
+          "dino_mix": 0.004845045506954193
+        },
+        "adjacent_psnr_win": 0.9375,
+        "guardrails": {
+          "nr_r03_target_style_score": 0.8040715336799622,
+          "csd_top1": 0.65,
+          "official_topiq_nr_cpu": 0.6473942220211029,
+          "liqe_cpu": 4.536291658878326
+        }
+      },
+      "kodim09": {
+        "R_text": {
+          "psnr_db": 1.4799436667368657,
+          "ssim": 0.01613707645908065,
+          "lpips_cpu": 0.022355899214744568,
+          "dino_mix": 0.08385589718818665
+        },
+        "R015": {
+          "psnr_db": 1.422927106829605,
+          "ssim": 0.01709649484469071,
+          "lpips_cpu": 0.021647363901138306,
+          "dino_mix": 0.07396933436393738
+        },
+        "R120": {
+          "psnr_db": 0.28625008423330334,
+          "ssim": 0.004549816613291499,
+          "lpips_cpu": 0.003494739532470703,
+          "dino_mix": 0.0041352808475494385
+        },
+        "adjacent_psnr_win": 1.0,
+        "guardrails": {
+          "nr_r03_target_style_score": 0.845387127995491,
+          "csd_top1": 0.4,
+          "official_topiq_nr_cpu": 0.6252011448144913,
+          "liqe_cpu": 4.034025740623474
+        }
+      },
+      "kodim18": {
+        "R_text": {
+          "psnr_db": 1.5430197402623642,
+          "ssim": 0.010654091056108955,
+          "lpips_cpu": 0.029378741979599,
+          "dino_mix": 0.05142034962773323
+        },
+        "R015": {
+          "psnr_db": 1.5357897139212908,
+          "ssim": 0.010271630535405411,
+          "lpips_cpu": 0.029205262660980225,
+          "dino_mix": 0.047113124281167984
+        },
+        "R120": {
+          "psnr_db": 0.14481794168153583,
+          "ssim": -0.0026909517200648034,
+          "lpips_cpu": 0.003532618284225464,
+          "dino_mix": 0.008612465113401413
+        },
+        "adjacent_psnr_win": 0.75,
+        "guardrails": {
+          "nr_r03_target_style_score": 0.872580486536026,
+          "csd_top1": 0.75,
+          "official_topiq_nr_cpu": 0.6336451292037963,
+          "liqe_cpu": 3.990990364551544
+        }
+      }
+    },
+    "conflict": {
+      "pairs": 105,
+      "conflicts": 39,
+      "fraction": 0.37142857142857144
+    }
+  },
+  "fallbacks": 9,
+  "fallback_counts_by_source": {
+    "kodim04": 6,
+    "kodim09": 2,
+    "kodim18": 1
+  }
+}

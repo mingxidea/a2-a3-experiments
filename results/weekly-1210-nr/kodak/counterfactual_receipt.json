@@ -1,0 +1,12 @@
+{
+  "cases": 24,
+  "real_inferences": 96,
+  "frozen_run": {
+    "rows": 96,
+    "mode": "nr",
+    "variant": "mid-bridge",
+    "device": "cpu",
+    "checkpoint_sha256": "ed434f0fe1d28ed260f9eedb78c5a23e0184b2996571430fedb179a98d9e431b",
+    "output_sha256": "700279ec4cf690dc596fb691dd2f63646cf89a28bd565b722fc04aebdb1dbb11"
+  }
+}

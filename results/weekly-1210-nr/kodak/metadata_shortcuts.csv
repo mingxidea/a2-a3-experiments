@@ -1,0 +1,5 @@
+predictors,target,leave_out,oof_r2,oof_mae
+intercept,R03_target,source,-0.005808642547787235,0.09706216538475113
+style_only,R03_target,source,0.5035721521840376,0.06326839316575586
+rate_tag_only,R03_target,source,-0.005275692484619121,0.09711196890883687
+style_and_rate_tag,R03_target,source,0.5042677407510069,0.06309542696572085

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>个人风格偏好盲评</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:20px;max-width:1400px;background:#f9f8f4;color:#202628;font:16px system-ui,sans-serif}
+header,footer,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}h1{font-size:25px;margin:0 auto 0 0}h2{font-size:21px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:16px}figure{margin:0}img{display:block;width:100%;height:50vh;object-fit:contain;background:#ece9e3;border-radius:6px}
+figcaption{display:flex;align-items:center;justify-content:space-between;gap:7px;padding:9px 0;font-weight:600}
+button,select{padding:7px 12px;border:1px solid #6c7771;border-radius:5px;background:white;color:inherit;font:inherit}
+button:not(:disabled),select{cursor:pointer}button[aria-pressed=true]{background:#255d53;color:#fff}button:disabled{opacity:.5}
+footer,nav{margin-top:15px}#msg{min-height:1.4em}@media(max-width:680px){body{padding:10px}figcaption{display:block}img{height:32vh}}
+</style>
+<header><h1>个人风格偏好盲评</h1><span id="progress"></span></header>
+<p>当你想看这种风格时，你个人有多喜欢两张图的画面呈现？1 分为很不喜欢，3 分为一般，5 分为非常喜欢。两张可以同分。</p>
+<h2 id="style"></h2>
+<main>
+  <figure><img id="left" alt="候选 A" tabindex="0"><figcaption><label for="prefA">候选 A · 个人喜爱</label><select id="prefA"></select></figcaption></figure>
+  <figure><img id="right" alt="候选 B" tabindex="0"><figcaption><label for="prefB">候选 B · 个人喜爱</label><select id="prefB"></select></figcaption></figure>
+</main>
+<p>如果只能留一张作为你愿意看的图，你更喜欢哪张？即使两张同分，也请选择一张。</p>
+<nav aria-label="个人偏好二选一"><button data-choice="A">更喜欢 A</button><button data-choice="B">更喜欢 B</button></nav>
+<p>再分别判断它们与目标风格的匹配。一分为几乎没有该风格，三分为部分匹配，五分为非常贴合。</p>
+<nav aria-label="风格匹配">
+  <label for="scoreA">A · 匹配分</label><select id="scoreA"></select>
+  <label for="scoreB">B · 匹配分</label><select id="scoreB"></select>
+</nav>
+<p>只看目标风格，哪张更适合作为该风格的代表？</p>
+<nav aria-label="风格匹配二选一"><button data-style-choice="A">A 更像</button><button data-style-choice="B">B 更像</button><button id="record">记录并继续</button></nav>
+<footer><button id="prev">上一对</button><select id="goto" aria-label="跳至指定题目"></select><button id="next">下一对</button><button id="save">导出答卷 CSV</button><button id="show">显示答卷文本</button></footer>
+<textarea id="csvText" aria-label="CSV 答卷内容" rows="8" cols="70" readonly hidden></textarea>
+<p id="msg" role="status"></p>
+<script>
+const data=__PAYLOAD__,items=data.pairs,byId=id=>document.getElementById(id);
+const fixture=new URLSearchParams(location.search).get('test')==='1',mode=fixture?'fixture':'participant';
+const storeKey='omni-viewer-'+data.audit_id+'-'+mode;
+let saved={};try{saved=JSON.parse(localStorage.getItem(storeKey)||'{}')}catch(e){}
+const viewer=saved.viewer||((fixture?'fixture-':'anon-')+Array.from(crypto.getRandomValues(new Uint8Array(12)),n=>n.toString(16).padStart(2,'0')).join(''));
+let idx=Math.min(Math.max(0,Number(saved.idx)||0),items.length-1),votes=saved.votes||{},choice='',styleChoice='';
+const selector=byId('goto'), scoreA=byId('scoreA'), scoreB=byId('scoreB'), prefA=byId('prefA'), prefB=byId('prefB'), message=byId('msg');
+items.forEach((v,i)=>selector.add(new Option('第 '+(i+1)+' 对',i)));
+for(const field of [prefA,prefB,scoreA,scoreB]){field.add(new Option('请选择',''));for(let n=1;n<=5;n++)field.add(new Option(n,n));}
+function persist(){try{localStorage.setItem(storeKey,JSON.stringify({viewer,idx,votes}))}catch(e){message.textContent='浏览器无法保存进度，请及时导出。'}}
+function mark(){
+ document.querySelectorAll('[data-choice]').forEach(b=>b.setAttribute('aria-pressed',choice===b.dataset.choice));
+ document.querySelectorAll('[data-style-choice]').forEach(b=>b.setAttribute('aria-pressed',styleChoice===b.dataset.styleChoice));
+}
+function render(){
+ const p=items[idx],v=votes[p.pair_id]||{};byId('style').textContent='目标风格 · '+p.style.replaceAll('_',' ');
+ byId('left').src=p.A;byId('right').src=p.B;byId('progress').textContent='已答 '+Object.keys(votes).length+' / '+items.length;
+ scoreA.value=v.A_score||'';scoreB.value=v.B_score||'';prefA.value=v.A_preference||'';prefB.value=v.B_preference||'';
+ choice=v.choice||'';styleChoice=v.style_choice||'';mark();
+ selector.value=idx;byId('prev').disabled=idx===0;byId('next').disabled=idx===items.length-1;
+}
+function move(i){idx=i;render();persist();}
+document.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{choice=b.dataset.choice;mark()});
+document.querySelectorAll('[data-style-choice]').forEach(b=>b.onclick=()=>{styleChoice=b.dataset.styleChoice;mark()});
+byId('record').onclick=()=>{
+ if(!choice||!styleChoice||!prefA.value||!prefB.value||!scoreA.value||!scoreB.value){message.textContent='请填完两组分数和两次二选一。';return}
+ votes[items[idx].pair_id]={choice,A_preference:prefA.value,B_preference:prefB.value,
+                           A_score:scoreA.value,B_score:scoreB.value,style_choice:styleChoice};
+ move(Math.min(idx+1,items.length-1));
+ message.textContent=Object.keys(votes).length===items.length?'答卷已完成，可以导出。':'已记录。';
+};
+byId('prev').onclick=()=>move(Math.max(0,idx-1));
+byId('next').onclick=()=>move(Math.min(idx+1,items.length-1));
+selector.onchange=()=>move(Number(selector.value));
+function responseText(){
+ let rows=[['audit_id','participant_id','pair_id','choice','A_preference','B_preference','A_score','B_score','style_choice','mode']];
+ for(const p of items){const v=votes[p.pair_id];if(v)rows.push([data.audit_id,viewer,p.pair_id,v.choice,v.A_preference,v.B_preference,v.A_score,v.B_score,v.style_choice,mode])}
+ return rows.map(r=>r.join(',')).join('\r\n')+'\r\n';
+}
+byId('show').onclick=()=>{
+ const field=byId('csvText');field.value=responseText();field.hidden=false;field.focus();field.select();
+ message.textContent='下载受阻时可复制文本并按 UTF-8 保存为 .csv。';
+};
+byId('save').onclick=()=>{
+ const a=document.createElement('a'), url=URL.createObjectURL(new Blob([responseText()],{type:'text/csv;charset=utf-8'}));
+ a.href=url;a.download='omni_preference_v2_responses.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+if(fixture)message.textContent='软件测试模式。导出不可纳入真人分析。';
+render();
+</script></html>

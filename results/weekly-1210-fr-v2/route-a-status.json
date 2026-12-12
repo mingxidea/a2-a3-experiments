@@ -1,0 +1,257 @@
+{
+  "E1_mild_comp": {
+    "verified_pngs": 60,
+    "scored_cells": 60,
+    "manifest_complete": true,
+    "gate_pass": false,
+    "local_physical_pairs": 6,
+    "local_psnr_gain": 1.7539642364519485,
+    "local_psnr_gain_delta_vs_early": 0.3217672586243461,
+    "mean": {
+      "psnr_db": 9.590349007230868,
+      "dino_mix": 0.47490487272540727,
+      "lpips_cpu": 0.7832745105028153,
+      "ssim": 0.3310093859098581,
+      "ms_ssim": 0.24626424555961604,
+      "ms_ssim_rgb": 0.24454969693153322,
+      "dists": 0.3679293264945348,
+      "nr_r03_target_style_score": 0.7946770325303077,
+      "csd_top1": 0.7833333333333333,
+      "official_topiq_nr_cpu": 0.6803745329380035,
+      "liqe_cpu": 4.536688915888468
+    },
+    "favorable_endpoint_gain": {
+      "psnr_db": 1.7539642364519485,
+      "dino_mix": 0.12350356082121532,
+      "lpips_cpu": 0.08684659004211426,
+      "ssim": 0.036540128030364626,
+      "ms_ssim": 0.04374861564774122,
+      "ms_ssim_rgb": 0.041521497335913045,
+      "dists": 0.05108857651551565
+    },
+    "adjacent_win_rate": {
+      "psnr_db": 0.9166666666666666,
+      "dino_mix": 0.7777777777777778,
+      "lpips_cpu": 0.9722222222222222,
+      "ssim": 0.6666666666666666,
+      "ms_ssim": 0.6666666666666666,
+      "ms_ssim_rgb": 0.5833333333333334,
+      "dists": 0.8611111111111112
+    },
+    "guard_delta_vs_s0": {
+      "nr_r03_target_style_score": 0.0006767044464747111,
+      "csd_top1": -0.05,
+      "official_topiq_nr_cpu": 0.007356315851211548,
+      "liqe_cpu": -0.022403605779012046
+    },
+    "gain_delta_vs_early": {
+      "psnr_db": 0.3217672586243461,
+      "dino_mix": 0.02443370595574379,
+      "lpips_cpu": 0.016550565759340927
+    }
+  },
+  "E2_2step_neutral_comp": {
+    "verified_pngs": 60,
+    "scored_cells": 60,
+    "manifest_complete": true,
+    "gate_pass": false,
+    "local_physical_pairs": 6,
+    "local_psnr_gain": 1.8828148410743086,
+    "local_psnr_gain_delta_vs_early": 0.45061786324670616,
+    "mean": {
+      "psnr_db": 9.781253962257777,
+      "dino_mix": 0.5047143215934435,
+      "lpips_cpu": 0.763011043270429,
+      "ssim": 0.3265646739515197,
+      "ms_ssim": 0.24273320495541054,
+      "ms_ssim_rgb": 0.2450198657175378,
+      "dists": 0.3605903834104538,
+      "nr_r03_target_style_score": 0.7597122997045517,
+      "csd_top1": 0.6833333333333333,
+      "official_topiq_nr_cpu": 0.7037622253100078,
+      "liqe_cpu": 4.612964717547099
+    },
+    "favorable_endpoint_gain": {
+      "psnr_db": 1.8828148410743086,
+      "dino_mix": 0.15795887634158134,
+      "lpips_cpu": 0.0873364508152008,
+      "ssim": 0.029667947771225764,
+      "ms_ssim": 0.023819253454596668,
+      "ms_ssim_rgb": 0.020792046427507357,
+      "dists": 0.05363301932811737
+    },
+    "adjacent_win_rate": {
+      "psnr_db": 0.9444444444444444,
+      "dino_mix": 0.8333333333333334,
+      "lpips_cpu": 0.9444444444444444,
+      "ssim": 0.6944444444444444,
+      "ms_ssim": 0.6111111111111112,
+      "ms_ssim_rgb": 0.5555555555555556,
+      "dists": 0.8611111111111112
+    },
+    "guard_delta_vs_s0": {
+      "nr_r03_target_style_score": -0.03428802837928136,
+      "csd_top1": -0.15,
+      "official_topiq_nr_cpu": 0.030744008223215737,
+      "liqe_cpu": 0.05387219587961833
+    },
+    "gain_delta_vs_early": {
+      "psnr_db": 0.45061786324670616,
+      "dino_mix": 0.05888902147610982,
+      "lpips_cpu": 0.017040426532427475
+    }
+  },
+  "E3_style_preserving_boost": {
+    "verified_pngs": 60,
+    "scored_cells": 60,
+    "manifest_complete": true,
+    "gate_pass": true,
+    "local_physical_pairs": 6,
+    "local_psnr_gain": 1.8788470911915696,
+    "local_psnr_gain_delta_vs_early": 0.4466501133639671,
+    "mean": {
+      "psnr_db": 9.590989132238349,
+      "dino_mix": 0.4810287962357203,
+      "lpips_cpu": 0.7816749741633733,
+      "ssim": 0.33022891311090885,
+      "ms_ssim": 0.2469368475894464,
+      "ms_ssim_rgb": 0.2453124703309574,
+      "dists": 0.3675538261731466,
+      "nr_r03_target_style_score": 0.791646649936835,
+      "csd_top1": 0.8333333333333334,
+      "official_topiq_nr_cpu": 0.6828831871350606,
+      "liqe_cpu": 4.551173488299052
+    },
+    "favorable_endpoint_gain": {
+      "psnr_db": 1.8788470911915696,
+      "dino_mix": 0.12971106295784315,
+      "lpips_cpu": 0.09903253118197124,
+      "ssim": 0.03666360195168893,
+      "ms_ssim": 0.04948418918470582,
+      "ms_ssim_rgb": 0.04662581918956744,
+      "dists": 0.05658958355585734
+    },
+    "adjacent_win_rate": {
+      "psnr_db": 0.8611111111111112,
+      "dino_mix": 0.8888888888888888,
+      "lpips_cpu": 1.0,
+      "ssim": 0.6111111111111112,
+      "ms_ssim": 0.6111111111111112,
+      "ms_ssim_rgb": 0.6111111111111112,
+      "dists": 0.8333333333333334
+    },
+    "guard_delta_vs_s0": {
+      "nr_r03_target_style_score": -0.0023536781469980874,
+      "csd_top1": 0.0,
+      "official_topiq_nr_cpu": 0.009864970048268636,
+      "liqe_cpu": -0.007919033368428549
+    },
+    "gain_delta_vs_early": {
+      "psnr_db": 0.4466501133639671,
+      "dino_mix": 0.030641208092371627,
+      "lpips_cpu": 0.028736506899197906
+    }
+  },
+  "T2__Early_content_only": {
+    "verified_pngs": 60,
+    "scored_cells": 60,
+    "manifest_complete": true,
+    "gate_pass": null,
+    "local_physical_pairs": 48,
+    "local_psnr_gain": 1.807027624603454,
+    "local_psnr_gain_delta_vs_early": 0.37483064677585154,
+    "mean": {
+      "psnr_db": 9.615310018037396,
+      "dino_mix": 0.4832446890572707,
+      "lpips_cpu": 0.7810026516517004,
+      "ssim": 0.33074344370892733,
+      "ms_ssim": 0.24796770897816894,
+      "ms_ssim_rgb": 0.24563258933351395,
+      "dists": 0.36401749551296236,
+      "nr_r03_target_style_score": 0.7851586272319158,
+      "csd_top1": 0.8,
+      "official_topiq_nr_cpu": 0.6791083633899688,
+      "liqe_cpu": 4.586494664351146
+    },
+    "favorable_endpoint_gain": {
+      "psnr_db": 1.807027624603454,
+      "dino_mix": 0.13516064112385115,
+      "lpips_cpu": 0.09206550319989522,
+      "ssim": 0.034766116120264146,
+      "ms_ssim": 0.04179893427063677,
+      "ms_ssim_rgb": 0.04081461177694315,
+      "dists": 0.06130013863245646
+    },
+    "adjacent_win_rate": {
+      "psnr_db": 0.9166666666666666,
+      "dino_mix": 0.8333333333333334,
+      "lpips_cpu": 0.9444444444444444,
+      "ssim": 0.6388888888888888,
+      "ms_ssim": 0.5555555555555556,
+      "ms_ssim_rgb": 0.5833333333333334,
+      "dists": 0.9166666666666666
+    },
+    "guard_delta_vs_s0": {
+      "nr_r03_target_style_score": -0.008841700851917267,
+      "csd_top1": -0.03333333333333333,
+      "official_topiq_nr_cpu": 0.00609014630317688,
+      "liqe_cpu": 0.02740214268366496
+    },
+    "gain_delta_vs_early": {
+      "psnr_db": 0.37483064677585154,
+      "dino_mix": 0.03609078625837962,
+      "lpips_cpu": 0.021769478917121887
+    }
+  },
+  "T2__E3_style_preserving": {
+    "verified_pngs": 60,
+    "scored_cells": 60,
+    "manifest_complete": true,
+    "gate_pass": null,
+    "local_physical_pairs": 48,
+    "local_psnr_gain": 2.6256938510761993,
+    "local_psnr_gain_delta_vs_early": 1.1934968732485969,
+    "mean": {
+      "psnr_db": 9.847307853614607,
+      "dino_mix": 0.4956580276290576,
+      "lpips_cpu": 0.7659602562586466,
+      "ssim": 0.3329789732101396,
+      "ms_ssim": 0.2554953562955965,
+      "ms_ssim_rgb": 0.2530968211411354,
+      "dists": 0.3588666001955668,
+      "nr_r03_target_style_score": 0.7667289942502975,
+      "csd_top1": 0.7666666666666667,
+      "official_topiq_nr_cpu": 0.6936183243989944,
+      "liqe_cpu": 4.617076118787129
+    },
+    "favorable_endpoint_gain": {
+      "psnr_db": 2.6256938510761993,
+      "dino_mix": 0.17353659123182297,
+      "lpips_cpu": 0.13806221882502237,
+      "ssim": 0.04281970402361784,
+      "ms_ssim": 0.055523257531086175,
+      "ms_ssim_rgb": 0.05433492843893247,
+      "dists": 0.08228538930416107
+    },
+    "adjacent_win_rate": {
+      "psnr_db": 0.9166666666666666,
+      "dino_mix": 0.8611111111111112,
+      "lpips_cpu": 0.9166666666666666,
+      "ssim": 0.5555555555555556,
+      "ms_ssim": 0.6666666666666666,
+      "ms_ssim_rgb": 0.6111111111111112,
+      "dists": 0.8611111111111112
+    },
+    "guard_delta_vs_s0": {
+      "nr_r03_target_style_score": -0.027271333833535513,
+      "csd_top1": -0.06666666666666667,
+      "official_topiq_nr_cpu": 0.020600107312202454,
+      "liqe_cpu": 0.057983597119649254
+    },
+    "gain_delta_vs_early": {
+      "psnr_db": 1.1934968732485969,
+      "dino_mix": 0.07446673636635144,
+      "lpips_cpu": 0.06776619454224904
+    }
+  }
+}

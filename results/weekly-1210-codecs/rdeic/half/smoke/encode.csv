@@ -1,0 +1,2 @@
+codec,setting,source,width,height,stream_bytes,bpp,stream,stream_sha256,coded_width,coded_height,payload_bytes,header_bytes,seconds,reference,reference_sha256
+RDEIC,0.1-step2-half-bicubic,kodim05,768,512,528,0.0107421875,results/weekly-1210-codecs/rdeic/half/smoke/streams/kodim05.bin,f8424188397858a09c23649a55502834c42b42f4cc03a74481a290924c393541,384,256,519,9,2.6081231999996817,experiments/kodak_style_routes/full24/input/sources/kodim05.png,10349e963c5c813d327852f82c1795fa4148d69fedffc4c589bee458e3ac3d53

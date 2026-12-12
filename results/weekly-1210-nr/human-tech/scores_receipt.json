@@ -1,0 +1,11 @@
+{
+  "images": 132,
+  "device": "cpu",
+  "regression_max_abs": {
+    "official_1_5": 2.384185791015625e-07,
+    "technical_1_5": 5.749577272062822e-07
+  },
+  "head_sha256": "00ab3d05682b55bdb583c8bc43cc245512960f271f5af19a63e8353861e3c42f",
+  "official_sha256": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c",
+  "scores_sha256": "4f3c2fd2750bdec70ac3d601994e950e464916c3c31c5951f2e1404b755b4209"
+}

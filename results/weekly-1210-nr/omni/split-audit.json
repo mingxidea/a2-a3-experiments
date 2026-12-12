@@ -1,0 +1,23 @@
+{
+  "official_predictions_sha256": "4df33df183eea31c011da8ae9c703423c1fb24918e6b5224638a3414ba22141f",
+  "split_counts": {
+    "train": 1529,
+    "dev": 429,
+    "test": 333,
+    "selection": 314
+  },
+  "test_rows": 333,
+  "source_groups": 256,
+  "source_digest_groups": 273,
+  "all_targets_sha_verified": 333,
+  "local_reference_sha_verified": 333,
+  "test_target_author_categories": 22,
+  "group_overlap": 0,
+  "image_sha256_overlap": 0,
+  "raw_integer_labels_normalization": "(rating - 1) / 9",
+  "tech_label_image_sha256_overlap": {
+    "kodak_holdout": 0,
+    "train": 0
+  },
+  "archived_anonymous_ballot_cells_verified": 26050
+}

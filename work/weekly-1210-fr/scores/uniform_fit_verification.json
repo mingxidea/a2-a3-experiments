@@ -1,0 +1,125 @@
+{
+  "packet_pairs": 48,
+  "fitted_packets": {
+    "kodim03-R015": {
+      "selected_step": 60,
+      "installed_bytes": 736,
+      "one_step": {
+        "t": 1.0,
+        "noise_seed": 1073,
+        "mse": 0.1721687763929367,
+        "cosine_similarity": 0.45659369230270386
+      }
+    },
+    "kodim03-R055": {
+      "selected_step": 60,
+      "installed_bytes": 2700,
+      "one_step": {
+        "t": 1.0,
+        "noise_seed": 1073,
+        "mse": 0.15893469750881195,
+        "cosine_similarity": 0.4902273416519165
+      }
+    },
+    "kodim03-R120": {
+      "selected_step": 120,
+      "installed_bytes": 5896,
+      "one_step": {
+        "t": 1.0,
+        "noise_seed": 1073,
+        "mse": 0.14559316635131836,
+        "cosine_similarity": 0.5327383875846863
+      }
+    },
+    "kodim03-R220": {
+      "selected_step": 120,
+      "installed_bytes": 10812,
+      "one_step": {
+        "t": 1.0,
+        "noise_seed": 1073,
+        "mse": 0.1423836648464203,
+        "cosine_similarity": 0.5449736714363098
+      }
+    },
+    "kodim13-R015": {
+      "selected_step": 60,
+      "installed_bytes": 734,
+      "one_step": {
+        "t": 1.0,
+        "noise_seed": 1073,
+        "mse": 0.08349376916885376,
+        "cosine_similarity": 0.8063890337944031
+      }
+    },
+    "kodim13-R055": {
+      "selected_step": 60,
+      "installed_bytes": 2702,
+      "one_step": {
+        "t": 1.0,
+        "noise_seed": 1073,
+        "mse": 0.06915676593780518,
+        "cosine_similarity": 0.8432086706161499
+      }
+    },
+    "kodim13-R120": {
+      "selected_step": 120,
+      "installed_bytes": 5898,
+      "one_step": {
+        "t": 1.0,
+        "noise_seed": 1073,
+        "mse": 0.04660407826304436,
+        "cosine_similarity": 0.897533118724823
+      }
+    },
+    "kodim13-R220": {
+      "selected_step": 120,
+      "installed_bytes": 10810,
+      "one_step": {
+        "t": 1.0,
+        "noise_seed": 1073,
+        "mse": 0.04375407099723816,
+        "cosine_similarity": 0.9043713212013245
+      }
+    },
+    "kodim23-R015": {
+      "selected_step": 60,
+      "installed_bytes": 737,
+      "one_step": {
+        "t": 1.0,
+        "noise_seed": 1073,
+        "mse": 0.18852035701274872,
+        "cosine_similarity": 0.47455906867980957
+      }
+    },
+    "kodim23-R055": {
+      "selected_step": 60,
+      "installed_bytes": 2701,
+      "one_step": {
+        "t": 1.0,
+        "noise_seed": 1073,
+        "mse": 0.16728588938713074,
+        "cosine_similarity": 0.5583165884017944
+      }
+    },
+    "kodim23-R120": {
+      "selected_step": 120,
+      "installed_bytes": 5897,
+      "one_step": {
+        "t": 1.0,
+        "noise_seed": 1073,
+        "mse": 0.13276177644729614,
+        "cosine_similarity": 0.6775423884391785
+      }
+    },
+    "kodim23-R220": {
+      "selected_step": 120,
+      "installed_bytes": 10813,
+      "one_step": {
+        "t": 1.0,
+        "noise_seed": 1073,
+        "mse": 0.12286226451396942,
+        "cosine_similarity": 0.7082962393760681
+      }
+    }
+  }
+}

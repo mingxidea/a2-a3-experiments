@@ -1,0 +1,70 @@
+{
+  "input_class": "official_model",
+  "models": {
+    "omni/multi": {
+      "input_sha256": "d93db4669b78b22705349cb4b4259bf7b79d2b5da7e957ba7971129fe39e0a98",
+      "input_rows": 357,
+      "invalid_input_rows": 0,
+      "indexed_images": 333,
+      "indexed_image_style_keys": 3330,
+      "conflict_keys": 0,
+      "excluded_variants": {
+        "reverse_order": 24
+      },
+      "primary_pairs": {
+        "ok": 40
+      },
+      "primary_valid_true_ties": 14,
+      "complete_panel_pairs": {
+        "ok": 50
+      },
+      "distinct_image_style_keys": {
+        "ok": 80
+      },
+      "expected_upstream_cases": 333,
+      "supplement_sha256": "9796e1a6c62fa8ca4ac4cbc5831127aacf199f8fae300273284acd45ad46f521",
+      "v2_supplement_sha256": "db298b592e3222aa38bcc4b08a1c232673db12ebbf78d8985ae636b2cb859369"
+    },
+    "omni/single": {
+      "input_sha256": "03a8d2855ba3611a7e05ce6a20dc2976e33afd7f01e9617188797ef83d227981",
+      "input_rows": 80,
+      "invalid_input_rows": 0,
+      "indexed_images": 76,
+      "indexed_image_style_keys": 80,
+      "conflict_keys": 0,
+      "excluded_variants": {},
+      "primary_pairs": {
+        "ok": 40
+      },
+      "primary_valid_true_ties": 36,
+      "complete_panel_pairs": {
+        "ok": 50
+      },
+      "distinct_image_style_keys": {
+        "ok": 80
+      },
+      "expected_upstream_cases": 80,
+      "supplement_sha256": "199beea54518f3da5d194e5fb8031ebebbb59b9fcc8ec17f7b91c7783c7098fd",
+      "v2_supplement_sha256": "2c3e11a925e592d889a882e9dd83d9fade4a1c20526c1a3f6fa5a7a0722ade2b"
+    },
+    "kodak/kodak": {
+      "input_sha256": "89e9c4b8cbb39bd7d31cccab3594a600b7623de62b33a1562457b1f61ad63a1f",
+      "input_rows": 60,
+      "indexed_images": 120,
+      "indexed_image_style_keys": 120,
+      "primary_pairs": {
+        "ok": 60
+      },
+      "primary_valid_true_ties": 50,
+      "complete_panel_pairs": {
+        "ok": 60
+      },
+      "distinct_image_style_keys": {
+        "ok": 120
+      },
+      "expected_upstream_cases": 60,
+      "supplement_sha256": "90fd745d5253d80839fab3362402cfe9362b8b887f7ee0f79a08421bf3bc8795",
+      "v2_supplement_sha256": null
+    }
+  }
+}

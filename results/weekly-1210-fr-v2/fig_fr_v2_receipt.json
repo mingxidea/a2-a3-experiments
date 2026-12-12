@@ -1,0 +1,25 @@
+{
+  "winner": "E3_style_preserving_boost",
+  "visual_e": "E3_style_preserving_boost",
+  "endpoint_average_psnr": {
+    "E1_mild_comp": 9.786352843743016,
+    "E2_2step_neutral_comp": 9.99387040222507,
+    "E3_style_preserving_boost": 9.797392849404055
+  },
+  "score_sha256": {
+    "S0_baseline": "767b492d93db2bc80ef6f46373ad8ee30a170c8bb5faeee920eaaccc24a70449",
+    "Early_content_only": "17c2c94c9ecd0229f65a622a9507b265a74e51b52edb604fc9dc526b0043d132",
+    "E1_mild_comp": "ef4425d5b9abdc83b126543aa3c812c2ead23c9f70437b61312d1f671be72a49",
+    "E2_2step_neutral_comp": "2cd5ee0b2324f6da3da7c608be0a7a608a914c5dce394ae54e61cfc19922f36e",
+    "E3_style_preserving_boost": "4ccc9701fd2160fd97fdbdd47e51cb0b05a77d1ed8a981236904d3f98e03e90c",
+    "A3R5_sigma090": "d4c789c26a2892641cf743e3c5ef7fcf42cf0766b472b2d34169157e4e91ca30",
+    "A3R5_sigma085": "2312bd61db768851e408d291398e4a7528d00416e78909f1d6f344e2b075c68b",
+    "T2__Early_content_only": "1fab3410e283dfb5b775750060cb3005c53049c0ceab00cdb702699c051922c4",
+    "T2__E3_style_preserving": "95500b0587ae8e5ca1e610845495626645cbc990e1f065014230bbf575695821"
+  },
+  "figures_sha256": {
+    "fig_fr_v2_rd_comparison.png": "df62ec62167ba5da00fd6354c4a209c9038c273917b2096862ab6451b6ba8f1e",
+    "fig_fr_v2_rd_comparison.pdf": "80c57f9da76e384f68b50986f32d2f1d91d6c654d9534fe194511ce37e8ab5fe",
+    "fig_fr_v2_visual_compare_kodim03_kodim23.jpg": "0e8c484da4a26723cddd7c84fd87e6b9bdc37dbb58310512736a726483e27286"
+  }
+}

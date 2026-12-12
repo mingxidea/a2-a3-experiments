@@ -1,0 +1,11 @@
+{
+  "cell_count": 1920,
+  "bootstrap_reps": 2000,
+  "bootstrap_unit": "source",
+  "seed": 121002,
+  "input_sha256": {
+    "kodak24_12rate_complete_all_metrics.csv": "25a6ba149291a009c88356a85b02a25b7abdde7a8c98e3f67524e7c39ab52ec8",
+    "kodak24_8rate_full_metrics_r03.csv": "34c0e7cbe35270f65726c48c92d40302d9ecdfe7f6a4eae05962caa1674c8186",
+    "human_rate_audit_pairs_key.csv": "ca7fe715425b29c0de42803ea67669d7a1c976d701728a027acc7c125303fc03"
+  }
+}

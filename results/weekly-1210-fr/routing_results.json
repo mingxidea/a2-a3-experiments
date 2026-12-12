@@ -1,0 +1,156 @@
+{
+  "cross_fitted": {
+    "rules": {
+      "kodim03": {
+        "Oil_Painting": 0,
+        "Vector": 0,
+        "Origami": 1,
+        "Rick_Morty": 1
+      },
+      "kodim13": {
+        "Oil_Painting": 0,
+        "Vector": 0,
+        "Origami": 1,
+        "Rick_Morty": 0
+      },
+      "kodim23": {
+        "Oil_Painting": 0,
+        "Vector": 0,
+        "Origami": 1,
+        "Rick_Morty": 0
+      }
+    },
+    "conflict": {
+      "pairs": 106,
+      "conflicts": 63,
+      "fraction": 0.5943396226415094
+    },
+    "gains": {
+      "R_text": {
+        "psnr_db": 1.5037776522045359,
+        "ssim": 0.03111795896907263,
+        "lpips_cpu": 0.06817298134167989,
+        "dino_mix": 0.09372736886143684
+      },
+      "R015": {
+        "psnr_db": 1.4529725061674974,
+        "ssim": 0.03188838036310135,
+        "lpips_cpu": 0.06453640262285869,
+        "dino_mix": 0.09895544747511546
+      },
+      "R120": {
+        "psnr_db": 0.42338586348033574,
+        "ssim": 0.010578156756134568,
+        "lpips_cpu": 0.014613747596740723,
+        "dino_mix": 0.024462076524893444
+      }
+    },
+    "improved_metric_counts": {
+      "R_text": 4,
+      "R015": 4,
+      "R120": 4
+    },
+    "guardrail_differences": {
+      "nr_r03_target_style_score": -0.00236381391684215,
+      "csd_top1": -0.016666666666666646,
+      "official_topiq_nr_cpu": -0.000670701265335083,
+      "liqe_cpu": 0.005329306920369407
+    },
+    "adjacent_psnr_win_fraction": 0.9166666666666666,
+    "paired_psnr_gain_ci95": [
+      -0.047574185893567655,
+      1.2381631650431817
+    ],
+    "paired_adjacent_win_difference_ci95": [
+      0.0,
+      0.0
+    ],
+    "checks": {
+      "endpoints": true,
+      "psnr": false,
+      "high_rate": true,
+      "nr_r03_target_style_score": true,
+      "csd_top1": true,
+      "official_topiq_nr_cpu": true,
+      "liqe_cpu": true
+    },
+    "passed": false
+  },
+  "fitted_all": {
+    "rules": {
+      "kodim03": {
+        "Oil_Painting": 0,
+        "Vector": 0,
+        "Origami": 1,
+        "Rick_Morty": 0
+      },
+      "kodim13": {
+        "Oil_Painting": 0,
+        "Vector": 0,
+        "Origami": 1,
+        "Rick_Morty": 0
+      },
+      "kodim23": {
+        "Oil_Painting": 0,
+        "Vector": 0,
+        "Origami": 1,
+        "Rick_Morty": 0
+      }
+    },
+    "conflict": {
+      "pairs": 105,
+      "conflicts": 61,
+      "fraction": 0.580952380952381
+    },
+    "gains": {
+      "R_text": {
+        "psnr_db": 1.2913460703435187,
+        "ssim": 0.022826694472724646,
+        "lpips_cpu": 0.057707011699676514,
+        "dino_mix": 0.08405042812228203
+      },
+      "R015": {
+        "psnr_db": 1.2409960662578898,
+        "ssim": 0.023110931627162327,
+        "lpips_cpu": 0.053830504417419434,
+        "dino_mix": 0.08680474758148193
+      },
+      "R120": {
+        "psnr_db": 0.28549888013269276,
+        "ssim": 0.00546132364588255,
+        "lpips_cpu": 0.008833309014638266,
+        "dino_mix": 0.016563298801581066
+      }
+    },
+    "improved_metric_counts": {
+      "R_text": 4,
+      "R015": 3,
+      "R120": 4
+    },
+    "guardrail_differences": {
+      "nr_r03_target_style_score": 0.00018964906533558423,
+      "csd_top1": 0.0,
+      "official_topiq_nr_cpu": 0.00038735071818033856,
+      "liqe_cpu": 0.002885039647420188
+    },
+    "adjacent_psnr_win_fraction": 0.9166666666666666,
+    "paired_psnr_gain_ci95": [
+      -0.047574185893567655,
+      0.602233845314359
+    ],
+    "paired_adjacent_win_difference_ci95": [
+      0.0,
+      0.0
+    ],
+    "checks": {
+      "endpoints": true,
+      "psnr": false,
+      "high_rate": true,
+      "nr_r03_target_style_score": true,
+      "csd_top1": true,
+      "official_topiq_nr_cpu": true,
+      "liqe_cpu": true
+    },
+    "passed": false
+  }
+}

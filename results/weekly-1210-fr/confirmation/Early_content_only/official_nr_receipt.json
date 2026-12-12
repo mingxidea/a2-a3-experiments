@@ -1,0 +1,225 @@
+{
+  "frozen": true,
+  "distinct_pids": true,
+  "frozen_reason": "both official NR metrics were scored on CPU in their own child process with SHA-256 pinned weights and a hash-bound score file",
+  "rows": 60,
+  "device": "cuda",
+  "evalbundle": {
+    "freeze_sha256": "727c4a9a918f1b50a94b607f90c21d0d43302b8ef02d8289d7bacab77ce3e5a7",
+    "nr_r03_sha256": "ed434f0fe1d28ed260f9eedb78c5a23e0184b2996571430fedb179a98d9e431b",
+    "koniq_sha256": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c",
+    "dino_sha256": {
+      "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+      "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+      "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828",
+      "REVISION": "41584b74f6dc492e92b9a230064ea79846b890aa8e748e2c0bcc6a281d3d4321"
+    }
+  },
+  "inputs_sha256": "45dd84cc187ef8b0f4ff01c026a31186cc2d394a0c7e7c1f276f50bc4e369f6f",
+  "output_sha256": "2697f13956ab9a0e47551a340e9e272cdc8ae935964768e56b96262ea858f57f",
+  "workers": {
+    "topiq_nr": {
+      "metric": "topiq_nr",
+      "pid": 26148,
+      "protocol": "e43cc01764c344973fd73b16eea74400125b86323812a8c752c43bf8f8754f9b",
+      "inventory_sha256": "ed564d2be849c5ba771c206e93a35e5347ebd0740bbb8767bd1fc77cec446c99",
+      "weights_sha256": {
+        "cfanet_nr_koniq_res50-9a73138b.pth": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"
+      },
+      "applicable": 60,
+      "scored": 60,
+      "cache_hits": 42,
+      "inferences": 18,
+      "missing": 0,
+      "elapsed_s": 191.344,
+      "attempts": [
+        {
+          "pid": 19092,
+          "returncode": 3221225477,
+          "single_thread_fallback": false,
+          "completed_cache_entries": 17
+        },
+        {
+          "pid": 35212,
+          "returncode": 3221225477,
+          "single_thread_fallback": true,
+          "completed_cache_entries": 42
+        },
+        {
+          "pid": 26148,
+          "returncode": 0,
+          "single_thread_fallback": true
+        }
+      ],
+      "current_scores_sha256": "46bc48774c9143c5f950275bf92f18777d440da4c913198a19c6eccfc9586a8a",
+      "cache_sha256": "6eb8bc4f86f3f4d49908defeed4c19326e245ddcbf269df456e5a420283e69bf"
+    },
+    "liqe": {
+      "metric": "liqe",
+      "pid": 7176,
+      "protocol": "0a8f58a56d87ce95a7ead8776e4755772b17c995a200c3247dffdb6503e72203",
+      "inventory_sha256": "ed564d2be849c5ba771c206e93a35e5347ebd0740bbb8767bd1fc77cec446c99",
+      "weights_sha256": {
+        "liqe_koniq.pt": "404c1a20ccfa75658b01f6a36ae0cc004b0a0ca8f950f5335b9e9f6d9bf186a3",
+        "ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+      },
+      "applicable": 60,
+      "scored": 60,
+      "cache_hits": 40,
+      "inferences": 20,
+      "missing": 0,
+      "elapsed_s": 167.734,
+      "attempts": [
+        {
+          "pid": 22060,
+          "returncode": 3221225477,
+          "single_thread_fallback": false,
+          "completed_cache_entries": 5
+        },
+        {
+          "pid": 14956,
+          "returncode": 3221225477,
+          "single_thread_fallback": true,
+          "completed_cache_entries": 40
+        },
+        {
+          "pid": 7176,
+          "returncode": 0,
+          "single_thread_fallback": true
+        }
+      ],
+      "current_scores_sha256": "d68b234a3c7c21a1592fe8f8e0ff99b3ded95aa08d8062971aa0c31876827403",
+      "cache_sha256": "23b81a092c5b893946253ddbd77cf64272cfcb3f742835281b870e285d85c65f",
+      "text_cache_sha256": "62ef45251d9a3fff6dc81236f6000c296b982aa9b4172769dee8971ddf6604be"
+    }
+  },
+  "pids": [
+    7176,
+    26148
+  ],
+  "points_sha256": "ed3247768e4b6dfadff8abaa5a4406d22bcafdea96243a10c64b39bb39fed70d",
+  "worker_evidence": "run-vq2r42kg",
+  "driver_sha256": "732e5fcc7e3fa8317bd754dc7c0fe1f078a69b6e5731f89ce9601c56d7a92093",
+  "components": {
+    "a5": {
+      "elapsed_s": 43.094,
+      "executions": [
+        {
+          "pid": 19452,
+          "elapsed_s": 23.782,
+          "attempts": [
+            {
+              "pid": 19452,
+              "returncode": 0,
+              "single_thread_fallback": false
+            }
+          ]
+        },
+        {
+          "pid": 36516,
+          "elapsed_s": 19.312,
+          "attempts": [
+            {
+              "pid": 36516,
+              "returncode": 0,
+              "single_thread_fallback": false
+            }
+          ]
+        }
+      ]
+    },
+    "clip": {
+      "elapsed_s": 200.546,
+      "executions": [
+        {
+          "pid": 38400,
+          "elapsed_s": 200.546,
+          "attempts": [
+            {
+              "pid": 12032,
+              "returncode": 3221225477,
+              "single_thread_fallback": false,
+              "completed_cache_entries": 30
+            },
+            {
+              "pid": 41652,
+              "returncode": 3221225477,
+              "single_thread_fallback": true,
+              "completed_cache_entries": 57
+            },
+            {
+              "pid": 38400,
+              "returncode": 0,
+              "single_thread_fallback": true
+            }
+          ]
+        }
+      ]
+    },
+    "lpips": {
+      "metric": "lpips",
+      "pid": 21256,
+      "protocol": "5c2f1c97cc9b070b22eea89a090d88b8da8fd688c40dbd91e2a13c1f4d3a3d3e",
+      "inventory_sha256": "ed564d2be849c5ba771c206e93a35e5347ebd0740bbb8767bd1fc77cec446c99",
+      "weights_sha256": {
+        "alexnet-owt-7be5be79.pth": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+        "alex.pth": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0"
+      },
+      "applicable": 60,
+      "scored": 60,
+      "cache_hits": 48,
+      "inferences": 12,
+      "missing": 0,
+      "elapsed_s": 50.516,
+      "attempts": [
+        {
+          "pid": 32368,
+          "returncode": 3221225477,
+          "single_thread_fallback": false,
+          "completed_cache_entries": 48
+        },
+        {
+          "pid": 21256,
+          "returncode": 0,
+          "single_thread_fallback": true
+        }
+      ],
+      "current_scores_sha256": "d913ba665b0f0b6881a8396587447c784d9938b9ff8bf8740509476d0328f9aa",
+      "cache_sha256": "7e33f9961b93946d0579d0d018456e7561d63df7a8670726c0738c9f588e08d2"
+    }
+  },
+  "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+  "a5_runtime": {
+    "device": "cuda",
+    "batch_size": 8,
+    "torch": "2.7.1+cu118",
+    "cuda_runtime": "11.8",
+    "cudnn": 90100,
+    "transformers": "4.32.1",
+    "pillow": "11.2.1",
+    "matmul_precision": "highest",
+    "matmul_tf32": false,
+    "cudnn_tf32": false,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "vram_bytes": 8585216000,
+    "compute_capability": [
+      8,
+      9
+    ],
+    "peak_allocated_bytes": 786120704,
+    "peak_reserved_bytes": 929038336
+  },
+  "batch_size": 8,
+  "clip_runtime": {
+    "device": "cpu",
+    "threads": 1,
+    "torch": "2.7.1+cu118",
+    "numpy": "1.26.4",
+    "transformers": "4.32.1",
+    "pillow": "11.2.1",
+    "pickle_compat": [],
+    "clip_compat": "unwrap-get_image_features",
+    "processor_compat": "clip-processor-slow",
+    "wrapper_sha256": "f786eaf5186d3ff099eca33c994d8d84a000858cbb795422d35e7ce208794977"
+  }
+}

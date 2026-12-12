@@ -1,0 +1,8 @@
+{
+  "rows": 40,
+  "mode": "nr",
+  "variant": "mid-bridge",
+  "device": "cpu",
+  "checkpoint_sha256": "ed434f0fe1d28ed260f9eedb78c5a23e0184b2996571430fedb179a98d9e431b",
+  "output_sha256": "879481ca3b610538b5734ec57bf5bd8bf3a17aeb32856ea4608c80e67afc0d62"
+}

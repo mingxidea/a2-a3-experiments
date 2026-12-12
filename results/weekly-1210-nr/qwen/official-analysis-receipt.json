@@ -1,0 +1,31 @@
+{
+  "frozen_images": 333,
+  "valid_primary_images": 333,
+  "labels_per_image": 10,
+  "independent_source_groups": 256,
+  "invalid_results": [],
+  "order_control_images": 24,
+  "order_control_mean_absolute_change": 2.7125,
+  "order_control_exact_fraction": 0.3125,
+  "runtime": {
+    "model": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "weights_sha256": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0",
+    "dtype": "bfloat16",
+    "device": "cuda",
+    "transformers": "5.2.0",
+    "torch": "2.7.1+cu118"
+  },
+  "score_distribution": {
+    "10.0": 225,
+    "5.0": 1371,
+    "7.0": 796,
+    "1.0": 890,
+    "9.0": 4,
+    "6.0": 6,
+    "8.0": 37,
+    "4.0": 1
+  },
+  "comparison_sha256": "ddde1a880fbb9660d8af4a6dc418ab24a1948c9d7fb3d228c5ce52fef894425c",
+  "direct_qwen_sha256": "d93db4669b78b22705349cb4b4259bf7b79d2b5da7e957ba7971129fe39e0a98"
+}

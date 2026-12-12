@@ -1,0 +1,179 @@
+{
+  "backend": "frozen Linux",
+  "rows": 240,
+  "all_metrics": [
+    "psnr_db",
+    "ssim",
+    "ms_ssim",
+    "ms_ssim_rgb",
+    "dists",
+    "lpips_cpu",
+    "dino_mix",
+    "dino_cls",
+    "clip_i_cpu",
+    "csd_cpu",
+    "csd_top1",
+    "nr_r03_target_style_score",
+    "nr_r03_selectivity",
+    "official_topiq_nr_cpu",
+    "liqe_cpu"
+  ],
+  "synchronized_files_sha256": {
+    "official_nr_receipt.json": "02b73ccb88a7d7908bb20dfa9c1f5248ecca2ea82b8dc373bd0de8bcb285815b",
+    "neural.csv": "90f1bfbfe4b6f04f95943ceb5c3fc4b58a4bbb046f5a7060fdf1332201a755c4",
+    "fr.csv": "4d9aaff43570dbf854f1d88b303933627247602ef594c3525d771fcb391d1f83",
+    "control4a_mismatch_scores.csv": "d80ddc6007ce5aa4c27c83d4bf41a40a96aa567cd597b409c8090145901f2d7f"
+  },
+  "independently_joined_sha256": "9972f5de94c6de74ae6ae39084c80c8f5a7b47c2880c10024f1ecb5a97eec9e7",
+  "official_nr_receipt": {
+    "frozen": true,
+    "distinct_pids": true,
+    "frozen_reason": "both official NR metrics were scored on CPU in their own child process with SHA-256 pinned weights and a hash-bound score file",
+    "rows": 240,
+    "device": "cpu",
+    "evalbundle": {
+      "freeze_sha256": "727c4a9a918f1b50a94b607f90c21d0d43302b8ef02d8289d7bacab77ce3e5a7",
+      "nr_r03_sha256": "ed434f0fe1d28ed260f9eedb78c5a23e0184b2996571430fedb179a98d9e431b",
+      "koniq_sha256": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c",
+      "dino_sha256": {
+        "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+        "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+        "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+      }
+    },
+    "inputs_sha256": "d59c6b51a969eb0e6d8c670a8a938c85fec1fa597e3e81d31d5ee83ce261e93b",
+    "output_sha256": "4e1b748541723f48bf7ada9a158ed7ccd6eece4e4305e67b9e07d2bc1502cf13",
+    "workers": {
+      "topiq_nr": {
+        "metric": "topiq_nr",
+        "pid": 8908,
+        "protocol": "e43cc01764c344973fd73b16eea74400125b86323812a8c752c43bf8f8754f9b",
+        "inventory_sha256": "6f51422ccd364613a312b031ba7f0976dd43d53a0a50973f822456251e299f78",
+        "weights_sha256": {
+          "/root/cloud-storage/A3-kodak24-lowrate-20261205/scoring-inputs/a2-a3-experiments/work/topiq/weights/cfanet_nr_koniq_res50-9a73138b.pth": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"
+        },
+        "applicable": 240,
+        "scored": 240,
+        "cache_hits": 0,
+        "inferences": 240,
+        "missing": 0
+      },
+      "liqe": {
+        "metric": "liqe",
+        "pid": 8941,
+        "protocol": "0a8f58a56d87ce95a7ead8776e4755772b17c995a200c3247dffdb6503e72203",
+        "inventory_sha256": "6f51422ccd364613a312b031ba7f0976dd43d53a0a50973f822456251e299f78",
+        "weights_sha256": {
+          "/root/cloud-storage/A5-20261208/quality-weights/liqe_koniq.pt": "404c1a20ccfa75658b01f6a36ae0cc004b0a0ca8f950f5335b9e9f6d9bf186a3",
+          "/root/cloud-storage/A5-20261208/quality-weights/ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+        },
+        "applicable": 240,
+        "scored": 240,
+        "cache_hits": 0,
+        "inferences": 240,
+        "missing": 0
+      }
+    },
+    "pids": [
+      8908,
+      8941
+    ],
+    "points": "/root/weekly-1210/task4/evaluation/mismatch/neural.csv",
+    "points_sha256": "90f1bfbfe4b6f04f95943ceb5c3fc4b58a4bbb046f5a7060fdf1332201a755c4",
+    "columns": 47
+  },
+  "windows_scores_sha256": "a8e831e8201874261b4ac35e9ee29ec9ec1362c4a2915c9819c5874df066640b",
+  "windows_fallback_file": "control4a_mismatch_windows_scores.csv",
+  "linux_minus_windows": {
+    "psnr_db": {
+      "max_abs": 1.7763568394002505e-15,
+      "mean_abs": 9.066821367772112e-17,
+      "mean_signed": -3.8857805861880476e-17,
+      "changed": 16
+    },
+    "ssim": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "mean_signed": 0.0,
+      "changed": 0
+    },
+    "ms_ssim": {
+      "max_abs": 2.3379945798596147e-05,
+      "mean_abs": 1.0857524983727899e-06,
+      "mean_signed": -4.106926981579708e-08,
+      "changed": 240
+    },
+    "ms_ssim_rgb": {
+      "max_abs": 3.452793606584237e-14,
+      "mean_abs": 2.3001276809135145e-15,
+      "mean_signed": -1.6926275196264366e-15,
+      "changed": 234
+    },
+    "dists": {
+      "max_abs": 3.5762786865234375e-07,
+      "mean_abs": 5.21540641784668e-08,
+      "mean_signed": -3.427267074584961e-08,
+      "changed": 147
+    },
+    "lpips_cpu": {
+      "max_abs": 2.980232238769531e-07,
+      "mean_abs": 2.8808911641438802e-08,
+      "mean_signed": -6.457169850667318e-09,
+      "changed": 89
+    },
+    "dino_mix": {
+      "max_abs": 0.0028752684593200684,
+      "mean_abs": 0.0004609532867713521,
+      "mean_signed": -0.00018498857389204204,
+      "changed": 240
+    },
+    "dino_cls": {
+      "max_abs": 0.0031846165657043457,
+      "mean_abs": 0.0006959458158235065,
+      "mean_signed": -0.00010425659177902465,
+      "changed": 240
+    },
+    "clip_i_cpu": {
+      "max_abs": 7.748603820800781e-07,
+      "mean_abs": 1.986821492513021e-07,
+      "mean_signed": 3.675619761149089e-08,
+      "changed": 222
+    },
+    "csd_cpu": {
+      "max_abs": 1.6987323760986328e-06,
+      "mean_abs": 2.992028991381327e-07,
+      "mean_signed": -2.2289653619130453e-08,
+      "changed": 229
+    },
+    "csd_top1": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "mean_signed": 0.0,
+      "changed": 0
+    },
+    "nr_r03_target_style_score": {
+      "max_abs": 9.5367431640625e-07,
+      "mean_abs": 1.2330710887908936e-07,
+      "mean_signed": 2.7194619178771972e-08,
+      "changed": 152
+    },
+    "nr_r03_selectivity": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "mean_signed": 0.0,
+      "changed": 0
+    },
+    "official_topiq_nr_cpu": {
+      "max_abs": 2.980232238769531e-07,
+      "mean_abs": 7.674098014831543e-08,
+      "mean_signed": 4.221995671590169e-09,
+      "changed": 169
+    },
+    "liqe_cpu": {
+      "max_abs": 8.106231689453125e-06,
+      "mean_abs": 1.7583370208740234e-06,
+      "mean_signed": -1.8477439880371094e-07,
+      "changed": 222
+    }
+  }
+}

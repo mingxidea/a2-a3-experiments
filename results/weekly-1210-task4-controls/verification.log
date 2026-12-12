@@ -1,0 +1,12 @@
+Mismatch archive and metrics validation
+rows=240 metrics=15 exact_image_and_reference_sha256=240/240
+same_dimensions=240/240 different_source_and_reference_sha256=240/240
+orientations=180 horizontal,60 vertical source_clusters=24
+bootstrap=10000 seed=20261210
+DINO CPU/GPU max abs={'dino_mix': 7.152557373046875e-07, 'dino_cls': 8.642673492431641e-07}
+CSD Windows GPU vs archive max abs=1.1920929e-06
+R_text raw CSD archive verified 240/240 against A7 Stage 0 image/reference SHA-256 and A6 frozen Top-1. Source Git blob 1a897d319519eda66bd40811487907ebf381c555.
+
+Linux mismatch 240/240 pairs and 15/15 metrics verified by SHA-256 and independent join.
+Windows mismatch 240/240 fallback preserved; per-metric Linux comparisons recorded.
+Linux independent 240/240 receipts and distinct PNGs, 15/15 metrics, 8/8 visual rows.

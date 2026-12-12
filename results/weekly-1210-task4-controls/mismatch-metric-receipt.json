@@ -1,0 +1,119 @@
+{
+  "scope": "Kodak24 mismatch full, independent separate",
+  "rows": 240,
+  "metrics": {
+    "psnr_db/ssim": "A7 Stage 0 pixel functions Windows CPU SciPy",
+    "dists/ms_ssim/ms_ssim_rgb": "A7 Stage 0 native score FP32 GPU, TF32 disabled",
+    "lpips_cpu": "A3 frozen LPIPS CPU worker (Windows)",
+    "dino_mix/dino_cls": "A5 frozen DINOv2-Spatial CPU worker (Windows), GPU overlap verified",
+    "clip_i_cpu/csd_cpu/csd_top1": "Frozen CLIP/CSD implementation and weights, Windows GPU FP32; column names kept for archive compatibility",
+    "nr_r03_target_style_score/nr_r03_selectivity/official_topiq_nr_cpu/liqe_cpu": "Exact R220 donor image hash join, reference-independent A6 frozen scores"
+  },
+  "exact_image_and_reference_sha256": true,
+  "donors": "next sorted source within orientation",
+  "dino_cpu_gpu_max_abs": {
+    "dino_mix": 7.152557373046875e-07,
+    "dino_cls": 8.642673492431641e-07
+  },
+  "frozen_r220_csd_max_abs": 1.1920928955078125e-06,
+  "frozen_r220_csd_mean_abs": 2.551823854446411e-07,
+  "workers": {
+    "mismatch-cache/lpips": {
+      "metric": "lpips",
+      "cpu": true,
+      "torch": "2.7.1+cu118",
+      "scorer_sha256": "0fefbaaeae26e6d99419f084402c7481ab3212d7c3e877c0b50c910786bc7fa9",
+      "weights": {
+        "alexnet-owt-7be5be79.pth": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+        "alex.pth": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0"
+      },
+      "rows": 240,
+      "current_keys": 240,
+      "serial_fallback": true,
+      "pid": 20376,
+      "stage0_implementation": false
+    },
+    "mismatch-cache/dino": {
+      "metric": "dino",
+      "cpu": true,
+      "torch": "2.7.1+cu118",
+      "scorer_sha256": "0fefbaaeae26e6d99419f084402c7481ab3212d7c3e877c0b50c910786bc7fa9",
+      "weights": {
+        "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+        "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+        "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828",
+        "REVISION": "41584b74f6dc492e92b9a230064ea79846b890aa8e748e2c0bcc6a281d3d4321"
+      },
+      "rows": 240,
+      "current_keys": 240,
+      "serial_fallback": true,
+      "pid": 36532,
+      "stage0_implementation": false
+    },
+    "mismatch-gpu/fr_stage0": {
+      "metric": "fr_stage0",
+      "torch": "2.7.1+cu118",
+      "cuda": "11.8",
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "pid": 39168,
+      "weights": {
+        "DISTS_weights-f5e65c96.pth": "f5e65c96230b7f6ca995691647d482237e4cab8a50c5c4a5784f219ef0748218",
+        "vgg16-397923af.pth": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0"
+      },
+      "rows": 240,
+      "current_keys": 240,
+      "tf32": false,
+      "input_sha256": "a6d33063048255750a743eabff79c08edcc1e8a3e829eefd5a727ef7f21147b6"
+    },
+    "mismatch-gpu/dino": {
+      "metric": "dino",
+      "torch": "2.7.1+cu118",
+      "cuda": "11.8",
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "pid": 4080,
+      "weights": {
+        "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+        "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+        "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828",
+        "REVISION": "41584b74f6dc492e92b9a230064ea79846b890aa8e748e2c0bcc6a281d3d4321"
+      },
+      "rows": 240,
+      "current_keys": 240,
+      "tf32": false,
+      "input_sha256": "a6d33063048255750a743eabff79c08edcc1e8a3e829eefd5a727ef7f21147b6"
+    },
+    "mismatch-gpu/clipcsd": {
+      "metric": "clipcsd",
+      "torch": "2.7.1+cu118",
+      "cuda": "11.8",
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "pid": 10456,
+      "weights": {
+        "clip_b32": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+        "csd": "40e92fad63a361b8136100cd234c42d401ef9b34ff1748234318929ebcc7e7a1"
+      },
+      "rows": 240,
+      "current_keys": 240,
+      "tf32": false,
+      "input_sha256": "a6d33063048255750a743eabff79c08edcc1e8a3e829eefd5a727ef7f21147b6"
+    }
+  },
+  "scipy_ms_ssim_regression": {
+    "method": "PyIQA MS-SSIM formula via SciPy",
+    "scipy": "1.15.3",
+    "numpy": "2.2.6",
+    "input_sha256": "a6d33063048255750a743eabff79c08edcc1e8a3e829eefd5a727ef7f21147b6",
+    "pid": 16452,
+    "rows": 240,
+    "frozen_backend_checks": {
+      "ms_ssim": {
+        "rows": 22,
+        "max_abs": 6.209852434491125e-07
+      },
+      "ms_ssim_rgb": {
+        "rows": 41,
+        "max_abs": 3.756805036780886e-07
+      }
+    }
+  }
+}

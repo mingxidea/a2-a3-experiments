@@ -1,0 +1,941 @@
+{
+  "schedules": {
+    "S0_baseline": {
+      "beta_vs_original_s0": {
+        "gains": {
+          "R_text": {
+            "psnr_db": 1.1418436172860968,
+            "ssim": 0.02021068708014464,
+            "lpips_cpu": 0.056352898478507996,
+            "dino_mix": 0.09665404384334882
+          },
+          "R015": {
+            "psnr_db": 1.097914878091463,
+            "ssim": 0.021643135137605917,
+            "lpips_cpu": 0.05331804354985555,
+            "dino_mix": 0.1029367744922638
+          },
+          "R120": {
+            "psnr_db": 0.16738370476872286,
+            "ssim": 0.005528134322970957,
+            "lpips_cpu": 0.005752732356389363,
+            "dino_mix": 0.02187297244866689
+          }
+        },
+        "improved_metric_counts": {
+          "R_text": 4,
+          "R015": 3,
+          "R120": 3
+        },
+        "guardrail_differences": {
+          "nr_r03_target_style_score": -0.004602578779061635,
+          "csd_top1": -0.033333333333333326,
+          "official_topiq_nr_cpu": 0.00521982212861379,
+          "liqe_cpu": 0.014245549837748209
+        },
+        "adjacent_psnr_win_fraction": 0.8541666666666666,
+        "paired_psnr_gain_ci95": [
+          0.04390818196327473,
+          0.13655562640525987
+        ],
+        "paired_adjacent_win_difference_ci95": [
+          -0.125,
+          0.0
+        ],
+        "checks": {
+          "endpoints": true,
+          "psnr": false,
+          "high_rate": true,
+          "nr_r03_target_style_score": true,
+          "csd_top1": false,
+          "official_topiq_nr_cpu": true,
+          "liqe_cpu": true
+        },
+        "passed": false
+      },
+      "uniform_vs_original_s0": {
+        "gains": {
+          "R_text": {
+            "psnr_db": 1.1112397588572058,
+            "ssim": 0.019537583732774123,
+            "lpips_cpu": 0.05027464032173157,
+            "dino_mix": 0.08335618302226067
+          },
+          "R015": {
+            "psnr_db": 1.072250219759453,
+            "ssim": 0.020137787101347775,
+            "lpips_cpu": 0.047385786970456444,
+            "dino_mix": 0.0987473117808501
+          },
+          "R120": {
+            "psnr_db": 0.22533972417431705,
+            "ssim": 0.005794291549883086,
+            "lpips_cpu": 0.006868034601211548,
+            "dino_mix": 0.011686372260252634
+          }
+        },
+        "improved_metric_counts": {
+          "R_text": 4,
+          "R015": 3,
+          "R120": 4
+        },
+        "guardrail_differences": {
+          "nr_r03_target_style_score": 0.001243424912293789,
+          "csd_top1": -0.033333333333333326,
+          "official_topiq_nr_cpu": 0.0030563741922378465,
+          "liqe_cpu": 0.03415884971618658
+        },
+        "adjacent_psnr_win_fraction": 0.8333333333333334,
+        "paired_psnr_gain_ci95": [
+          0.05650271056866485,
+          0.06843346810633033
+        ],
+        "paired_adjacent_win_difference_ci95": [
+          -0.25,
+          0.0
+        ],
+        "checks": {
+          "endpoints": true,
+          "psnr": false,
+          "high_rate": true,
+          "nr_r03_target_style_score": true,
+          "csd_top1": false,
+          "official_topiq_nr_cpu": true,
+          "liqe_cpu": true
+        },
+        "passed": false
+      },
+      "uniform_minus_beta_endpoint_gain": {
+        "R_text": {
+          "psnr_db": {
+            "mean": -0.030603858428891167,
+            "ci95": [
+              -0.07731250704284753,
+              0.01869046283540543
+            ],
+            "by_source": {
+              "kodim03": -0.07731250704284753,
+              "kodim13": 0.01869046283540543,
+              "kodim23": -0.033189531079231394
+            }
+          },
+          "ssim": {
+            "mean": -0.0006731033473705156,
+            "ci95": [
+              -0.0052889626518917016,
+              0.002084084472289277
+            ],
+            "by_source": {
+              "kodim03": -0.0052889626518917016,
+              "kodim13": 0.002084084472289277,
+              "kodim23": 0.0011855681374908777
+            }
+          },
+          "lpips_cpu": {
+            "mean": -0.006078258156776428,
+            "ci95": [
+              -0.011230871081352234,
+              -0.0023952871561050415
+            ],
+            "by_source": {
+              "kodim03": -0.004608616232872009,
+              "kodim13": -0.011230871081352234,
+              "kodim23": -0.0023952871561050415
+            }
+          },
+          "dino_mix": {
+            "mean": -0.013297860821088156,
+            "ci95": [
+              -0.025316473096609116,
+              0.005348585546016693
+            ],
+            "by_source": {
+              "kodim03": 0.005348585546016693,
+              "kodim13": -0.025316473096609116,
+              "kodim23": -0.019925694912672043
+            }
+          }
+        },
+        "R015": {
+          "psnr_db": {
+            "mean": -0.025664658332009777,
+            "ci95": [
+              -0.06812215829892954,
+              0.021414216961269883
+            ],
+            "by_source": {
+              "kodim03": -0.06812215829892954,
+              "kodim13": 0.021414216961269883,
+              "kodim23": -0.030286033658369682
+            }
+          },
+          "ssim": {
+            "mean": -0.0015053480362581413,
+            "ci95": [
+              -0.006855985309362503,
+              0.002195244514928106
+            ],
+            "by_source": {
+              "kodim03": -0.006855985309362503,
+              "kodim13": 0.002195244514928106,
+              "kodim23": 0.00014469668565997296
+            }
+          },
+          "lpips_cpu": {
+            "mean": -0.005932256579399109,
+            "ci95": [
+              -0.010081514716148376,
+              -0.002646908164024353
+            ],
+            "by_source": {
+              "kodim03": -0.005068346858024597,
+              "kodim13": -0.010081514716148376,
+              "kodim23": -0.002646908164024353
+            }
+          },
+          "dino_mix": {
+            "mean": -0.004189462711413701,
+            "ci95": [
+              -0.023972593247890472,
+              0.015416234731674194
+            ],
+            "by_source": {
+              "kodim03": 0.015416234731674194,
+              "kodim13": -0.004012029618024826,
+              "kodim23": -0.023972593247890472
+            }
+          }
+        },
+        "R120": {
+          "psnr_db": {
+            "mean": 0.057956019405594215,
+            "ci95": [
+              0.020592852066855905,
+              0.07863929905815992
+            ],
+            "by_source": {
+              "kodim03": 0.07863929905815992,
+              "kodim13": 0.020592852066855905,
+              "kodim23": 0.07463590709176682
+            }
+          },
+          "ssim": {
+            "mean": 0.0002661572269121286,
+            "ci95": [
+              -0.002450002038689711,
+              0.002546278124232998
+            ],
+            "by_source": {
+              "kodim03": -0.002450002038689711,
+              "kodim13": 0.0007021955951930989,
+              "kodim23": 0.002546278124232998
+            }
+          },
+          "lpips_cpu": {
+            "mean": 0.0011153022448221843,
+            "ci95": [
+              -0.004200011491775513,
+              0.0053131431341171265
+            ],
+            "by_source": {
+              "kodim03": 0.0053131431341171265,
+              "kodim13": -0.004200011491775513,
+              "kodim23": 0.002232775092124939
+            }
+          },
+          "dino_mix": {
+            "mean": -0.010186600188414255,
+            "ci95": [
+              -0.022294670343399048,
+              0.008254311978816986
+            ],
+            "by_source": {
+              "kodim03": 0.008254311978816986,
+              "kodim13": -0.016519442200660706,
+              "kodim23": -0.022294670343399048
+            }
+          }
+        }
+      },
+      "style_conflict_uniform": {
+        "pairs": 102,
+        "conflicts": 66,
+        "fraction": 0.6470588235294118
+      },
+      "identical_text_anchor_images": 12,
+      "beta_mean_installed_bpp": {
+        "R_text": 0.00250244140625,
+        "R015": 0.014967176649305554,
+        "R055": 0.054951985677083336,
+        "R120": 0.11997477213541667,
+        "R220": 0.21996392144097224
+      },
+      "uniform_mean_installed_bpp": {
+        "R_text": 0.00250244140625,
+        "R015": 0.014967176649305554,
+        "R055": 0.054951985677083336,
+        "R120": 0.11997477213541667,
+        "R220": 0.21996392144097224
+      },
+      "mean_bpp_difference_uniform_minus_beta": {
+        "R_text": {
+          "installed_bpp": 0.0,
+          "first_use_bpp": 0.0
+        },
+        "R015": {
+          "installed_bpp": 0.0,
+          "first_use_bpp": 0.0
+        },
+        "R055": {
+          "installed_bpp": 0.0,
+          "first_use_bpp": 0.0
+        },
+        "R120": {
+          "installed_bpp": 0.0,
+          "first_use_bpp": 0.0
+        },
+        "R220": {
+          "installed_bpp": 0.0,
+          "first_use_bpp": 0.0
+        }
+      },
+      "normalized_slopes_per_0_01_installed_bpp": {
+        "beta": {
+          "R015": {
+            "psnr_db": 0.05355767376731996,
+            "ssim": 0.0010557794544299385,
+            "lpips_cpu": 0.0026009214733649266,
+            "dino_mix": 0.005021385807705191
+          },
+          "R_text": {
+            "psnr_db": 0.052514588424841836,
+            "ssim": 0.0009295153901448142,
+            "lpips_cpu": 0.002591025790674604,
+            "dino_mix": 0.004444538388818818
+          },
+          "R120": {
+            "psnr_db": 0.016737904390974858,
+            "ssim": 0.0005525993874009284,
+            "lpips_cpu": 0.0005755280849952916,
+            "dino_mix": 0.0021878579245467144
+          }
+        },
+        "uniform": {
+          "R015": {
+            "psnr_db": 0.05230571933467312,
+            "ssim": 0.0009823466768613,
+            "lpips_cpu": 0.00231153850850722,
+            "dino_mix": 0.004817018527840754
+          },
+          "R_text": {
+            "psnr_db": 0.05110745721611137,
+            "ssim": 0.0008986423960473253,
+            "lpips_cpu": 0.0023116131806277017,
+            "dino_mix": 0.003832736521093606
+          },
+          "R120": {
+            "psnr_db": 0.02253312208027207,
+            "ssim": 0.0005792298363930759,
+            "lpips_cpu": 0.000686926171451947,
+            "dino_mix": 0.0011689153387419255
+          }
+        }
+      },
+      "csd_hits": {
+        "original_s0": 50,
+        "beta": 48,
+        "uniform": 48
+      },
+      "scores_sha256": {
+        "beta": "324f7cfe2c5246a3a8c6a4fb3a761f97a01ea21aef7b7c222e6c494308e8f799",
+        "uniform": "c1da5f5e06b2aea874836a5eaa548d12b9ee8019f3fffde0e50fe46c55d8242a"
+      },
+      "scoring_provenance": {
+        "protocol": "frozen Windows backend",
+        "worker_pids": [
+          26284,
+          37308,
+          40524,
+          32184,
+          7820,
+          5316
+        ],
+        "historical_regression_images": 2,
+        "historical_regression_max_abs_delta": {
+          "psnr_db": 0.0,
+          "ssim": 2.7755575615628914e-16,
+          "lpips_cpu": 5.960464477539063e-08,
+          "dino_mix": 7.450580596923828e-08,
+          "nr_r03_target_style_score": 1.1920928955078125e-07,
+          "csd_top1": 0.0,
+          "official_topiq_nr_cpu": 5.960464477539063e-08,
+          "liqe_cpu": 1.9073486328125e-06,
+          "clip_i_cpu": 1.1920928955078125e-07
+        }
+      }
+    },
+    "S1_early_content_ramp": {
+      "beta_vs_original_s0": {
+        "gains": {
+          "R_text": {
+            "psnr_db": 2.985401191100086,
+            "ssim": 0.04782082143880829,
+            "lpips_cpu": 0.15611721326907477,
+            "dino_mix": 0.18450421219070753
+          },
+          "R015": {
+            "psnr_db": 2.900610603180079,
+            "ssim": 0.04535005136144176,
+            "lpips_cpu": 0.15219487994909286,
+            "dino_mix": 0.18271009251475334
+          },
+          "R120": {
+            "psnr_db": 1.1092722366712908,
+            "ssim": 0.014863785591863849,
+            "lpips_cpu": 0.05939030398925146,
+            "dino_mix": 0.04443363845348358
+          }
+        },
+        "improved_metric_counts": {
+          "R_text": 4,
+          "R015": 4,
+          "R120": 4
+        },
+        "guardrail_differences": {
+          "nr_r03_target_style_score": -0.025110989809036255,
+          "csd_top1": -0.06666666666666667,
+          "official_topiq_nr_cpu": 0.014253296454747488,
+          "liqe_cpu": 0.04378540515899676
+        },
+        "adjacent_psnr_win_fraction": 0.9375,
+        "paired_psnr_gain_ci95": [
+          0.2649107792340093,
+          4.285980304287478
+        ],
+        "paired_adjacent_win_difference_ci95": [
+          -0.0625,
+          0.125
+        ],
+        "checks": {
+          "endpoints": true,
+          "psnr": true,
+          "high_rate": true,
+          "nr_r03_target_style_score": false,
+          "csd_top1": false,
+          "official_topiq_nr_cpu": true,
+          "liqe_cpu": true
+        },
+        "passed": false
+      },
+      "uniform_vs_original_s0": {
+        "gains": {
+          "R_text": {
+            "psnr_db": 2.1714592381607596,
+            "ssim": 0.044175810198033856,
+            "lpips_cpu": 0.10277774433294933,
+            "dino_mix": 0.1558495635787646
+          },
+          "R015": {
+            "psnr_db": 2.0775137346163475,
+            "ssim": 0.0414933131606334,
+            "lpips_cpu": 0.09678265949090321,
+            "dino_mix": 0.16367822885513306
+          },
+          "R120": {
+            "psnr_db": 0.5826333219713846,
+            "ssim": 0.014398169512009257,
+            "lpips_cpu": 0.02733678122361501,
+            "dino_mix": 0.045427163441975914
+          }
+        },
+        "improved_metric_counts": {
+          "R_text": 4,
+          "R015": 4,
+          "R120": 4
+        },
+        "guardrail_differences": {
+          "nr_r03_target_style_score": -0.010392256081104279,
+          "csd_top1": -0.06666666666666667,
+          "official_topiq_nr_cpu": 0.010589745640754692,
+          "liqe_cpu": 0.025934656461080213
+        },
+        "adjacent_psnr_win_fraction": 0.875,
+        "paired_psnr_gain_ci95": [
+          0.2213033816140233,
+          2.5741170586521003
+        ],
+        "paired_adjacent_win_difference_ci95": [
+          -0.1875,
+          0.125
+        ],
+        "checks": {
+          "endpoints": true,
+          "psnr": true,
+          "high_rate": true,
+          "nr_r03_target_style_score": true,
+          "csd_top1": false,
+          "official_topiq_nr_cpu": true,
+          "liqe_cpu": true
+        },
+        "passed": false
+      },
+      "uniform_minus_beta_endpoint_gain": {
+        "R_text": {
+          "psnr_db": {
+            "mean": -0.8139419529393267,
+            "ci95": [
+              -1.7452054462143067,
+              -0.011067260542697355
+            ],
+            "by_source": {
+              "kodim03": -1.7452054462143067,
+              "kodim13": -0.6855531520609759,
+              "kodim23": -0.011067260542697355
+            }
+          },
+          "ssim": {
+            "mean": -0.0036450112407744317,
+            "ci95": [
+              -0.02335272008055371,
+              0.006363482413618643
+            ],
+            "by_source": {
+              "kodim03": -0.02335272008055371,
+              "kodim13": 0.006054203944611772,
+              "kodim23": 0.006363482413618643
+            }
+          },
+          "lpips_cpu": {
+            "mean": -0.053339468936125435,
+            "ci95": [
+              -0.08031671494245529,
+              -0.010339036583900452
+            ],
+            "by_source": {
+              "kodim03": -0.08031671494245529,
+              "kodim13": -0.06936265528202057,
+              "kodim23": -0.010339036583900452
+            }
+          },
+          "dino_mix": {
+            "mean": -0.028654648611942928,
+            "ci95": [
+              -0.04941878467798233,
+              -0.006629951298236847
+            ],
+            "by_source": {
+              "kodim03": -0.006629951298236847,
+              "kodim13": -0.04941878467798233,
+              "kodim23": -0.029915209859609604
+            }
+          }
+        },
+        "R015": {
+          "psnr_db": {
+            "mean": -0.8230968685637315,
+            "ci95": [
+              -1.7118632456353773,
+              -0.043607397619986
+            ],
+            "by_source": {
+              "kodim03": -1.7118632456353775,
+              "kodim13": -0.713819962435831,
+              "kodim23": -0.043607397619986
+            }
+          },
+          "ssim": {
+            "mean": -0.0038567382008083567,
+            "ci95": [
+              -0.02185675090256288,
+              0.00604106352881275
+            ],
+            "by_source": {
+              "kodim03": -0.02185675090256288,
+              "kodim13": 0.00604106352881275,
+              "kodim23": 0.0042454727713250595
+            }
+          },
+          "lpips_cpu": {
+            "mean": -0.055412220458189644,
+            "ci95": [
+              -0.08248700946569443,
+              -0.012537568807601929
+            ],
+            "by_source": {
+              "kodim03": -0.08248700946569443,
+              "kodim13": -0.07121208310127258,
+              "kodim23": -0.012537568807601929
+            }
+          },
+          "dino_mix": {
+            "mean": -0.019031863659620285,
+            "ci95": [
+              -0.03446579352021217,
+              0.007496893405914307
+            ],
+            "by_source": {
+              "kodim03": 0.007496893405914307,
+              "kodim13": -0.03446579352021217,
+              "kodim23": -0.03012669086456299
+            }
+          }
+        },
+        "R120": {
+          "psnr_db": {
+            "mean": -0.5266389146999062,
+            "ci95": [
+              -0.9043856225746532,
+              -0.015374510183770784
+            ],
+            "by_source": {
+              "kodim03": -0.9043856225746532,
+              "kodim13": -0.6601566113412947,
+              "kodim23": -0.015374510183770784
+            }
+          },
+          "ssim": {
+            "mean": -0.0004656160798545914,
+            "ci95": [
+              -0.0016825417813537413,
+              0.001137030320313901
+            ],
+            "by_source": {
+              "kodim03": -0.000851336778523934,
+              "kodim13": 0.001137030320313901,
+              "kodim23": -0.0016825417813537413
+            }
+          },
+          "lpips_cpu": {
+            "mean": -0.032053522765636444,
+            "ci95": [
+              -0.0542977899312973,
+              -0.005347609519958496
+            ],
+            "by_source": {
+              "kodim03": -0.036515168845653534,
+              "kodim13": -0.0542977899312973,
+              "kodim23": -0.005347609519958496
+            }
+          },
+          "dino_mix": {
+            "mean": 0.0009935249884923298,
+            "ci95": [
+              -0.025172509253025055,
+              0.015876591205596924
+            ],
+            "by_source": {
+              "kodim03": 0.01227649301290512,
+              "kodim13": -0.025172509253025055,
+              "kodim23": 0.015876591205596924
+            }
+          }
+        }
+      },
+      "style_conflict_uniform": {
+        "pairs": 107,
+        "conflicts": 67,
+        "fraction": 0.6261682242990654
+      },
+      "identical_text_anchor_images": 12,
+      "beta_mean_installed_bpp": {
+        "R_text": 0.00250244140625,
+        "R015": 0.014967176649305554,
+        "R055": 0.054951985677083336,
+        "R120": 0.11997477213541667,
+        "R220": 0.21996392144097224
+      },
+      "uniform_mean_installed_bpp": {
+        "R_text": 0.00250244140625,
+        "R015": 0.014967176649305554,
+        "R055": 0.054951985677083336,
+        "R120": 0.11997477213541667,
+        "R220": 0.21996392144097224
+      },
+      "mean_bpp_difference_uniform_minus_beta": {
+        "R_text": {
+          "installed_bpp": 0.0,
+          "first_use_bpp": 0.0
+        },
+        "R015": {
+          "installed_bpp": 0.0,
+          "first_use_bpp": 0.0
+        },
+        "R055": {
+          "installed_bpp": 0.0,
+          "first_use_bpp": 0.0
+        },
+        "R120": {
+          "installed_bpp": 0.0,
+          "first_use_bpp": 0.0
+        },
+        "R220": {
+          "installed_bpp": 0.0,
+          "first_use_bpp": 0.0
+        }
+      },
+      "normalized_slopes_per_0_01_installed_bpp": {
+        "beta": {
+          "R015": {
+            "psnr_db": 0.1414954469705312,
+            "ssim": 0.0022122327555752137,
+            "lpips_cpu": 0.007424258375603228,
+            "dino_mix": 0.00891282896713493
+          },
+          "R_text": {
+            "psnr_db": 0.13722716374323748,
+            "ssim": 0.0021982822733036364,
+            "lpips_cpu": 0.007176203979532614,
+            "dino_mix": 0.008483357710995478
+          },
+          "R120": {
+            "psnr_db": 0.11092869423807024,
+            "ssim": 0.0014857834364790598,
+            "lpips_cpu": 0.005940202240092066,
+            "dino_mix": 0.0044443953742369985
+          }
+        },
+        "uniform": {
+          "R015": {
+            "psnr_db": 0.10134374263980023,
+            "ssim": 0.00202409619737143,
+            "lpips_cpu": 0.004721180308948864,
+            "dino_mix": 0.007984430631885172
+          },
+          "R_text": {
+            "psnr_db": 0.09982626278336164,
+            "ssim": 0.002031065907346569,
+            "lpips_cpu": 0.004724766768427576,
+            "dino_mix": 0.007165505609506732
+          },
+          "R120": {
+            "psnr_db": 0.05825545632566099,
+            "ssim": 0.0014392602646396432,
+            "lpips_cpu": 0.002733897941574938,
+            "dino_mix": 0.004543048523390681
+          }
+        }
+      },
+      "csd_hits": {
+        "original_s0": 50,
+        "beta": 46,
+        "uniform": 46
+      },
+      "scores_sha256": {
+        "beta": "9881b35be75f26abfcabecf0f587ecbd7a6a8e5ab875e440cdf055a05547edaa",
+        "uniform": "8074ebc769fac742c3204d9bae20ce3111ef09c62da48f109f0995ead9cee1e9"
+      },
+      "scoring_provenance": {
+        "protocol": "frozen Windows backend",
+        "worker_pids": [
+          7232,
+          30644,
+          41208,
+          2872,
+          24084,
+          20208
+        ],
+        "historical_regression_images": 2,
+        "historical_regression_max_abs_delta": {
+          "psnr_db": 0.0,
+          "ssim": 2.7755575615628914e-16,
+          "lpips_cpu": 5.960464477539063e-08,
+          "dino_mix": 7.450580596923828e-08,
+          "nr_r03_target_style_score": 1.1920928955078125e-07,
+          "csd_top1": 0.0,
+          "official_topiq_nr_cpu": 5.960464477539063e-08,
+          "liqe_cpu": 1.9073486328125e-06,
+          "clip_i_cpu": 1.1920928955078125e-07
+        }
+      }
+    }
+  },
+  "evidence": {
+    "beta": {
+      "physical_streams_rehashed": 0,
+      "training_logs_checked": 0
+    },
+    "uniform": {
+      "physical_streams_rehashed": 96,
+      "training_logs_checked": 12
+    }
+  },
+  "original_s0_scores_sha256": "767b492d93db2bc80ef6f46373ad8ee30a170c8bb5faeee920eaaccc24a70449",
+  "training_runtime": {
+    "beta": {
+      "kodim03-R015": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim03-R055": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim03-R120": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim03-R220": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim13-R015": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim13-R055": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim13-R120": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim13-R220": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim23-R015": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim23-R055": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim23-R120": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim23-R220": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      }
+    },
+    "uniform": {
+      "kodim03-R015": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim03-R055": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim03-R120": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim03-R220": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim13-R015": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim13-R055": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim13-R120": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim13-R220": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim23-R015": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim23-R055": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim23-R120": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      },
+      "kodim23-R220": {
+        "shared_model": "62f120a5a3452ec6a7f5a6fba1890f3cd2e33776e613e881e1c78078047bc531",
+        "module_sha256": "14ca9580fedfe6433ad271561856d55db124f60fc6356e2bcd74c1a3b667072e",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8"
+      }
+    }
+  },
+  "one_step_diagnostic_mean_difference_uniform_minus_beta": {
+    "mse": 0.0018655946478247643,
+    "cosine_similarity": -0.005732499063014984
+  }
+}

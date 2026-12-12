@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+  <title>起始风格 0.80 · 开发集逐图复核</title>
+  <link rel="stylesheet" href="viewer.css">
+  <script defer src="data/panel.js"></script>
+  <script defer src="viewer.js"></script>
+</head>
+<body>
+  <header><div class="bar">
+    <h1><svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+      <rect width="34" height="34" rx="9" fill="#115e55"/><path d="M7 14V8h7m6 0h7v6m0 6v6h-7m-6 0H7v-6M17 6v22" stroke="white" stroke-width="2"/>
+    </svg>起始风格 0.80 <small>开发集 · 24 格</small></h1>
+    <nav aria-label="第二张图" class="switch" id="modes">
+      <button value="S0">对照 · S0</button><button value="Repair">对照 · 末段 1.25</button>
+    </nav>
+  </div></header>
+  <main>
+    <p id="loading" role="status">正在读取本地数据。若此提示一直存在，请检查 data/panel.js 和 JavaScript 设置。</p>
+    <div id="app" hidden>
+      <section class="controls" aria-label="选择样本">
+        <label>图源<select id="source"></select></label>
+        <label>目标风格<select id="style"></select></label>
+        <div class="tag-select"><span>档位</span><div class="switch" id="tags" role="group" aria-label="档位"></div></div>
+        <div class="pager"><button id="prev" aria-label="上一格" title="上一格（←）">←</button>
+          <span id="count" aria-live="polite"></span><button id="next" aria-label="下一格" title="下一格（→）">→</button>
+        </div>
+      </section>
+      <section class="jump" id="jump" aria-label="起始 0.80 相对差值基准的 CSD 变化"></section>
+      <section aria-label="图像对照">
+        <div class="heading">
+          <div><h2 id="title"></h2><p id="bits"></p></div>
+          <label>差值基准<select id="baseline"></select></label>
+        </div>
+        <div id="grid"></div>
+        <p id="note" role="status"></p>
+      </section>
+      <footer>
+        <span>R03 为模拟画像的目标风格预测分，CSD 为目标风格首位命中。两者均非真人评价。</span>
+        <span>← → 切换样本 · 点击图片放大 · 放大后按 1–4 切换方案</span>
+      </footer>
+    </div>
+  </main>
+  <dialog id="zoom" aria-labelledby="zoom-title">
+    <div class="zoom-bar"><strong id="zoom-title"></strong><button id="close" aria-label="关闭放大图">关闭 ×</button></div>
+    <div class="zoom-frame"><img id="large" alt=""></div>
+    <div class="zoom-bar">
+      <div class="switch" id="arms" role="group" aria-label="切换原图"></div>
+      <a id="open" target="_blank" rel="noopener">打开原始 PNG ↗</a>
+    </div>
+  </dialog>
+</body>
+</html>

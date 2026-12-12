@@ -1,0 +1,184 @@
+{
+  "frozen": true,
+  "distinct_pids": true,
+  "frozen_reason": "both official NR metrics were scored on CPU in their own child process with SHA-256 pinned weights and a hash-bound score file",
+  "rows": 32,
+  "device": "cuda",
+  "evalbundle": {
+    "freeze_sha256": "727c4a9a918f1b50a94b607f90c21d0d43302b8ef02d8289d7bacab77ce3e5a7",
+    "nr_r03_sha256": "ed434f0fe1d28ed260f9eedb78c5a23e0184b2996571430fedb179a98d9e431b",
+    "koniq_sha256": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c",
+    "dino_sha256": {
+      "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+      "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+      "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828",
+      "REVISION": "41584b74f6dc492e92b9a230064ea79846b890aa8e748e2c0bcc6a281d3d4321"
+    }
+  },
+  "inputs_sha256": "f403195adaa73d36238b5a14d1845712e14ea06aa0a9afa25c4432c4d6058712",
+  "output_sha256": "c6e1addb64a9dfde0c3201d0a14a35554fecc98bfa135f0aa6c88be0b5a2a900",
+  "workers": {
+    "topiq_nr": {
+      "metric": "topiq_nr",
+      "pid": 27876,
+      "protocol": "e43cc01764c344973fd73b16eea74400125b86323812a8c752c43bf8f8754f9b",
+      "inventory_sha256": "982fed220c14310281bbac178740783d95aa993c8174b68dc2c24d1d07b66959",
+      "weights_sha256": {
+        "cfanet_nr_koniq_res50-9a73138b.pth": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"
+      },
+      "applicable": 32,
+      "scored": 32,
+      "cache_hits": 30,
+      "inferences": 2,
+      "missing": 0,
+      "elapsed_s": 75.953,
+      "attempts": [
+        {
+          "pid": 21592,
+          "returncode": 3221225477,
+          "single_thread_fallback": false,
+          "completed_cache_entries": 30
+        },
+        {
+          "pid": 27876,
+          "returncode": 0,
+          "single_thread_fallback": true
+        }
+      ],
+      "current_scores_sha256": "33f7a8a6a6708b81f1b02e475ee6b197337275616904065e5bf3160aa0099b41",
+      "cache_sha256": "f6af1e025f14ceed935dbe835c871c39e99326b3d79505da0341384928a181eb"
+    },
+    "liqe": {
+      "metric": "liqe",
+      "pid": 40468,
+      "protocol": "0a8f58a56d87ce95a7ead8776e4755772b17c995a200c3247dffdb6503e72203",
+      "inventory_sha256": "982fed220c14310281bbac178740783d95aa993c8174b68dc2c24d1d07b66959",
+      "weights_sha256": {
+        "liqe_koniq.pt": "404c1a20ccfa75658b01f6a36ae0cc004b0a0ca8f950f5335b9e9f6d9bf186a3",
+        "ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+      },
+      "applicable": 32,
+      "scored": 32,
+      "cache_hits": 0,
+      "inferences": 32,
+      "missing": 0,
+      "elapsed_s": 56.907,
+      "attempts": [
+        {
+          "pid": 40468,
+          "returncode": 0,
+          "single_thread_fallback": false
+        }
+      ],
+      "current_scores_sha256": "a21beeb26426ac83b09379dd4a1f06f7210bf8a7d9b72d32fbeccc6825ae006c",
+      "cache_sha256": "a251627f92b0566828bcbff2922f4e2a6f7b9cc20a0afdb9e60159313937c528",
+      "text_cache_sha256": "62ef45251d9a3fff6dc81236f6000c296b982aa9b4172769dee8971ddf6604be"
+    }
+  },
+  "pids": [
+    27876,
+    40468
+  ],
+  "points_sha256": "f696bed23c35dd6216608f6e4948419287587f80de9b455618d1c1badd13e933",
+  "worker_evidence": "run-70vx6t2y",
+  "driver_sha256": "732e5fcc7e3fa8317bd754dc7c0fe1f078a69b6e5731f89ce9601c56d7a92093",
+  "components": {
+    "a5": {
+      "elapsed_s": 22.719,
+      "executions": [
+        {
+          "pid": 7824,
+          "elapsed_s": 22.719,
+          "attempts": [
+            {
+              "pid": 7824,
+              "returncode": 0,
+              "single_thread_fallback": false
+            }
+          ]
+        }
+      ]
+    },
+    "clip": {
+      "elapsed_s": 95.718,
+      "executions": [
+        {
+          "pid": 26540,
+          "elapsed_s": 95.718,
+          "attempts": [
+            {
+              "pid": 40724,
+              "returncode": 3221225477,
+              "single_thread_fallback": false,
+              "completed_cache_entries": 32
+            },
+            {
+              "pid": 26540,
+              "returncode": 0,
+              "single_thread_fallback": true
+            }
+          ]
+        }
+      ]
+    },
+    "lpips": {
+      "metric": "lpips",
+      "pid": 31152,
+      "protocol": "5c2f1c97cc9b070b22eea89a090d88b8da8fd688c40dbd91e2a13c1f4d3a3d3e",
+      "inventory_sha256": "982fed220c14310281bbac178740783d95aa993c8174b68dc2c24d1d07b66959",
+      "weights_sha256": {
+        "alexnet-owt-7be5be79.pth": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+        "alex.pth": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0"
+      },
+      "applicable": 32,
+      "scored": 32,
+      "cache_hits": 0,
+      "inferences": 32,
+      "missing": 0,
+      "elapsed_s": 30.985,
+      "attempts": [
+        {
+          "pid": 31152,
+          "returncode": 0,
+          "single_thread_fallback": false
+        }
+      ],
+      "current_scores_sha256": "c47865b5f732b750d5e6028ca958e29046eae6a51ad63e55616a1fb33f2b3258",
+      "cache_sha256": "3dbddf25dccbf11a5cf0ea29895ac609181300a99642738fc29a47376734c3a6"
+    }
+  },
+  "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+  "a5_runtime": {
+    "device": "cuda",
+    "batch_size": 8,
+    "torch": "2.7.1+cu118",
+    "cuda_runtime": "11.8",
+    "cudnn": 90100,
+    "transformers": "4.32.1",
+    "pillow": "11.2.1",
+    "matmul_precision": "highest",
+    "matmul_tf32": false,
+    "cudnn_tf32": false,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "vram_bytes": 8585216000,
+    "compute_capability": [
+      8,
+      9
+    ],
+    "peak_allocated_bytes": 786120704,
+    "peak_reserved_bytes": 929038336
+  },
+  "batch_size": 8,
+  "clip_runtime": {
+    "device": "cpu",
+    "threads": 1,
+    "torch": "2.7.1+cu118",
+    "numpy": "1.26.4",
+    "transformers": "4.32.1",
+    "pillow": "11.2.1",
+    "pickle_compat": [],
+    "clip_compat": "unwrap-get_image_features",
+    "processor_compat": "clip-processor-slow",
+    "wrapper_sha256": "f786eaf5186d3ff099eca33c994d8d84a000858cbb795422d35e7ce208794977"
+  }
+}

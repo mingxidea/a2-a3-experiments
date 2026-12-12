@@ -1,0 +1,762 @@
+{
+  "archive_sha256": "25a6ba149291a009c88356a85b02a25b7abdde7a8c98e3f67524e7c39ab52ec8",
+  "archive_pngs_verified": 144,
+  "s0_rgb_replay": {
+    "sha256": "d09ed875cd434f30ebcd7d1713418aeac74bc38033246f6d9dae2a970e7ddc53",
+    "rows": 144,
+    "replayed_minus_archive": {
+      "psnr_db": {
+        "min": -3.552713678800501e-15,
+        "max": 1.7763568394002505e-15,
+        "max_abs": 3.552713678800501e-15
+      },
+      "ssim": {
+        "min": -3.885780586188048e-16,
+        "max": 5.551115123125783e-16,
+        "max_abs": 5.551115123125783e-16
+      },
+      "ms_ssim": {
+        "min": 0.0,
+        "max": 0.0,
+        "max_abs": 0.0
+      },
+      "dists": {
+        "min": -1.2218952178955078e-05,
+        "max": 1.430511474609375e-05,
+        "max_abs": 1.430511474609375e-05
+      }
+    }
+  },
+  "extra_s0_wire_audit_sha256": "94ea303f17d4789c7ab69fcaa2b85616d73f46014fcef86adda3263ea48b71be",
+  "five_rate_results_sha256": "a2f85e16ec351d63167754e6f7a3bdc5cddf715d2dfcbe4b5ecd60a65e8f3029",
+  "extra_manifest_sha256": "6e2fd43fd2613997a637d71bfc92b6d9f9e0839e16f2954daec545ac5c84d0a4",
+  "extra_scores_sha256": "f94a048b7c6933577e03acb8c5bf3d2544e8d84c1ee21d902560239bb33bc9d1",
+  "evaluation_bundle": {
+    "freeze_sha256": "727c4a9a918f1b50a94b607f90c21d0d43302b8ef02d8289d7bacab77ce3e5a7",
+    "nr_r03_sha256": "ed434f0fe1d28ed260f9eedb78c5a23e0184b2996571430fedb179a98d9e431b",
+    "koniq_sha256": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c",
+    "dino_sha256": {
+      "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+      "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+      "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828",
+      "REVISION": "41584b74f6dc492e92b9a230064ea79846b890aa8e748e2c0bcc6a281d3d4321"
+    }
+  },
+  "sources": [
+    "kodim04",
+    "kodim09",
+    "kodim18"
+  ],
+  "rates": [
+    "R_text",
+    "R005",
+    "R0075",
+    "R010",
+    "R015",
+    "R020",
+    "R035",
+    "R055",
+    "R080",
+    "R120",
+    "R160",
+    "R220"
+  ],
+  "cells": 144,
+  "trajectories": 12,
+  "adjacent_pairs_per_route": 132,
+  "fallback_count": 16,
+  "fallback_by_source": {
+    "kodim04": 9,
+    "kodim09": 3,
+    "kodim18": 4
+  },
+  "outcomes": {
+    "S0": {
+      "gains": {
+        "R_text": {
+          "psnr_db": 1.3611348125177234,
+          "ssim": 0.016017659520970787,
+          "lpips_cpu": 0.02580005427201589,
+          "dino_mix": 0.08181168387333553
+        },
+        "R015": {
+          "psnr_db": 1.3419951231045768,
+          "ssim": 0.016454016027345312,
+          "lpips_cpu": 0.025525410970052082,
+          "dino_mix": 0.07770418251554172
+        },
+        "R120": {
+          "psnr_db": 0.2625207857975753,
+          "ssim": 0.0014978837335078755,
+          "lpips_cpu": 0.00621853768825531,
+          "dino_mix": 0.0022430929044882455
+        }
+      },
+      "improved_metric_counts": {
+        "R_text": 0,
+        "R015": 0,
+        "R120": 0
+      },
+      "guardrail_differences": {
+        "nr_r03_target_style_score": 0.0,
+        "csd_top1": 0.0,
+        "official_topiq_nr_cpu": 0.0,
+        "liqe_cpu": 0.0
+      },
+      "adjacent_psnr_win_fraction": 0.787878787878788,
+      "paired_psnr_gain_ci95": [
+        0.0,
+        0.0
+      ],
+      "paired_adjacent_win_difference_ci95": [
+        0.0,
+        0.0
+      ],
+      "checks": {
+        "endpoints": false,
+        "psnr": false,
+        "high_rate": true,
+        "nr_r03_target_style_score": true,
+        "csd_top1": true,
+        "official_topiq_nr_cpu": true,
+        "liqe_cpu": true
+      },
+      "passed": false,
+      "source_profiles": {
+        "kodim04": {
+          "R_text": {
+            "psnr_db": 1.775558538417312,
+            "ssim": 0.03238375304600925,
+            "lpips_cpu": 0.04181228578090668,
+            "dino_mix": 0.14785710722208023
+          },
+          "R015": {
+            "psnr_db": 1.7598585343383768,
+            "ssim": 0.03239366472691173,
+            "lpips_cpu": 0.041065290570259094,
+            "dino_mix": 0.14639250189065933
+          },
+          "R120": {
+            "psnr_db": 0.3319394245936311,
+            "ssim": 0.0022858875182919375,
+            "lpips_cpu": 0.008030161261558533,
+            "dino_mix": 0.009915158152580261
+          },
+          "adjacent_psnr_win": 0.8181818181818182,
+          "guardrails": {
+            "nr_r03_target_style_score": 0.7836182688673338,
+            "csd_top1": 0.6666666666666666,
+            "official_topiq_nr_cpu": 0.6456142279009024,
+            "liqe_cpu": 4.512147039175034
+          }
+        },
+        "kodim09": {
+          "R_text": {
+            "psnr_db": 1.1814877568203057,
+            "ssim": 0.010089673532936827,
+            "lpips_cpu": 0.014137789607048035,
+            "dino_mix": 0.06867238879203796
+          },
+          "R015": {
+            "psnr_db": 1.1326113820712096,
+            "ssim": 0.011029702563205027,
+            "lpips_cpu": 0.01409757137298584,
+            "dino_mix": 0.06367076933383942
+          },
+          "R120": {
+            "psnr_db": 0.22407264958269213,
+            "ssim": 0.005383850558104683,
+            "lpips_cpu": 0.006412610411643982,
+            "dino_mix": -0.0014883875846862793
+          },
+          "adjacent_psnr_win": 0.8636363636363636,
+          "guardrails": {
+            "nr_r03_target_style_score": 0.8355993243555228,
+            "csd_top1": 0.3333333333333333,
+            "official_topiq_nr_cpu": 0.6223958308498064,
+            "liqe_cpu": 4.035514568289121
+          }
+        },
+        "kodim18": {
+          "R_text": {
+            "psnr_db": 1.1263581423155526,
+            "ssim": 0.0055795519839662855,
+            "lpips_cpu": 0.021450087428092957,
+            "dino_mix": 0.028905555605888367
+          },
+          "R015": {
+            "psnr_db": 1.1335154529041442,
+            "ssim": 0.005938680791919178,
+            "lpips_cpu": 0.021413370966911316,
+            "dino_mix": 0.02304927632212639
+          },
+          "R120": {
+            "psnr_db": 0.2315502832164027,
+            "ssim": -0.0031760868758729938,
+            "lpips_cpu": 0.0042128413915634155,
+            "dino_mix": -0.001697491854429245
+          },
+          "adjacent_psnr_win": 0.6818181818181818,
+          "guardrails": {
+            "nr_r03_target_style_score": 0.8644348879655203,
+            "csd_top1": 0.75,
+            "official_topiq_nr_cpu": 0.6248440506557623,
+            "liqe_cpu": 3.967820400993029
+          }
+        }
+      },
+      "conflict": {
+        "pairs": 639,
+        "conflicts": 250,
+        "fraction": 0.39123630672926446
+      },
+      "endpoint_gains": {
+        "R_text": {
+          "psnr_db": 1.3611348125177234,
+          "ssim": 0.016017659520970787,
+          "lpips_cpu": 0.02580005427201589,
+          "dino_mix": 0.08181168387333553,
+          "ms_ssim": 0.01132661036968941,
+          "dists": 0.026567707459131878,
+          "ms_ssim_rgb": 0.009254628814242093
+        },
+        "R015": {
+          "psnr_db": 1.3419951231045768,
+          "ssim": 0.016454016027345312,
+          "lpips_cpu": 0.025525410970052082,
+          "dino_mix": 0.07770418251554172,
+          "ms_ssim": 0.010519444677235331,
+          "dists": 0.026053691903750103,
+          "ms_ssim_rgb": 0.00939879015106323
+        },
+        "R120": {
+          "psnr_db": 0.2625207857975753,
+          "ssim": 0.0014978837335078755,
+          "lpips_cpu": 0.00621853768825531,
+          "dino_mix": 0.0022430929044882455,
+          "ms_ssim": -0.0002574784210974887,
+          "dists": 0.0014813790718714397,
+          "ms_ssim_rgb": -0.0005661691422680614
+        }
+      },
+      "adjacent_wins": {
+        "psnr_db": 104,
+        "ssim": 77,
+        "lpips_cpu": 88,
+        "dino_mix": 80,
+        "ms_ssim": 67,
+        "dists": 80,
+        "ms_ssim_rgb": 66
+      },
+      "all11_strict_trajectories": {
+        "psnr_db": 0,
+        "ssim": 0,
+        "lpips_cpu": 0,
+        "dino_mix": 0,
+        "ms_ssim": 0,
+        "dists": 0,
+        "ms_ssim_rgb": 0
+      },
+      "absolute_means": {
+        "psnr_db": 8.54810206725643,
+        "ssim": 0.3338642891331616,
+        "lpips_cpu": 0.7888050095902549,
+        "dino_mix": 0.34404872295757133,
+        "nr_r03_target_style_score": 0.8278841603961256,
+        "csd_top1": 0.5833333333333334,
+        "official_topiq_nr_cpu": 0.630951369802157,
+        "liqe_cpu": 4.171827336152394,
+        "ms_ssim": 0.2497235472611915,
+        "dists": 0.372504584905174,
+        "ms_ssim_rgb": 0.2552889131481615
+      },
+      "counts_by_source": {
+        "kodim04": {
+          "psnr_db": 36,
+          "ssim": 26,
+          "lpips_cpu": 29,
+          "dino_mix": 29,
+          "ms_ssim": 27,
+          "dists": 31,
+          "ms_ssim_rgb": 27
+        },
+        "kodim09": {
+          "psnr_db": 38,
+          "ssim": 27,
+          "lpips_cpu": 29,
+          "dino_mix": 27,
+          "ms_ssim": 22,
+          "dists": 25,
+          "ms_ssim_rgb": 22
+        },
+        "kodim18": {
+          "psnr_db": 30,
+          "ssim": 24,
+          "lpips_cpu": 30,
+          "dino_mix": 24,
+          "ms_ssim": 18,
+          "dists": 24,
+          "ms_ssim_rgb": 17
+        }
+      }
+    },
+    "Early": {
+      "gains": {
+        "R_text": {
+          "psnr_db": 2.0552775884623444,
+          "ssim": 0.021781399076421248,
+          "lpips_cpu": 0.04320542017618815,
+          "dino_mix": 0.12865005061030388
+        },
+        "R015": {
+          "psnr_db": 2.0338660966582225,
+          "ssim": 0.022130789725603908,
+          "lpips_cpu": 0.04292145371437073,
+          "dino_mix": 0.12431242192784946
+        },
+        "R120": {
+          "psnr_db": 0.4201088660456544,
+          "ssim": 0.001864520016173002,
+          "lpips_cpu": 0.008149420221646627,
+          "dino_mix": 0.017814995100100834
+        }
+      },
+      "improved_metric_counts": {
+        "R_text": 4,
+        "R015": 4,
+        "R120": 4
+      },
+      "guardrail_differences": {
+        "nr_r03_target_style_score": -0.0002495675451225828,
+        "csd_top1": -0.013888888888888876,
+        "official_topiq_nr_cpu": 0.0012969080772664936,
+        "liqe_cpu": -0.006250989105966405
+      },
+      "adjacent_psnr_win_fraction": 0.7954545454545455,
+      "paired_psnr_gain_ci95": [
+        0.2903157247583954,
+        1.3471776579786352
+      ],
+      "paired_adjacent_win_difference_ci95": [
+        0.0,
+        0.022727272727272818
+      ],
+      "checks": {
+        "endpoints": true,
+        "psnr": true,
+        "high_rate": true,
+        "nr_r03_target_style_score": true,
+        "csd_top1": true,
+        "official_topiq_nr_cpu": true,
+        "liqe_cpu": true
+      },
+      "passed": true,
+      "source_profiles": {
+        "kodim04": {
+          "R_text": {
+            "psnr_db": 3.107024081481044,
+            "ssim": 0.03860586055895633,
+            "lpips_cpu": 0.07630990445613861,
+            "dino_mix": 0.24262439459562302
+          },
+          "R015": {
+            "psnr_db": 3.107036192317012,
+            "ssim": 0.03907707464159779,
+            "lpips_cpu": 0.07634001970291138,
+            "dino_mix": 0.24380529671907425
+          },
+          "R120": {
+            "psnr_db": 0.7934132953153648,
+            "ssim": 0.0037875260001744987,
+            "lpips_cpu": 0.015849187970161438,
+            "dino_mix": 0.03264772891998291
+          },
+          "adjacent_psnr_win": 0.8181818181818182,
+          "guardrails": {
+            "nr_r03_target_style_score": 0.7802826277911663,
+            "csd_top1": 0.6041666666666666,
+            "official_topiq_nr_cpu": 0.647211010257403,
+            "liqe_cpu": 4.4991288383801775
+          }
+        },
+        "kodim09": {
+          "R_text": {
+            "psnr_db": 1.4799436667368657,
+            "ssim": 0.01613707645908065,
+            "lpips_cpu": 0.022355899214744568,
+            "dino_mix": 0.08385589718818665
+          },
+          "R015": {
+            "psnr_db": 1.422927106829605,
+            "ssim": 0.01709649484469071,
+            "lpips_cpu": 0.021647363901138306,
+            "dino_mix": 0.07396933436393738
+          },
+          "R120": {
+            "psnr_db": 0.28625008423330334,
+            "ssim": 0.004549816613291499,
+            "lpips_cpu": 0.003494739532470703,
+            "dino_mix": 0.0041352808475494385
+          },
+          "adjacent_psnr_win": 0.8636363636363636,
+          "guardrails": {
+            "nr_r03_target_style_score": 0.8406082950532436,
+            "csd_top1": 0.3541666666666667,
+            "official_topiq_nr_cpu": 0.6216574050486088,
+            "liqe_cpu": 4.0347869743903475
+          }
+        },
+        "kodim18": {
+          "R_text": {
+            "psnr_db": 1.5788650171691234,
+            "ssim": 0.010601260211226766,
+            "lpips_cpu": 0.030950456857681274,
+            "dino_mix": 0.059469860047101974
+          },
+          "R015": {
+            "psnr_db": 1.57163499082805,
+            "ssim": 0.010218799690523223,
+            "lpips_cpu": 0.0307769775390625,
+            "dino_mix": 0.05516263470053673
+          },
+          "R120": {
+            "psnr_db": 0.18066321858829504,
+            "ssim": -0.002743782564946992,
+            "lpips_cpu": 0.005104333162307739,
+            "dino_mix": 0.016661975532770157
+          },
+          "adjacent_psnr_win": 0.7045454545454546,
+          "guardrails": {
+            "nr_r03_target_style_score": 0.8620128557085991,
+            "csd_top1": 0.75,
+            "official_topiq_nr_cpu": 0.6278764183322588,
+            "liqe_cpu": 3.962813228368759
+          }
+        }
+      },
+      "conflict": {
+        "pairs": 637,
+        "conflicts": 248,
+        "fraction": 0.3893249607535322
+      },
+      "endpoint_gains": {
+        "R_text": {
+          "psnr_db": 2.0552775884623444,
+          "ssim": 0.021781399076421248,
+          "lpips_cpu": 0.04320542017618815,
+          "dino_mix": 0.12865005061030388,
+          "ms_ssim": 0.023105470390029095,
+          "dists": 0.038338412841161094,
+          "ms_ssim_rgb": 0.019369900452672072
+        },
+        "R015": {
+          "psnr_db": 2.0338660966582225,
+          "ssim": 0.022130789725603908,
+          "lpips_cpu": 0.04292145371437073,
+          "dino_mix": 0.12431242192784946,
+          "ms_ssim": 0.022582856750902363,
+          "dists": 0.03657035529613495,
+          "ms_ssim_rgb": 0.019854053209878684
+        },
+        "R120": {
+          "psnr_db": 0.4201088660456544,
+          "ssim": 0.001864520016173002,
+          "lpips_cpu": 0.008149420221646627,
+          "dino_mix": 0.017814995100100834,
+          "ms_ssim": 0.0014103375134991228,
+          "dists": 0.004815265536308289,
+          "ms_ssim_rgb": 0.0016876592311007715
+        }
+      },
+      "adjacent_wins": {
+        "psnr_db": 105,
+        "ssim": 81,
+        "lpips_cpu": 93,
+        "dino_mix": 83,
+        "ms_ssim": 78,
+        "dists": 80,
+        "ms_ssim_rgb": 77
+      },
+      "all11_strict_trajectories": {
+        "psnr_db": 1,
+        "ssim": 0,
+        "lpips_cpu": 0,
+        "dino_mix": 0,
+        "ms_ssim": 0,
+        "dists": 0,
+        "ms_ssim_rgb": 0
+      },
+      "absolute_means": {
+        "psnr_db": 8.74053147979061,
+        "ssim": 0.33609427283352483,
+        "lpips_cpu": 0.7834970897270573,
+        "dino_mix": 0.3564423479967647,
+        "nr_r03_target_style_score": 0.827634592851003,
+        "csd_top1": 0.5694444444444444,
+        "official_topiq_nr_cpu": 0.6322482778794236,
+        "liqe_cpu": 4.165576347046429,
+        "ms_ssim": 0.253027668070278,
+        "dists": 0.3688403334882524,
+        "ms_ssim_rgb": 0.25836233233038164
+      },
+      "counts_by_source": {
+        "kodim04": {
+          "psnr_db": 36,
+          "ssim": 30,
+          "lpips_cpu": 28,
+          "dino_mix": 28,
+          "ms_ssim": 33,
+          "dists": 30,
+          "ms_ssim_rgb": 31
+        },
+        "kodim09": {
+          "psnr_db": 38,
+          "ssim": 25,
+          "lpips_cpu": 30,
+          "dino_mix": 28,
+          "ms_ssim": 18,
+          "dists": 25,
+          "ms_ssim_rgb": 22
+        },
+        "kodim18": {
+          "psnr_db": 31,
+          "ssim": 26,
+          "lpips_cpu": 35,
+          "dino_mix": 27,
+          "ms_ssim": 27,
+          "dists": 25,
+          "ms_ssim_rgb": 24
+        }
+      }
+    },
+    "R03_fallback": {
+      "gains": {
+        "R_text": {
+          "psnr_db": 1.7772838670680908,
+          "ssim": 0.02116408859473891,
+          "lpips_cpu": 0.03482403854529063,
+          "dino_mix": 0.10139700149496396
+        },
+        "R015": {
+          "psnr_db": 1.7546631303871167,
+          "ssim": 0.02156855914679907,
+          "lpips_cpu": 0.03425789872805277,
+          "dino_mix": 0.09712320193648338
+        },
+        "R120": {
+          "psnr_db": 0.3324562590147791,
+          "ssim": 0.0019143377441359518,
+          "lpips_cpu": 0.005216871698697408,
+          "dino_mix": 0.0058642638226350146
+        }
+      },
+      "improved_metric_counts": {
+        "R_text": 4,
+        "R015": 4,
+        "R120": 3
+      },
+      "guardrail_differences": {
+        "nr_r03_target_style_score": 0.008564201494057974,
+        "csd_top1": -0.00694444444444442,
+        "official_topiq_nr_cpu": 0.0007428709003660661,
+        "liqe_cpu": -0.006908347209294489
+      },
+      "adjacent_psnr_win_fraction": 0.787878787878788,
+      "paired_psnr_gain_ci95": [
+        0.2903157247583954,
+        0.5454140360720776
+      ],
+      "paired_adjacent_win_difference_ci95": [
+        0.0,
+        0.0
+      ],
+      "checks": {
+        "endpoints": true,
+        "psnr": true,
+        "high_rate": true,
+        "nr_r03_target_style_score": true,
+        "csd_top1": true,
+        "official_topiq_nr_cpu": true,
+        "liqe_cpu": true
+      },
+      "passed": true,
+      "source_profiles": {
+        "kodim04": {
+          "R_text": {
+            "psnr_db": 2.3088881942050428,
+            "ssim": 0.03670109826902712,
+            "lpips_cpu": 0.05273747444152832,
+            "dino_mix": 0.16891475766897202
+          },
+          "R015": {
+            "psnr_db": 2.3052725704104544,
+            "ssim": 0.03733755206030108,
+            "lpips_cpu": 0.051921069622039795,
+            "dino_mix": 0.1702871471643448
+          },
+          "R120": {
+            "psnr_db": 0.5663007511294982,
+            "ssim": 0.0038841483391811593,
+            "lpips_cpu": 0.008623257279396057,
+            "dino_mix": 0.004845045506954193
+          },
+          "adjacent_psnr_win": 0.8181818181818182,
+          "guardrails": {
+            "nr_r03_target_style_score": 0.794809011121591,
+            "csd_top1": 0.625,
+            "official_topiq_nr_cpu": 0.6457457318902016,
+            "liqe_cpu": 4.491953819990158
+          }
+        },
+        "kodim09": {
+          "R_text": {
+            "psnr_db": 1.4799436667368657,
+            "ssim": 0.01613707645908065,
+            "lpips_cpu": 0.022355899214744568,
+            "dino_mix": 0.08385589718818665
+          },
+          "R015": {
+            "psnr_db": 1.422927106829605,
+            "ssim": 0.01709649484469071,
+            "lpips_cpu": 0.021647363901138306,
+            "dino_mix": 0.07396933436393738
+          },
+          "R120": {
+            "psnr_db": 0.28625008423330334,
+            "ssim": 0.004549816613291499,
+            "lpips_cpu": 0.003494739532470703,
+            "dino_mix": 0.0041352808475494385
+          },
+          "adjacent_psnr_win": 0.8636363636363636,
+          "guardrails": {
+            "nr_r03_target_style_score": 0.8444512374699116,
+            "csd_top1": 0.3541666666666667,
+            "official_topiq_nr_cpu": 0.6214023443559805,
+            "liqe_cpu": 4.035654455423355
+          }
+        },
+        "kodim18": {
+          "R_text": {
+            "psnr_db": 1.5430197402623642,
+            "ssim": 0.010654091056108955,
+            "lpips_cpu": 0.029378741979599,
+            "dino_mix": 0.05142034962773323
+          },
+          "R015": {
+            "psnr_db": 1.5357897139212908,
+            "ssim": 0.010271630535405411,
+            "lpips_cpu": 0.029205262660980225,
+            "dino_mix": 0.047113124281167984
+          },
+          "R120": {
+            "psnr_db": 0.14481794168153583,
+            "ssim": -0.0026909517200648034,
+            "lpips_cpu": 0.003532618284225464,
+            "dino_mix": 0.008612465113401413
+          },
+          "adjacent_psnr_win": 0.6818181818181818,
+          "guardrails": {
+            "nr_r03_target_style_score": 0.8700848370790482,
+            "csd_top1": 0.75,
+            "official_topiq_nr_cpu": 0.6279346458613873,
+            "liqe_cpu": 3.9671486914157867
+          }
+        }
+      },
+      "conflict": {
+        "pairs": 640,
+        "conflicts": 220,
+        "fraction": 0.34375
+      },
+      "endpoint_gains": {
+        "R_text": {
+          "psnr_db": 1.7772838670680908,
+          "ssim": 0.02116408859473891,
+          "lpips_cpu": 0.03482403854529063,
+          "dino_mix": 0.10139700149496396,
+          "ms_ssim": 0.017559550101873326,
+          "dists": 0.030879432956377666,
+          "ms_ssim_rgb": 0.015681536378189528
+        },
+        "R015": {
+          "psnr_db": 1.754663130387117,
+          "ssim": 0.02156855914679907,
+          "lpips_cpu": 0.03425789872805277,
+          "dino_mix": 0.09712320193648338,
+          "ms_ssim": 0.017160621112164372,
+          "dists": 0.029145285487174988,
+          "ms_ssim_rgb": 0.016254062774042028
+        },
+        "R120": {
+          "psnr_db": 0.3324562590147791,
+          "ssim": 0.0019143377441359518,
+          "lpips_cpu": 0.005216871698697408,
+          "dino_mix": 0.0058642638226350146,
+          "ms_ssim": -0.0012962515023306129,
+          "dists": 0.00267966091632843,
+          "ms_ssim_rgb": 0.0001193830973567923
+        }
+      },
+      "adjacent_wins": {
+        "psnr_db": 104,
+        "ssim": 82,
+        "lpips_cpu": 88,
+        "dino_mix": 82,
+        "ms_ssim": 73,
+        "dists": 81,
+        "ms_ssim_rgb": 75
+      },
+      "all11_strict_trajectories": {
+        "psnr_db": 1,
+        "ssim": 0,
+        "lpips_cpu": 0,
+        "dino_mix": 0,
+        "ms_ssim": 0,
+        "dists": 0,
+        "ms_ssim_rgb": 0
+      },
+      "absolute_means": {
+        "psnr_db": 8.67406840886849,
+        "ssim": 0.33582460267514175,
+        "lpips_cpu": 0.7856336451239057,
+        "dino_mix": 0.3510249454735054,
+        "nr_r03_target_style_score": 0.8364483618901836,
+        "csd_top1": 0.5763888888888888,
+        "official_topiq_nr_cpu": 0.6316942407025231,
+        "liqe_cpu": 4.1649189889431,
+        "ms_ssim": 0.2515755238524928,
+        "dists": 0.37091060769226813,
+        "ms_ssim_rgb": 0.25733316093729885
+      },
+      "counts_by_source": {
+        "kodim04": {
+          "psnr_db": 36,
+          "ssim": 29,
+          "lpips_cpu": 28,
+          "dino_mix": 26,
+          "ms_ssim": 29,
+          "dists": 31,
+          "ms_ssim_rgb": 29
+        },
+        "kodim09": {
+          "psnr_db": 38,
+          "ssim": 26,
+          "lpips_cpu": 28,
+          "dino_mix": 28,
+          "ms_ssim": 19,
+          "dists": 25,
+          "ms_ssim_rgb": 23
+        },
+        "kodim18": {
+          "psnr_db": 30,
+          "ssim": 27,
+          "lpips_cpu": 32,
+          "dino_mix": 28,
+          "ms_ssim": 25,
+          "dists": 25,
+          "ms_ssim_rgb": 23
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "records": 144,
+  "scores_sha256": "70d93f2b04117747513f92c6c37f21f34c528a34e08cf1e70a8ba86d5791eaa3",
+  "score_receipt_sha256": "68e8df13b8c9fa4cc46eaa0530bf60d44b9c685896e9c831f29e479f7d22a6ab",
+  "verified_files_sha256": {
+    "points.csv": "d029843e13538cfd62ea81b620c124df3d0714001af5760a13bd8a38e68ffeb2",
+    "official_nr_receipt.json": "a5818aa03fa3c33bb9c31154d1bd98e2c4676c2c150c34b56897a7bdb857dc09",
+    "free_inputs.csv": "6c3c4fed60717d434dbe5e65e86a814ee07d10c6e8c29ba76a27f1a4e8f785d3",
+    "free_a5.csv": "861a09aac80cf79c80cb57d5834e2a8b56d30fe8f6df9ec964f1777d2d748188",
+    "free_a5.receipt.json": "95ebfa85e92e541230d573d91eccab2ca664ebd137ede16d7df9a0711f986fba",
+    "free_lpips.csv": "f2e64325dd5fd713d9389cdc5f52be69fe78274273b197cc91bbe1b32e2b068f",
+    "free_clipcsd.csv": "672bf16152cda2e79425e6fcb81d90ff9289142a7e28995690f35b67545829de"
+  }
+}

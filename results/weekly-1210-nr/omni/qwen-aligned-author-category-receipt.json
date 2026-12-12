@@ -1,0 +1,21 @@
+{
+  "input_sha256": "d93db4669b78b22705349cb4b4259bf7b79d2b5da7e957ba7971129fe39e0a98",
+  "variant": "original_order",
+  "attempts": 333,
+  "valid": 333,
+  "missing": 0,
+  "replicates": 2000,
+  "methods": [
+    "qwen",
+    "official_nr",
+    "official_fr",
+    "a3_style_nr",
+    "a3_style_fr",
+    "r03",
+    "tech",
+    "liqe",
+    "qualiclip",
+    "qrealign"
+  ],
+  "table_sha256": "b17714cc4d8de2738ebbaa46406e6fba9b4d45de9497b5d9b77720e0bccb2588"
+}

@@ -1,0 +1,26 @@
+{
+  "prepared_sha256": "655c53451660da8b835f09491de5305196c1e16cbcbae1b56e53577fdf1ce7f3",
+  "points": 48,
+  "pairs": 32,
+  "one_step_grid_sha256": "b9006bb6a9593b479dc27a72c9bd67517bfe709db12f7a5ab71f0a93f7d96c4e",
+  "one_step_grid": {
+    "sigmas": [
+      1.0,
+      0.0
+    ],
+    "original_shift_terminal": 0.02,
+    "actual_shift_terminal": null,
+    "correction": "Disable terminal stretching for the degenerate one-point grid",
+    "wrapper_sha256": "b5e8dba285b27148defd820dcbc9e7be951147378f46cf9a89c06b9255109886"
+  },
+  "original_one_step_failure_sha256": "ea117d503c16587572bf37b215388610d8ab42ca494b0960f8867e7869ae5c73",
+  "endpoint_rows": 24,
+  "steps": [
+    30,
+    1,
+    8
+  ],
+  "packet_bytes_verified": 48,
+  "first_use_packet_bytes_verified": 48,
+  "stream_hash_recorded_by_renderer": 0
+}

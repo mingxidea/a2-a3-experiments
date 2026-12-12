@@ -1,0 +1,33 @@
+{
+  "AEIC-SE": [
+    "ft32",
+    "ft16",
+    "ft8",
+    "ft4",
+    "ft2"
+  ],
+  "MS-ILLM": [
+    "vlo1",
+    "vlo2",
+    "q1"
+  ],
+  "LALIC": [
+    "q1-bicubic-112",
+    "q1-bicubic-128",
+    "q1-bicubic-160",
+    "q1-bicubic-192",
+    "q1-native",
+    "q2-native"
+  ],
+  "LIC-TCM": [
+    "0.0025_s1-8",
+    "0.0025_s1-6",
+    "0.0025_s1-5",
+    "0.0025",
+    "0.0035"
+  ],
+  "RDEIC": [
+    "0.1-step2-half-bicubic",
+    "0.1-step2"
+  ]
+}

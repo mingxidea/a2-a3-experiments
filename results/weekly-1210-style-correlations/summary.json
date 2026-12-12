@@ -1,0 +1,192 @@
+{
+  "inputs": {
+    "results/weekly-1210-style-correlations/kodak-r03-input.csv": "ebe9d8d8e509fd253e1428fb68eddb8672b036121fe2443a009ad92a8e83b5a7",
+    "results/weekly-1210-style-correlations/omni-ratings-input.csv": "edacfe99cccd121e7d9641ce7aa2157abe43728b78042c8422419fc94573ce69"
+  },
+  "within_strata": {
+    "omni-full": {
+      "strata": 22,
+      "strata_columns": [
+        "style"
+      ],
+      "constant_columns_by_style": {
+        "Vector": 0,
+        "Pop_Art": 0,
+        "LEGO": 0,
+        "Line": 0,
+        "Poly": 0,
+        "Origami": 0,
+        "Oil_Painting": 0,
+        "3D_Chibi": 0,
+        "Rick_Morty": 0,
+        "Ghibli": 0
+      },
+      "spearman": {
+        "minimum": -0.15656590825351138,
+        "median": 0.09226991597566368,
+        "maximum": 0.5031888886220617,
+        "negative_pairs": 12
+      },
+      "pearson": {
+        "minimum": -0.20843468423647488,
+        "median": 0.09932028365388584,
+        "maximum": 0.544748149809143,
+        "negative_pairs": 13
+      }
+    },
+    "omni-new10": {
+      "strata": 10,
+      "strata_columns": [
+        "style"
+      ],
+      "constant_columns_by_style": {
+        "Vector": 0,
+        "Pop_Art": 0,
+        "LEGO": 0,
+        "Line": 0,
+        "Poly": 0,
+        "Origami": 0,
+        "Oil_Painting": 0,
+        "3D_Chibi": 0,
+        "Rick_Morty": 0,
+        "Ghibli": 0
+      },
+      "spearman": {
+        "minimum": -0.1990185090416858,
+        "median": 0.07565853601150922,
+        "maximum": 0.47113929406744326,
+        "negative_pairs": 10
+      },
+      "pearson": {
+        "minimum": -0.26466503444565537,
+        "median": 0.12242422644850971,
+        "maximum": 0.542481826207127,
+        "negative_pairs": 11
+      }
+    },
+    "kodak24-r03": {
+      "strata": 80,
+      "strata_columns": [
+        "style",
+        "tag"
+      ],
+      "constant_columns_by_style": {
+        "Vector": 0,
+        "Pop_Art": 0,
+        "LEGO": 0,
+        "Line": 0,
+        "Poly": 0,
+        "Origami": 0,
+        "Oil_Painting": 0,
+        "3D_Chibi": 0,
+        "Rick_Morty": 0,
+        "Ghibli": 0
+      },
+      "spearman": {
+        "minimum": -0.47235869565217364,
+        "median": 0.057956521739130386,
+        "maximum": 0.6958152173913045,
+        "negative_pairs": 20
+      },
+      "pearson": {
+        "minimum": -0.5255534894296772,
+        "median": 0.05121686927974395,
+        "maximum": 0.7502994753499239,
+        "negative_pairs": 22
+      }
+    }
+  },
+  "bootstrap_replicates": 3000,
+  "seed": 1210,
+  "display_order": [
+    "Line",
+    "Vector",
+    "Rick_Morty",
+    "Pop_Art",
+    "Origami",
+    "Poly",
+    "LEGO",
+    "3D_Chibi",
+    "Ghibli",
+    "Oil_Painting"
+  ],
+  "results": {
+    "omni-full": {
+      "images": 2605,
+      "groups": 1922,
+      "min_group_size": 1,
+      "max_group_size": 7,
+      "spearman": {
+        "min": -0.5829835997069968,
+        "median": 0.13683667337179747,
+        "mean": 0.10345699784600695,
+        "max": 0.8260711922150247,
+        "negative": 17,
+        "ci_entirely_negative": 15,
+        "ci_entirely_positive": 28
+      },
+      "pearson": {
+        "min": -0.5753899929673582,
+        "median": 0.03159657598233334,
+        "mean": 0.0697232144131241,
+        "max": 0.8105634176567856,
+        "negative": 20,
+        "ci_entirely_negative": 18,
+        "ci_entirely_positive": 22
+      }
+    },
+    "omni-new10": {
+      "images": 1233,
+      "groups": 1061,
+      "min_group_size": 1,
+      "max_group_size": 4,
+      "spearman": {
+        "min": -0.6042537488942119,
+        "median": 0.026843889930570457,
+        "mean": 0.07645869334203509,
+        "max": 0.7956543630941637,
+        "negative": 22,
+        "ci_entirely_negative": 18,
+        "ci_entirely_positive": 22
+      },
+      "pearson": {
+        "min": -0.6079193070876157,
+        "median": -0.0264772966946555,
+        "mean": 0.021892867958338204,
+        "max": 0.7981324811188248,
+        "negative": 23,
+        "ci_entirely_negative": 21,
+        "ci_entirely_positive": 21
+      }
+    },
+    "kodak24-r03": {
+      "images": 1920,
+      "groups": 24,
+      "min_group_size": 80,
+      "max_group_size": 80,
+      "spearman": {
+        "min": -0.6874050643186128,
+        "median": 0.03780078811327802,
+        "mean": 0.08089790949632616,
+        "max": 0.8346598570854645,
+        "negative": 18,
+        "ci_entirely_negative": 17,
+        "ci_entirely_positive": 22
+      },
+      "pearson": {
+        "min": -0.7023620847091673,
+        "median": -0.04040820254042133,
+        "mean": 0.041519499205279926,
+        "max": 0.8729192843344843,
+        "negative": 23,
+        "ci_entirely_negative": 18,
+        "ci_entirely_positive": 19
+      }
+    }
+  },
+  "original_input_sha256": {
+    "results\\style-modeling-data\\dataset\\omni\\ratings.csv": "0fd8940500e4d3b07cc3e21b15767187f62abc548b39a033bf93b48bb9a25a6a",
+    "a6work\\kodak24_8rate_full_metrics_r03.csv": "34c0e7cbe35270f65726c48c92d40302d9ecdfe7f6a4eae05962caa1674c8186"
+  }
+}
+

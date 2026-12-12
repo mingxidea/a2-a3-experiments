@@ -1,0 +1,11 @@
+{
+  "source_url": "https://github.com/mingxidea/a2-a3-experiments/blob/a6-ultralow-checkpoint-20261208/results/A6/ultralow-under-015/a3_ultralow_points.csv",
+  "git_blob_sha1": "1a897d319519eda66bd40811487907ebf381c555",
+  "source_rows": 960,
+  "r_text_rows": 240,
+  "projected_sha256": "d320fc2e6f93de500938c8d140e9efaedaa04f840bb45d55a9a6b24f317d89c8",
+  "image_sha256_matches": 240,
+  "reference_sha256_matches": 240,
+  "frozen_top1_matches": 240,
+  "rank_top1_matches": 240
+}

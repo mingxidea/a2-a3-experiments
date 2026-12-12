@@ -1,0 +1,602 @@
+{
+  "rows": 504,
+  "settings": 21,
+  "inputs_sha256": "43e40b911fca86c9ced10e384e073f05419e71d7654a96bdb1eb58a7eb864da6",
+  "fixed_settings_sha256": "acc6c8e1df3baa1ce2bb92112b6f3a75528e4d30f6fad1335654c3497f57eab2",
+  "frozen_weights_and_worker_verified": true,
+  "frozen_linux_environment_reproduced": false,
+  "runtime": {
+    "torch": "2.7.1+cu118",
+    "torchvision": "0.22.1+cu118",
+    "transformers": "4.46.3",
+    "numpy": "1.26.4",
+    "Pillow": "11.2.1",
+    "pyiqa": "0.1.13 (vendored)",
+    "topiq_timm": "1.0.32 (vendored)",
+    "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+    "platform": "win32",
+    "torch_cpu_threads": 1
+  },
+  "workers": {
+    "topiq_nr": {
+      "metric": "topiq_nr",
+      "pid": 34356,
+      "protocol": "e43cc01764c344973fd73b16eea74400125b86323812a8c752c43bf8f8754f9b",
+      "inventory_sha256": "43e40b911fca86c9ced10e384e073f05419e71d7654a96bdb1eb58a7eb864da6",
+      "weights_sha256": {
+        "E:\\SJTU\\2026.9-2027.1\\\u98ce\u683c\u5efa\u6a21\\work\\topiq\\weights\\cfanet_nr_koniq_res50-9a73138b.pth": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"
+      },
+      "applicable": 504,
+      "scored": 504,
+      "cache_hits": 503,
+      "inferences": 1,
+      "missing": 0,
+      "output_sha256": "bbda7d8360f32b736c9e0ebfb6cd1cab3bd9fb4f15f9367ac0cc5952fadf199b",
+      "device": "cpu",
+      "launcher_attempts": [
+        {
+          "pid": 32832,
+          "cache_entries_before": 30,
+          "event": "started"
+        },
+        {
+          "pid": 32832,
+          "returncode": 3221225477,
+          "completed_cache_entries": 48,
+          "event": "finished"
+        },
+        {
+          "pid": 536,
+          "cache_entries_before": 48,
+          "event": "started"
+        },
+        {
+          "pid": 536,
+          "returncode": 3221225477,
+          "completed_cache_entries": 80,
+          "event": "finished"
+        },
+        {
+          "pid": 6384,
+          "cache_entries_before": 80,
+          "event": "started"
+        },
+        {
+          "pid": 6384,
+          "returncode": 3221225477,
+          "completed_cache_entries": 111,
+          "event": "finished"
+        },
+        {
+          "pid": 25220,
+          "cache_entries_before": 111,
+          "event": "started"
+        },
+        {
+          "pid": 25220,
+          "returncode": 3221225477,
+          "completed_cache_entries": 142,
+          "event": "finished"
+        },
+        {
+          "pid": 30020,
+          "cache_entries_before": 142,
+          "event": "started"
+        },
+        {
+          "pid": 30020,
+          "returncode": 3221225477,
+          "completed_cache_entries": 173,
+          "event": "finished"
+        },
+        {
+          "pid": 27532,
+          "cache_entries_before": 173,
+          "event": "started"
+        },
+        {
+          "pid": 27532,
+          "returncode": 3221225477,
+          "completed_cache_entries": 198,
+          "event": "finished"
+        },
+        {
+          "pid": 3456,
+          "cache_entries_before": 198,
+          "event": "started"
+        },
+        {
+          "pid": 3456,
+          "returncode": 3221225477,
+          "completed_cache_entries": 231,
+          "event": "finished"
+        },
+        {
+          "pid": 28796,
+          "cache_entries_before": 231,
+          "event": "started"
+        },
+        {
+          "pid": 28796,
+          "returncode": 3221225477,
+          "completed_cache_entries": 264,
+          "event": "finished"
+        },
+        {
+          "pid": 35592,
+          "cache_entries_before": 264,
+          "event": "started"
+        },
+        {
+          "pid": 35592,
+          "returncode": 3221225477,
+          "completed_cache_entries": 296,
+          "event": "finished"
+        },
+        {
+          "pid": 36676,
+          "cache_entries_before": 296,
+          "event": "started"
+        },
+        {
+          "pid": 36676,
+          "returncode": 3221225477,
+          "completed_cache_entries": 328,
+          "event": "finished"
+        },
+        {
+          "pid": 35044,
+          "cache_entries_before": 328,
+          "event": "started"
+        },
+        {
+          "pid": 35044,
+          "returncode": 3221225477,
+          "completed_cache_entries": 342,
+          "event": "finished"
+        },
+        {
+          "pid": 4388,
+          "cache_entries_before": 342,
+          "event": "started"
+        },
+        {
+          "pid": 4388,
+          "returncode": 3221225477,
+          "completed_cache_entries": 367,
+          "event": "finished"
+        },
+        {
+          "pid": 7772,
+          "cache_entries_before": 367,
+          "event": "started"
+        },
+        {
+          "pid": 7772,
+          "returncode": 3221225477,
+          "completed_cache_entries": 387,
+          "event": "finished"
+        },
+        {
+          "pid": 25924,
+          "cache_entries_before": 387,
+          "event": "started"
+        },
+        {
+          "pid": 25924,
+          "returncode": 3221225477,
+          "completed_cache_entries": 404,
+          "event": "finished"
+        },
+        {
+          "pid": 35452,
+          "cache_entries_before": 404,
+          "event": "started"
+        },
+        {
+          "pid": 35452,
+          "returncode": 3221225477,
+          "completed_cache_entries": 415,
+          "event": "finished"
+        },
+        {
+          "pid": 34656,
+          "cache_entries_before": 415,
+          "event": "started"
+        },
+        {
+          "pid": 34656,
+          "returncode": 3221225477,
+          "completed_cache_entries": 428,
+          "event": "finished"
+        },
+        {
+          "pid": 29336,
+          "cache_entries_before": 428,
+          "event": "started"
+        },
+        {
+          "pid": 29336,
+          "returncode": 3221225477,
+          "completed_cache_entries": 442,
+          "event": "finished"
+        },
+        {
+          "pid": 17664,
+          "cache_entries_before": 442,
+          "event": "started"
+        },
+        {
+          "pid": 17664,
+          "returncode": 3221225477,
+          "completed_cache_entries": 467,
+          "event": "finished"
+        },
+        {
+          "pid": 9160,
+          "cache_entries_before": 467,
+          "event": "started"
+        },
+        {
+          "pid": 9160,
+          "returncode": 3221225477,
+          "completed_cache_entries": 489,
+          "event": "finished"
+        },
+        {
+          "pid": 33072,
+          "cache_entries_before": 489,
+          "event": "started"
+        },
+        {
+          "pid": 33072,
+          "returncode": 3221225477,
+          "completed_cache_entries": 503,
+          "event": "finished"
+        },
+        {
+          "pid": 13504,
+          "cache_entries_before": 503,
+          "event": "started"
+        },
+        {
+          "pid": 13504,
+          "returncode": 0,
+          "completed_cache_entries": 504,
+          "event": "finished"
+        }
+      ],
+      "cache_entries_before_pid_logging": 30,
+      "scores_file": "work/weekly-1210-codecs/nr-supplement/scores/topiq_nr.current.json"
+    },
+    "liqe": {
+      "metric": "liqe",
+      "pid": 22480,
+      "protocol": "0a8f58a56d87ce95a7ead8776e4755772b17c995a200c3247dffdb6503e72203",
+      "inventory_sha256": "43e40b911fca86c9ced10e384e073f05419e71d7654a96bdb1eb58a7eb864da6",
+      "weights_sha256": {
+        "E:\\SJTU\\2026.9-2027.1\\\u98ce\u683c\u5efa\u6a21\\work\\kodak-nr\\liqe\\weights\\liqe_koniq.pt": "404c1a20ccfa75658b01f6a36ae0cc004b0a0ca8f950f5335b9e9f6d9bf186a3",
+        "E:\\SJTU\\2026.9-2027.1\\\u98ce\u683c\u5efa\u6a21\\work\\kodak-nr\\liqe\\torch\\hub\\clip\\ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+      },
+      "applicable": 504,
+      "scored": 504,
+      "cache_hits": 498,
+      "inferences": 6,
+      "missing": 0,
+      "output_sha256": "a1b2ef578df381d99f052d1be254fb4ec38608a3345b8c0b15aa19f2182bb1fd",
+      "device": "cpu",
+      "text_cache_sha256": "62ef45251d9a3fff6dc81236f6000c296b982aa9b4172769dee8971ddf6604be",
+      "launcher_attempts": [
+        {
+          "pid": 9412,
+          "cache_entries_before": 2,
+          "event": "started"
+        },
+        {
+          "pid": 9412,
+          "returncode": 3221225477,
+          "completed_cache_entries": 19,
+          "event": "finished"
+        },
+        {
+          "pid": 16108,
+          "cache_entries_before": 19,
+          "event": "started"
+        },
+        {
+          "pid": 16108,
+          "returncode": 3221225477,
+          "completed_cache_entries": 50,
+          "event": "finished"
+        },
+        {
+          "pid": 27940,
+          "cache_entries_before": 50,
+          "event": "started"
+        },
+        {
+          "pid": 27940,
+          "returncode": 3221225477,
+          "completed_cache_entries": 81,
+          "event": "finished"
+        },
+        {
+          "pid": 16472,
+          "cache_entries_before": 81,
+          "event": "started"
+        },
+        {
+          "pid": 16472,
+          "returncode": 3221225477,
+          "completed_cache_entries": 112,
+          "event": "finished"
+        },
+        {
+          "pid": 35804,
+          "cache_entries_before": 112,
+          "event": "started"
+        },
+        {
+          "pid": 35804,
+          "returncode": 3221225477,
+          "completed_cache_entries": 143,
+          "event": "finished"
+        },
+        {
+          "pid": 35280,
+          "cache_entries_before": 143,
+          "event": "started"
+        },
+        {
+          "pid": 35280,
+          "returncode": 3221225477,
+          "completed_cache_entries": 168,
+          "event": "finished"
+        },
+        {
+          "pid": 35520,
+          "cache_entries_before": 168,
+          "event": "started"
+        },
+        {
+          "pid": 35520,
+          "returncode": 3221225477,
+          "completed_cache_entries": 201,
+          "event": "finished"
+        },
+        {
+          "pid": 39704,
+          "cache_entries_before": 201,
+          "event": "started"
+        },
+        {
+          "pid": 39704,
+          "returncode": 3221225477,
+          "completed_cache_entries": 234,
+          "event": "finished"
+        },
+        {
+          "pid": 35224,
+          "cache_entries_before": 234,
+          "event": "started"
+        },
+        {
+          "pid": 35224,
+          "returncode": 3221225477,
+          "completed_cache_entries": 266,
+          "event": "finished"
+        },
+        {
+          "pid": 23720,
+          "cache_entries_before": 266,
+          "event": "started"
+        },
+        {
+          "pid": 23720,
+          "returncode": 3221225477,
+          "completed_cache_entries": 298,
+          "event": "finished"
+        },
+        {
+          "pid": 34636,
+          "cache_entries_before": 298,
+          "event": "started"
+        },
+        {
+          "pid": 34636,
+          "returncode": 3221225477,
+          "completed_cache_entries": 312,
+          "event": "finished"
+        },
+        {
+          "pid": 7320,
+          "cache_entries_before": 312,
+          "event": "started"
+        },
+        {
+          "pid": 7320,
+          "returncode": 3221225477,
+          "completed_cache_entries": 338,
+          "event": "finished"
+        },
+        {
+          "pid": 19568,
+          "cache_entries_before": 338,
+          "event": "started"
+        },
+        {
+          "pid": 19568,
+          "returncode": 3221225477,
+          "completed_cache_entries": 359,
+          "event": "finished"
+        },
+        {
+          "pid": 37752,
+          "cache_entries_before": 359,
+          "event": "started"
+        },
+        {
+          "pid": 37752,
+          "returncode": 3221225477,
+          "completed_cache_entries": 376,
+          "event": "finished"
+        },
+        {
+          "pid": 28996,
+          "cache_entries_before": 376,
+          "event": "started"
+        },
+        {
+          "pid": 28996,
+          "returncode": 3221225477,
+          "completed_cache_entries": 387,
+          "event": "finished"
+        },
+        {
+          "pid": 22560,
+          "cache_entries_before": 387,
+          "event": "started"
+        },
+        {
+          "pid": 22560,
+          "returncode": 3221225477,
+          "completed_cache_entries": 400,
+          "event": "finished"
+        },
+        {
+          "pid": 36460,
+          "cache_entries_before": 400,
+          "event": "started"
+        },
+        {
+          "pid": 36460,
+          "returncode": 3221225477,
+          "completed_cache_entries": 414,
+          "event": "finished"
+        },
+        {
+          "pid": 29512,
+          "cache_entries_before": 414,
+          "event": "started"
+        },
+        {
+          "pid": 29512,
+          "returncode": 3221225477,
+          "completed_cache_entries": 440,
+          "event": "finished"
+        },
+        {
+          "pid": 33992,
+          "cache_entries_before": 440,
+          "event": "started"
+        },
+        {
+          "pid": 33992,
+          "returncode": 3221225477,
+          "completed_cache_entries": 463,
+          "event": "finished"
+        },
+        {
+          "pid": 38184,
+          "cache_entries_before": 463,
+          "event": "started"
+        },
+        {
+          "pid": 38184,
+          "returncode": 3221225477,
+          "completed_cache_entries": 477,
+          "event": "finished"
+        },
+        {
+          "pid": 6052,
+          "cache_entries_before": 477,
+          "event": "started"
+        },
+        {
+          "pid": 6052,
+          "returncode": 3221225477,
+          "completed_cache_entries": 487,
+          "event": "finished"
+        },
+        {
+          "pid": 13676,
+          "cache_entries_before": 487,
+          "event": "started"
+        },
+        {
+          "pid": 13676,
+          "returncode": 3221225477,
+          "completed_cache_entries": 498,
+          "event": "finished"
+        },
+        {
+          "pid": 36248,
+          "cache_entries_before": 498,
+          "event": "started"
+        },
+        {
+          "pid": 36248,
+          "returncode": 0,
+          "completed_cache_entries": 504,
+          "event": "finished"
+        }
+      ],
+      "cache_entries_before_pid_logging": 2,
+      "scores_file": "work/weekly-1210-codecs/nr-supplement/liqe-parallel/scores/liqe.current.json"
+    }
+  },
+  "runtime_recheck": {
+    "historical_receipt_sha256": "6f094b328fc2e60a06091b88510a646617540a714da23a13210a4480885e173c",
+    "historical_scores_sha256": "f696bed23c35dd6216608f6e4948419287587f80de9b455618d1c1badd13e933",
+    "scores": [
+      {
+        "id": "kodim01-R015-s1",
+        "metric": "topiq_nr",
+        "historical": 0.4742078483104706,
+        "current": 0.4742078483104706,
+        "absolute_difference": 0.0
+      },
+      {
+        "id": "kodim01-R015-s8",
+        "metric": "topiq_nr",
+        "historical": 0.6800004839897156,
+        "current": 0.6800004839897156,
+        "absolute_difference": 0.0
+      },
+      {
+        "id": "kodim01-R035-s1",
+        "metric": "topiq_nr",
+        "historical": 0.47110888361930847,
+        "current": 0.47110891342163086,
+        "absolute_difference": 2.9802322387695312e-08
+      },
+      {
+        "id": "kodim01-R015-s1",
+        "metric": "liqe",
+        "historical": 1.3633519411087036,
+        "current": 1.3633520603179932,
+        "absolute_difference": 1.1920928955078125e-07
+      },
+      {
+        "id": "kodim01-R015-s8",
+        "metric": "liqe",
+        "historical": 3.465285301208496,
+        "current": 3.465287208557129,
+        "absolute_difference": 1.9073486328125e-06
+      },
+      {
+        "id": "kodim01-R035-s1",
+        "metric": "liqe",
+        "historical": 1.3802570104599,
+        "current": 1.3802570104599,
+        "absolute_difference": 0.0
+      }
+    ]
+  },
+  "outputs_sha256": {
+    "nr-supplement.csv": "a769992b06a58acee3fbac8fefeb274b1769dddae42559c886f6bbd15925043d",
+    "fixed-settings-with-nr.csv": "8b13343fb785fd286bbafb247d3f3320a94cc6b8aa9a60370bbadce161cca05b",
+    "kodak24-rate-quality-with-nr.png": "d0442fda80104c5c81187d2f4057fa461ec3be98c3876c902558af82c937d43b",
+    "kodak24-rate-quality-with-nr.pdf": "4e5606cb7bd7a4b8b84e2ccbcd8e03c65954aa1645cd644e8aaf51906896a415"
+  }
+}

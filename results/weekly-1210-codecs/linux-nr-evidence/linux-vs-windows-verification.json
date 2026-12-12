@@ -1,0 +1,28 @@
+{
+  "rows": 504,
+  "packages": {
+    "transformers": "4.37.2",
+    "numpy": "2.2.6",
+    "Pillow": "12.1.1",
+    "pyiqa": "0.1.13",
+    "timm": "1.0.31"
+  },
+  "linux_receipt_sha256": "1138c78c6e808ba19448788b565350379942244ce34df49087713824c54be8bc",
+  "linux_scores_sha256": "70db20137e8f3c924ac86ef191c00c2159e0a6a21d68d0fbfd2bc353c6a84dc0",
+  "windows_scores_sha256": "a769992b06a58acee3fbac8fefeb274b1769dddae42559c886f6bbd15925043d",
+  "manifest_sha256": "93dc28178db422ed9e228a84bbae3b23461c3827453b3d59b055f7a27002e183",
+  "metrics": {
+    "official_topiq_nr_cpu": {
+      "pid": 3686,
+      "mean_linux_minus_windows": -5.9131592039078e-10,
+      "mean_absolute_difference": 8.06554915413024e-08,
+      "max_absolute_difference": 2.980232238769531e-07
+    },
+    "liqe_cpu": {
+      "pid": 5053,
+      "mean_linux_minus_windows": -2.658556378076947e-07,
+      "mean_absolute_difference": 6.934953114343068e-07,
+      "max_absolute_difference": 4.5299530029296875e-06
+    }
+  }
+}

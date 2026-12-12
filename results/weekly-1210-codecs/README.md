@@ -14,6 +14,14 @@ RDEIC 提供了第二条独立的扩散基线。原生两步配置平均为 0.02
 
 以固定展示的第一张源图为例，AEIC-SE ft16 保留了两排门窗、红色百叶窗和石墙纹理，但局部窗格与石缝的形状会变化。LALIC 和 LIC-TCM 在相近的约 0.0083 bpp 下仍能画出门窗位置，缩放使墙面和窗格明显模糊。这个例子把语义结构与纹理真实性的差别具体化；图中的线条和纹理仍应对照原照判读。[Kodak 01 原照与解码图](kodak01-reconstructions.png)
 
+## 冻结 Linux 无参考画质补测
+
+五个新家族的 21 个配置共 504 张解码图，在冻结 Linux 环境中使用独立 CPU 进程重算官方 TOPIQ-NR 和 LIQE。两个进程各运行 504 次推理，PID 分别为 3686 和 5053。逐图核验解码 SHA-256、物理码包字节数和码率后，将两项 NR 分数并入固定设置的 FR 对比。A3 曲线沿用归档评分。两项 NR 反映通用画质，风格满足度仍使用目标风格评价。 [逐图分数](nr-supplement.csv) · [固定设置 FR＋NR 表](fixed-settings-with-nr.csv) · [曲线 PNG](kodak24-rate-quality-with-nr.png) · [曲线 PDF](kodak24-rate-quality-with-nr.pdf) · [正式回执](nr-supplement-receipt.json)
+
+AEIC-SE ft4 在本轮 21 个已测配置中获得两项最高平均 NR 分数，平均码率为 0.02470 bpp，TOPIQ-NR 为 0.67683，LIQE 为 4.75493。ft8 在平均 0.01493 bpp 时的分数分别为 0.66247、4.69647，其最大包仍超出 R015。LALIC 和 LIC-TCM 的外部缩放配置能覆盖更低码率，所测 LIQE 均值接近 1.02。 [固定设置 FR＋NR 表](fixed-settings-with-nr.csv)
+
+Linux 和 Windows 的 504 张图逐一按解码 SHA-256、来源、配置及实际码率配对。TOPIQ-NR 的平均绝对差为 8.07 × 10⁻⁸，最大绝对差为 2.98 × 10⁻⁷。LIQE 的平均绝对差为 6.93 × 10⁻⁷，最大绝对差为 4.53 × 10⁻⁶。正式结果采用 Linux 原始分数，Windows 表与回执保留供复查。 [Linux 原始评分](linux-nr-evidence/nr-supplement-linux.csv) · [Linux 原始回执](linux-nr-evidence/nr-supplement-linux.receipt.json) · [逐图核验汇总](linux-nr-evidence/linux-vs-windows-verification.json) · [Windows 备查](windows-nr/nr-supplement.csv)
+
 ## 实验设置与覆盖
 
 | 家族 | 实测设置 | 研究用途 |

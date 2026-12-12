@@ -2,9 +2,13 @@
 
 **原 E3 在六个图源的 R220 都提高了保真度，但 R160 的目标风格命中比静态基线少一格，超过预设降幅。** 保留五档结果，暂不补跑剩余七档。开发集上单独提高末段风格系数或降低起始系数，都未提供足够的修复证据。
 
-[六源五档](six/README.md) · [起始与末段消融](development/README.md) · [回放、编解码及盲评设计](controls/README.md) · [前一轮 V2](../weekly-1210-fr-v2/README.md)
+[研究方向与判别实验](research/README.md) · [六源五档](six/README.md) · [起始与末段消融](development/README.md) · [回放、编解码及盲评设计](controls/README.md) · [前一轮 V2](../weekly-1210-fr-v2/README.md)
 
 ![六源五档的保真、风格与逐源差值](five-stage.png)
+
+## 后续研究
+
+[竞争类别敏感性](research/competition.md)显示，依次暂时移除 18 个非目标类别时，只有美式卡通会改变 R160 的 CSD 越界状态。原 22 类正式判据保持不变。下一步先区分目标风格变弱与竞争风格变强，再按[内容轨迹与混合权重的二因素清单](research/factorial/README.md)评估是否值得补测。清单尚未执行。
 
 ## 结论如何得出
 

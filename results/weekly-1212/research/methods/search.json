@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0",
+  "search_boundary_id": "SEARCH-1212",
+  "searched_on": "2026-12-12",
+  "searched_by": "Codex，项目研究任务辅助",
+  "purpose": "核对风格表征的有效范围、评价维度、人眼校准和调度时序的研究依据。",
+  "databases_or_indexes": [
+    "Web search",
+    "arXiv / literature search",
+    "CVF Open Access",
+    "NeurIPS Proceedings",
+    "GitHub project and methods records",
+    "NIST/SEMATECH e-Handbook"
+  ],
+  "queries": [
+    "\"CSD\" learning style descriptors style similarity retrieval attribution Somepalli contrastive style descriptors arxiv",
+    "image style similarity metric human judgement compare style retrieval CSD style similarity benchmark style content bias \"CSD\" style retrieval 2025 2026 human images style similarity",
+    "style transfer objective metrics human evaluation content style disentangle artist judgment ArtFID style similarity evaluation neural style transfer evaluation CVPR style content human study",
+    "Diffusion guidance interval noise limited interval Karras Neurips 2024 guidance schedule style content diffusion model",
+    "ultra low bitrate image compression \"Vision as Adaptations\" image transmission generative image compression",
+    "arXiv:2609.00065, arXiv:2605.09030, arXiv:2404.01292",
+    "Owen 2007 Pigeonhole bootstrap crossed random effects independently resample rows columns arxiv",
+    "site:itl.nist.gov Bonferroni method simultaneous confidence intervals family confidence coefficient comparisons"
+  ],
+  "date_limits": "截至 2026-12-12，未限定起始年份",
+  "language_limits": "英文检索词，另核对中文项目报告",
+  "inclusion_scope": "优先核对原论文、会议官方摘要和可追溯的项目冻结表。",
+  "exclusion_scope": "排除只讨论文本风格、与核心问题不符的压缩论文和未溯源的转载。",
+  "known_limitations": [
+    "定向检索，未做系统综述、专利检索或独立双人筛选。",
+    "艺术家检索、文本到图像扩散与本研究的固定码包风格传输有任务差异。",
+    "Yeh 等依据 CVF 索引的论文摘要，未复核全文方法。"
+  ],
+  "last_result_screened_or_stop_rule": "按主题核对与论点直接相关的原始工作及反例，再核对交叉重采样和同时区间的来源。最后核查 NIST 手册项目页，未穷尽结果。",
+  "novelty_status": "not_assessed"
+}

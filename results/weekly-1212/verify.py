@@ -35,11 +35,15 @@ def main():
         for rel in [*files, Path("SHA256SUMS")]:
             (tmp / rel).parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(ROOT / rel, tmp / rel)
-        scripts = ["six/analyze.py", "development/analyze.py", "controls/check.py",
-                   "rankings/build.py", "viewer/verify.py"]
+        scripts = [
+            ["six/analyze.py"], ["development/analyze.py"], ["controls/check.py"],
+            ["rankings/build.py"], ["viewer/verify.py"], ["research/sensitivity.py"],
+            ["research/competition.py"], ["research/factorial/build.py", "--check"],
+            ["research/anchors/audit.py", "--self-test"],
+        ]
         for entry in scripts:
-            print("\n"+entry, flush=True)
-            subprocess.run([sys.executable, "-B", str(tmp / entry)], cwd=tmp, check=True)
+            print("\n"+" ".join(entry), flush=True)
+            subprocess.run([sys.executable, "-B", str(tmp / entry[0]), *entry[1:]], cwd=tmp, check=True)
         if validate(tmp) != files:
             raise ValueError("Manifest changed")
         print("\n复核完成。五档停止和起始系数筛查未通过均为预期的实验结果。")

@@ -1,0 +1,178 @@
+{
+  "frozen": true,
+  "distinct_pids": true,
+  "frozen_reason": "both official NR metrics were scored on CPU in their own child process with SHA-256 pinned weights and a hash-bound score file",
+  "rows": 8,
+  "device": "cuda",
+  "evalbundle": {
+    "freeze_sha256": "727c4a9a918f1b50a94b607f90c21d0d43302b8ef02d8289d7bacab77ce3e5a7",
+    "nr_r03_sha256": "ed434f0fe1d28ed260f9eedb78c5a23e0184b2996571430fedb179a98d9e431b",
+    "koniq_sha256": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c",
+    "dino_sha256": {
+      "config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+      "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+      "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828",
+      "REVISION": "41584b74f6dc492e92b9a230064ea79846b890aa8e748e2c0bcc6a281d3d4321"
+    }
+  },
+  "inputs_sha256": "4fb86542b7bf2221ad2d59094b074830f695cbc3ec9d5dbea74614002ab040ed",
+  "output_sha256": "e14d439881532791d073b59b8d6d69673a88938e095f09f6ec77ec47aa62c333",
+  "workers": {
+    "topiq_nr": {
+      "metric": "topiq_nr",
+      "pid": 39564,
+      "protocol": "e43cc01764c344973fd73b16eea74400125b86323812a8c752c43bf8f8754f9b",
+      "inventory_sha256": "6d9aff1c42386b329465d05a1f6783f402b867fca8ae0ccfaf4d4e4c7d79fa69",
+      "weights_sha256": {
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\topiq\\weights\\cfanet_nr_koniq_res50-9a73138b.pth": "9a73138beb3748dd6a83365610ac88fa1cd53225342c77fc9ed44a3be461354c"
+      },
+      "applicable": 8,
+      "scored": 8,
+      "cache_hits": 0,
+      "inferences": 8,
+      "missing": 0,
+      "elapsed_s": 22.891,
+      "attempts": [
+        {
+          "pid": 39564,
+          "returncode": 0,
+          "single_thread_fallback": false
+        }
+      ],
+      "current_scores_sha256": "20efb5d337ad83b8c8eff874238c69c6301f1ce48c1706f81523471c7a589dbd",
+      "cache_sha256": "3536f4a78a1a30197f43b40d8c4e0089beed2f9cb67a43599a6e3c3a66b865c7"
+    },
+    "liqe": {
+      "metric": "liqe",
+      "pid": 28164,
+      "protocol": "0a8f58a56d87ce95a7ead8776e4755772b17c995a200c3247dffdb6503e72203",
+      "inventory_sha256": "6d9aff1c42386b329465d05a1f6783f402b867fca8ae0ccfaf4d4e4c7d79fa69",
+      "weights_sha256": {
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\liqe\\weights\\liqe_koniq.pt": "404c1a20ccfa75658b01f6a36ae0cc004b0a0ca8f950f5335b9e9f6d9bf186a3",
+        "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\kodak-nr\\liqe\\torch\\hub\\clip\\ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+      },
+      "applicable": 8,
+      "scored": 8,
+      "cache_hits": 0,
+      "inferences": 8,
+      "missing": 0,
+      "elapsed_s": 25.031,
+      "attempts": [
+        {
+          "pid": 28164,
+          "returncode": 0,
+          "single_thread_fallback": false
+        }
+      ],
+      "current_scores_sha256": "3c89400b42f7e2485550cb08b9db46c511653e01b56ee0e66aa2a22e3ae29c9a",
+      "cache_sha256": "0fb74d87cd45a5b6ada08e3e35be85696d409414160701dac2530fd7c7d775c9",
+      "text_cache_sha256": "62ef45251d9a3fff6dc81236f6000c296b982aa9b4172769dee8971ddf6604be"
+    }
+  },
+  "pids": [
+    28164,
+    39564
+  ],
+  "points_sha256": "3766f11a4673d86da9227ee4c04f423732a574a4fa491c0f40c63db9d964e2ca",
+  "worker_evidence": "E:\\SJTU\\2026.9-2027.1\\风格建模\\work\\weekly-1210-fr-v2\\sigma-small-frozen\\.local-backend\\run-fmxw90_u",
+  "driver_sha256": "732e5fcc7e3fa8317bd754dc7c0fe1f078a69b6e5731f89ce9601c56d7a92093",
+  "components": {
+    "a5": {
+      "elapsed_s": 20.468,
+      "executions": [
+        {
+          "pid": 28804,
+          "elapsed_s": 20.468,
+          "attempts": [
+            {
+              "pid": 28804,
+              "returncode": 0,
+              "single_thread_fallback": false
+            }
+          ]
+        }
+      ]
+    },
+    "clip": {
+      "elapsed_s": 54.172,
+      "executions": [
+        {
+          "pid": 18416,
+          "elapsed_s": 54.172,
+          "attempts": [
+            {
+              "pid": 37584,
+              "returncode": 3221225477,
+              "single_thread_fallback": false,
+              "completed_cache_entries": 1
+            },
+            {
+              "pid": 18416,
+              "returncode": 0,
+              "single_thread_fallback": true
+            }
+          ]
+        }
+      ]
+    },
+    "lpips": {
+      "metric": "lpips",
+      "pid": 34852,
+      "protocol": "5c2f1c97cc9b070b22eea89a090d88b8da8fd688c40dbd91e2a13c1f4d3a3d3e",
+      "inventory_sha256": "6d9aff1c42386b329465d05a1f6783f402b867fca8ae0ccfaf4d4e4c7d79fa69",
+      "weights_sha256": {
+        "M:\\风格建模备份-20261119-1639\\work\\a2-codec-deps\\torch\\hub\\checkpoints\\alexnet-owt-7be5be79.pth": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+        "C:\\Users\\ROG\\AppData\\Local\\Temp\\a3-score-packages\\lpips\\weights\\v0.1\\alex.pth": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0"
+      },
+      "applicable": 8,
+      "scored": 8,
+      "cache_hits": 0,
+      "inferences": 8,
+      "missing": 0,
+      "elapsed_s": 22.61,
+      "attempts": [
+        {
+          "pid": 34852,
+          "returncode": 0,
+          "single_thread_fallback": false
+        }
+      ],
+      "current_scores_sha256": "b459293c15b60b219a828235542921881ba998bf68486d04042206503b7b9e4b",
+      "cache_sha256": "58c744b79a9f580b4aa8fa18eb2960ed562ef1805ae4c05e1729998536a967fe"
+    }
+  },
+  "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+  "a5_runtime": {
+    "device": "cuda",
+    "batch_size": 8,
+    "torch": "2.7.1+cu118",
+    "cuda_runtime": "11.8",
+    "cudnn": 90100,
+    "transformers": "4.32.1",
+    "pillow": "11.2.1",
+    "matmul_precision": "highest",
+    "matmul_tf32": false,
+    "cudnn_tf32": false,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "vram_bytes": 8585216000,
+    "compute_capability": [
+      8,
+      9
+    ],
+    "peak_allocated_bytes": 785334272,
+    "peak_reserved_bytes": 926941184
+  },
+  "batch_size": 8,
+  "clip_runtime": {
+    "device": "cpu",
+    "threads": 1,
+    "torch": "2.7.1+cu118",
+    "numpy": "1.26.4",
+    "transformers": "4.32.1",
+    "pillow": "11.2.1",
+    "pickle_compat": [],
+    "clip_compat": "unwrap-get_image_features",
+    "processor_compat": "clip-processor-slow",
+    "wrapper_sha256": "f786eaf5186d3ff099eca33c994d8d84a000858cbb795422d35e7ce208794977"
+  }
+}

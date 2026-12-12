@@ -1,0 +1,11 @@
+PASS E1_mild_comp frozen scores, 60 PNG hashes, RGB source pins and physical-rate receipts.
+PASS E2_2step_neutral_comp frozen scores, 60 PNG hashes, RGB source pins and physical-rate receipts.
+PASS E3_style_preserving_boost frozen scores, 60 PNG hashes, RGB source pins and physical-rate receipts.
+PASS T2__Early_content_only frozen scores, 60 PNG hashes, RGB source pins and physical-rate receipts.
+PASS T2__E3_style_preserving frozen scores, 60 PNG hashes, RGB source pins and physical-rate receipts.
+PASS A3R5_sigma090 frozen scores, 48 PNG hashes, RGB source pins and physical-rate receipts.
+PASS A3R5_sigma085 frozen scores, 48 PNG hashes, RGB source pins and physical-rate receipts.
+PASS 48 unique physical A3R5 streams verified byte-for-byte on disk.
+PASS official development gate and nine-arm figure receipts. Winner: E3_style_preserving_boost.
+PASS visual roster: 16 rows, 6 columns, 80 score-bound PNGs plus 16 source positions.
+PASS holdout gate, 144 frozen scores, 144 RGB PSNR replays and seven frozen worker files.
